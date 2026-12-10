@@ -13,8 +13,37 @@ PROVEEDOR_PUNTO1 = {
 API_REYMIDAS = "https://svreymidas-6c51da1ac406.herokuapp.com/api"
 PRECIO_GORRA = 63000
 
+MARCAS_CONOCIDAS = [
+    ("Hugo Boss", ["hugo boss", "boss"]),
+    ("Lacoste", ["lacoste"]),
+    ("Tommy Hilfiger", ["tommy hilfiger", "tommy"]),
+    ("Psycho Bunny", ["psycho bunny", "psycho"]),
+    ("Diesel", ["diesel"]),
+    ("Monastery", ["monastery"]),
+    ("Amiri", ["amiri"]),
+    ("Balenciaga", ["balenciaga"]),
+    ("Off-White", ["off-white", "off white"]),
+    ("Palm Angels", ["palm angels"]),
+    ("Nike", ["nike", "jordan"]),
+    ("Adidas", ["adidas"]),
+    ("New Era", ["new era", "ny", "la", "mlb", "yankees", "dodgers"]),
+    ("Goorin Bros", ["goorin"]),
+    ("Louis Vuitton", ["louis vuitton", "lv"]),
+    ("Gucci", ["gucci"]),
+    ("Burberry", ["burberry"]),
+    ("Prada", ["prada"]),
+    ("Polo Ralph Lauren", ["ralph lauren", "polo ralph"])
+]
+
 PALABRAS_URBANO = ["oversize", "cargo", "street", "urban", "hoodie", "buzo", "gorra", "cap", "tenis", "sneaker", "baggy", "acid", "estampad", "snapback", "trucker"]
 PALABRAS_CLASICO = ["polo", "lino", "oxford", "camisa", "perfume", "locion", "fragancia", "elegante", "clasic", "formal", "mocasin", "reloj"]
+
+def detectar_marca(titulo, tags="", subcat=""):
+    texto = f"{titulo} {tags} {subcat}".lower()
+    for nombre_oficial, keywords in MARCAS_CONOCIDAS:
+        if any(k in texto for k in keywords):
+            return nombre_oficial
+    return "Edición Penthouse"
 
 def clasificar_linea(titulo, categoria, tags=""):
     texto = f"{titulo} {categoria} {tags}".lower()
@@ -88,16 +117,20 @@ def leer_punto1():
             if not imagenes:
                 continue
 
+            tags_str = " ".join(prod.get("tags", []))
             cat = normalizar_categoria(prod.get("product_type", ""), prod["title"])
             subcat = prod.get("product_type", "").strip().title() or cat
+            marca = detectar_marca(prod["title"], tags_str, subcat)
+
             items.append({
                 "id": str(prod["id"]),
                 "proveedor": "Punto Uno",
+                "marca": marca,
                 "titulo": prod["title"],
                 "slug": prod["handle"],
                 "categoria": cat,
                 "subcategoria": subcat,
-                "linea": "urbano" if cat == "Gorras" else clasificar_linea(prod["title"], cat, " ".join(prod.get("tags", []))),
+                "linea": "urbano" if cat == "Gorras" else clasificar_linea(prod["title"], cat, tags_str),
                 "precio_desde": min(v["precio_venta"] for v in variantes),
                 "imagen_principal": imagenes[0],
                 "galeria": imagenes,
@@ -111,8 +144,6 @@ def leer_reymidas():
     ids_vistos = set()
 
     secciones = fetch_json(f"{API_REYMIDAS}/mostrarCategorias/categorias")
-    print(f"Secciones encontradas en Rey Midas: {len(secciones)}")
-
     for sec in secciones:
         nom_seccion = str(sec.get("nomSeccion") or "General").strip().title()
         categorias = sec.get("categorias", [])
@@ -129,11 +160,9 @@ def leer_reymidas():
             try:
                 data = fetch_json(endpoint)
                 productos = data.get("products", []) if isinstance(data, dict) else []
-            except Exception as e:
-                print(f"  ! Error en {nom_cat_limpio}: {e}")
+            except Exception:
                 continue
 
-            nuevos = 0
             for p in productos:
                 pid = str(p.get("idProducto"))
                 if not pid or pid in ids_vistos:
@@ -146,14 +175,15 @@ def leer_reymidas():
                     continue
 
                 ids_vistos.add(pid)
-                nuevos += 1
                 nombre_raw = str(p.get("nomProducto") or nom_cat_limpio).strip()
                 ref = p.get("referencia")
                 titulo = f"Gorra {nombre_raw} Ref.{ref}" if ref else f"Gorra {nombre_raw}"
+                marca = detectar_marca(nombre_raw, nom_seccion, nom_cat_limpio)
 
                 items.append({
                     "id": f"rmc-{pid}",
                     "proveedor": "Rey Midas Caps",
+                    "marca": marca,
                     "titulo": titulo,
                     "slug": f"gorra-{pid}",
                     "categoria": "Gorras",
@@ -171,21 +201,12 @@ def leer_reymidas():
                     }]
                 })
 
-            if nuevos > 0:
-                print(f"  + [{nom_seccion}] {nom_cat_limpio}: {nuevos} gorras")
-
     return items
 
 def extraer_catalogo():
     catalogo_final = []
-
-    p1 = leer_punto1()
-    print(f"Punto Uno: {len(p1)} productos extraídos.")
-    catalogo_final.extend(p1)
-
-    rm = leer_reymidas()
-    print(f"Rey Midas Caps TOTAL: {len(rm)} gorras extraídas.")
-    catalogo_final.extend(rm)
+    catalogo_final.extend(leer_punto1())
+    catalogo_final.extend(leer_reymidas())
 
     salida = {
         "actualizado": datetime.utcnow().isoformat() + "Z",
