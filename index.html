@@ -18,7 +18,9 @@
     body { background: var(--bg); color: var(--text); padding-bottom: 60px; }
     header { position: sticky; top: 0; z-index: 10; background: rgba(11,11,12,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 14px 16px; }
     .top-bar { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .header-row { display: flex; justify-content: space-between; align-items: center; }
     .brand { font-size: 1.25rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+    .count { font-size: 0.82rem; color: var(--muted); }
     .controls { display: flex; gap: 8px; flex-wrap: wrap; }
     input[type="search"] { flex: 1; min-width: 200px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.95rem; }
     .tabs { display: flex; gap: 6px; overflow-x: auto; }
@@ -36,15 +38,19 @@
     .title { font-size: 0.92rem; font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .price { font-size: 1.05rem; font-weight: 800; }
     select { width: 100%; padding: 8px; border-radius: 8px; background: var(--bg); color: var(--text); border: 1px solid var(--border); font-size: 0.85rem; }
-    .btn { width: 100%; padding: 10px; border: none; border-radius: 8px; background: var(--accent); color: var(--accent-text); font-weight: 700; font-size: 0.88rem; cursor: pointer; text-align: center; text-decoration: none; display: block; }
+    .btn { width: 100%; padding: 10px; border: none; border-radius: 8px; background: var(--accent); color: var(--accent-text); font-weight: 700; font-size: 0.88rem; cursor: pointer; text-align: center; }
     .btn:active { opacity: 0.85; }
+    .load-more { margin: 28px auto 0; max-width: 260px; background: var(--card); color: var(--text); border: 1px solid var(--border); }
     .status { text-align: center; padding: 40px; color: var(--muted); }
   </style>
 </head>
 <body>
   <header>
     <div class="top-bar">
-      <div class="brand" id="store-name">CATÁLOGO</div>
+      <div class="header-row">
+        <div class="brand" id="store-name">CATÁLOGO</div>
+        <div class="count" id="count"></div>
+      </div>
       <div class="controls">
         <input type="search" id="search" placeholder="Buscar prenda, perfume, talla..." />
         <div class="tabs">
@@ -59,12 +65,16 @@
   <main>
     <div id="status" class="status">Cargando catálogo en tiempo real...</div>
     <div id="grid" class="grid"></div>
+    <button id="btn-more" class="btn load-more" style="display:none;" onclick="mostrarMas()">Ver más productos</button>
   </main>
 
   <script>
     const WHATSAPP = "573216209406";
+    const POR_PAGINA = 40;
 
     let productos = [];
+    let filtrados = [];
+    let mostrados = 0;
     let lineaActual = "todos";
     let textoBusqueda = "";
 
@@ -74,31 +84,44 @@
 
     async function cargarCatalogo() {
       try {
-        const res = await fetch("./catalogo.json?v=" + Date.now());
+        const res = await fetch("https://drshpjairoro-spec.github.io/mi-tienda-web/catalogo.json?v=" + Date.now());
+        if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
         productos = data.productos || [];
         document.getElementById("status").style.display = "none";
-        renderizar();
+        aplicarFiltros();
       } catch (e) {
-        document.getElementById("status").textContent = "Error cargando el catálogo.";
+        document.getElementById("status").textContent = "Error cargando catálogo: " + e.message;
       }
     }
 
-    function renderizar() {
-      const grid = document.getElementById("grid");
-      const filtrados = productos.filter(p => {
+    function aplicarFiltros() {
+      filtrados = productos.filter(p => {
         const coincideLinea = lineaActual === "todos" || p.linea === lineaActual;
         const coincideTexto = p.titulo.toLowerCase().includes(textoBusqueda) ||
                               (p.categoria || "").toLowerCase().includes(textoBusqueda);
         return coincideLinea && coincideTexto;
       });
 
+      document.getElementById("count").textContent = `${filtrados.length} productos`;
+      document.getElementById("grid").innerHTML = "";
+      mostrados = 0;
+
       if (!filtrados.length) {
-        grid.innerHTML = `<div class="status" style="grid-column:1/-1;">No encontramos productos con ese filtro.</div>`;
+        document.getElementById("grid").innerHTML = `<div class="status" style="grid-column:1/-1;">No encontramos productos con ese filtro.</div>`;
+        document.getElementById("btn-more").style.display = "none";
         return;
       }
 
-      grid.innerHTML = filtrados.map((p, idx) => {
+      mostrarMas();
+    }
+
+    function mostrarMas() {
+      const grid = document.getElementById("grid");
+      const lote = filtrados.slice(mostrados, mostrados + POR_PAGINA);
+
+      const html = lote.map((p, i) => {
+        const idx = mostrados + i;
         const opciones = p.variantes.map(v =>
           `<option value="${v.talla}|${v.precio_venta}">${v.talla} - ${formatoCOP(v.precio_venta)}</option>`
         ).join("");
@@ -121,3 +144,42 @@
             </div>
           </article>
         `;
+      }).join("");
+
+      grid.insertAdjacentHTML("beforeend", html);
+      mostrados += lote.length;
+
+      const btnMore = document.getElementById("btn-more");
+      btnMore.style.display = mostrados < filtrados.length ? "block" : "none";
+    }
+
+    function actualizarPrecio(idx) {
+      const val = document.getElementById(`sel-${idx}`).value.split("|")[1];
+      document.getElementById(`price-${idx}`).textContent = formatoCOP(Number(val));
+    }
+
+    function pedirWhatsapp(idx) {
+      const prod = filtrados[idx];
+      const [talla, precio] = document.getElementById(`sel-${idx}`).value.split("|");
+      const msg = `Hola, quiero pedir:\n• Producto: ${prod.titulo}\n• Talla/Opción: ${talla}\n• Valor: ${formatoCOP(Number(precio))}`;
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
+    }
+
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        lineaActual = btn.dataset.linea;
+        aplicarFiltros();
+      });
+    });
+
+    document.getElementById("search").addEventListener("input", (e) => {
+      textoBusqueda = e.target.value.toLowerCase().trim();
+      aplicarFiltros();
+    });
+
+    cargarCatalogo();
+  </script>
+</body>
+</html>
