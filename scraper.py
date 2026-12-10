@@ -15,7 +15,7 @@ PROVEEDORES = [
     {
         "nombre": "Rey Midas Caps",
         "url": "https://reymidascaps.com",
-        "tipo": "auto",  # Detecta Shopify o WooCommerce automáticamente
+        "tipo": "woocommerce",
         "margen": 1.0,
         "redondeo": 1000,
         "precio_fijo": 63000,
@@ -68,7 +68,7 @@ def leer_shopify(prov, headers):
         endpoint = f"{prov['url']}/products.json?limit=250&page={pagina}"
         req = urllib.request.Request(endpoint, headers=headers)
         try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
+            with urllib.request.urlopen(req, timeout=25) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
                 productos = data.get("products", [])
         except Exception:
@@ -101,6 +101,7 @@ def leer_shopify(prov, headers):
                 "titulo": prod["title"],
                 "slug": prod["handle"],
                 "categoria": cat,
+                "subcategoria": prod.get("product_type", "").strip().title() or cat,
                 "linea": "urbano" if cat == "Gorras" else clasificar_linea(prod["title"], cat, " ".join(prod.get("tags", []))),
                 "precio_desde": min(v["precio_venta"] for v in variantes),
                 "imagen_principal": imagenes[0],
@@ -112,22 +113,34 @@ def leer_shopify(prov, headers):
 
 def leer_woocommerce(prov, headers):
     items = []
+    ids_vistos = set()
     pagina = 1
+
     while True:
-        endpoint = f"{prov['url']}/wp-json/wc/store/v1/products?per_page=100&page={pagina}"
+        # WooCommerce Store API permite máximo 100, usamos 50 para evitar bloqueos y recorrer todas las páginas
+        endpoint = f"{prov['url']}/wp-json/wc/store/v1/products?per_page=50&page={pagina}"
         req = urllib.request.Request(endpoint, headers=headers)
         try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
+            with urllib.request.urlopen(req, timeout=25) as resp:
                 productos = json.loads(resp.read().decode("utf-8"))
-        except Exception:
+        except Exception as e:
+            print(f"Fin o error WooCommerce pág {pagina}: {e}")
             break
 
         if not productos or not isinstance(productos, list):
             break
 
+        nuevos_en_pagina = 0
         for prod in productos:
+            pid = str(prod.get("id"))
+            if pid in ids_vistos:
+                continue
+            ids_vistos.add(pid)
+            nuevos_en_pagina += 1
+
             if not prod.get("is_in_stock", True):
                 continue
+
             imagenes = [img["src"] for img in prod.get("images", []) if img.get("src")]
             if not imagenes:
                 continue
@@ -136,38 +149,50 @@ def leer_woocommerce(prov, headers):
             precio_num = float(precio_raw) / 100 if len(str(precio_raw)) > 6 else float(precio_raw or 0)
             precio_final = calcular_precio(precio_num, prov)
 
-            cat_raw = prod["categories"][0]["name"] if prod.get("categories") else ""
-            cat = normalizar_categoria(cat_raw, prod.get("name", ""), prov)
+            subcats = [c.get("name", "") for c in prod.get("categories", []) if c.get("name")]
+            subcat_nombre = subcats[0] if subcats else "Gorras"
 
             items.append({
-                "id": str(prod["id"]),
+                "id": pid,
                 "proveedor": prov["nombre"],
-                "titulo": prod.get("name", "Producto"),
+                "titulo": prod.get("name", "Gorra"),
                 "slug": prod.get("slug", ""),
-                "categoria": cat,
-                "linea": "urbano" if cat == "Gorras" else clasificar_linea(prod.get("name", ""), cat),
+                "categoria": "Gorras",
+                "subcategoria": subcat_nombre,
+                "linea": "urbano",
                 "precio_desde": precio_final,
                 "imagen_principal": imagenes[0],
                 "galeria": imagenes,
                 "variantes": [{
-                    "id": str(prod["id"]),
-                    "talla": "Única / Ajustable",
+                    "id": pid,
+                    "talla": f"{subcat_nombre} · Ajustable",
                     "precio_costo": precio_num,
                     "precio_venta": precio_final,
                     "disponible": True
                 }]
             })
+
+        if nuevos_en_pagina == 0:
+            break
         pagina += 1
+
     return items
 
 def extraer_catalogo():
     catalogo_final = []
-    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+        "Accept": "application/json"
+    }
 
     for prov in PROVEEDORES:
-        productos_prov = leer_shopify(prov, headers)
-        if not productos_prov:
+        if prov.get("tipo") == "woocommerce":
             productos_prov = leer_woocommerce(prov, headers)
+        else:
+            productos_prov = leer_shopify(prov, headers)
+            if not productos_prov:
+                productos_prov = leer_woocommerce(prov, headers)
+
         print(f"{prov['nombre']}: {len(productos_prov)} productos extraídos.")
         catalogo_final.extend(productos_prov)
 
