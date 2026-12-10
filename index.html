@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo Oficial</title>
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --card: #141417;
+      --text: #f4f4f5;
+      --muted: #9ca3af;
+      --accent: #ffffff;
+      --accent-text: #000000;
+      --border: #26262b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); padding-bottom: 60px; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(11,11,12,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 14px 16px; }
+    .top-bar { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .brand { font-size: 1.25rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
+    input[type="search"] { flex: 1; min-width: 200px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.95rem; }
+    .tabs { display: flex; gap: 6px; overflow-x: auto; }
+    .tab { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; font-size: 0.85rem; white-space: nowrap; }
+    .tab.active { background: var(--accent); color: var(--accent-text); font-weight: 700; }
+    main { max-width: 1100px; margin: 18px auto; padding: 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 14px; }
+    @media (min-width: 768px) { .grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; } }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+    .img-wrap { aspect-ratio: 1 / 1; background: #1c1c21; overflow: hidden; position: relative; }
+    .img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
+    .card:hover .img-wrap img { transform: scale(1.06); }
+    .info { padding: 12px; display: flex; flex-direction: column; gap: 8px; flex: 1; justify-content: space-between; }
+    .cat { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+    .title { font-size: 0.92rem; font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .price { font-size: 1.05rem; font-weight: 800; }
+    select { width: 100%; padding: 8px; border-radius: 8px; background: var(--bg); color: var(--text); border: 1px solid var(--border); font-size: 0.85rem; }
+    .btn { width: 100%; padding: 10px; border: none; border-radius: 8px; background: var(--accent); color: var(--accent-text); font-weight: 700; font-size: 0.88rem; cursor: pointer; text-align: center; text-decoration: none; display: block; }
+    .btn:active { opacity: 0.85; }
+    .status { text-align: center; padding: 40px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="brand" id="store-name">CATÁLOGO</div>
+      <div class="controls">
+        <input type="search" id="search" placeholder="Buscar prenda, perfume, talla..." />
+        <div class="tabs">
+          <button class="tab active" data-linea="todos">Todo</button>
+          <button class="tab" data-linea="urbano">Urbano</button>
+          <button class="tab" data-linea="clasico">Clásico</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div id="status" class="status">Cargando catálogo en tiempo real...</div>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <script>
+    const WHATSAPP = "573216209406";
+
+    let productos = [];
+    let lineaActual = "todos";
+    let textoBusqueda = "";
+
+    const formatoCOP = (valor) => new Intl.NumberFormat("es-CO", {
+      style: "currency", currency: "COP", maximumFractionDigits: 0
+    }).format(valor);
+
+    async function cargarCatalogo() {
+      try {
+        const res = await fetch("./catalogo.json?v=" + Date.now());
+        const data = await res.json();
+        productos = data.productos || [];
+        document.getElementById("status").style.display = "none";
+        renderizar();
+      } catch (e) {
+        document.getElementById("status").textContent = "Error cargando el catálogo.";
+      }
+    }
+
+    function renderizar() {
+      const grid = document.getElementById("grid");
+      const filtrados = productos.filter(p => {
+        const coincideLinea = lineaActual === "todos" || p.linea === lineaActual;
+        const coincideTexto = p.titulo.toLowerCase().includes(textoBusqueda) ||
+                              (p.categoria || "").toLowerCase().includes(textoBusqueda);
+        return coincideLinea && coincideTexto;
+      });
+
+      if (!filtrados.length) {
+        grid.innerHTML = `<div class="status" style="grid-column:1/-1;">No encontramos productos con ese filtro.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtrados.map((p, idx) => {
+        const opciones = p.variantes.map(v =>
+          `<option value="${v.talla}|${v.precio_venta}">${v.talla} - ${formatoCOP(v.precio_venta)}</option>`
+        ).join("");
+
+        return `
+          <article class="card">
+            <div class="img-wrap">
+              <img src="${p.imagen_principal}" alt="${p.titulo}" loading="lazy" />
+            </div>
+            <div class="info">
+              <div>
+                <div class="cat">${p.categoria}</div>
+                <div class="title">${p.titulo}</div>
+              </div>
+              <div style="display:flex; flex-direction:column; gap:8px;">
+                <div class="price" id="price-${idx}">${formatoCOP(p.precio_desde)}</div>
+                <select id="sel-${idx}" onchange="actualizarPrecio(${idx})">${opciones}</select>
+                <button class="btn" onclick="pedirWhatsapp(${idx})">Pedir por WhatsApp</button>
+              </div>
+            </div>
+          </article>
+        `;
