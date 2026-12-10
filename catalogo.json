@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-10T19:42:04.883823Z",
-  "total_productos": 888,
+  "actualizado": "2026-12-10T21:42:11.332134Z",
+  "total_productos": 897,
   "reglas_combo": {
     "gorras": {
       "unitario": 63000,
@@ -9,6 +9,813 @@
     }
   },
   "productos": [
+    {
+      "id": "15457157185856",
+      "proveedor": "Punto Uno",
+      "titulo": "Jean PP U083 Negro Para Hombre",
+      "slug": "jean-pp-u083-negro-para-hombre",
+      "categoria": "Pantalones y Jeans",
+      "subcategoria": "Jeans",
+      "linea": "urbano",
+      "precio_desde": 140000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-1.jpg?v=1796406625",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-1.jpg?v=1796406625",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-2.jpg?v=1796406625",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-3.jpg?v=1796406625",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-4.jpg?v=1796406625"
+      ],
+      "variantes": [
+        {
+          "id": "67906885845312",
+          "talla": "32 / Negro",
+          "precio_costo": 105000.0,
+          "precio_venta": 140000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457021919552",
+      "proveedor": "Punto Uno",
+      "titulo": "Jean DSL ZF049 Azul Para Hombre",
+      "slug": "jean-dsl-zf049-para-hombre",
+      "categoria": "Pantalones y Jeans",
+      "subcategoria": "Jeans",
+      "linea": "urbano",
+      "precio_desde": 140000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-1.jpg?v=1796406614",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-1.jpg?v=1796406614",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-2.jpg?v=1796406614",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-3.jpg?v=1796406615",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-4.jpg?v=1796406615"
+      ],
+      "variantes": [
+        {
+          "id": "67906224095552",
+          "talla": "36",
+          "precio_costo": 105000.0,
+          "precio_venta": 140000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15456733233472",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788422 Oversize Blanca Para Hombre",
+      "slug": "camiseta-788422-oversize-blanca-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_01_8fc65405-7c76-4c45-96ec-47da4d565b15.jpg?v=1794256418",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_01_8fc65405-7c76-4c45-96ec-47da4d565b15.jpg?v=1794256418",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_02_95d6881a-4615-4cfd-a677-f814579fd3ac.jpg?v=1794256418",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_01.jpg?v=1794231866",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_02.jpg?v=1794231867",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_03.jpg?v=1794231867",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_04.jpg?v=1794231867",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_05.jpg?v=1794231867",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_06.jpg?v=1794231867"
+      ],
+      "variantes": [
+        {
+          "id": "67905170374976",
+          "talla": "M / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457019330880",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788401 Oversize Negra Para Hombre",
+      "slug": "camiseta-788401-oversize-negra-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788401_BLACK_FRONTAL.jpg?v=1796930854",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788401_BLACK_FRONTAL.jpg?v=1796930854",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788401_BLACK_TRASERA.jpg?v=1796930854",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788401_BLACK_DETALLE1.jpg?v=1796930854",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788401_BLACK_DETALLE2.jpg?v=1796930854",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788401_BLACK_DETALLE3.jpg?v=1796930854"
+      ],
+      "variantes": [
+        {
+          "id": "67906218033472",
+          "talla": "S / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906218000704",
+          "talla": "M / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906217935168",
+          "talla": "L / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906217967936",
+          "talla": "XL / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906218066240",
+          "talla": "2XL / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457085882688",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788400 Oversize Negra Para Hombre",
+      "slug": "camiseta-788400-oversize-negra-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788400_BLACK_FRONTAL.jpg?v=1796930844",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788400_BLACK_FRONTAL.jpg?v=1796930844",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788400_BLACK_TRASERA.jpg?v=1796930844",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788400_BLACK_DETALLE1.jpg?v=1796930844",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788400_BLACK_DETALLE2.jpg?v=1796930844",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788400_BLACK_DETALLE3.jpg?v=1796930844"
+      ],
+      "variantes": [
+        {
+          "id": "67906536866112",
+          "talla": "M / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906536800576",
+          "talla": "L / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906536833344",
+          "talla": "XL / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906536931648",
+          "talla": "2XL / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457033191744",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788404 Oversize Negro/Blanco Para Hombre",
+      "slug": "camiseta-788404-oversize-negro-blanco-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BLACK-WHITE_FRONTAL.jpg?v=1796930833",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BLACK-WHITE_FRONTAL.jpg?v=1796930833",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BLACK-WHITE_TRASERA.jpg?v=1796930833",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BLACK-WHITE_DETALLE1.jpg?v=1796930834",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BLACK-WHITE_DETALLE2.jpg?v=1796930833",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BLACK-WHITE_DETALLE3.jpg?v=1796930833",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BLACK-WHITE_DETALLE4.jpg?v=1796930833"
+      ],
+      "variantes": [
+        {
+          "id": "67906269217088",
+          "talla": "S / Negro/Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906269184320",
+          "talla": "M / Negro/Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906269118784",
+          "talla": "L / Negro/Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906269151552",
+          "talla": "XL / Negro/Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906269249856",
+          "talla": "2XL / Negro/Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457032864064",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788404 Oversize Beige/Verde Oscuro Para Hombre",
+      "slug": "camiseta-788404-oversize-beige-verde-oscuro-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BEIGE-DARKGREEN_FRONTAL.jpg?v=1796930821",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BEIGE-DARKGREEN_FRONTAL.jpg?v=1796930821",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BEIGE-DARKGREEN_TRASERA.jpg?v=1796930821",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BEIGE-DARKGREEN_DETALLE1.jpg?v=1796930821",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BEIGE-DARKGREEN_DETALLE2.jpg?v=1796930821",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BEIGE-DARKGREEN_DETALLE3.jpg?v=1796930821",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788404_BEIGE-DARKGREEN_DETALLE4.jpg?v=1796930821"
+      ],
+      "variantes": [
+        {
+          "id": "67906265579840",
+          "talla": "S / Beige/Verde Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906265547072",
+          "talla": "M / Beige/Verde Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906265481536",
+          "talla": "L / Beige/Verde Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906265514304",
+          "talla": "XL / Beige/Verde Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906265612608",
+          "talla": "2XL / Beige/Verde Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15455919505728",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788425 Oversize Negra Para Hombre",
+      "slug": "camiseta-788425-oversize-negra-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BLACK_FRONTAL.jpg?v=1796930809",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BLACK_FRONTAL.jpg?v=1796930809",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BLACK_TRASERA.jpg?v=1796930809",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BLACK_DETALLE1.jpg?v=1796930809",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BLACK_DETALLE2.jpg?v=1796930809",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BLACK_DETALLE3.jpg?v=1796930809"
+      ],
+      "variantes": [
+        {
+          "id": "67898762101056",
+          "talla": "S / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67898762068288",
+          "talla": "M / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67898762002752",
+          "talla": "L / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15455919440192",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788425 Oversize Beige Para Hombre",
+      "slug": "camiseta-788425-oversize-beige-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BEIGE_FRONTAL.jpg?v=1796930799",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BEIGE_FRONTAL.jpg?v=1796930799",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BEIGE_TRASERA.jpg?v=1796930799"
+      ],
+      "variantes": [
+        {
+          "id": "67898761871680",
+          "talla": "S / Beige",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67898761838912",
+          "talla": "M / Beige",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67898761773376",
+          "talla": "L / Beige",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67898761806144",
+          "talla": "XL / Beige",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15455919374656",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788425 Oversize Azul Claro Para Hombre",
+      "slug": "camiseta-788425-oversize-azul-claro-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BABY-BLUE_FRONTAL.jpg?v=1796930792",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BABY-BLUE_FRONTAL.jpg?v=1796930792",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BABY-BLUE_TRASERA.jpg?v=1796930792",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BABY-BLUE_DETALLE1.jpg?v=1796930793",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BABY-BLUE_DETALLE2.jpg?v=1796930793"
+      ],
+      "variantes": [
+        {
+          "id": "67898761642304",
+          "talla": "S / Azul Claro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67898761609536",
+          "talla": "M / Azul Claro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67898761544000",
+          "talla": "L / Azul Claro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67898761576768",
+          "talla": "XL / Azul Claro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457066811712",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788427 Oversize Blanca Para Hombre",
+      "slug": "camiseta-788427-oversize-blanca-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_WHITE_FRONTAL.jpg?v=1796930783",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_WHITE_FRONTAL.jpg?v=1796930783",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_WHITE_TRASERA.jpg?v=1796930783",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_WHITE_DETALLE1.jpg?v=1796930783",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_WHITE_DETALLE2.jpg?v=1796930783",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_WHITE_DETALLE3.jpg?v=1796930783"
+      ],
+      "variantes": [
+        {
+          "id": "67906464842048",
+          "talla": "S / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906464809280",
+          "talla": "M / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "68539857862976",
+          "talla": "L / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906464776512",
+          "talla": "XL / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906464874816",
+          "talla": "2XL / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457066484032",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788427 Oversize Azul Oscuro Para Hombre",
+      "slug": "camiseta-788427-oversize-azul-oscuro-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_DARK-BLUE_FRONTAL.jpg?v=1796930773",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_DARK-BLUE_FRONTAL.jpg?v=1796930773",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_DARK-BLUE_TRASERA.jpg?v=1796930773",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_DARK-BLUE_DETALLE1.jpg?v=1796930773",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_DARK-BLUE_DETALLE2.jpg?v=1796930773",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_DARK-BLUE_DETALLE3.jpg?v=1796930773"
+      ],
+      "variantes": [
+        {
+          "id": "67906463596864",
+          "talla": "S / Azul Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906463564096",
+          "talla": "M / Azul Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906463498560",
+          "talla": "L / Azul Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906463531328",
+          "talla": "XL / Azul Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457066352960",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788427 Oversize Negra Para Hombre",
+      "slug": "camiseta-788427-oversize-negra-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_BLACK_FRONTAL.jpg?v=1796930761",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_BLACK_FRONTAL.jpg?v=1796930761",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_BLACK_TRASERA.jpg?v=1796930761",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_BLACK_DETALLE1.jpg?v=1796930761",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_BLACK_DETALLE2.jpg?v=1796930761",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788427_BLACK_DETALLE3.jpg?v=1796930761"
+      ],
+      "variantes": [
+        {
+          "id": "67906463301952",
+          "talla": "S / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906463269184",
+          "talla": "M / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906463203648",
+          "talla": "L / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906463236416",
+          "talla": "XL / Negro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15456991478080",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788423 Oversize Blanca Para Hombre",
+      "slug": "camiseta-788423-oversize-blanca-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 60000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_WHITE_FRONTAL.jpg?v=1796930749",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_WHITE_FRONTAL.jpg?v=1796930749",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_WHITE_TRASERA.jpg?v=1796930750",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_WHITE_DETALLE1.jpg?v=1796930749",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_WHITE_DETALLE2.jpg?v=1796930749"
+      ],
+      "variantes": [
+        {
+          "id": "67906133983552",
+          "talla": "S / Blanco",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "67906133950784",
+          "talla": "M / Blanco",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "67906133885248",
+          "talla": "L / Blanco",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "67906133918016",
+          "talla": "XL / Blanco",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15456991445312",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788423 Oversize Gris Café Para Hombre",
+      "slug": "camiseta-788423-oversize-gris-cafe-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 60000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_COFFEE-GREY_FRONTAL.jpg?v=1796930739",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_COFFEE-GREY_FRONTAL.jpg?v=1796930739",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_COFFEE-GREY_TRASERA.jpg?v=1796930739",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_COFFEE-GREY_DETALLE1.jpg?v=1796930739",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_COFFEE-GREY_DETALLE2.jpg?v=1796930739"
+      ],
+      "variantes": [
+        {
+          "id": "68539857699136",
+          "talla": "S / Gris Café",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "67906133819712",
+          "talla": "M / Gris Café",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "67906133754176",
+          "talla": "L / Gris Café",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "67906133786944",
+          "talla": "XL / Gris Café",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15456991248704",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788423 Oversize Negra Para Hombre",
+      "slug": "camiseta-788423-oversize-negra-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 60000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_BLACK_FRONTAL.jpg?v=1796930729",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_BLACK_FRONTAL.jpg?v=1796930729",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_BLACK_TRASERA.jpg?v=1796930729",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788423_BLACK_DETALLE1.jpg?v=1796930729"
+      ],
+      "variantes": [
+        {
+          "id": "67906132803904",
+          "talla": "S / Negro",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "67906132771136",
+          "talla": "M / Negro",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "67906132738368",
+          "talla": "L / Negro",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "68539857568064",
+          "talla": "XL / Negro",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457090371904",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788421 Oversize Blanca Para Hombre",
+      "slug": "camiseta-788421-oversize-blanca-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_WHITE_FRONTAL.jpg?v=1796930718",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_WHITE_FRONTAL.jpg?v=1796930718",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_WHITE_TRASERA.jpg?v=1796930718",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_WHITE_DETALLE1.jpg?v=1796930718",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_WHITE_DETALLE2.jpg?v=1796930718",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_WHITE_DETALLE3.jpg?v=1796930718",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_WHITE_DETALLE4.jpg?v=1796930718",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_WHITE_DETALLE5.jpg?v=1796930718"
+      ],
+      "variantes": [
+        {
+          "id": "67906576023872",
+          "talla": "M / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906575958336",
+          "talla": "L / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15457090404672",
+      "proveedor": "Punto Uno",
+      "titulo": "Camiseta 788421 Oversize Azul Para Hombre",
+      "slug": "camiseta-788421-oversize-azul-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_BLUE_FRONTAL.jpg?v=1796930702",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_BLUE_FRONTAL.jpg?v=1796930702",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_BLUE_TRASERA.jpg?v=1796930702",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_BLUE_DETALLE1.jpg?v=1796930702",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_BLUE_DETALLE2.jpg?v=1796930702",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_BLUE_DETALLE3.jpg?v=1796930702",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_BLUE_DETALLE4.jpg?v=1796930702",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788421_BLUE_DETALLE5.jpg?v=1796930702"
+      ],
+      "variantes": [
+        {
+          "id": "67906576220480",
+          "talla": "S / Azul",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906576187712",
+          "talla": "M / Azul",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906576122176",
+          "talla": "L / Azul",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "67906576154944",
+          "talla": "XL / Azul",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
     {
       "id": "9943287267648",
       "proveedor": "Punto Uno",
@@ -207,30 +1014,6 @@
           "talla": "Negro / L",
           "precio_costo": 42900.0,
           "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10250218406208",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta 788473 Oversize Blanca Para Hombre",
-      "slug": "camiseta-788473-oversize-blanco-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 65000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/df45633a30e5360c99f229db0b0ee0e9.jpg?v=1788188437",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/df45633a30e5360c99f229db0b0ee0e9.jpg?v=1788188437",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/772b7bbfa2448f3d8f6e36389ca510fc.jpg?v=1788188441"
-      ],
-      "variantes": [
-        {
-          "id": "53086865555776",
-          "talla": "Blanco / M",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
           "disponible": true
         }
       ]
@@ -653,6 +1436,13 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
+        },
+        {
+          "id": "67905175191872",
+          "talla": "3XL / Negro",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
         }
       ]
     },
@@ -1004,13 +1794,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "67906502394176",
-          "talla": "3XL / Blanco",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -1206,35 +1989,6 @@
       ]
     },
     {
-      "id": "15455919243584",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta 788369 Oversize Negra Para Hombre",
-      "slug": "camiseta-788369-oversize-negra-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "precio_desde": 65000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788369_BLACK_01.jpg?v=1793393635",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788369_BLACK_01.jpg?v=1793393635",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788369_NEGRA_MAYORISTA.jpg?v=1793467660",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788369_BLACK_02.jpg?v=1793393635",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788369_BLACK_03.jpg?v=1793393635",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788369_BLACK_04.jpg?v=1793393635",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788369_BLACK_05.jpg?v=1793393635",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788369_BLACK_06.jpg?v=1793393635"
-      ],
-      "variantes": [
-        {
-          "id": "67898761118016",
-          "talla": "L / Negro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "10236536815936",
       "proveedor": "Punto Uno",
       "titulo": "Correa LC 638 Gris/Negro Para Hombre",
@@ -1253,33 +2007,6 @@
           "talla": "GREY-BLACK / 120",
           "precio_costo": 54900.0,
           "precio_venta": 75000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15457128939840",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta 661095 Azul Oscuro Para Hombre",
-      "slug": "camiseta-661095-azul-oscuro-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661095-Azul-Oscuro-Para-Hombre-1.jpg?v=1795266558",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661095-Azul-Oscuro-Para-Hombre-1.jpg?v=1795266558",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661095-Azul-Oscuro-Para-Hombre-2.jpg?v=1795266558",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661095-Azul-Oscuro-Para-Hombre-3.jpg?v=1795266558",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661095-Azul-Oscuro-Para-Hombre-4.jpg?v=1795266558",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661095-Azul-Oscuro-Para-Hombre-5.jpg?v=1795266558"
-      ],
-      "variantes": [
-        {
-          "id": "67906773877056",
-          "talla": "L / Azul Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
           "disponible": true
         }
       ]
@@ -1574,13 +2301,6 @@
         {
           "id": "52109283426624",
           "talla": "Negro / S",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
-          "disponible": true
-        },
-        {
-          "id": "52109283557696",
-          "talla": "Negro / 2XL",
           "precio_costo": 79900.0,
           "precio_venta": 110000,
           "disponible": true
@@ -2856,6 +3576,13 @@
           "precio_costo": 61900.0,
           "precio_venta": 85000,
           "disponible": true
+        },
+        {
+          "id": "67906567995712",
+          "talla": "2XL / Negro",
+          "precio_costo": 61900.0,
+          "precio_venta": 85000,
+          "disponible": true
         }
       ]
     },
@@ -3205,7 +3932,7 @@
       "variantes": [
         {
           "id": "51512270979392",
-          "talla": "Única",
+          "talla": "Bolsos",
           "precio_costo": 88900.0,
           "precio_venta": 120000,
           "disponible": true
@@ -3483,35 +4210,9 @@
       "variantes": [
         {
           "id": "51344039215424",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 78900.0,
           "precio_venta": 105000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10148556177728",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta 918022 Tipo Polo Roja Para Hombre",
-      "slug": "camiseta-918022-tipo-polo-rojo-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Polos",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/63da4a077cf3576892759eb3d55b91bb.jpg?v=1780585220",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/63da4a077cf3576892759eb3d55b91bb.jpg?v=1780585220",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/8bbdf7f0be01fbfb0abc127fadefc132.jpg?v=1780585222",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/b1f8a8cedd64bdadb200527eccf234b8.jpg?v=1780585226",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/0387c0c5fba51a926adbc4137ffb7798.jpg?v=1780585229"
-      ],
-      "variantes": [
-        {
-          "id": "52089367003456",
-          "talla": "Rojo / S",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
           "disponible": true
         }
       ]
@@ -3558,7 +4259,7 @@
       "variantes": [
         {
           "id": "68541939515712",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 94900.0,
           "precio_venta": 130000,
           "disponible": true
@@ -3582,7 +4283,7 @@
       "variantes": [
         {
           "id": "68511409340736",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 61900.0,
           "precio_venta": 85000,
           "disponible": true
@@ -3606,7 +4307,7 @@
       "variantes": [
         {
           "id": "68511389778240",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 58900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -3629,7 +4330,7 @@
       "variantes": [
         {
           "id": "68511416484160",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 57900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -3654,7 +4355,7 @@
       "variantes": [
         {
           "id": "68541954851136",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
@@ -3678,7 +4379,7 @@
       "variantes": [
         {
           "id": "68541939646784",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 69900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -3702,7 +4403,7 @@
       "variantes": [
         {
           "id": "68541947806016",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 69900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -3726,7 +4427,7 @@
       "variantes": [
         {
           "id": "68541954720064",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 72900.0,
           "precio_venta": 100000,
           "disponible": true
@@ -3750,7 +4451,7 @@
       "variantes": [
         {
           "id": "68541953343808",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 68900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -3774,7 +4475,7 @@
       "variantes": [
         {
           "id": "68541953868096",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 55900.0,
           "precio_venta": 75000,
           "disponible": true
@@ -3798,7 +4499,7 @@
       "variantes": [
         {
           "id": "68705225408832",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 43900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -3821,7 +4522,7 @@
       "variantes": [
         {
           "id": "68705224655168",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 53900.0,
           "precio_venta": 75000,
           "disponible": true
@@ -3845,7 +4546,7 @@
       "variantes": [
         {
           "id": "50556187640128",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 40900.0,
           "precio_venta": 55000,
           "disponible": true
@@ -3869,7 +4570,7 @@
       "variantes": [
         {
           "id": "50994436800832",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 57900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -3892,7 +4593,7 @@
       "variantes": [
         {
           "id": "51030320808256",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 58900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -3942,7 +4643,7 @@
       "variantes": [
         {
           "id": "68363728781632",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 64900.0,
           "precio_venta": 90000,
           "disponible": true
@@ -3967,7 +4668,7 @@
       "variantes": [
         {
           "id": "50104173887808",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 76900.0,
           "precio_venta": 105000,
           "disponible": true
@@ -3990,7 +4691,7 @@
       "variantes": [
         {
           "id": "68363755422016",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 72900.0,
           "precio_venta": 100000,
           "disponible": true
@@ -4015,7 +4716,7 @@
       "variantes": [
         {
           "id": "68363743920448",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 59900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -4038,7 +4739,7 @@
       "variantes": [
         {
           "id": "68363732156736",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 56900.0,
           "precio_venta": 75000,
           "disponible": true
@@ -4061,7 +4762,7 @@
       "variantes": [
         {
           "id": "50104120181056",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -4084,7 +4785,7 @@
       "variantes": [
         {
           "id": "50104104190272",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 67900.0,
           "precio_venta": 90000,
           "disponible": true
@@ -4107,7 +4808,7 @@
       "variantes": [
         {
           "id": "68363756241216",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
@@ -4130,7 +4831,7 @@
       "variantes": [
         {
           "id": "68511409537344",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 77900.0,
           "precio_venta": 105000,
           "disponible": true
@@ -4155,7 +4856,7 @@
       "variantes": [
         {
           "id": "68363734483264",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 69900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -4179,7 +4880,7 @@
       "variantes": [
         {
           "id": "68363752898880",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 59900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -4202,7 +4903,7 @@
       "variantes": [
         {
           "id": "68363772297536",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 51900.0,
           "precio_venta": 70000,
           "disponible": true
@@ -4225,7 +4926,7 @@
       "variantes": [
         {
           "id": "68511389319488",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 51900.0,
           "precio_venta": 70000,
           "disponible": true
@@ -4248,7 +4949,7 @@
       "variantes": [
         {
           "id": "68363732877632",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -4271,7 +4972,7 @@
       "variantes": [
         {
           "id": "50604677169472",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 52900.0,
           "precio_venta": 70000,
           "disponible": true
@@ -4294,7 +4995,7 @@
       "variantes": [
         {
           "id": "68363758469440",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 64900.0,
           "precio_venta": 90000,
           "disponible": true
@@ -4317,7 +5018,7 @@
       "variantes": [
         {
           "id": "68511388041536",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 63900.0,
           "precio_venta": 85000,
           "disponible": true
@@ -4341,7 +5042,7 @@
       "variantes": [
         {
           "id": "68363757257024",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 49900.0,
           "precio_venta": 65000,
           "disponible": true
@@ -4365,7 +5066,7 @@
       "variantes": [
         {
           "id": "68511405801792",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 74900.0,
           "precio_venta": 100000,
           "disponible": true
@@ -4389,7 +5090,7 @@
       "variantes": [
         {
           "id": "68512026919232",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 70900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -4412,7 +5113,7 @@
       "variantes": [
         {
           "id": "68363732681024",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -4436,7 +5137,7 @@
       "variantes": [
         {
           "id": "68363779670336",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 49900.0,
           "precio_venta": 65000,
           "disponible": true
@@ -4460,7 +5161,7 @@
       "variantes": [
         {
           "id": "68511381684544",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 69900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -4483,7 +5184,7 @@
       "variantes": [
         {
           "id": "68303885664576",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -4507,7 +5208,7 @@
       "variantes": [
         {
           "id": "68511421497664",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 50900.0,
           "precio_venta": 70000,
           "disponible": true
@@ -4531,7 +5232,7 @@
       "variantes": [
         {
           "id": "68363755880768",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 42900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -4554,7 +5255,7 @@
       "variantes": [
         {
           "id": "68363723833664",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 59900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -4578,7 +5279,7 @@
       "variantes": [
         {
           "id": "68363778883904",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 55900.0,
           "precio_venta": 75000,
           "disponible": true
@@ -4601,7 +5302,7 @@
       "variantes": [
         {
           "id": "68363733205312",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 65900.0,
           "precio_venta": 90000,
           "disponible": true
@@ -4624,7 +5325,7 @@
       "variantes": [
         {
           "id": "51182871281984",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 56900.0,
           "precio_venta": 75000,
           "disponible": true
@@ -4648,7 +5349,7 @@
       "variantes": [
         {
           "id": "68363757781312",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 68900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -4671,7 +5372,7 @@
       "variantes": [
         {
           "id": "50765324026176",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 57900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -4695,7 +5396,7 @@
       "variantes": [
         {
           "id": "68363733598528",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 90900.0,
           "precio_venta": 125000,
           "disponible": true
@@ -4718,7 +5419,7 @@
       "variantes": [
         {
           "id": "50765323698496",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 88900.0,
           "precio_venta": 120000,
           "disponible": true
@@ -4742,7 +5443,7 @@
       "variantes": [
         {
           "id": "68303890547008",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 57900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -4766,7 +5467,7 @@
       "variantes": [
         {
           "id": "68363733991744",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -4789,7 +5490,7 @@
       "variantes": [
         {
           "id": "50104166613312",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 58900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -4812,7 +5513,7 @@
       "variantes": [
         {
           "id": "50765322944832",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 74900.0,
           "precio_venta": 100000,
           "disponible": true
@@ -6367,13 +7068,6 @@
       ],
       "variantes": [
         {
-          "id": "67898765967680",
-          "talla": "M / Khaki",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67898765902144",
           "talla": "L / Khaki",
           "precio_costo": 45900.0,
@@ -6390,13 +7084,6 @@
         {
           "id": "67898766065984",
           "talla": "2XL / Khaki",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67898766000448",
-          "talla": "3XL / Khaki",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -7142,7 +7829,7 @@
       "variantes": [
         {
           "id": "52089569608000",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 94000.0,
           "precio_venta": 125000,
           "disponible": true
@@ -7431,49 +8118,6 @@
       ]
     },
     {
-      "id": "15455920456000",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta 786499 Básica Negra Para Hombre",
-      "slug": "camiseta-786499-negra-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_01.jpg?v=1794432714",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_01.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_02.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_03.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_04.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_05.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_06.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_07.jpg?v=1794432714"
-      ],
-      "variantes": [
-        {
-          "id": "67898769080640",
-          "talla": "S / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67898769015104",
-          "talla": "M / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67898768982336",
-          "talla": "XL / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15455920619840",
       "proveedor": "Punto Uno",
       "titulo": "Camiseta 786499 Básica Verde Gris Para Hombre",
@@ -7525,13 +8169,6 @@
         {
           "id": "67898770293056",
           "talla": "2XL / Verde Grisáceo",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67898770227520",
-          "talla": "3XL / Verde Grisáceo",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -9678,31 +10315,6 @@
       ]
     },
     {
-      "id": "10165168374080",
-      "proveedor": "Punto Uno",
-      "titulo": "Chaqueta Deportiva 99999 Negra Para Hombre",
-      "slug": "chaqueta-deportiva-negra-para-hombre-ref-100000",
-      "categoria": "Buzos y Chaquetas",
-      "subcategoria": "Chaquetas",
-      "linea": "urbano",
-      "precio_desde": 150000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/99999NEGRALOGOTNFNARAJA.jpg?v=1782314059",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/99999NEGRALOGOTNFNARAJA.jpg?v=1782314059",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/99999NegroModelo.png?v=1782314059",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__genera-un-macrodetalle-sobre-la-chaqueta-mostrando__30356.png?v=1782314059"
-      ],
-      "variantes": [
-        {
-          "id": "52690373640512",
-          "talla": "Negro / S",
-          "precio_costo": 109900.0,
-          "precio_venta": 150000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "8916339491136",
       "proveedor": "Punto Uno",
       "titulo": "Camiseta 38032 Tipo Polo Crema Para Hombre",
@@ -9750,13 +10362,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788471-Blanca-8.jpg?v=1795551002"
       ],
       "variantes": [
-        {
-          "id": "67906576908608",
-          "talla": "S / Blanco",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
         {
           "id": "67906576875840",
           "talla": "M / Blanco",
@@ -9807,13 +10412,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788471-Negra-7.jpg?v=1795550981"
       ],
       "variantes": [
-        {
-          "id": "67906576679232",
-          "talla": "S / Negro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
         {
           "id": "67906576646464",
           "talla": "M / Negro",
@@ -10054,13 +10652,6 @@
       ],
       "variantes": [
         {
-          "id": "68091788132672",
-          "talla": "S / Negro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
-        {
           "id": "68091788165440",
           "talla": "M / Negro",
           "precio_costo": 47900.0,
@@ -10141,13 +10732,6 @@
       ],
       "variantes": [
         {
-          "id": "67906913075520",
-          "talla": "S / Azul Oscuro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
-        {
           "id": "67906913042752",
           "talla": "M / Azul Oscuro",
           "precio_costo": 47900.0,
@@ -10214,13 +10798,6 @@
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
-        },
-        {
-          "id": "67906912747840",
-          "talla": "2XL / Negro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
         }
       ]
     },
@@ -10275,13 +10852,6 @@
       ],
       "variantes": [
         {
-          "id": "67898794672448",
-          "talla": "S / Blanco",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
-        {
           "id": "67898794606912",
           "talla": "M / Blanco",
           "precio_costo": 47900.0,
@@ -10321,13 +10891,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788353-Azul-Oscuro-4.jpg?v=1795546795"
       ],
       "variantes": [
-        {
-          "id": "68091788886336",
-          "talla": "S / Azul Oscuro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
         {
           "id": "68091788919104",
           "talla": "M / Azul Oscuro",
@@ -10441,36 +11004,17 @@
       ],
       "variantes": [
         {
+          "id": "52086745596224",
+          "talla": "Azul / 30",
+          "precio_costo": 105000.0,
+          "precio_venta": 140000,
+          "disponible": true
+        },
+        {
           "id": "52086745661760",
           "talla": "Azul / 34",
           "precio_costo": 105000.0,
           "precio_venta": 140000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15456716128576",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta 918025 Tipo Polo Gris Oscuro Para Hombre",
-      "slug": "camiseta-918025-tipo-polo-gris-oscuro-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Polos",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918025-Gris-Oscuro-1.jpg?v=1795457642",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918025-Gris-Oscuro-1.jpg?v=1795457642",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918025-Gris-Oscuro-2.jpg?v=1795457642",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918025-Gris-Oscuro-4.jpg?v=1795457642",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918025-Gris-Oscuro-5.jpg?v=1795457642"
-      ],
-      "variantes": [
-        {
-          "id": "67905039991104",
-          "talla": "S / Gris Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
           "disponible": true
         }
       ]
@@ -12536,32 +13080,6 @@
       ]
     },
     {
-      "id": "15455911215424",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta Deportiva CAM33 Negra Para Hombre",
-      "slug": "camiseta-deportiva-negra-para-hombre-ref-cam33",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Deportivas",
-      "linea": "clasico",
-      "precio_desde": 50000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/cam33-negra-01.jpg?v=1794578375",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/cam33-negra-01.jpg?v=1794578375",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/cam33-negra-02.jpg?v=1794578375",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/cam33-negra-03.jpg?v=1794578375",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/cam33-negra-04.jpg?v=1794578375"
-      ],
-      "variantes": [
-        {
-          "id": "67898711900480",
-          "talla": "M / Negro",
-          "precio_costo": 37900.0,
-          "precio_venta": 50000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15455911641408",
       "proveedor": "Punto Uno",
       "titulo": "Camiseta Deportiva CAM41 Gris Oscuro Para Hombre",
@@ -12611,7 +13129,7 @@
       "variantes": [
         {
           "id": "50104112087360",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 75900.0,
           "precio_venta": 100000,
           "disponible": true
@@ -13366,7 +13884,7 @@
       "variantes": [
         {
           "id": "68091793637696",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -13390,7 +13908,7 @@
       "variantes": [
         {
           "id": "68091793572160",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -13414,7 +13932,7 @@
       "variantes": [
         {
           "id": "68091793539392",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -14133,7 +14651,7 @@
       "variantes": [
         {
           "id": "51374524760384",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 48000.0,
           "precio_venta": 65000,
           "disponible": true
@@ -14231,13 +14749,6 @@
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
-        },
-        {
-          "id": "67898732347712",
-          "talla": "2XL / Blanco",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
         }
       ]
     },
@@ -14271,13 +14782,6 @@
         {
           "id": "67906142830912",
           "talla": "L / Negro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
-        {
-          "id": "67906142863680",
-          "talla": "XL / Negro",
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
@@ -15935,13 +16439,6 @@
       ],
       "variantes": [
         {
-          "id": "67898772980032",
-          "talla": "S / Rojo",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67898772914496",
           "talla": "M / Rojo",
           "precio_costo": 45900.0,
@@ -15965,13 +16462,6 @@
         {
           "id": "67898773012800",
           "talla": "2XL / Rojo",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67898772947264",
-          "talla": "3XL / Rojo",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -16321,6 +16811,13 @@
       ],
       "variantes": [
         {
+          "id": "67906219475264",
+          "talla": "Azul / 36",
+          "precio_costo": 105000.0,
+          "precio_venta": 140000,
+          "disponible": true
+        },
+        {
           "id": "67906219508032",
           "talla": "Azul / 38",
           "precio_costo": 105000.0,
@@ -16346,7 +16843,7 @@
       "variantes": [
         {
           "id": "50104184668480",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 45000.0,
           "precio_venta": 60000,
           "disponible": true
@@ -16484,7 +16981,7 @@
       "variantes": [
         {
           "id": "51802987495744",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 59900.0,
           "precio_venta": 80000,
           "disponible": true
@@ -17849,7 +18346,7 @@
       "variantes": [
         {
           "id": "67879077118272",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 55600.0,
           "precio_venta": 75000,
           "disponible": true
@@ -18540,7 +19037,7 @@
       "variantes": [
         {
           "id": "50104180998464",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 45000.0,
           "precio_venta": 60000,
           "disponible": true
@@ -19501,7 +19998,7 @@
       "variantes": [
         {
           "id": "50955977425216",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 49000.0,
           "precio_venta": 65000,
           "disponible": true
@@ -19526,7 +20023,7 @@
       "variantes": [
         {
           "id": "51784131641664",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 55600.0,
           "precio_venta": 75000,
           "disponible": true
@@ -19670,7 +20167,7 @@
       "variantes": [
         {
           "id": "67740711846208",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 75900.0,
           "precio_venta": 100000,
           "disponible": true
@@ -19777,7 +20274,7 @@
       "variantes": [
         {
           "id": "50029970620736",
-          "talla": "Única",
+          "talla": "Gorras",
           "precio_costo": 23000.0,
           "precio_venta": 30000,
           "disponible": true
@@ -19835,7 +20332,7 @@
       "variantes": [
         {
           "id": "50029712048448",
-          "talla": "Única",
+          "talla": "Gorras",
           "precio_costo": 23000.0,
           "precio_venta": 30000,
           "disponible": true
@@ -20078,7 +20575,7 @@
       "variantes": [
         {
           "id": "50514673926464",
-          "talla": "Única",
+          "talla": "Perfume",
           "precio_costo": 70000.0,
           "precio_venta": 95000,
           "disponible": true
@@ -21527,7 +22024,7 @@
       "variantes": [
         {
           "id": "50104178737472",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 48000.0,
           "precio_venta": 65000,
           "disponible": true
@@ -21556,7 +22053,7 @@
       "variantes": [
         {
           "id": "50104188600640",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 50000.0,
           "precio_venta": 70000,
           "disponible": true
@@ -21626,6 +22123,13 @@
         {
           "id": "53176411259200",
           "talla": "Crema / M",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
+          "id": "53176411291968",
+          "talla": "Crema / L",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -21733,30 +22237,6 @@
         {
           "id": "53176409719104",
           "talla": "Blanco / 2XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10271575146816",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta 921061 Estampada Negra Para Hombre",
-      "slug": "camiseta-921061-basica-negro-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/dc1ed75201cc056c65672649f20462e3.jpg?v=1789658696",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/dc1ed75201cc056c65672649f20462e3.jpg?v=1789658696",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/1b2b553afae594a46ee5608ea7041119.jpg?v=1789658699"
-      ],
-      "variantes": [
-        {
-          "id": "53176410440000",
-          "talla": "Negro / M",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -21892,7 +22372,7 @@
       "variantes": [
         {
           "id": "53167366996288",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -21917,7 +22397,7 @@
       "variantes": [
         {
           "id": "53167463530816",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -21975,7 +22455,7 @@
       "variantes": [
         {
           "id": "50381698597184",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 70000.0,
           "precio_venta": 95000,
           "disponible": true
@@ -22000,7 +22480,7 @@
       "variantes": [
         {
           "id": "50514809880896",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 70000.0,
           "precio_venta": 95000,
           "disponible": true
@@ -22131,13 +22611,6 @@
         {
           "id": "53143517233472",
           "talla": "Blanco / M",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "53143517266240",
-          "talla": "Blanco / L",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -22848,7 +23321,7 @@
       "variantes": [
         {
           "id": "53124671340864",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -23141,7 +23614,7 @@
       "variantes": [
         {
           "id": "53118737613120",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -23166,7 +23639,7 @@
       "variantes": [
         {
           "id": "53116176892224",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -23191,7 +23664,7 @@
       "variantes": [
         {
           "id": "53116170010944",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -23216,7 +23689,7 @@
       "variantes": [
         {
           "id": "53116158542144",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -23242,7 +23715,7 @@
       "variantes": [
         {
           "id": "50556198781248",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -23267,7 +23740,7 @@
       "variantes": [
         {
           "id": "50083526607168",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -24263,7 +24736,7 @@
       "variantes": [
         {
           "id": "52089573376320",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 49000.0,
           "precio_venta": 65000,
           "disponible": true
@@ -25375,7 +25848,7 @@
       "variantes": [
         {
           "id": "51030005875008",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -25403,7 +25876,7 @@
       "variantes": [
         {
           "id": "50994405867840",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 66000.0,
           "precio_venta": 90000,
           "disponible": true
@@ -25428,7 +25901,7 @@
       "variantes": [
         {
           "id": "50928113484096",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -25453,7 +25926,7 @@
       "variantes": [
         {
           "id": "52114109366592",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -25478,7 +25951,7 @@
       "variantes": [
         {
           "id": "52089565184320",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -25667,7 +26140,7 @@
       "variantes": [
         {
           "id": "52759165731136",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -25692,7 +26165,7 @@
       "variantes": [
         {
           "id": "52089572819264",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 60000.0,
           "precio_venta": 80000,
           "disponible": true
@@ -25899,7 +26372,7 @@
       "variantes": [
         {
           "id": "46909264298304",
-          "talla": "Única",
+          "talla": "Gorras",
           "precio_costo": 24000.0,
           "precio_venta": 30000,
           "disponible": true
@@ -26212,7 +26685,7 @@
       "variantes": [
         {
           "id": "50104134271296",
-          "talla": "Única",
+          "talla": "Perfumes",
           "precio_costo": 45000.0,
           "precio_venta": 60000,
           "disponible": true
@@ -27198,7 +27671,7 @@
       "variantes": [
         {
           "id": "51061024063808",
-          "talla": "Única",
+          "talla": "Gorras",
           "precio_costo": 24900.0,
           "precio_venta": 35000,
           "disponible": true
@@ -30244,13 +30717,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "52558905246016",
-          "talla": "Azul Oscuro / XXL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -30594,13 +31060,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/DV3864RunningWhite_5.png?v=1781630260"
       ],
       "variantes": [
-        {
-          "id": "52128364855616",
-          "talla": "Blanco / 40 COL / 42 EU",
-          "precio_costo": 250900.0,
-          "precio_venta": 340000,
-          "disponible": true
-        },
         {
           "id": "52128364921152",
           "talla": "Blanco / 42 COL / 44 EU",
