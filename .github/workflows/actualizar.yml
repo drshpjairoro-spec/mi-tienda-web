@@ -1,0 +1,32 @@
+name: Actualizar Catalogo Automatico
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar extractor de catalogo
+        run: python scraper.py
+
+      - name: Guardar catalogo actualizado
+        run: |
+          git config --local user.email "bot@tienda.com"
+          git config --local user.name "Catalogo Bot"
+          git add catalogo.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Actualización automática de catálogo"
+          git push
