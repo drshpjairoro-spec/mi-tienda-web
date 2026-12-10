@@ -1,29 +1,17 @@
 import json
-import re
 import urllib.request
-from urllib.parse import urljoin
+from urllib.parse import quote
 from datetime import datetime
 
-PROVEEDORES = [
-    {
-        "nombre": "Punto Uno",
-        "url": "https://punto1.co",
-        "tipo": "shopify",
-        "margen": 1.35,
-        "redondeo": 5000,
-        "precio_fijo": None,
-        "forzar_categoria": None
-    },
-    {
-        "nombre": "Rey Midas Caps",
-        "url": "https://reymidascaps.com",
-        "tipo": "reymidas",
-        "margen": 1.0,
-        "redondeo": 1000,
-        "precio_fijo": 63000,
-        "forzar_categoria": "Gorras"
-    }
-]
+PROVEEDOR_PUNTO1 = {
+    "nombre": "Punto Uno",
+    "url": "https://punto1.co",
+    "margen": 1.35,
+    "redondeo": 5000
+}
+
+API_REYMIDAS = "https://svreymidas-6c51da1ac406.herokuapp.com/api"
+PRECIO_GORRA = 63000
 
 PALABRAS_URBANO = ["oversize", "cargo", "street", "urban", "hoodie", "buzo", "gorra", "cap", "tenis", "sneaker", "baggy", "acid", "estampad", "snapback", "trucker"]
 PALABRAS_CLASICO = ["polo", "lino", "oxford", "camisa", "perfume", "locion", "fragancia", "elegante", "clasic", "formal", "mocasin", "reloj"]
@@ -36,16 +24,11 @@ def clasificar_linea(titulo, categoria, tags=""):
         return "urbano"
     return "urbano"
 
-def calcular_precio(precio_base, prov):
-    if prov.get("precio_fijo"):
-        return int(prov["precio_fijo"])
-    precio = float(precio_base) * prov["margen"]
-    red = prov["redondeo"]
-    return int(round(precio / red) * red)
+def calcular_precio(precio_base, margen, redondeo):
+    precio = float(precio_base) * margen
+    return int(round(precio / redondeo) * redondeo)
 
-def normalizar_categoria(cat_raw, titulo, prov):
-    if prov.get("forzar_categoria"):
-        return prov["forzar_categoria"]
+def normalizar_categoria(cat_raw, titulo):
     t = f"{cat_raw} {titulo}".lower()
     if any(k in t for k in ["perfume", "locion", "fragancia", "eau de", "parfum"]):
         return "Perfumes"
@@ -63,24 +46,24 @@ def normalizar_categoria(cat_raw, titulo, prov):
         return "Camisetas y Camisas"
     return cat_raw.strip().title() if cat_raw else "Accesorios"
 
-def hacer_peticion(url, base_url):
+def fetch_json(url, referer="https://reymidascaps.com/"):
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Accept-Language": "es-CO,es;q=0.9",
-        "Referer": base_url + "/"
+        "Accept": "application/json, text/plain, */*",
+        "Origin": "https://reymidascaps.com",
+        "Referer": referer
     }
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=25) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+        return json.loads(resp.read().decode("utf-8"))
 
-def leer_shopify(prov):
+def leer_punto1():
     items = []
     pagina = 1
     while True:
-        endpoint = f"{prov['url']}/products.json?limit=250&page={pagina}"
+        endpoint = f"{PROVEEDOR_PUNTO1['url']}/products.json?limit=250&page={pagina}"
         try:
-            data = json.loads(hacer_peticion(endpoint, prov["url"]))
+            data = fetch_json(endpoint, PROVEEDOR_PUNTO1["url"])
             productos = data.get("products", [])
         except Exception:
             break
@@ -94,7 +77,7 @@ def leer_shopify(prov):
                     "id": str(v["id"]),
                     "talla": v["title"] if v["title"] != "Default Title" else (prod.get("product_type") or "Única"),
                     "precio_costo": float(v["price"]),
-                    "precio_venta": calcular_precio(v["price"], prov),
+                    "precio_venta": calcular_precio(v["price"], PROVEEDOR_PUNTO1["margen"], PROVEEDOR_PUNTO1["redondeo"]),
                     "disponible": v["available"]
                 }
                 for v in prod.get("variants", []) if v.get("available")
@@ -105,11 +88,11 @@ def leer_shopify(prov):
             if not imagenes:
                 continue
 
-            cat = normalizar_categoria(prod.get("product_type", ""), prod["title"], prov)
+            cat = normalizar_categoria(prod.get("product_type", ""), prod["title"])
             subcat = prod.get("product_type", "").strip().title() or cat
             items.append({
                 "id": str(prod["id"]),
-                "proveedor": prov["nombre"],
+                "proveedor": "Punto Uno",
                 "titulo": prod["title"],
                 "slug": prod["handle"],
                 "categoria": cat,
@@ -123,103 +106,109 @@ def leer_shopify(prov):
         pagina += 1
     return items
 
-def leer_reymidas(prov):
-    items = []
-    vistos_img = set()
-    base = prov["url"]
-
-    # 1. Leer página de inicio y página de Regiones para descubrir todas las categorías /1/Productos/...
-    urls_categoria = {"https://reymidascaps.com/1/Productos/Regiones"}
-    for semilla in [base, "https://reymidascaps.com/1/Productos/Regiones"]:
+def obtener_categorias_reymidas():
+    categorias = []
+    for ruta in ["/mostrarCategorias", "/categorias", "/store", "/primer"]:
         try:
-            html = hacer_peticion(semilla, base)
-            rutas = re.findall(r'href=["\']([^"\']*?/1/Productos/[^"\'?#]+)["\']', html, re.I)
-            for r in rutas:
-                full = urljoin(base, r)
-                # Ignorar detalle individual si tiene 2 niveles tras Productos, guardar categorías
-                urls_categoria.add(full)
-        except Exception as e:
-            print(f"Error leyendo semilla {semilla}: {e}")
-
-    print(f"Rutas /1/Productos/ detectadas en Rey Midas: {len(urls_categoria)}")
-
-    for cat_url in sorted(urls_categoria):
-        cat_nombre = cat_url.rstrip("/").split("/")[-1].replace("-", " ").replace("%20", " ").title()
-        # Probar paginación común (?page=1, ?pagina=1, o página base)
-        for pag in range(1, 15):
-            url_pag = cat_url if pag == 1 else f"{cat_url}?page={pag}"
-            try:
-                html = hacer_peticion(url_pag, base)
-            except Exception:
+            data = fetch_json(API_REYMIDAS + ruta)
+            lista = data if isinstance(data, list) else (data.get("categorias") or data.get("categories") or data.get("data") or [])
+            for el in lista:
+                if isinstance(el, str):
+                    categorias.append(el)
+                elif isinstance(el, dict):
+                    nombre = el.get("nombre") or el.get("nomCategoria") or el.get("categoria") or el.get("name") or el.get("title")
+                    if nombre:
+                        categorias.append(str(nombre))
+            if categorias:
                 break
+        except Exception:
+            continue
 
-            # Buscar tarjetas/contenedores que tengan una imagen de producto y texto cercano
-            # Extraer todas las imágenes relevantes (excluyendo logos, iconos y banners pequeños)
-            imgs = re.findall(r'<img[^>]+src=["\']([^"\']+)["\'][^>]*>', html, re.I)
-            nuevos_pag = 0
+    # Respaldo de categorías conocidas de Rey Midas Caps si el listado requiere otra ruta
+    respaldo = [
+        "Jordan", "Regiones", "Dandy Hats", "31 Hats", "Barbas Hats", "Bass Pro",
+        "NY", "LA", "New Era", "Goorin Bros", "Amiri", "Burberry", "Moncler",
+        "Chrome Hearts", "Gallery Dept", "Bape", "Supreme", "Off White",
+        "Lv", "Gucci", "Dior", "Prada", "Balenciaga", "Fendi", "Versace",
+        "Gallo Fino", "Belico", "Junior H", "Peso Pluma", "Natanael Cano",
+        "Clemencia", "Ranch", "Animales", "Trucker", "Planas", "Curvas"
+    ]
+    for c in respaldo:
+        if c not in categorias:
+            categorias.append(c)
+    return list(dict.fromkeys(categorias))
 
-            for raw_img in imgs:
-                low = raw_img.lower()
-                if any(skip in low for skip in ["logo", "icon", "banner", "whatsapp", "facebook", "instagram", "svg", "loading", "spinner", "avatar"]):
-                    continue
-                full_img = urljoin(base, raw_img)
-                if full_img in vistos_img:
-                    continue
+def leer_reymidas():
+    items = []
+    ids_vistos = set()
+    categorias = obtener_categorias_reymidas()
+    print(f"Consultando {len(categorias)} categorías en API Rey Midas...")
 
-                # Intentar capturar el texto/título inmediatamente asociado alrededor de la imagen en el HTML
-                pos = html.find(raw_img)
-                fragmento = html[max(0, pos - 300): min(len(html), pos + 800)]
-                textos = [re.sub(r'\s+', ' ', t).strip() for t in re.findall(r'>([^<]{3,90})<', fragmento)]
-                textos_validos = [
-                    t for t in textos
-                    if not t.startswith("$") and not t.isdigit()
-                    and t.lower() not in ["ver", "comprar", "agregar", "agotado", "nuevo", "detalle", "detalles"]
-                ]
-                titulo = textos_validos[0] if textos_validos else f"Gorra {cat_nombre} #{len(items)+1}"
+    for cat in categorias:
+        cat_encoded = quote(cat)
+        endpoint = f"{API_REYMIDAS}/mostrarCategorias/productos/{cat_encoded}?limit=500&offset=0&page=1"
+        try:
+            data = fetch_json(endpoint)
+            productos = data.get("products", []) if isinstance(data, dict) else []
+        except Exception:
+            continue
 
-                vistos_img.add(full_img)
-                nuevos_pag += 1
-                pid = f"rmc-{len(items)+1}"
-                precio_final = calcular_precio(63000, prov)
+        if not productos:
+            continue
 
-                items.append({
+        nuevos_cat = 0
+        for p in productos:
+            pid = str(p.get("idProducto"))
+            if pid in ids_vistos:
+                continue
+            stock = int(p.get("stock") or 0)
+            if stock <= 0:
+                continue
+
+            img = p.get("imgProducto")
+            if not img:
+                continue
+
+            ids_vistos.add(pid)
+            nuevos_cat += 1
+            nombre_raw = str(p.get("nomProducto") or cat).strip()
+            ref = p.get("referencia")
+            titulo = f"Gorra {nombre_raw} Ref.{ref}" if ref else f"Gorra {nombre_raw}"
+
+            items.append({
+                "id": f"rmc-{pid}",
+                "proveedor": "Rey Midas Caps",
+                "titulo": titulo,
+                "slug": f"gorra-{pid}",
+                "categoria": "Gorras",
+                "subcategoria": cat,
+                "linea": "urbano",
+                "precio_desde": PRECIO_GORRA,
+                "imagen_principal": img,
+                "galeria": [img],
+                "variantes": [{
                     "id": pid,
-                    "proveedor": prov["nombre"],
-                    "titulo": titulo,
-                    "slug": pid,
-                    "categoria": "Gorras",
-                    "subcategoria": cat_nombre,
-                    "linea": "urbano",
-                    "precio_desde": precio_final,
-                    "imagen_principal": full_img,
-                    "galeria": [full_img],
-                    "variantes": [{
-                        "id": pid,
-                        "talla": f"{cat_nombre} · Ajustable",
-                        "precio_costo": 0,
-                        "precio_venta": precio_final,
-                        "disponible": True
-                    }]
-                })
-
-            if nuevos_pag == 0:
-                break
+                    "talla": f"{cat} · Ajustable ({stock} disp.)",
+                    "precio_costo": float(p.get("precioU") or 45000),
+                    "precio_venta": PRECIO_GORRA,
+                    "disponible": True
+                }]
+            })
+        if nuevos_cat > 0:
+            print(f"  + {cat}: {nuevos_cat} gorras agregadas")
 
     return items
 
 def extraer_catalogo():
     catalogo_final = []
 
-    for prov in PROVEEDORES:
-        if prov.get("tipo") == "shopify":
-            productos_prov = leer_shopify(prov)
-        elif prov.get("tipo") == "reymidas":
-            productos_prov = leer_reymidas(prov)
-        else:
-            productos_prov = []
+    p1 = leer_punto1()
+    print(f"Punto Uno: {len(p1)} productos extraídos.")
+    catalogo_final.extend(p1)
 
-        print(f"{prov['nombre']}: {len(productos_prov)} productos extraídos.")
-        catalogo_final.extend(productos_prov)
+    rm = leer_reymidas()
+    print(f"Rey Midas Caps TOTAL: {len(rm)} gorras extraídas.")
+    catalogo_final.extend(rm)
 
     salida = {
         "actualizado": datetime.utcnow().isoformat() + "Z",
