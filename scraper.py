@@ -106,96 +106,73 @@ def leer_punto1():
         pagina += 1
     return items
 
-def obtener_categorias_reymidas():
-    categorias = []
-    for ruta in ["/mostrarCategorias", "/categorias", "/store", "/primer"]:
-        try:
-            data = fetch_json(API_REYMIDAS + ruta)
-            lista = data if isinstance(data, list) else (data.get("categorias") or data.get("categories") or data.get("data") or [])
-            for el in lista:
-                if isinstance(el, str):
-                    categorias.append(el)
-                elif isinstance(el, dict):
-                    nombre = el.get("nombre") or el.get("nomCategoria") or el.get("categoria") or el.get("name") or el.get("title")
-                    if nombre:
-                        categorias.append(str(nombre))
-            if categorias:
-                break
-        except Exception:
-            continue
-
-    # Respaldo de categorías conocidas de Rey Midas Caps si el listado requiere otra ruta
-    respaldo = [
-        "Jordan", "Regiones", "Dandy Hats", "31 Hats", "Barbas Hats", "Bass Pro",
-        "NY", "LA", "New Era", "Goorin Bros", "Amiri", "Burberry", "Moncler",
-        "Chrome Hearts", "Gallery Dept", "Bape", "Supreme", "Off White",
-        "Lv", "Gucci", "Dior", "Prada", "Balenciaga", "Fendi", "Versace",
-        "Gallo Fino", "Belico", "Junior H", "Peso Pluma", "Natanael Cano",
-        "Clemencia", "Ranch", "Animales", "Trucker", "Planas", "Curvas"
-    ]
-    for c in respaldo:
-        if c not in categorias:
-            categorias.append(c)
-    return list(dict.fromkeys(categorias))
-
 def leer_reymidas():
     items = []
     ids_vistos = set()
-    categorias = obtener_categorias_reymidas()
-    print(f"Consultando {len(categorias)} categorías en API Rey Midas...")
 
-    for cat in categorias:
-        cat_encoded = quote(cat)
-        endpoint = f"{API_REYMIDAS}/mostrarCategorias/productos/{cat_encoded}?limit=500&offset=0&page=1"
-        try:
-            data = fetch_json(endpoint)
-            productos = data.get("products", []) if isinstance(data, dict) else []
-        except Exception:
-            continue
+    secciones = fetch_json(f"{API_REYMIDAS}/mostrarCategorias/categorias")
+    print(f"Secciones encontradas en Rey Midas: {len(secciones)}")
 
-        if not productos:
-            continue
+    for sec in secciones:
+        nom_seccion = str(sec.get("nomSeccion") or "General").strip().title()
+        categorias = sec.get("categorias", [])
 
-        nuevos_cat = 0
-        for p in productos:
-            pid = str(p.get("idProducto"))
-            if pid in ids_vistos:
-                continue
-            stock = int(p.get("stock") or 0)
-            if stock <= 0:
+        for cat_obj in categorias:
+            nom_cat_raw = str(cat_obj.get("nomCategoria") or "")
+            nom_cat_limpio = nom_cat_raw.strip().title()
+            if not nom_cat_limpio:
                 continue
 
-            img = p.get("imgProducto")
-            if not img:
+            cat_encoded = quote(nom_cat_raw)
+            endpoint = f"{API_REYMIDAS}/mostrarCategorias/productos/{cat_encoded}?limit=500&offset=0&page=1"
+
+            try:
+                data = fetch_json(endpoint)
+                productos = data.get("products", []) if isinstance(data, dict) else []
+            except Exception as e:
+                print(f"  ! Error en {nom_cat_limpio}: {e}")
                 continue
 
-            ids_vistos.add(pid)
-            nuevos_cat += 1
-            nombre_raw = str(p.get("nomProducto") or cat).strip()
-            ref = p.get("referencia")
-            titulo = f"Gorra {nombre_raw} Ref.{ref}" if ref else f"Gorra {nombre_raw}"
+            nuevos = 0
+            for p in productos:
+                pid = str(p.get("idProducto"))
+                if not pid or pid in ids_vistos:
+                    continue
+                stock = int(p.get("stock") or 0)
+                if stock <= 0:
+                    continue
+                img = p.get("imgProducto")
+                if not img:
+                    continue
 
-            items.append({
-                "id": f"rmc-{pid}",
-                "proveedor": "Rey Midas Caps",
-                "titulo": titulo,
-                "slug": f"gorra-{pid}",
-                "categoria": "Gorras",
-                "subcategoria": cat,
-                "linea": "urbano",
-                "precio_desde": PRECIO_GORRA,
-                "imagen_principal": img,
-                "galeria": [img],
-                "variantes": [{
-                    "id": pid,
-                    "talla": f"{cat} · Ajustable ({stock} disp.)",
-                    "precio_costo": float(p.get("precioU") or 45000),
-                    "precio_venta": PRECIO_GORRA,
-                    "disponible": True
-                }]
-            })
-        if nuevos_cat > 0:
-            print(f"  + {cat}: {nuevos_cat} gorras agregadas")
+                ids_vistos.add(pid)
+                nuevos += 1
+                nombre_raw = str(p.get("nomProducto") or nom_cat_limpio).strip()
+                ref = p.get("referencia")
+                titulo = f"Gorra {nombre_raw} Ref.{ref}" if ref else f"Gorra {nombre_raw}"
+
+                items.append({
+                    "id": f"rmc-{pid}",
+                    "proveedor": "Rey Midas Caps",
+                    "titulo": titulo,
+                    "slug": f"gorra-{pid}",
+                    "categoria": "Gorras",
+                    "subcategoria": f"{nom_seccion} · {nom_cat_limpio}",
+                    "linea": "urbano",
+                    "precio_desde": PRECIO_GORRA,
+                    "imagen_principal": img,
+                    "galeria": [img],
+                    "variantes": [{
+                        "id": pid,
+                        "talla": f"{nom_cat_limpio} · Ajustable ({stock} disp.)",
+                        "precio_costo": float(p.get("precioU") or 45000),
+                        "precio_venta": PRECIO_GORRA,
+                        "disponible": True
+                    }]
+                })
+
+            if nuevos > 0:
+                print(f"  + [{nom_seccion}] {nom_cat_limpio}: {nuevos} gorras")
 
     return items
 
