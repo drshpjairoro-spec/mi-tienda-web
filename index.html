@@ -3,178 +3,479 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catálogo Oficial</title>
+  <title>PENTHOUSE TRAP SEASON — Oficial</title>
+  <script src="https://checkout.wompi.co/widget.js"></script>
   <style>
     :root {
-      --bg: #0b0b0c;
-      --card: #141417;
-      --text: #f4f4f5;
-      --muted: #9ca3af;
+      --bg: #070709;
+      --surface: #111115;
+      --surface-2: #191920;
+      --text: #f5f5f7;
+      --muted: #8e8e98;
       --accent: #ffffff;
-      --accent-text: #000000;
-      --border: #26262b;
+      --accent-text: #070709;
+      --gold: #d4af37;
+      --border: #24242d;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); padding-bottom: 60px; }
-    header { position: sticky; top: 0; z-index: 10; background: rgba(11,11,12,0.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 14px 16px; }
-    .top-bar { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
-    .header-row { display: flex; justify-content: space-between; align-items: center; }
-    .brand { font-size: 1.25rem; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
-    .count { font-size: 0.82rem; color: var(--muted); }
-    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
-    input[type="search"] { flex: 1; min-width: 200px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.95rem; }
-    .tabs { display: flex; gap: 6px; overflow-x: auto; }
-    .tab { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); cursor: pointer; font-size: 0.85rem; white-space: nowrap; }
-    .tab.active { background: var(--accent); color: var(--accent-text); font-weight: 700; }
-    main { max-width: 1100px; margin: 18px auto; padding: 0 16px; }
+    body { background: var(--bg); color: var(--text); padding-bottom: 90px; overflow-x: hidden; }
+
+    /* SPLIT SCREEN HERO */
+    .split-hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 44vh; border-bottom: 1px solid var(--border); }
+    @media (max-width: 640px) { .split-hero { grid-template-columns: 1fr; min-height: auto; } }
+    .split-pane { position: relative; padding: 36px 24px; display: flex; flex-direction: column; justify-content: flex-end; cursor: pointer; overflow: hidden; transition: all 0.35s ease; border-right: 1px solid var(--border); min-height: 210px; }
+    .split-pane:hover { background: #14141b; }
+    .split-urbano { background: radial-gradient(circle at top right, rgba(255,255,255,0.08), transparent 60%), #0b0b0e; }
+    .split-clasico { background: radial-gradient(circle at top left, rgba(212,175,55,0.12), transparent 60%), #0d0c0a; }
+    .pane-tag { font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+    .pane-title { font-size: 1.65rem; font-weight: 900; letter-spacing: 0.5px; text-transform: uppercase; margin-bottom: 6px; }
+    .pane-sub { font-size: 0.86rem; color: var(--muted); max-width: 320px; }
+
+    /* HEADER STICKY */
+    header { position: sticky; top: 0; z-index: 30; background: rgba(7,7,9,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 12px 16px; }
+    .nav-wrap { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .nav-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .brand { font-size: 1.05rem; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; }
+    .cart-btn { background: var(--accent); color: var(--accent-text); border: none; padding: 8px 14px; border-radius: 999px; font-weight: 800; font-size: 0.85rem; cursor: pointer; display: flex; align-items: center; gap: 6px; }
+    .filters-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    input[type="search"] { flex: 1; min-width: 190px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.9rem; }
+    .pill-group { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+    .pill-group::-webkit-scrollbar { display: none; }
+    .pill { padding: 7px 13px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.8rem; cursor: pointer; white-space: nowrap; transition: 0.2s; }
+    .pill.active { background: var(--accent); color: var(--accent-text); font-weight: 700; border-color: var(--accent); }
+    .pill.cat-pill.active { background: var(--gold); color: #000; border-color: var(--gold); }
+
+    /* PROMO BANNER GORRAS */
+    .promo-strip { background: linear-gradient(90deg, #16161d, #1f1b12, #16161d); border-bottom: 1px solid var(--border); text-align: center; padding: 8px 12px; font-size: 0.8rem; color: #e5e5ea; }
+    .promo-strip strong { color: var(--gold); }
+
+    /* GRID */
+    main { max-width: 1200px; margin: 18px auto; padding: 0 16px; }
+    .meta-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; font-size: 0.82rem; color: var(--muted); }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 14px; }
-    @media (min-width: 768px) { .grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; } }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
-    .img-wrap { aspect-ratio: 1 / 1; background: #1c1c21; overflow: hidden; position: relative; }
-    .img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
-    .card:hover .img-wrap img { transform: scale(1.06); }
+    @media (min-width: 768px) { .grid { grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 20px; } }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s ease, border-color 0.25s ease; }
+    .card:hover { transform: translateY(-3px); border-color: #3a3a48; }
+    .img-wrap { aspect-ratio: 1 / 1; background: #18181f; overflow: hidden; position: relative; cursor: zoom-in; }
+    .img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+    .card:hover .img-wrap img { transform: scale(1.07); }
+    .zoom-badge { position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.72); color: #fff; font-size: 0.68rem; padding: 4px 8px; border-radius: 6px; backdrop-filter: blur(4px); }
     .info { padding: 12px; display: flex; flex-direction: column; gap: 8px; flex: 1; justify-content: space-between; }
-    .cat { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
-    .title { font-size: 0.92rem; font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .cat { font-size: 0.7rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.6px; font-weight: 700; }
+    .title { font-size: 0.9rem; font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
     .price { font-size: 1.05rem; font-weight: 800; }
-    select { width: 100%; padding: 8px; border-radius: 8px; background: var(--bg); color: var(--text); border: 1px solid var(--border); font-size: 0.85rem; }
-    .btn { width: 100%; padding: 10px; border: none; border-radius: 8px; background: var(--accent); color: var(--accent-text); font-weight: 700; font-size: 0.88rem; cursor: pointer; text-align: center; }
-    .btn:active { opacity: 0.85; }
-    .load-more { margin: 28px auto 0; max-width: 260px; background: var(--card); color: var(--text); border: 1px solid var(--border); }
-    .status { text-align: center; padding: 40px; color: var(--muted); }
+    select { width: 100%; padding: 8px; border-radius: 8px; background: var(--bg); color: var(--text); border: 1px solid var(--border); font-size: 0.82rem; }
+    .btn { width: 100%; padding: 10px; border: none; border-radius: 8px; background: var(--accent); color: var(--accent-text); font-weight: 800; font-size: 0.84rem; cursor: pointer; text-align: center; }
+    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .load-more { margin: 28px auto 0; max-width: 260px; display: block; }
+
+    /* MODAL ULTRA ZOOM + GALERÍA */
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.88); backdrop-filter: blur(8px); z-index: 60; display: none; align-items: center; justify-content: center; padding: 14px; }
+    .modal-backdrop.open { display: flex; }
+    .modal-box { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; max-width: 920px; width: 100%; max-height: 92vh; overflow-y: auto; display: grid; grid-template-columns: 1.15fr 1fr; position: relative; animation: modalIn 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
+    @keyframes modalIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+    @media (max-width: 768px) { .modal-box { grid-template-columns: 1fr; } }
+    .close-modal { position: absolute; top: 12px; right: 12px; z-index: 10; background: rgba(0,0,0,0.75); color: #fff; border: 1px solid var(--border); width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; }
+
+    /* LUPA ÓPTICA 3.5X */
+    .zoom-stage { position: relative; aspect-ratio: 1 / 1; background: #0d0d11; overflow: hidden; cursor: crosshair; touch-action: none; }
+    .zoom-stage img { width: 100%; height: 100%; object-fit: cover; transform-origin: center center; transition: transform 0.12s ease-out; will-change: transform; }
+    .zoom-hint { position: absolute; top: 12px; left: 12px; background: rgba(0,0,0,0.75); padding: 5px 10px; border-radius: 999px; font-size: 0.72rem; color: #fff; pointer-events: none; }
+    .thumbs { display: flex; gap: 8px; padding: 10px; overflow-x: auto; background: #0b0b0e; border-top: 1px solid var(--border); }
+    .thumbs img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; cursor: pointer; opacity: 0.55; border: 2px solid transparent; }
+    .thumbs img.active { opacity: 1; border-color: var(--gold); }
+    .modal-details { padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+
+    /* DRAWER CARRITO + WOMPI */
+    .cart-drawer { position: fixed; top: 0; right: -420px; width: 100%; max-width: 400px; height: 100vh; background: var(--surface); border-left: 1px solid var(--border); z-index: 70; transition: right 0.3s ease; display: flex; flex-direction: column; }
+    .cart-drawer.open { right: 0; }
+    .cart-header { padding: 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+    .cart-items { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .cart-item { display: flex; gap: 10px; background: var(--surface-2); padding: 10px; border-radius: 10px; align-items: center; }
+    .cart-item img { width: 54px; height: 54px; border-radius: 8px; object-fit: cover; }
+    .cart-footer { padding: 16px; border-top: 1px solid var(--border); display: flex; flex-direction: column; gap: 10px; background: #0c0c0f; }
+    .row-between { display: flex; justify-content: space-between; font-size: 0.9rem; }
+    .btn-wompi { background: #00c389; color: #041d15; font-weight: 900; }
+    .btn-wa { background: #25d366; color: #051b0d; font-weight: 800; }
   </style>
 </head>
 <body>
+
+  <!-- ENTRADA PANTALLA DIVIDIDA -->
+  <section class="split-hero" id="split-hero">
+    <div class="split-pane split-urbano" onclick="seleccionarLinea('urbano', true)">
+      <div class="pane-tag">Drop 01 · Streetwear</div>
+      <div class="pane-title">Línea Urbana</div>
+      <div class="pane-sub">Oversize, cargos, tenis y gorras edición limitada.</div>
+    </div>
+    <div class="split-pane split-clasico" onclick="seleccionarLinea('clasico', true)">
+      <div class="pane-tag">Drop 02 · Luxury & Fragancias</div>
+      <div class="pane-title">Línea Clásica</div>
+      <div class="pane-sub">Polos, camisas, alta perfumería y cortes limpios.</div>
+    </div>
+  </section>
+
+  <div class="promo-strip">
+    PROMO GORRAS: <strong>1 x $63.000</strong> · <strong>2 x $110.000</strong> · <strong>3 x $150.000</strong> (Descuento automático en carrito)
+  </div>
+
   <header>
-    <div class="top-bar">
-      <div class="header-row">
-        <div class="brand" id="store-name">CATÁLOGO</div>
-        <div class="count" id="count"></div>
+    <div class="nav-wrap">
+      <div class="nav-top">
+        <div class="brand" onclick="seleccionarLinea('todos', false)">PENTHOUSE TRAP SEASON</div>
+        <button class="cart-btn" onclick="toggleCarrito(true)">Carrito (<span id="cart-count">0</span>)</button>
       </div>
-      <div class="controls">
-        <input type="search" id="search" placeholder="Buscar prenda, perfume, talla..." />
-        <div class="tabs">
-          <button class="tab active" data-linea="todos">Todo</button>
-          <button class="tab" data-linea="urbano">Urbano</button>
-          <button class="tab" data-linea="clasico">Clásico</button>
+      <div class="filters-row">
+        <input type="search" id="search" placeholder="Buscar prenda, gorra, perfume..." />
+        <div class="pill-group" id="line-tabs">
+          <button class="pill active" data-linea="todos">Todo</button>
+          <button class="pill" data-linea="urbano">Urbano</button>
+          <button class="pill" data-linea="clasico">Clásico</button>
         </div>
       </div>
+      <!-- SUB-FILTROS SEPARADOS POR CATEGORÍA -->
+      <div class="pill-group" id="cat-tabs"></div>
     </div>
   </header>
 
-  <main>
-    <div id="status" class="status">Cargando catálogo en tiempo real...</div>
+  <main id="catalogo-anchor">
+    <div class="meta-bar">
+      <span id="status">Cargando inventario en tiempo real...</span>
+      <span id="count"></span>
+    </div>
     <div id="grid" class="grid"></div>
-    <button id="btn-more" class="btn load-more" style="display:none;" onclick="mostrarMas()">Ver más productos</button>
+    <button id="btn-more" class="btn btn-outline load-more" style="display:none;" onclick="mostrarMas()">Cargar más productos</button>
   </main>
+
+  <!-- MODAL DETALLE + ULTRA ZOOM 3.5X -->
+  <div class="modal-backdrop" id="modal" onclick="if(event.target===this) cerrarModal()">
+    <div class="modal-box">
+      <button class="close-modal" onclick="cerrarModal()">✕</button>
+      <div>
+        <div class="zoom-stage" id="zoom-stage">
+          <span class="zoom-hint">Pasa el dedo o cursor para Ultra-Zoom 3.5x</span>
+          <img id="modal-img" src="" alt="Detalle prenda" />
+        </div>
+        <div class="thumbs" id="modal-thumbs"></div>
+      </div>
+      <div class="modal-details">
+        <div>
+          <div class="cat" id="modal-cat"></div>
+          <h2 style="font-size:1.3rem; margin:6px 0;" id="modal-title"></h2>
+          <div style="font-size:1.4rem; font-weight:900; margin:10px 0;" id="modal-price"></div>
+          <p style="font-size:0.84rem; color:var(--muted); line-height:1.45;">
+            Inspección de textura en alta definición. Selecciona tu talla o presentación para agregar al pedido.
+          </p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <select id="modal-select" onchange="actualizarPrecioModal()"></select>
+          <button class="btn" onclick="agregarDesdeModal()">Agregar al carrito</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARRITO + CHECKOUT WOMPI / WHATSAPP -->
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <strong>Tu Pedido</strong>
+      <button onclick="toggleCarrito(false)" style="background:none;border:none;color:#fff;font-size:1.2rem;cursor:pointer;">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <div class="row-between" id="promo-row" style="color:var(--gold); display:none;">
+        <span>Ahorro Combo Gorras:</span>
+        <strong id="cart-discount">-$0</strong>
+      </div>
+      <div class="row-between" style="font-size:1.1rem;">
+        <span>Total a pagar:</span>
+        <strong id="cart-total">$0</strong>
+      </div>
+      <button class="btn btn-wompi" onclick="pagarConWompi()">Pagar con PSE / Tarjeta / Nequi</button>
+      <button class="btn btn-wa" onclick="finalizarWhatsapp()">Pedir asistido por WhatsApp</button>
+    </div>
+  </aside>
 
   <script>
     const WHATSAPP = "573216209406";
-    const POR_PAGINA = 40;
+    // PEGA AQUÍ TU LLAVE PÚBLICA DE WOMPI CUANDO LA TENGAS (ej: "pub_prod_xxxxxxxx")
+    const WOMPI_PUBLIC_KEY = "";
+    const POR_PAGINA = 36;
 
     let productos = [];
     let filtrados = [];
     let mostrados = 0;
     let lineaActual = "todos";
+    let catActual = "Todas";
     let textoBusqueda = "";
+    let carrito = [];
+    let productoModalActual = null;
 
-    const formatoCOP = (valor) => new Intl.NumberFormat("es-CO", {
+    const formatoCOP = (v) => new Intl.NumberFormat("es-CO", {
       style: "currency", currency: "COP", maximumFractionDigits: 0
-    }).format(valor);
+    }).format(v);
+
+    // Convertir imagen de Shopify a máxima resolución (2400px) para Ultra-Zoom
+    const hdUrl = (url) => url.includes("cdn.shopify.com")
+      ? url.replace(/(_\d+x\d+)?(\.(jpg|png|webp))/i, "_2400x$2")
+      : url;
 
     async function cargarCatalogo() {
       try {
         const res = await fetch("https://drshpjairoro-spec.github.io/mi-tienda-web/catalogo.json?v=" + Date.now());
-        if (!res.ok) throw new Error("HTTP " + res.status);
         const data = await res.json();
         productos = data.productos || [];
-        document.getElementById("status").style.display = "none";
+        document.getElementById("status").textContent = "Catálogo sincronizado";
+        construirCategorias();
         aplicarFiltros();
       } catch (e) {
-        document.getElementById("status").textContent = "Error cargando catálogo: " + e.message;
+        document.getElementById("status").textContent = "Error cargando inventario.";
       }
+    }
+
+    function construirCategorias() {
+      const base = lineaActual === "todos" ? productos : productos.filter(p => p.linea === lineaActual);
+      const cats = ["Todas", ...new Set(base.map(p => p.categoria).filter(Boolean))];
+      const cont = document.getElementById("cat-tabs");
+      cont.innerHTML = cats.map(c =>
+        `<button class="pill cat-pill ${c === catActual ? 'active' : ''}" onclick="seleccionarCat('${c}')">${c}</button>`
+      ).join("");
+    }
+
+    function seleccionarLinea(linea, scroll) {
+      lineaActual = linea;
+      catActual = "Todas";
+      document.querySelectorAll("#line-tabs .pill").forEach(b => b.classList.toggle("active", b.dataset.linea === linea));
+      construirCategorias();
+      aplicarFiltros();
+      if (scroll) document.getElementById("catalogo-anchor").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function seleccionarCat(cat) {
+      catActual = cat;
+      construirCategorias();
+      aplicarFiltros();
     }
 
     function aplicarFiltros() {
       filtrados = productos.filter(p => {
-        const coincideLinea = lineaActual === "todos" || p.linea === lineaActual;
-        const coincideTexto = p.titulo.toLowerCase().includes(textoBusqueda) ||
-                              (p.categoria || "").toLowerCase().includes(textoBusqueda);
-        return coincideLinea && coincideTexto;
+        const okLinea = lineaActual === "todos" || p.linea === lineaActual;
+        const okCat = catActual === "Todas" || p.categoria === catActual;
+        const okText = p.titulo.toLowerCase().includes(textoBusqueda) || (p.categoria || "").toLowerCase().includes(textoBusqueda);
+        return okLinea && okCat && okText;
       });
-
-      document.getElementById("count").textContent = `${filtrados.length} productos`;
+      document.getElementById("count").textContent = `${filtrados.length} referencias`;
       document.getElementById("grid").innerHTML = "";
       mostrados = 0;
-
-      if (!filtrados.length) {
-        document.getElementById("grid").innerHTML = `<div class="status" style="grid-column:1/-1;">No encontramos productos con ese filtro.</div>`;
-        document.getElementById("btn-more").style.display = "none";
-        return;
-      }
-
       mostrarMas();
     }
 
     function mostrarMas() {
       const grid = document.getElementById("grid");
       const lote = filtrados.slice(mostrados, mostrados + POR_PAGINA);
-
       const html = lote.map((p, i) => {
         const idx = mostrados + i;
-        const opciones = p.variantes.map(v =>
+        const opts = p.variantes.map(v =>
           `<option value="${v.talla}|${v.precio_venta}">${v.talla} - ${formatoCOP(v.precio_venta)}</option>`
         ).join("");
 
         return `
           <article class="card">
-            <div class="img-wrap">
+            <div class="img-wrap" onclick="abrirModal(${idx})">
               <img src="${p.imagen_principal}" alt="${p.titulo}" loading="lazy" />
+              <span class="zoom-badge">Ultra-Zoom +</span>
             </div>
             <div class="info">
               <div>
                 <div class="cat">${p.categoria}</div>
-                <div class="title">${p.titulo}</div>
+                <div class="title" onclick="abrirModal(${idx})">${p.titulo}</div>
               </div>
-              <div style="display:flex; flex-direction:column; gap:8px;">
+              <div style="display:flex; flex-direction:column; gap:7px;">
                 <div class="price" id="price-${idx}">${formatoCOP(p.precio_desde)}</div>
-                <select id="sel-${idx}" onchange="actualizarPrecio(${idx})">${opciones}</select>
-                <button class="btn" onclick="pedirWhatsapp(${idx})">Pedir por WhatsApp</button>
+                <select id="sel-${idx}" onchange="document.getElementById('price-${idx}').textContent = formatoCOP(Number(this.value.split('|')[1]))">${opts}</select>
+                <button class="btn" onclick="agregarAlCarrito(${idx})">Agregar al carrito</button>
               </div>
             </div>
           </article>
         `;
       }).join("");
-
       grid.insertAdjacentHTML("beforeend", html);
       mostrados += lote.length;
-
-      const btnMore = document.getElementById("btn-more");
-      btnMore.style.display = mostrados < filtrados.length ? "block" : "none";
+      document.getElementById("btn-more").style.display = mostrados < filtrados.length ? "block" : "none";
     }
 
-    function actualizarPrecio(idx) {
-      const val = document.getElementById(`sel-${idx}`).value.split("|")[1];
-      document.getElementById(`price-${idx}`).textContent = formatoCOP(Number(val));
+    /* ULTRA-ZOOM ÓPTICO 3.5X */
+    const zoomStage = document.getElementById("zoom-stage");
+    const modalImg = document.getElementById("modal-img");
+
+    function moverZoom(clientX, clientY) {
+      const rect = zoomStage.getBoundingClientRect();
+      const x = ((clientX - rect.left) / rect.width) * 100;
+      const y = ((clientY - rect.top) / rect.height) * 100;
+      modalImg.style.transformOrigin = `${x}% ${y}%`;
+      modalImg.style.transform = "scale(3.5)";
+    }
+    function resetZoom() {
+      modalImg.style.transformOrigin = "center center";
+      modalImg.style.transform = "scale(1)";
+    }
+    zoomStage.addEventListener("mousemove", e => moverZoom(e.clientX, e.clientY));
+    zoomStage.addEventListener("mouseleave", resetZoom);
+    zoomStage.addEventListener("touchmove", e => {
+      if (e.touches.length) moverZoom(e.touches[0].clientX, e.touches[0].clientY);
+    });
+    zoomStage.addEventListener("touchend", resetZoom);
+
+    function abrirModal(idx) {
+      const p = filtrados[idx];
+      productoModalActual = p;
+      document.getElementById("modal-cat").textContent = p.categoria;
+      document.getElementById("modal-title").textContent = p.titulo;
+      modalImg.src = hdUrl(p.imagen_principal);
+      resetZoom();
+
+      const thumbs = document.getElementById("modal-thumbs");
+      thumbs.innerHTML = p.galeria.map((img, i) =>
+        `<img src="${img}" class="${i===0?'active':''}" onclick="cambiarFotoModal(this, '${hdUrl(img)}')" />`
+      ).join("");
+
+      const sel = document.getElementById("modal-select");
+      sel.innerHTML = p.variantes.map(v =>
+        `<option value="${v.talla}|${v.precio_venta}">${v.talla} - ${formatoCOP(v.precio_venta)}</option>`
+      ).join("");
+      actualizarPrecioModal();
+      document.getElementById("modal").classList.add("open");
     }
 
-    function pedirWhatsapp(idx) {
-      const prod = filtrados[idx];
+    function cambiarFotoModal(el, urlHd) {
+      document.querySelectorAll("#modal-thumbs img").forEach(i => i.classList.remove("active"));
+      el.classList.add("active");
+      modalImg.src = urlHd;
+      resetZoom();
+    }
+
+    function actualizarPrecioModal() {
+      const precio = document.getElementById("modal-select").value.split("|")[1];
+      document.getElementById("modal-price").textContent = formatoCOP(Number(precio));
+    }
+
+    function cerrarModal() {
+      document.getElementById("modal").classList.remove("open");
+    }
+
+    /* CARRITO + CÁLCULO AUTOMÁTICO COMBOS DE GORRAS */
+    function agregarAlCarrito(idx) {
+      const p = filtrados[idx];
       const [talla, precio] = document.getElementById(`sel-${idx}`).value.split("|");
-      const msg = `Hola, quiero pedir:\n• Producto: ${prod.titulo}\n• Talla/Opción: ${talla}\n• Valor: ${formatoCOP(Number(precio))}`;
+      carrito.push({ id: p.id, titulo: p.titulo, categoria: p.categoria, talla, precio: Number(precio), img: p.imagen_principal });
+      renderCarrito();
+      toggleCarrito(true);
+    }
+
+    function agregarDesdeModal() {
+      const p = productoModalActual;
+      const [talla, precio] = document.getElementById("modal-select").value.split("|");
+      carrito.push({ id: p.id, titulo: p.titulo, categoria: p.categoria, talla, precio: Number(precio), img: p.imagen_principal });
+      cerrarModal();
+      renderCarrito();
+      toggleCarrito(true);
+    }
+
+    function quitarItem(i) {
+      carrito.splice(i, 1);
+      renderCarrito();
+    }
+
+    function calcularTotales() {
+      let subtotal = carrito.reduce((acc, item) => acc + item.precio, 0);
+      const gorras = carrito.filter(i => i.categoria === "Gorras");
+      const n = gorras.length;
+      let descuentoGorras = 0;
+
+      if (n >= 2) {
+        const packs3 = Math.floor(n / 3);
+        const resto = n % 3;
+        const packs2 = resto === 2 ? 1 : 0;
+        const sueltas = resto === 1 ? 1 : 0;
+        const totalCombo = (packs3 * 150000) + (packs2 * 110000) + (sueltas * 63000);
+        descuentoGorras = (n * 63000) - totalCombo;
+      }
+
+      return { subtotal, descuentoGorras, total: subtotal - descuentoGorras };
+    }
+
+    function renderCarrito() {
+      document.getElementById("cart-count").textContent = carrito.length;
+      const cont = document.getElementById("cart-items");
+      if (!carrito.length) {
+        cont.innerHTML = `<div style="text-align:center;color:var(--muted);padding:30px;">Tu carrito está vacío.</div>`;
+      } else {
+        cont.innerHTML = carrito.map((item, i) => `
+          <div class="cart-item">
+            <img src="${item.img}" />
+            <div style="flex:1;">
+              <div style="font-size:0.84rem;font-weight:700;">${item.titulo}</div>
+              <div style="font-size:0.76rem;color:var(--muted);">${item.talla} · ${formatoCOP(item.precio)}</div>
+            </div>
+            <button onclick="quitarItem(${i})" style="background:none;border:none;color:#ff5f5f;cursor:pointer;font-weight:800;">✕</button>
+          </div>
+        `).join("");
+      }
+
+      const { descuentoGorras, total } = calcularTotales();
+      const promoRow = document.getElementById("promo-row");
+      if (descuentoGorras > 0) {
+        promoRow.style.display = "flex";
+        document.getElementById("cart-discount").textContent = "-" + formatoCOP(descuentoGorras);
+      } else {
+        promoRow.style.display = "none";
+      }
+      document.getElementById("cart-total").textContent = formatoCOP(total);
+    }
+
+    function toggleCarrito(abrir) {
+      document.getElementById("cart-drawer").classList.toggle("open", abrir);
+    }
+
+    function pagarConWompi() {
+      if (!carrito.length) return alert("Agrega al menos un producto al carrito.");
+      const { total } = calcularTotales();
+
+      if (!WOMPI_PUBLIC_KEY) {
+        alert("Falta pegar tu Llave Pública de Wompi (pub_prod_...) en index.html. Por ahora puedes finalizar por WhatsApp o pasarme tu llave para activarla.");
+        return;
+      }
+
+      const checkout = new WidgetCheckout({
+        currency: "COP",
+        amountInCents: total * 100,
+        reference: "PTS-" + Date.now(),
+        publicKey: WOMPI_PUBLIC_KEY
+      });
+      checkout.open(function (result) {
+        const tx = result.transaction;
+        if (tx && tx.status === "APPROVED") {
+          alert("¡Pago aprobado! Referencia: " + tx.id);
+          carrito = [];
+          renderCarrito();
+          toggleCarrito(false);
+        }
+      });
+    }
+
+    function finalizarWhatsapp() {
+      if (!carrito.length) return alert("Agrega productos primero.");
+      const { descuentoGorras, total } = calcularTotales();
+      const lista = carrito.map(i => `• ${i.titulo} (${i.talla}) - ${formatoCOP(i.precio)}`).join("\n");
+      const extra = descuentoGorras > 0 ? `\n• Descuento Combo Gorras: -${formatoCOP(descuentoGorras)}` : "";
+      const msg = `Hola Penthouse Trap Season, quiero confirmar este pedido:\n\n${lista}${extra}\n\n*Total: ${formatoCOP(total)}*\n¿Me confirmas envío y datos de pago?`;
       window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, "_blank");
     }
 
-    document.querySelectorAll(".tab").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        lineaActual = btn.dataset.linea;
-        aplicarFiltros();
-      });
+    document.querySelectorAll("#line-tabs .pill").forEach(btn => {
+      btn.addEventListener("click", () => seleccionarLinea(btn.dataset.linea, false));
     });
-
-    document.getElementById("search").addEventListener("input", (e) => {
+    document.getElementById("search").addEventListener("input", e => {
       textoBusqueda = e.target.value.toLowerCase().trim();
       aplicarFiltros();
     });
