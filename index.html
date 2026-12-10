@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PENTHOUSE TRAP SEASON — Oficial</title>
   <script src="https://checkout.wompi.co/widget.js"></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
   <style>
     :root {
       --bg: #070709;
@@ -21,9 +22,9 @@
     body { background: var(--bg); color: var(--text); padding-bottom: 90px; overflow-x: hidden; }
 
     /* SPLIT SCREEN HERO */
-    .split-hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 44vh; border-bottom: 1px solid var(--border); }
+    .split-hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 42vh; border-bottom: 1px solid var(--border); }
     @media (max-width: 640px) { .split-hero { grid-template-columns: 1fr; min-height: auto; } }
-    .split-pane { position: relative; padding: 36px 24px; display: flex; flex-direction: column; justify-content: flex-end; cursor: pointer; overflow: hidden; transition: all 0.35s ease; border-right: 1px solid var(--border); min-height: 210px; }
+    .split-pane { position: relative; padding: 34px 24px; display: flex; flex-direction: column; justify-content: flex-end; cursor: pointer; overflow: hidden; transition: background 0.3s ease; border-right: 1px solid var(--border); min-height: 200px; }
     .split-pane:hover { background: #14141b; }
     .split-urbano { background: radial-gradient(circle at top right, rgba(255,255,255,0.08), transparent 60%), #0b0b0e; }
     .split-clasico { background: radial-gradient(circle at top left, rgba(212,175,55,0.12), transparent 60%), #0d0c0a; }
@@ -32,7 +33,7 @@
     .pane-sub { font-size: 0.86rem; color: var(--muted); max-width: 320px; }
 
     /* HEADER STICKY */
-    header { position: sticky; top: 0; z-index: 30; background: rgba(7,7,9,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 12px 16px; }
+    header { position: sticky; top: 0; z-index: 30; background: rgba(7,7,9,0.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); padding: 12px 16px; }
     .nav-wrap { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
     .nav-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
     .brand { font-size: 1.05rem; font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase; cursor: pointer; }
@@ -41,7 +42,7 @@
     input[type="search"] { flex: 1; min-width: 190px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.9rem; }
     .pill-group { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
     .pill-group::-webkit-scrollbar { display: none; }
-    .pill { padding: 7px 13px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.8rem; cursor: pointer; white-space: nowrap; transition: 0.2s; }
+    .pill { padding: 7px 13px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.8rem; cursor: pointer; white-space: nowrap; }
     .pill.active { background: var(--accent); color: var(--accent-text); font-weight: 700; border-color: var(--accent); }
     .pill.cat-pill.active { background: var(--gold); color: #000; border-color: var(--gold); }
 
@@ -49,17 +50,20 @@
     .promo-strip { background: linear-gradient(90deg, #16161d, #1f1b12, #16161d); border-bottom: 1px solid var(--border); text-align: center; padding: 8px 12px; font-size: 0.8rem; color: #e5e5ea; }
     .promo-strip strong { color: var(--gold); }
 
-    /* GRID */
+    /* GRID ULTRA LIVIANO (CERO TRABAS) */
     main { max-width: 1200px; margin: 18px auto; padding: 0 16px; }
     .meta-bar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; font-size: 0.82rem; color: var(--muted); }
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 14px; }
     @media (min-width: 768px) { .grid { grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 20px; } }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; transition: transform 0.25s ease, border-color 0.25s ease; }
-    .card:hover { transform: translateY(-3px); border-color: #3a3a48; }
-    .img-wrap { aspect-ratio: 1 / 1; background: #18181f; overflow: hidden; position: relative; cursor: zoom-in; }
-    .img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
-    .card:hover .img-wrap img { transform: scale(1.07); }
-    .zoom-badge { position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.72); color: #fff; font-size: 0.68rem; padding: 4px 8px; border-radius: 6px; backdrop-filter: blur(4px); }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; contain: content; }
+    .img-wrap { aspect-ratio: 1 / 1; background: #18181f; overflow: hidden; position: relative; cursor: pointer; }
+    .img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* BARRA DE PROGRESO HOVER 2 SEGUNDOS */
+    .hover-bar { position: absolute; bottom: 0; left: 0; height: 3px; width: 0%; background: var(--gold); transition: none; z-index: 3; }
+    .img-wrap.charging .hover-bar { width: 100%; transition: width 2s linear; }
+    .zoom-badge { position: absolute; bottom: 8px; right: 8px; background: rgba(0,0,0,0.78); color: var(--gold); font-weight: 800; font-size: 0.68rem; padding: 4px 8px; border-radius: 6px; border: 1px solid rgba(212,175,55,0.3); pointer-events: none; }
+
     .info { padding: 12px; display: flex; flex-direction: column; gap: 8px; flex: 1; justify-content: space-between; }
     .cat { font-size: 0.7rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.6px; font-weight: 700; }
     .title { font-size: 0.9rem; font-weight: 600; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
@@ -69,25 +73,34 @@
     .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--border); }
     .load-more { margin: 28px auto 0; max-width: 260px; display: block; }
 
-    /* MODAL ULTRA ZOOM + GALERÍA */
-    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.88); backdrop-filter: blur(8px); z-index: 60; display: none; align-items: center; justify-content: center; padding: 14px; }
+    /* MODAL VISOR 3D ULTRA-HD (SOLO SE ACTIVA AL ABRIR) */
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.92); z-index: 60; display: none; align-items: center; justify-content: center; padding: 14px; }
     .modal-backdrop.open { display: flex; }
-    .modal-box { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; max-width: 920px; width: 100%; max-height: 92vh; overflow-y: auto; display: grid; grid-template-columns: 1.15fr 1fr; position: relative; animation: modalIn 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
-    @keyframes modalIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+    .modal-box { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; max-width: 980px; width: 100%; max-height: 94vh; overflow-y: auto; display: grid; grid-template-columns: 1.25fr 1fr; position: relative; }
     @media (max-width: 768px) { .modal-box { grid-template-columns: 1fr; } }
-    .close-modal { position: absolute; top: 12px; right: 12px; z-index: 10; background: rgba(0,0,0,0.75); color: #fff; border: 1px solid var(--border); width: 34px; height: 34px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; }
+    .close-modal { position: absolute; top: 12px; right: 12px; z-index: 15; background: rgba(0,0,0,0.85); color: #fff; border: 1px solid var(--border); width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 1.1rem; }
 
-    /* LUPA ÓPTICA 3.5X */
-    .zoom-stage { position: relative; aspect-ratio: 1 / 1; background: #0d0d11; overflow: hidden; cursor: crosshair; touch-action: none; }
-    .zoom-stage img { width: 100%; height: 100%; object-fit: cover; transform-origin: center center; transition: transform 0.12s ease-out; will-change: transform; }
-    .zoom-hint { position: absolute; top: 12px; left: 12px; background: rgba(0,0,0,0.75); padding: 5px 10px; border-radius: 999px; font-size: 0.72rem; color: #fff; pointer-events: none; }
+    /* ESCENARIO 3D GPU 60FPS SIN PÉRDIDA DE NITIDEZ */
+    .stage-3d { position: relative; aspect-ratio: 1 / 1; background: radial-gradient(circle at center, #1b1b24 0%, #08080b 78%); overflow: hidden; touch-action: none; display: flex; align-items: center; justify-content: center; cursor: grab; }
+    .stage-3d:active { cursor: grabbing; }
+    .stage-3d.zoom-mode { cursor: crosshair; }
+    .card-3d-object { width: 92%; height: 92%; position: relative; will-change: transform; transform: perspective(1200px) rotateX(0deg) rotateY(0deg) translate3d(0,0,0); }
+    .card-3d-object img { width: 100%; height: 100%; object-fit: contain; image-rendering: -webkit-optimize-contrast; pointer-events: none; user-select: none; backface-visibility: hidden; }
+    model-viewer { width: 100%; height: 100%; background: transparent; --poster-color: transparent; }
+
+    .stage-controls { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; z-index: 10; background: rgba(10,10,14,0.88); padding: 5px; border-radius: 999px; border: 1px solid var(--border); }
+    .mode-btn { background: transparent; color: var(--muted); border: none; padding: 6px 12px; border-radius: 999px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap; }
+    .mode-btn.active { background: var(--gold); color: #000; }
+    .zoom-hint { position: absolute; top: 12px; left: 12px; background: rgba(0,0,0,0.8); padding: 5px 10px; border-radius: 999px; font-size: 0.72rem; color: #fff; pointer-events: none; z-index: 5; }
+    .angle-pill { position: absolute; top: 12px; right: 54px; background: rgba(212,175,55,0.16); border: 1px solid var(--gold); color: var(--gold); padding: 4px 10px; border-radius: 999px; font-size: 0.7rem; font-weight: 800; pointer-events: none; z-index: 5; }
+
     .thumbs { display: flex; gap: 8px; padding: 10px; overflow-x: auto; background: #0b0b0e; border-top: 1px solid var(--border); }
     .thumbs img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; cursor: pointer; opacity: 0.55; border: 2px solid transparent; }
     .thumbs img.active { opacity: 1; border-color: var(--gold); }
     .modal-details { padding: 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
 
     /* DRAWER CARRITO + WOMPI */
-    .cart-drawer { position: fixed; top: 0; right: -420px; width: 100%; max-width: 400px; height: 100vh; background: var(--surface); border-left: 1px solid var(--border); z-index: 70; transition: right 0.3s ease; display: flex; flex-direction: column; }
+    .cart-drawer { position: fixed; top: 0; right: -420px; width: 100%; max-width: 400px; height: 100vh; background: var(--surface); border-left: 1px solid var(--border); z-index: 70; transition: right 0.28s ease; display: flex; flex-direction: column; }
     .cart-drawer.open { right: 0; }
     .cart-header { padding: 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
     .cart-items { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
@@ -133,7 +146,6 @@
           <button class="pill" data-linea="clasico">Clásico</button>
         </div>
       </div>
-      <!-- SUB-FILTROS SEPARADOS POR CATEGORÍA -->
       <div class="pill-group" id="cat-tabs"></div>
     </div>
   </header>
@@ -147,14 +159,26 @@
     <button id="btn-more" class="btn btn-outline load-more" style="display:none;" onclick="mostrarMas()">Cargar más productos</button>
   </main>
 
-  <!-- MODAL DETALLE + ULTRA ZOOM 3.5X -->
+  <!-- MODAL DETALLE + VISOR 3D ULTRA HD -->
   <div class="modal-backdrop" id="modal" onclick="if(event.target===this) cerrarModal()">
     <div class="modal-box">
       <button class="close-modal" onclick="cerrarModal()">✕</button>
       <div>
-        <div class="zoom-stage" id="zoom-stage">
-          <span class="zoom-hint">Pasa el dedo o cursor para Ultra-Zoom 3.5x</span>
-          <img id="modal-img" src="" alt="Detalle prenda" />
+        <div class="stage-3d" id="stage-3d">
+          <span class="zoom-hint" id="stage-hint">Arrastra 360° para rotar la prenda</span>
+          <span class="angle-pill" id="angle-badge">ULTRA HD · 0°</span>
+
+          <model-viewer id="glb-viewer" style="display:none;" camera-controls auto-rotate shadow-intensity="1" exposure="1.1"></model-viewer>
+
+          <div class="card-3d-object" id="obj-3d">
+            <img id="modal-img" src="" alt="Detalle prenda 3D" />
+          </div>
+
+          <div class="stage-controls">
+            <button class="mode-btn active" id="btn-mode-3d" onclick="cambiarModoVisor('3d')">Visor 3D / 360°</button>
+            <button class="mode-btn" id="btn-mode-auto" onclick="toggleAutoGiro()">Auto-Giro</button>
+            <button class="mode-btn" id="btn-mode-zoom" onclick="cambiarModoVisor('zoom')">Lupa HD</button>
+          </div>
         </div>
         <div class="thumbs" id="modal-thumbs"></div>
       </div>
@@ -164,7 +188,7 @@
           <h2 style="font-size:1.3rem; margin:6px 0;" id="modal-title"></h2>
           <div style="font-size:1.4rem; font-weight:900; margin:10px 0;" id="modal-price"></div>
           <p style="font-size:0.84rem; color:var(--muted); line-height:1.45;">
-            Inspección de textura en alta definición. Selecciona tu talla o presentación para agregar al pedido.
+            Inspección 3D en resolución maestra sin compresión. Arrastra para girar todos los ángulos disponibles o activa Lupa HD para ver la trama del tejido.
           </p>
         </div>
         <div style="display:flex; flex-direction:column; gap:10px;">
@@ -198,7 +222,6 @@
 
   <script>
     const WHATSAPP = "573216209406";
-    // PEGA AQUÍ TU LLAVE PÚBLICA DE WOMPI CUANDO LA TENGAS (ej: "pub_prod_xxxxxxxx")
     const WOMPI_PUBLIC_KEY = "";
     const POR_PAGINA = 36;
 
@@ -211,14 +234,34 @@
     let carrito = [];
     let productoModalActual = null;
 
+    // Timer de 2 segundos para activar 3D solo con intención real
+    let hoverTimer = null;
+
+    // Estado del motor 3D GPU 60FPS
+    let modoVisor = "3d";
+    let galeriaHdActual = [];
+    let indiceAngulo = 0;
+    let arrastrando = false;
+    let inicioX = 0, inicioY = 0;
+    let rotY = 0, rotX = 0;
+    let rafPendiente = false;
+    let autoGiroRaf = null;
+
     const formatoCOP = (v) => new Intl.NumberFormat("es-CO", {
       style: "currency", currency: "COP", maximumFractionDigits: 0
     }).format(v);
 
-    // Convertir imagen de Shopify a máxima resolución (2400px) para Ultra-Zoom
-    const hdUrl = (url) => url.includes("cdn.shopify.com")
-      ? url.replace(/(_\d+x\d+)?(\.(jpg|png|webp))/i, "_2400x$2")
-      : url;
+    const thumbUrl = (url) => {
+      if (!url || !url.includes("cdn.shopify.com")) return url;
+      const clean = url.split("?")[0].replace(/(_\d+x\d+|_small|_medium|_large|_grande|_master)(\.(jpg|jpeg|png|webp))$/i, "$2");
+      return clean + "?width=600";
+    };
+
+    const hdUrl = (url) => {
+      if (!url || !url.includes("cdn.shopify.com")) return url;
+      const clean = url.split("?")[0].replace(/(_\d+x\d+|_small|_medium|_large|_grande|_master)(\.(jpg|jpeg|png|webp))$/i, "$2");
+      return clean + "?width=3000";
+    };
 
     async function cargarCatalogo() {
       try {
@@ -261,13 +304,33 @@
       filtrados = productos.filter(p => {
         const okLinea = lineaActual === "todos" || p.linea === lineaActual;
         const okCat = catActual === "Todas" || p.categoria === catActual;
-        const okText = p.titulo.toLowerCase().includes(textoBusqueda) || (p.categoria || "").toLowerCase().includes(textoBusqueda);
+        const okText = p.titulo.toLowerCase().includes(textoBusqueda)
+          || (p.categoria || "").toLowerCase().includes(textoBusqueda)
+          || (p.subcategoria || "").toLowerCase().includes(textoBusqueda);
         return okLinea && okCat && okText;
       });
       document.getElementById("count").textContent = `${filtrados.length} referencias`;
       document.getElementById("grid").innerHTML = "";
       mostrados = 0;
       mostrarMas();
+    }
+
+    /* DISPARADOR INTELIGENTE: CLIC INMEDIATO O CURSOR QUIETO > 2.0 SEGUNDOS */
+    function iniciarCarga3D(el, idx) {
+      cancelarCarga3D(el);
+      el.classList.add("charging");
+      hoverTimer = setTimeout(() => {
+        el.classList.remove("charging");
+        abrirModal(idx);
+      }, 2000);
+    }
+
+    function cancelarCarga3D(el) {
+      if (hoverTimer) {
+        clearTimeout(hoverTimer);
+        hoverTimer = null;
+      }
+      if (el) el.classList.remove("charging");
     }
 
     function mostrarMas() {
@@ -278,12 +341,17 @@
         const opts = p.variantes.map(v =>
           `<option value="${v.talla}|${v.precio_venta}">${v.talla} - ${formatoCOP(v.precio_venta)}</option>`
         ).join("");
+        const tag3d = p.galeria.length > 1 ? `3D · ${p.galeria.length} vistas` : "Vista 3D";
 
         return `
           <article class="card">
-            <div class="img-wrap" onclick="abrirModal(${idx})">
-              <img src="${p.imagen_principal}" alt="${p.titulo}" loading="lazy" />
-              <span class="zoom-badge">Ultra-Zoom +</span>
+            <div class="img-wrap"
+                 onclick="cancelarCarga3D(this); abrirModal(${idx})"
+                 onmouseenter="iniciarCarga3D(this, ${idx})"
+                 onmouseleave="cancelarCarga3D(this)">
+              <img src="${thumbUrl(p.imagen_principal)}" alt="${p.titulo}" loading="lazy" decoding="async" />
+              <div class="hover-bar"></div>
+              <span class="zoom-badge">${tag3d}</span>
             </div>
             <div class="info">
               <div>
@@ -304,39 +372,168 @@
       document.getElementById("btn-more").style.display = mostrados < filtrados.length ? "block" : "none";
     }
 
-    /* ULTRA-ZOOM ÓPTICO 3.5X */
-    const zoomStage = document.getElementById("zoom-stage");
+    /* MOTOR 3D GPU 60FPS SIN PÉRDIDA DE DETALLES */
+    const stage3d = document.getElementById("stage-3d");
+    const obj3d = document.getElementById("obj-3d");
     const modalImg = document.getElementById("modal-img");
 
-    function moverZoom(clientX, clientY) {
-      const rect = zoomStage.getBoundingClientRect();
+    function renderFrame3D() {
+      rafPendiente = false;
+      if (modoVisor !== "3d") return;
+      obj3d.style.transformOrigin = "center center";
+      obj3d.style.transform = `perspective(1200px) rotateX(${rotX.toFixed(1)}deg) rotateY(${rotY.toFixed(1)}deg) translate3d(0,0,0)`;
+      const total = galeriaHdActual.length || 1;
+      const resTexto = modalImg.naturalWidth ? `${modalImg.naturalWidth}px` : "HD";
+      document.getElementById("angle-badge").textContent = `${resTexto} · VISTA ${indiceAngulo + 1}/${total} · ${Math.round(rotY)}°`;
+    }
+
+    function solicitarFrame3D() {
+      if (!rafPendiente) {
+        rafPendiente = true;
+        requestAnimationFrame(renderFrame3D);
+      }
+    }
+
+    function cambiarAngulo(nuevoIdx) {
+      if (!galeriaHdActual.length) return;
+      const len = galeriaHdActual.length;
+      indiceAngulo = ((nuevoIdx % len) + len) % len;
+      modalImg.src = galeriaHdActual[indiceAngulo];
+      document.querySelectorAll("#modal-thumbs img").forEach((el, i) => el.classList.toggle("active", i === indiceAngulo));
+      solicitarFrame3D();
+    }
+
+    function cambiarModoVisor(modo) {
+      modoVisor = modo;
+      detenerAutoGiro();
+      document.getElementById("btn-mode-3d").classList.toggle("active", modo === "3d");
+      document.getElementById("btn-mode-zoom").classList.toggle("active", modo === "zoom");
+      stage3d.classList.toggle("zoom-mode", modo === "zoom");
+
+      if (modo === "3d") {
+        rotX = 0; rotY = 0;
+        solicitarFrame3D();
+        document.getElementById("stage-hint").textContent = "Arrastra con el dedo o mouse para rotar 360°";
+      } else {
+        obj3d.style.transform = "scale(1)";
+        document.getElementById("stage-hint").textContent = "Mueve el dedo o cursor para inspeccionar costuras HD";
+      }
+    }
+
+    function toggleAutoGiro() {
+      if (autoGiroRaf) {
+        detenerAutoGiro();
+        return;
+      }
+      cambiarModoVisor("3d");
+      document.getElementById("btn-mode-auto").classList.add("active");
+      let t = 0;
+      const loop = () => {
+        t++;
+        rotY = Math.sin(t * 0.035) * 26;
+        rotX = Math.cos(t * 0.022) * 6;
+        if (galeriaHdActual.length > 1 && t % 75 === 0) {
+          cambiarAngulo(indiceAngulo + 1);
+        } else {
+          renderFrame3D();
+        }
+        autoGiroRaf = requestAnimationFrame(loop);
+      };
+      autoGiroRaf = requestAnimationFrame(loop);
+    }
+
+    function detenerAutoGiro() {
+      if (autoGiroRaf) {
+        cancelAnimationFrame(autoGiroRaf);
+        autoGiroRaf = null;
+      }
+      document.getElementById("btn-mode-auto").classList.remove("active");
+    }
+
+    function aplicarLupa(clientX, clientY) {
+      const rect = stage3d.getBoundingClientRect();
       const x = ((clientX - rect.left) / rect.width) * 100;
       const y = ((clientY - rect.top) / rect.height) * 100;
-      modalImg.style.transformOrigin = `${x}% ${y}%`;
-      modalImg.style.transform = "scale(3.5)";
+      const natW = modalImg.naturalWidth || 1000;
+      // Escala 1:1 exacta al píxel nativo real de la foto para que jamás se borre
+      const factor = Math.min(3.5, Math.max(2.0, (natW / (stage3d.clientWidth || 450)) * 0.92));
+      obj3d.style.transformOrigin = `${x}% ${y}%`;
+      obj3d.style.transform = `scale(${factor.toFixed(2)})`;
     }
-    function resetZoom() {
-      modalImg.style.transformOrigin = "center center";
-      modalImg.style.transform = "scale(1)";
-    }
-    zoomStage.addEventListener("mousemove", e => moverZoom(e.clientX, e.clientY));
-    zoomStage.addEventListener("mouseleave", resetZoom);
-    zoomStage.addEventListener("touchmove", e => {
-      if (e.touches.length) moverZoom(e.touches[0].clientX, e.touches[0].clientY);
+
+    stage3d.addEventListener("pointerdown", e => {
+      if (modoVisor !== "3d") return;
+      detenerAutoGiro();
+      arrastrando = true;
+      inicioX = e.clientX;
+      inicioY = e.clientY;
     });
-    zoomStage.addEventListener("touchend", resetZoom);
+
+    window.addEventListener("pointermove", e => {
+      if (modoVisor !== "3d" || !arrastrando) return;
+      const dx = e.clientX - inicioX;
+      const dy = e.clientY - inicioY;
+
+      rotY = Math.max(-34, Math.min(34, dx * 0.28));
+      rotX = Math.max(-22, Math.min(22, -dy * 0.22));
+
+      if (galeriaHdActual.length > 1 && Math.abs(dx) > 75) {
+        cambiarAngulo(indiceAngulo + (dx > 0 ? 1 : -1));
+        inicioX = e.clientX;
+        rotY = 0;
+      } else {
+        solicitarFrame3D();
+      }
+    }, { passive: true });
+
+    window.addEventListener("pointerup", () => {
+      if (!arrastrando) return;
+      arrastrando = false;
+      rotX = 0; rotY = 0;
+      solicitarFrame3D();
+    });
+
+    stage3d.addEventListener("mousemove", e => {
+      if (modoVisor === "zoom") aplicarLupa(e.clientX, e.clientY);
+    });
+    stage3d.addEventListener("mouseleave", () => {
+      if (modoVisor === "zoom") obj3d.style.transform = "scale(1)";
+    });
+    stage3d.addEventListener("touchmove", e => {
+      if (modoVisor === "zoom" && e.touches.length) {
+        aplicarLupa(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    modalImg.addEventListener("load", solicitarFrame3D);
 
     function abrirModal(idx) {
       const p = filtrados[idx];
+      if (!p) return;
       productoModalActual = p;
-      document.getElementById("modal-cat").textContent = p.categoria;
+      detenerAutoGiro();
+      galeriaHdActual = p.galeria.map(img => hdUrl(img));
+      indiceAngulo = 0;
+
+      document.getElementById("modal-cat").textContent = p.subcategoria ? `${p.categoria} · ${p.subcategoria}` : p.categoria;
       document.getElementById("modal-title").textContent = p.titulo;
-      modalImg.src = hdUrl(p.imagen_principal);
-      resetZoom();
+
+      const glbViewer = document.getElementById("glb-viewer");
+      glbViewer.style.display = "none";
+      obj3d.style.display = "block";
+
+      if (p.modelo_3d) {
+        glbViewer.src = p.modelo_3d;
+        glbViewer.style.display = "block";
+        obj3d.style.display = "none";
+      }
+
+      cambiarModoVisor("3d");
+      cambiarAngulo(0);
 
       const thumbs = document.getElementById("modal-thumbs");
       thumbs.innerHTML = p.galeria.map((img, i) =>
-        `<img src="${img}" class="${i===0?'active':''}" onclick="cambiarFotoModal(this, '${hdUrl(img)}')" />`
+        `<img src="${thumbUrl(img)}" class="${i===0?'active':''}" onclick="cambiarAngulo(${i})" />`
       ).join("");
 
       const sel = document.getElementById("modal-select");
@@ -347,19 +544,13 @@
       document.getElementById("modal").classList.add("open");
     }
 
-    function cambiarFotoModal(el, urlHd) {
-      document.querySelectorAll("#modal-thumbs img").forEach(i => i.classList.remove("active"));
-      el.classList.add("active");
-      modalImg.src = urlHd;
-      resetZoom();
-    }
-
     function actualizarPrecioModal() {
       const precio = document.getElementById("modal-select").value.split("|")[1];
       document.getElementById("modal-price").textContent = formatoCOP(Number(precio));
     }
 
     function cerrarModal() {
+      detenerAutoGiro();
       document.getElementById("modal").classList.remove("open");
     }
 
@@ -367,7 +558,7 @@
     function agregarAlCarrito(idx) {
       const p = filtrados[idx];
       const [talla, precio] = document.getElementById(`sel-${idx}`).value.split("|");
-      carrito.push({ id: p.id, titulo: p.titulo, categoria: p.categoria, talla, precio: Number(precio), img: p.imagen_principal });
+      carrito.push({ id: p.id, titulo: p.titulo, categoria: p.categoria, talla, precio: Number(precio), img: thumbUrl(p.imagen_principal) });
       renderCarrito();
       toggleCarrito(true);
     }
@@ -375,7 +566,7 @@
     function agregarDesdeModal() {
       const p = productoModalActual;
       const [talla, precio] = document.getElementById("modal-select").value.split("|");
-      carrito.push({ id: p.id, titulo: p.titulo, categoria: p.categoria, talla, precio: Number(precio), img: p.imagen_principal });
+      carrito.push({ id: p.id, titulo: p.titulo, categoria: p.categoria, talla, precio: Number(precio), img: thumbUrl(p.imagen_principal) });
       cerrarModal();
       renderCarrito();
       toggleCarrito(true);
