@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-10T21:42:36.807144Z",
-  "total_productos": 897,
+  "actualizado": "2026-12-10T22:06:44.070382Z",
+  "total_productos": 957,
   "reglas_combo": {
     "gorras": {
       "unitario": 63000,
@@ -9,88 +9,6 @@
     }
   },
   "productos": [
-    {
-      "id": "15457157185856",
-      "proveedor": "Punto Uno",
-      "titulo": "Jean PP U083 Negro Para Hombre",
-      "slug": "jean-pp-u083-negro-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Jeans",
-      "linea": "urbano",
-      "precio_desde": 140000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-1.jpg?v=1796406625",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-1.jpg?v=1796406625",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-2.jpg?v=1796406625",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-3.jpg?v=1796406625",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U083-Negro-4.jpg?v=1796406625"
-      ],
-      "variantes": [
-        {
-          "id": "67906885845312",
-          "talla": "32 / Negro",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15457021919552",
-      "proveedor": "Punto Uno",
-      "titulo": "Jean DSL ZF049 Azul Para Hombre",
-      "slug": "jean-dsl-zf049-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Jeans",
-      "linea": "urbano",
-      "precio_desde": 140000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-1.jpg?v=1796406614",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-1.jpg?v=1796406614",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-2.jpg?v=1796406614",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-3.jpg?v=1796406615",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-4.jpg?v=1796406615"
-      ],
-      "variantes": [
-        {
-          "id": "67906224095552",
-          "talla": "36",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15456733233472",
-      "proveedor": "Punto Uno",
-      "titulo": "Camiseta 788422 Oversize Blanca Para Hombre",
-      "slug": "camiseta-788422-oversize-blanca-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "precio_desde": 65000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_01_8fc65405-7c76-4c45-96ec-47da4d565b15.jpg?v=1794256418",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_01_8fc65405-7c76-4c45-96ec-47da4d565b15.jpg?v=1794256418",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_02_95d6881a-4615-4cfd-a677-f814579fd3ac.jpg?v=1794256418",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_01.jpg?v=1794231866",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_02.jpg?v=1794231867",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_03.jpg?v=1794231867",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_04.jpg?v=1794231867",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_05.jpg?v=1794231867",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_06.jpg?v=1794231867"
-      ],
-      "variantes": [
-        {
-          "id": "67905170374976",
-          "talla": "M / Blanco",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        }
-      ]
-    },
     {
       "id": "15457019330880",
       "proveedor": "Punto Uno",
@@ -6469,13 +6387,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/921076_Azul_Claro_04.jpg?v=1793815715"
       ],
       "variantes": [
-        {
-          "id": "68009824092480",
-          "talla": "Azul Claro / S",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
         {
           "id": "68009824125248",
           "talla": "Azul Claro / M",
@@ -25438,13 +25349,6 @@
           "disponible": true
         },
         {
-          "id": "53035378049344",
-          "talla": "Gris / 32",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
-          "disponible": true
-        },
-        {
           "id": "67898513948992",
           "talla": "Gris / 40",
           "precio_costo": 105000.0,
@@ -36582,6 +36486,1455 @@
           "talla": "Crema / 2XL",
           "precio_costo": 38000.0,
           "precio_venta": 50000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6745",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra JORDAN Ref.163",
+      "slug": "gorra-6745",
+      "categoria": "Gorras",
+      "subcategoria": "Jordan",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1788398787529.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1788398787529.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6745",
+          "talla": "Jordan · Ajustable (53 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6750",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra JORDAN Ref.163",
+      "slug": "gorra-6750",
+      "categoria": "Gorras",
+      "subcategoria": "Jordan",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1788398787404.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1788398787404.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6750",
+          "talla": "Jordan · Ajustable (53 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7270",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra JORDAN Ref.163",
+      "slug": "gorra-7270",
+      "categoria": "Gorras",
+      "subcategoria": "Jordan",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796180942288.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796180942288.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7270",
+          "talla": "Jordan · Ajustable (53 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7272",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra JORDAN Ref.163",
+      "slug": "gorra-7272",
+      "categoria": "Gorras",
+      "subcategoria": "Jordan",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796180942342.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796180942342.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7272",
+          "talla": "Jordan · Ajustable (53 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7273",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra JORDAN Ref.163",
+      "slug": "gorra-7273",
+      "categoria": "Gorras",
+      "subcategoria": "Jordan",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796180942297.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796180942297.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7273",
+          "talla": "Jordan · Ajustable (53 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-1977",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-1977",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1747411617573.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1747411617573.webp"
+      ],
+      "variantes": [
+        {
+          "id": "1977",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-2034",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-2034",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1747791847434.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1747791847434.webp"
+      ],
+      "variantes": [
+        {
+          "id": "2034",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-2035",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-2035",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1747791847257.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1747791847257.webp"
+      ],
+      "variantes": [
+        {
+          "id": "2035",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-2065",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-2065",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1747946176250.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1747946176250.webp"
+      ],
+      "variantes": [
+        {
+          "id": "2065",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-2072",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-2072",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1748030823601.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1748030823601.webp"
+      ],
+      "variantes": [
+        {
+          "id": "2072",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-2568",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-2568",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1750973780875.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1750973780875.webp"
+      ],
+      "variantes": [
+        {
+          "id": "2568",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-3756",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-3756",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994532020.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994532020.webp"
+      ],
+      "variantes": [
+        {
+          "id": "3756",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-3757",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-3757",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994552373.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994552373.webp"
+      ],
+      "variantes": [
+        {
+          "id": "3757",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-3759",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-3759",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994584236.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994584236.webp"
+      ],
+      "variantes": [
+        {
+          "id": "3759",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-3760",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-3760",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994601902.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994601902.webp"
+      ],
+      "variantes": [
+        {
+          "id": "3760",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-3761",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-3761",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994632202.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994632202.webp"
+      ],
+      "variantes": [
+        {
+          "id": "3761",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-3762",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-3762",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994643082.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1760994643082.webp"
+      ],
+      "variantes": [
+        {
+          "id": "3762",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-3901",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-3901",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1762286570044.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1762286570044.webp"
+      ],
+      "variantes": [
+        {
+          "id": "3901",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-4055",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-4055",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1763159368134.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1763159368134.webp"
+      ],
+      "variantes": [
+        {
+          "id": "4055",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-4061",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-4061",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1763500470742.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1763500470742.webp"
+      ],
+      "variantes": [
+        {
+          "id": "4061",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-4086",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-4086",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1763761842747.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1763761842747.webp"
+      ],
+      "variantes": [
+        {
+          "id": "4086",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-4114",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-4114",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1764171604752.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1764171604752.webp"
+      ],
+      "variantes": [
+        {
+          "id": "4114",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-4115",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-4115",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1764171611233.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1764171611233.webp"
+      ],
+      "variantes": [
+        {
+          "id": "4115",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-4687",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-4687",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1770653393118.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1770653393118.webp"
+      ],
+      "variantes": [
+        {
+          "id": "4687",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-5611",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-5611",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1778345820094.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1778345820094.webp"
+      ],
+      "variantes": [
+        {
+          "id": "5611",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6593",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra REGION CABALL GALLS Ref.137",
+      "slug": "gorra-6593",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1786047402522.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1786047402522.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6593",
+          "talla": "Regiones · Ajustable (50 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7013",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-7013",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791679392646.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791679392646.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7013",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7014",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Regiones Ref.101",
+      "slug": "gorra-7014",
+      "categoria": "Gorras",
+      "subcategoria": "Regiones",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791679392508.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791679392508.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7014",
+          "talla": "Regiones · Ajustable (24 disp.)",
+          "precio_costo": 42000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7206",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7206",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536104889.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536104889.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7206",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7207",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7207",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103509.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103509.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7207",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7208",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7208",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103187.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103187.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7208",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7210",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7210",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536102843.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536102843.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7210",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7211",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7211",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103148.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103148.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7211",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7212",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7212",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103443.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103443.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7212",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7213",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7213",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103588.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103588.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7213",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7214",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7214",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103344.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103344.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7214",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7215",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7215",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103518.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103518.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7215",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7216",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7216",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103433.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103433.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7216",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7217",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7217",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103408.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794536103408.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7217",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7254",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7254",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1795489560173.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1795489560173.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7254",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7255",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7255",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1795489560136.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1795489560136.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7255",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7369",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Goorin bros Ref.19",
+      "slug": "gorra-7369",
+      "categoria": "Gorras",
+      "subcategoria": "Goorin Bros",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796705321369.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796705321369.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7369",
+          "talla": "Goorin Bros · Ajustable (2 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-3504",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra AMIRI Ref.136",
+      "slug": "gorra-3504",
+      "categoria": "Gorras",
+      "subcategoria": "Amiri",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1757556071608.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1757556071608.webp"
+      ],
+      "variantes": [
+        {
+          "id": "3504",
+          "talla": "Amiri · Ajustable (2 disp.)",
+          "precio_costo": 40000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7232",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Amiri Ref.39",
+      "slug": "gorra-7232",
+      "categoria": "Gorras",
+      "subcategoria": "Amiri",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794882254235.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794882254235.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7232",
+          "talla": "Amiri · Ajustable (21 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7233",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Amiri Ref.39",
+      "slug": "gorra-7233",
+      "categoria": "Gorras",
+      "subcategoria": "Amiri",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794882254120.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794882254120.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7233",
+          "talla": "Amiri · Ajustable (21 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7234",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Amiri Ref.39",
+      "slug": "gorra-7234",
+      "categoria": "Gorras",
+      "subcategoria": "Amiri",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794882254138.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794882254138.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7234",
+          "talla": "Amiri · Ajustable (21 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-362",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Plana broche Ref.16",
+      "slug": "gorra-362",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1739305246678.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1739305246678.webp"
+      ],
+      "variantes": [
+        {
+          "id": "362",
+          "talla": "Planas · Ajustable (60 disp.)",
+          "precio_costo": 37000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6534",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra Planas J. Ref.151",
+      "slug": "gorra-6534",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1785338859902.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1785338859902.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6534",
+          "talla": "Planas · Ajustable (24 disp.)",
+          "precio_costo": 37000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6969",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6969",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477433.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477433.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6969",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6970",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6970",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000476786.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000476786.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6970",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6971",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6971",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477108.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477108.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6971",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6972",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6972",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477311.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477311.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6972",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6975",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6975",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000476993.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000476993.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6975",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6976",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6976",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477481.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477481.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6976",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6977",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6977",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477149.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477149.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6977",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6978",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6978",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477306.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791000477306.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6978",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6999",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-6999",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880714.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880714.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6999",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7000",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-7000",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880781.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880781.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7000",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7001",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-7001",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880741.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880741.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7001",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7002",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-7002",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880977.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880977.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7002",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7003",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-7003",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880968.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880968.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7003",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7004",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-7004",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880293.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880293.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7004",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7005",
+      "proveedor": "Rey Midas Caps",
+      "titulo": "Gorra planas new Ref.188",
+      "slug": "gorra-7005",
+      "categoria": "Gorras",
+      "subcategoria": "Planas",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880984.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1791512880984.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7005",
+          "talla": "Planas · Ajustable (30 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
           "disponible": true
         }
       ]
