@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-11T07:30:44.511104Z",
-  "total_productos": 1497,
+  "actualizado": "2026-12-11T13:15:20.529153Z",
+  "total_productos": 1565,
   "reglas_combo": {
     "gorras": {
       "unitario": 63000,
@@ -4473,33 +4473,6 @@
       ]
     },
     {
-      "id": "10251408376128",
-      "proveedor": "Punto Uno",
-      "marca": "Nike",
-      "titulo": "Camiseta Deportiva 10V1L-2 Básica Verde Para Hombre",
-      "slug": "camiseta-deportiva-basica-verde-para-hombre-ref-10v1l-2",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Ropa Deportiva",
-      "linea": "clasico",
-      "precio_desde": 45000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM45Verdeoscuro.png?v=1776272077",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM45Verdeoscuro.png?v=1776272077",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM45VerdeoscuroModelo.png?v=1776272095",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM45Verdeoscuroatras.png?v=1776272095",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM45VerdeoscuroModelo2.png?v=1776272081"
-      ],
-      "variantes": [
-        {
-          "id": "53090534981952",
-          "talla": "Verde / S",
-          "precio_costo": 33000.0,
-          "precio_venta": 45000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15535470248256",
       "proveedor": "Punto Uno",
       "marca": "Edición Penthouse",
@@ -6384,33 +6357,6 @@
       ]
     },
     {
-      "id": "15468650627392",
-      "proveedor": "Punto Uno",
-      "marca": "Hugo Boss",
-      "titulo": "Camiseta 921076 Azul Claro Para Hombre",
-      "slug": "camiseta-921076-azul-claro-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/921076_Azul_Claro_01.jpg?v=1793815715",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/921076_Azul_Claro_01.jpg?v=1793815715",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/921076_Azul_Claro_02.jpg?v=1793815715",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/921076_Azul_Claro_03.jpg?v=1793815715",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/921076_Azul_Claro_04.jpg?v=1793815715"
-      ],
-      "variantes": [
-        {
-          "id": "68009824125248",
-          "talla": "Azul Claro / M",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15457162658112",
       "proveedor": "Punto Uno",
       "marca": "Edición Penthouse",
@@ -7210,13 +7156,6 @@
       ],
       "variantes": [
         {
-          "id": "67905081639232",
-          "talla": "S / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67905081573696",
           "talla": "M / Negro",
           "precio_costo": 45900.0,
@@ -7681,13 +7620,6 @@
         {
           "id": "67905077608768",
           "talla": "2XL / Crema",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905077543232",
-          "talla": "3XL / Crema",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -18702,13 +18634,6 @@
       ],
       "variantes": [
         {
-          "id": "67818692804928",
-          "talla": "Azul Oscuro / M",
-          "precio_costo": 42900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67818692837696",
           "talla": "Azul Oscuro / L",
           "precio_costo": 42900.0,
@@ -21461,13 +21386,6 @@
         {
           "id": "67647383077184",
           "talla": "Negro / XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67647383109952",
-          "talla": "Negro / 2XL",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -49934,6 +49852,30 @@
       ]
     },
     {
+      "id": "rmc-4778",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-4778",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1771015073751.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1771015073751.webp"
+      ],
+      "variantes": [
+        {
+          "id": "4778",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
       "id": "rmc-6386",
       "proveedor": "Rey Midas Caps",
       "marca": "Edición Penthouse",
@@ -49975,6 +49917,1662 @@
         {
           "id": "6395",
           "talla": "Marcas  1.1 · Ajustable (42 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6529",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6529",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1785185746338.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1785185746338.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6529",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6796",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6796",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006174138.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006174138.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6796",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6797",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6797",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006174334.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006174334.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6797",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6798",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6798",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006173794.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006173794.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6798",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6800",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6800",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006173185.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006173185.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6800",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6801",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6801",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006173054.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006173054.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6801",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6802",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6802",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006173461.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006173461.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6802",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6803",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6803",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006174325.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789006174325.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6803",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6817",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6817",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609412.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609412.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6817",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6818",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6818",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319611802.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319611802.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6818",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6819",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6819",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609929.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609929.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6819",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6826",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6826",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319607039.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319607039.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6826",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6827",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6827",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319610761.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319610761.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6827",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6830",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6830",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609176.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609176.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6830",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6831",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6831",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319612185.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319612185.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6831",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6832",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6832",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319611898.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319611898.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6832",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6834",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6834",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609155.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609155.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6834",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6835",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6835",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319608393.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319608393.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6835",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6837",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6837",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319610537.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319610537.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6837",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6838",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6838",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319611954.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319611954.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6838",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6839",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6839",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609432.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789319609432.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6839",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6846",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6846",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789523698910.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789523698910.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6846",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-6848",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-6848",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789525255690.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789525255690.webp"
+      ],
+      "variantes": [
+        {
+          "id": "6848",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7240",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7240",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983407.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983407.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7240",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7241",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7241",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983183.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983183.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7241",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7242",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7242",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983332.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983332.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7242",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7243",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7243",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983251.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983251.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7243",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7244",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7244",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983369.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983369.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7244",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7245",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7245",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983536.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983536.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7245",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7246",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7246",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983297.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1794959983297.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7246",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7326",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7326",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595377.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595377.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7326",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7327",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7327",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704604912.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704604912.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7327",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7328",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7328",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607228.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607228.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7328",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7329",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7329",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704605629.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704605629.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7329",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7330",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7330",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606754.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606754.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7330",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7331",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7331",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606752.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606752.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7331",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7332",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7332",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607695.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607695.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7332",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7333",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7333",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704599648.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704599648.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7333",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7334",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7334",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704602066.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704602066.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7334",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7335",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7335",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595757.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595757.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7335",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7336",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7336",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704605038.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704605038.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7336",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7337",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7337",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606697.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606697.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7337",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7338",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7338",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607216.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607216.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7338",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7339",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7339",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606163.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606163.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7339",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7340",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7340",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704591744.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704591744.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7340",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7341",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7341",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606492.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704606492.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7341",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7342",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7342",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704592157.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704592157.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7342",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7343",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7343",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704597039.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704597039.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7343",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7344",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7344",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704594420.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704594420.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7344",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7345",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7345",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704604675.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704604675.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7345",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7346",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7346",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595757.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595757.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7346",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7347",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7347",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704605633.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704605633.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7347",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7348",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7348",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704601751.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704601751.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7348",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7349",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7349",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704591751.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704591751.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7349",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7350",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7350",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607551.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607551.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7350",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7351",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7351",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595374.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595374.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7351",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7352",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7352",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704599621.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704599621.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7352",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7353",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7353",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607216.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607216.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7353",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7354",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7354",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704594376.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704594376.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7354",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7355",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7355",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595631.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595631.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7355",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7356",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7356",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607445.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704607445.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7356",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7357",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7357",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704594900.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704594900.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7357",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7358",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7358",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595369.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595369.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7358",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7359",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7359",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704591358.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704591358.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7359",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7360",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7360",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704591685.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704591685.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7360",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7361",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7361",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704603455.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704603455.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7361",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7362",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7362",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704594420.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704594420.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7362",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7363",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7363",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595370.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704595370.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7363",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7364",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra Marcas 1.1 p Ref.115",
+      "slug": "gorra-7364",
+      "categoria": "Gorras",
+      "subcategoria": "Importadas 1.1 · Marcas  1.1",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704602689.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796704602689.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7364",
+          "talla": "Marcas  1.1 · Ajustable (200 disp.)",
           "precio_costo": 45000.0,
           "precio_venta": 63000,
           "disponible": true
