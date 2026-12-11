@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-11T01:06:32.845546Z",
-  "total_productos": 1500,
+  "actualizado": "2026-12-11T07:30:44.511104Z",
+  "total_productos": 1497,
   "reglas_combo": {
     "gorras": {
       "unitario": 63000,
@@ -9,6 +9,197 @@
     }
   },
   "productos": [
+    {
+      "id": "10107762540864",
+      "proveedor": "Punto Uno",
+      "marca": "New Era",
+      "titulo": "Camiseta 881200 Oversize Blanca Para Hombre",
+      "slug": "camiseta-881200-oversize-blanco-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas",
+      "linea": "clasico",
+      "precio_desde": 55000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/f78df0397e579f73b7c4f2c1ad18e302.jpg?v=1776726378",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/f78df0397e579f73b7c4f2c1ad18e302.jpg?v=1776726378",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/5f29c2195d5b1443d9e0bf7b872f093e.jpg?v=1776726380",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/f9095e526d5b5f228b8a2e356bac8160.jpg?v=1776726382",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/d1511d2e3ce2cf28566a88a7b0bbd323.jpg?v=1776726385"
+      ],
+      "variantes": [
+        {
+          "id": "51862197666112",
+          "talla": "Blanco / M",
+          "precio_costo": 41900.0,
+          "precio_venta": 55000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15456738312512",
+      "proveedor": "Punto Uno",
+      "marca": "New Era",
+      "titulo": "Camiseta 788419 Oversize Blanca Para Hombre",
+      "slug": "camiseta-788419-oversize-blanca-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas Oversize",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_01.jpg?v=1794063685",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_01.jpg?v=1794063685",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_02.jpg?v=1794063685",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_det_01.jpg?v=1794231848",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_det_02.jpg?v=1794231848",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_det_03.jpg?v=1794231848",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_det_04.jpg?v=1794231848",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_det_05.jpg?v=1794231848",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788419_Blanca_det_06.jpg?v=1794231848"
+      ],
+      "variantes": [
+        {
+          "id": "67905200554304",
+          "talla": "L / Blanco",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "10263496491328",
+      "proveedor": "Punto Uno",
+      "marca": "Edición Penthouse",
+      "titulo": "Camiseta 788458 Oversize Negra Para Hombre",
+      "slug": "camiseta-788458-oversize-negro-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas",
+      "linea": "clasico",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/11beaed9a8504c0ecf38cbc6d5405055_3df37d53-c0a4-4691-90bb-b96e3bae143b.jpg?v=1789483731",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/11beaed9a8504c0ecf38cbc6d5405055_3df37d53-c0a4-4691-90bb-b96e3bae143b.jpg?v=1789483731",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific_genera-esta-misma-imagen-_KLPdANykqp_892546f0-63bf-42d8-a8fc-1057eb63700c.png?v=1789576724",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/1d34c0185f9e534641942eeb7f4b5f0a_fc6f9e8b-8058-4a1d-871b-3e3d8f305ef3.jpg?v=1789483733"
+      ],
+      "variantes": [
+        {
+          "id": "53151016911168",
+          "talla": "Negro / M",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "15468650135872",
+      "proveedor": "Punto Uno",
+      "marca": "Hugo Boss",
+      "titulo": "Camiseta 786491 Blanca Para Hombre",
+      "slug": "camiseta-786491-blanca-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas",
+      "linea": "clasico",
+      "precio_desde": 60000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_01.jpg?v=1793815710",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_01.jpg?v=1793815710",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_02.jpg?v=1793815711",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_03.jpg?v=1793815710",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_04.jpg?v=1793815710",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_05.jpg?v=1793815711"
+      ],
+      "variantes": [
+        {
+          "id": "68009823535424",
+          "talla": "Blanco / XL",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "10020149494080",
+      "proveedor": "Punto Uno",
+      "marca": "Nike",
+      "titulo": "Pantaloneta Deportiva Kakhi Para Hombre Ref. PAN08 V2",
+      "slug": "pantaloneta-deportiva-kakhi-para-hombre-ref-pan08",
+      "categoria": "Pantalones y Jeans",
+      "subcategoria": "Ropa Deportiva",
+      "linea": "urbano",
+      "precio_desde": 45000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN08Khaki_b6daf929-f8b4-4413-948e-94bdd8ae2b1a.png?v=1769724336",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN08Khaki_b6daf929-f8b4-4413-948e-94bdd8ae2b1a.png?v=1769724336",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN08Khakiatras.png?v=1769724336",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/freepik__genera-una-close-up-sobre-el-diseo-que-tiene-en-la__25508_91ad2c12-c6f2-4165-915d-802d8e057237.png?v=1769724336",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/freepik__genera-un-close-up-sobre-la-tela-de-la-cintura-y-e__79110.png?v=1769724336",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/freepik__genera-un-close-up-sobre-la-tela-de-los-orificios-__79111.png?v=1769724336",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/freepik__genera-un-close-up-sobre-la-tela-de-la-cintura-de-__25507_a20a01e2-7e33-4d2b-8873-4b2d6dd1a3de.png?v=1769724336"
+      ],
+      "variantes": [
+        {
+          "id": "51449269584192",
+          "talla": "Kakhi / L",
+          "precio_costo": 34900.0,
+          "precio_venta": 45000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "10163520078144",
+      "proveedor": "Punto Uno",
+      "marca": "New Era",
+      "titulo": "Camiseta 786892 Estampada Azul Oscura Para Hombre",
+      "slug": "camiseta-786892-basica-azul-oscura-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas",
+      "linea": "clasico",
+      "precio_desde": 55000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/573d54fcad9ade2ac7e6ed5a3605ed83.jpg?v=1782145434",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/573d54fcad9ade2ac7e6ed5a3605ed83.jpg?v=1782145434",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/f68c045282118fb000a6260ee628af7b.jpg?v=1782145434"
+      ],
+      "variantes": [
+        {
+          "id": "52558907474240",
+          "talla": "Azul Oscuro / XL",
+          "precio_costo": 39900.0,
+          "precio_venta": 55000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "10163519979840",
+      "proveedor": "Punto Uno",
+      "marca": "New Era",
+      "titulo": "Camiseta 786892 Estampada Negra Para Hombre",
+      "slug": "camiseta-786892-basica-negra-para-hombre",
+      "categoria": "Camisetas y Camisas",
+      "subcategoria": "Camisetas",
+      "linea": "clasico",
+      "precio_desde": 55000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/114cbbe72211bc68eb1e467b699fa5c3.jpg?v=1782145418",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/114cbbe72211bc68eb1e467b699fa5c3.jpg?v=1782145418",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/68eb2abcf02b78e43f5fa74fb16a6e69_e4995efc-5e38-4667-ae6e-824528e6d62f.jpg?v=1782145418"
+      ],
+      "variantes": [
+        {
+          "id": "52558906949952",
+          "talla": "Negro / XL",
+          "precio_costo": 39900.0,
+          "precio_venta": 55000,
+          "disponible": true
+        }
+      ]
+    },
     {
       "id": "10254848491840",
       "proveedor": "Punto Uno",
@@ -273,13 +464,6 @@
       ],
       "variantes": [
         {
-          "id": "67898762101056",
-          "talla": "S / Negro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
-        {
           "id": "67898762068288",
           "talla": "M / Negro",
           "precio_costo": 47900.0,
@@ -359,13 +543,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788425_BABY-BLUE_DETALLE2.jpg?v=1796930793"
       ],
       "variantes": [
-        {
-          "id": "67898761642304",
-          "talla": "S / Azul Claro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
         {
           "id": "67898761609536",
           "talla": "M / Azul Claro",
@@ -794,36 +971,6 @@
       ]
     },
     {
-      "id": "15457157382464",
-      "proveedor": "Punto Uno",
-      "marca": "Edición Penthouse",
-      "titulo": "Jean PP U100L Azul Para Hombre",
-      "slug": "jean-pp-u100l-azul-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Jeans",
-      "linea": "urbano",
-      "precio_desde": 140000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U100LAzulFrontal.png?v=1794260237",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U100LAzulFrontal.png?v=1794260237",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U100LAzulModelo.png?v=1794260236",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U100LAzulatras.png?v=1794260236",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U100LAzulModeloatras.png?v=1794260236",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U100L_azul_3_detalle.jpg?v=1793724042",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/U100L_azul_4_detalle2.jpg?v=1793724041",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific_close-up-sobre-la-pretina-del-pantalon_yihsBORPW9.png?v=1794260237"
-      ],
-      "variantes": [
-        {
-          "id": "67906887352640",
-          "talla": "Azul / 38",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "10268428140864",
       "proveedor": "Punto Uno",
       "marca": "New Era",
@@ -873,35 +1020,6 @@
           "id": "68001048920384",
           "talla": "Negro / S",
           "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15438190969152",
-      "proveedor": "Punto Uno",
-      "marca": "Edición Penthouse",
-      "titulo": "Pantaloneta Deportiva Negra Para Hombre Ref. PAN26",
-      "slug": "pantaloneta-deportiva-negra-para-hombre-ref-pan26",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Pantalonetas Deportivas",
-      "linea": "urbano",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN26Negra.jpg?v=1792532972",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN26Negra.jpg?v=1792532972",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN26NegraModelo.jpg?v=1792532972",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN26Negraatras.jpg?v=1792532971",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific_genera-una-imagen-tipo-cl_Eb9934guuO.jpg?v=1792532972",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__genera-una-imagen-tipo-macrodetalle-sobre-el-cierr__63103.jpg?v=1792532972",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__genera-una-imagen-tipo-macrodetalle-sobre-el-logo-__63102.jpg?v=1792532972"
-      ],
-      "variantes": [
-        {
-          "id": "67818693132608",
-          "talla": "Negro / L",
-          "precio_costo": 42900.0,
           "precio_venta": 60000,
           "disponible": true
         }
@@ -1053,13 +1171,6 @@
         {
           "id": "68009813836096",
           "talla": "Crema / S",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "68009813967168",
-          "talla": "Crema / 2XL",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -1386,13 +1497,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "67905174995264",
-          "talla": "3XL / Azul Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -1621,13 +1725,6 @@
         {
           "id": "67905098973504",
           "talla": "2XL / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905098907968",
-          "talla": "3XL / Negro",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -1881,30 +1978,6 @@
           "talla": "Crema / M",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10236536815936",
-      "proveedor": "Punto Uno",
-      "marca": "Lacoste",
-      "titulo": "Correa LC 638 Gris/Negro Para Hombre",
-      "slug": "correa-lc-638-grey-black-para-hombre",
-      "categoria": "Correas",
-      "subcategoria": "Correas",
-      "linea": "urbano",
-      "precio_desde": 75000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/b905a20e1e09b4646f6004afee24b3fa.jpg?v=1787088192",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/b905a20e1e09b4646f6004afee24b3fa.jpg?v=1787088192"
-      ],
-      "variantes": [
-        {
-          "id": "53035752685888",
-          "talla": "GREY-BLACK / 120",
-          "precio_costo": 54900.0,
-          "precio_venta": 75000,
           "disponible": true
         }
       ]
@@ -2283,13 +2356,6 @@
           "disponible": true
         },
         {
-          "id": "67906514190656",
-          "talla": "45 EUR / Negro",
-          "precio_costo": 219900.0,
-          "precio_venta": 295000,
-          "disponible": true
-        },
-        {
           "id": "68067890495808",
           "talla": "41 EUR / Negro",
           "precio_costo": 219900.0,
@@ -2349,40 +2415,6 @@
           "talla": "44 EUR / Verde",
           "precio_costo": 219900.0,
           "precio_venta": 295000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15457077133632",
-      "proveedor": "Punto Uno",
-      "marca": "Hugo Boss",
-      "titulo": "Zapatillas HB ZP-103 Negra Para Hombre",
-      "slug": "zapatillas-hb-zp-103-negra-para-hombre",
-      "categoria": "Calzado",
-      "subcategoria": "Zapatos",
-      "linea": "urbano",
-      "precio_desde": 310000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_01_Web_principal.jpg?v=1793386529",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_01_Web_principal.jpg?v=1793386529",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_05_Editorial_modelo_estudio.jpg?v=1793386528",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_02_Web_par.jpg?v=1793386529",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_03_Web_detalle.jpg?v=1793386529",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_06_Editorial_modelo_ciudad.jpg?v=1793386529",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_07_Editorial_modelo_sentado.jpg?v=1793386529",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_04_Editorial_caja.jpg?v=1793386529",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_08_Editorial_piedra.jpg?v=1793386528",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_09_Editorial_luz_caja.jpg?v=1793386528",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_10_Editorial_producto.jpg?v=1793386529",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-103_BLACK_11_Editorial_campana.jpg?v=1793386529"
-      ],
-      "variantes": [
-        {
-          "id": "67906512879936",
-          "talla": "43 EUR / Negro",
-          "precio_costo": 229900.0,
-          "precio_venta": 310000,
           "disponible": true
         }
       ]
@@ -2639,13 +2671,6 @@
         {
           "id": "67906128314688",
           "talla": "L / Negro",
-          "precio_costo": 71900.0,
-          "precio_venta": 95000,
-          "disponible": true
-        },
-        {
-          "id": "67906128347456",
-          "talla": "XL / Negro",
           "precio_costo": 71900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -6546,13 +6571,6 @@
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
-        },
-        {
-          "id": "67905179287872",
-          "talla": "XL / Crema",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
         }
       ]
     },
@@ -7206,13 +7224,6 @@
           "disponible": true
         },
         {
-          "id": "67905081508160",
-          "talla": "L / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67905081540928",
           "talla": "XL / Negro",
           "precio_costo": 45900.0,
@@ -7783,13 +7794,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/K025-Negro-4.jpg?v=1795810899"
       ],
       "variantes": [
-        {
-          "id": "67905178435904",
-          "talla": "36 / Negro",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
-          "disponible": true
-        },
         {
           "id": "67905178501440",
           "talla": "40 / Negro",
@@ -9617,13 +9621,6 @@
         {
           "id": "67905190396224",
           "talla": "M / Azul Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905190363456",
-          "talla": "XL / Azul Oscuro",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -12652,13 +12649,6 @@
           "disponible": true
         },
         {
-          "id": "67905172177216",
-          "talla": "XL / Crema",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67905172308288",
           "talla": "2XL / Crema",
           "precio_costo": 45900.0,
@@ -14049,13 +14039,6 @@
         {
           "id": "67906734031168",
           "talla": "2XL / Azul Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67906733965632",
-          "talla": "3XL / Azul Oscuro",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -17538,33 +17521,6 @@
       ]
     },
     {
-      "id": "15455915934016",
-      "proveedor": "Punto Uno",
-      "marca": "Burberry",
-      "titulo": "Camiseta 185039 Tipo Polo Azul Oscuro Para Hombre",
-      "slug": "camiseta-185039-tipo-polo-azul-oscuro-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Polos",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-dark-blue-01.jpg?v=1793308380",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-dark-blue-01.jpg?v=1793308380",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-dark-blue-02.jpg?v=1793308380",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-dark-blue-03.jpg?v=1793308380",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-dark-blue-04.jpg?v=1793308380"
-      ],
-      "variantes": [
-        {
-          "id": "67898747814208",
-          "talla": "Azul Oscuro / M",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15457180025152",
       "proveedor": "Punto Uno",
       "marca": "New Era",
@@ -18604,13 +18560,6 @@
         {
           "id": "67818694705472",
           "talla": "Negro / L",
-          "precio_costo": 42900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67818694738240",
-          "talla": "Negro / XL",
           "precio_costo": 42900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -22342,13 +22291,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "53176411291968",
-          "talla": "Crema / L",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -22456,31 +22398,6 @@
         {
           "id": "53176409719104",
           "talla": "Blanco / 2XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10271575212352",
-      "proveedor": "Punto Uno",
-      "marca": "Nike",
-      "titulo": "Camiseta 921061 Estampada Blanca Para Hombre",
-      "slug": "camiseta-921061-basica-blanco-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ee2d833e8f786ae11d8cece024c86c7d.jpg?v=1789658692",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ee2d833e8f786ae11d8cece024c86c7d.jpg?v=1789658692",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/187620c2573bcfb828b704a410000b8c.jpg?v=1789658694"
-      ],
-      "variantes": [
-        {
-          "id": "53176410669376",
-          "talla": "Blanco / M",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -25413,13 +25330,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "53044107575616",
-          "talla": "Rojo / L",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -25654,13 +25564,6 @@
         {
           "id": "67898513916224",
           "talla": "Gris / 31",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
-          "disponible": true
-        },
-        {
-          "id": "67898513948992",
-          "talla": "Gris / 40",
           "precio_costo": 105000.0,
           "precio_venta": 140000,
           "disponible": true
@@ -31655,13 +31558,6 @@
           "precio_costo": 44900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "52089367920960",
-          "talla": "Negro / 2XL",
-          "precio_costo": 44900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -35647,13 +35543,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/1818027Roja2.png?v=1767112702"
       ],
       "variantes": [
-        {
-          "id": "51360346440000",
-          "talla": "Naranjado / L",
-          "precio_costo": 55000.0,
-          "precio_venta": 75000,
-          "disponible": true
-        },
         {
           "id": "51360346472768",
           "talla": "Naranjado / XL",
@@ -43181,6 +43070,54 @@
       ]
     },
     {
+      "id": "rmc-7375",
+      "proveedor": "Rey Midas Caps",
+      "marca": "New Era",
+      "titulo": "Gorra BASSP-JHDEERE Ref.113",
+      "slug": "gorra-7375",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796956854765.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796956854765.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7375",
+          "talla": "Bass Pro -Jhon Deere · Ajustable (111 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7376",
+      "proveedor": "Rey Midas Caps",
+      "marca": "New Era",
+      "titulo": "Gorra BASSP-JHDEERE Ref.113",
+      "slug": "gorra-7376",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796956854763.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796956854763.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7376",
+          "talla": "Bass Pro -Jhon Deere · Ajustable (111 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
       "id": "rmc-7206",
       "proveedor": "Rey Midas Caps",
       "marca": "New Era",
@@ -45653,6 +45590,102 @@
       ]
     },
     {
+      "id": "rmc-7377",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Nike",
+      "titulo": "Gorra JORDAN REMIX Ref.191",
+      "slug": "gorra-7377",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Planas · Nike Remix",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796958081530.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796958081530.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7377",
+          "talla": "Nike Remix · Ajustable (25 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7378",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Nike",
+      "titulo": "Gorra JORDAN REMIX Ref.191",
+      "slug": "gorra-7378",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Planas · Nike Remix",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796958081330.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796958081330.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7378",
+          "talla": "Nike Remix · Ajustable (25 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7379",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Nike",
+      "titulo": "Gorra JORDAN REMIX Ref.191",
+      "slug": "gorra-7379",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Planas · Nike Remix",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796958081588.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796958081588.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7379",
+          "talla": "Nike Remix · Ajustable (25 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7380",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Nike",
+      "titulo": "Gorra JORDAN REMIX Ref.191",
+      "slug": "gorra-7380",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Planas · Nike Remix",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796958081645.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796958081645.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7380",
+          "talla": "Nike Remix · Ajustable (25 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
       "id": "rmc-7128",
       "proveedor": "Rey Midas Caps",
       "marca": "Nike",
@@ -47621,78 +47654,6 @@
       ]
     },
     {
-      "id": "rmc-6490",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6490",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784996169629.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784996169629.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6490",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6492",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6492",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784996168488.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784996168488.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6492",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6494",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6494",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784996167545.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784996167545.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6494",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "rmc-6497",
       "proveedor": "Rey Midas Caps",
       "marca": "Edición Penthouse",
@@ -47741,30 +47702,6 @@
       ]
     },
     {
-      "id": "rmc-6501",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6501",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784998593138.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784998593138.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6501",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "rmc-6502",
       "proveedor": "Rey Midas Caps",
       "marca": "Edición Penthouse",
@@ -47781,30 +47718,6 @@
       "variantes": [
         {
           "id": "6502",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6504",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6504",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784998592008.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1784998592008.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6504",
           "talla": "Pasión Equina · Ajustable (33 disp.)",
           "precio_costo": 45000.0,
           "precio_venta": 63000,
@@ -47885,54 +47798,6 @@
       ]
     },
     {
-      "id": "rmc-6870",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6870",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679078.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679078.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6870",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6871",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6871",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532674816.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532674816.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6871",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "rmc-6872",
       "proveedor": "Rey Midas Caps",
       "marca": "Edición Penthouse",
@@ -47957,54 +47822,6 @@
       ]
     },
     {
-      "id": "rmc-6873",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6873",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532675037.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532675037.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6873",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6874",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6874",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532678654.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532678654.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6874",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "rmc-6875",
       "proveedor": "Rey Midas Caps",
       "marca": "Edición Penthouse",
@@ -48021,30 +47838,6 @@
       "variantes": [
         {
           "id": "6875",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6876",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6876",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532680878.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532680878.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6876",
           "talla": "Pasión Equina · Ajustable (33 disp.)",
           "precio_costo": 45000.0,
           "precio_venta": 63000,
@@ -48093,30 +47886,6 @@
       "variantes": [
         {
           "id": "6878",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6879",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6879",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679772.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679772.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6879",
           "talla": "Pasión Equina · Ajustable (33 disp.)",
           "precio_costo": 45000.0,
           "precio_venta": 63000,
@@ -48317,150 +48086,6 @@
       ]
     },
     {
-      "id": "rmc-6889",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6889",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679113.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679113.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6889",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6890",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6890",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679526.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679526.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6890",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6891",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6891",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532674697.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532674697.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6891",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6892",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6892",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679537.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679537.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6892",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6893",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6893",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532677697.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532677697.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6893",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6894",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6894",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532674666.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532674666.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6894",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "rmc-6895",
       "proveedor": "Rey Midas Caps",
       "marca": "Edición Penthouse",
@@ -48485,54 +48110,6 @@
       ]
     },
     {
-      "id": "rmc-6896",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6896",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532680877.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532680877.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6896",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6897",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6897",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679501.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532679501.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6897",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "rmc-6898",
       "proveedor": "Rey Midas Caps",
       "marca": "Edición Penthouse",
@@ -48549,30 +48126,6 @@
       "variantes": [
         {
           "id": "6898",
-          "talla": "Pasión Equina · Ajustable (33 disp.)",
-          "precio_costo": 45000.0,
-          "precio_venta": 63000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "rmc-6899",
-      "proveedor": "Rey Midas Caps",
-      "marca": "Edición Penthouse",
-      "titulo": "Gorra pasion equina Ref.176",
-      "slug": "gorra-6899",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Pasión Equina",
-      "linea": "urbano",
-      "precio_desde": 63000,
-      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532680375.webp",
-      "galeria": [
-        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1789532680375.webp"
-      ],
-      "variantes": [
-        {
-          "id": "6899",
           "talla": "Pasión Equina · Ajustable (33 disp.)",
           "precio_costo": 45000.0,
           "precio_venta": 63000,
@@ -48789,6 +48342,246 @@
       "variantes": [
         {
           "id": "7320",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7381",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7381",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716983.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716983.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7381",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7382",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7382",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716945.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716945.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7382",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7383",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7383",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716877.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716877.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7383",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7385",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7385",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716959.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716959.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7385",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7386",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7386",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716851.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716851.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7386",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7387",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7387",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961717008.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961717008.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7387",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7388",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7388",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961717043.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961717043.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7388",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7389",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7389",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961717050.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961717050.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7389",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7390",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7390",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716944.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961716944.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7390",
+          "talla": "Pasión Equina · Ajustable (33 disp.)",
+          "precio_costo": 45000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7391",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra pasion equina Ref.176",
+      "slug": "gorra-7391",
+      "categoria": "Gorras",
+      "subcategoria": "Agropecuarias · Pasión Equina",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961760842.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1796961760842.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7391",
           "talla": "Pasión Equina · Ajustable (33 disp.)",
           "precio_costo": 45000.0,
           "precio_venta": 63000,
