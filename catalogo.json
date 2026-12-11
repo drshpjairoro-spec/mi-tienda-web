@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-10T23:58:01.655291Z",
-  "total_productos": 1502,
+  "actualizado": "2026-12-11T01:06:32.845546Z",
+  "total_productos": 1500,
   "reglas_combo": {
     "gorras": {
       "unitario": 63000,
@@ -9,6 +9,31 @@
     }
   },
   "productos": [
+    {
+      "id": "10254848491840",
+      "proveedor": "Punto Uno",
+      "marca": "Tommy Hilfiger",
+      "titulo": "Camiseta 778135 Tipo Polo Azul Oscuro Para Hombre",
+      "slug": "camiseta-778135-tipo-polo-azul-oscuro-para-hombre",
+      "categoria": "Polos",
+      "subcategoria": "Camisetas",
+      "linea": "clasico",
+      "precio_desde": 60000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/858821359ca54b482f8535438984af69.jpg?v=1788557158",
+      "galeria": [
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/858821359ca54b482f8535438984af69.jpg?v=1788557158",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/01485d119e56dd2764a65bde2bc248ac.jpg?v=1788557160"
+      ],
+      "variantes": [
+        {
+          "id": "53104309698880",
+          "talla": "Azul Oscuro / M",
+          "precio_costo": 45900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        }
+      ]
+    },
     {
       "id": "15457019330880",
       "proveedor": "Punto Uno",
@@ -799,32 +824,6 @@
       ]
     },
     {
-      "id": "10268428304704",
-      "proveedor": "Punto Uno",
-      "marca": "New Era",
-      "titulo": "Camisa 50018 Manga Larga Crema Para Hombre",
-      "slug": "camiseta-50018-manga-larga-crema-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 110000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/278bed011453f3298d2b6ca8df6b1ed2.jpg?v=1789573904",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/278bed011453f3298d2b6ca8df6b1ed2.jpg?v=1789573904",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/d1b38afc8931322a70af0418477d7c0b.jpg?v=1789573906",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/2424e85481ea4e763c60cc5813b00ed9.jpg?v=1789573908"
-      ],
-      "variantes": [
-        {
-          "id": "53167024636224",
-          "talla": "Crema / M",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "10268428140864",
       "proveedor": "Punto Uno",
       "marca": "New Era",
@@ -1054,13 +1053,6 @@
         {
           "id": "68009813836096",
           "talla": "Crema / S",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "68009813901632",
-          "talla": "Crema / L",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -15146,13 +15138,6 @@
           "precio_costo": 63900.0,
           "precio_venta": 85000,
           "disponible": true
-        },
-        {
-          "id": "67898724254016",
-          "talla": "XL / Gris Oscuro",
-          "precio_costo": 63900.0,
-          "precio_venta": 85000,
-          "disponible": true
         }
       ]
     },
@@ -17573,33 +17558,6 @@
         {
           "id": "67898747814208",
           "talla": "Azul Oscuro / M",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15455915868480",
-      "proveedor": "Punto Uno",
-      "marca": "Burberry",
-      "titulo": "Camiseta 185039 Tipo Polo Negra Para Hombre",
-      "slug": "camiseta-185039-tipo-polo-negra-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Polos",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-black-01.jpg?v=1793308390",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-black-01.jpg?v=1793308390",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-black-02.jpg?v=1793308391",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-black-03.jpg?v=1793308391",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185039-black-04.jpg?v=1793308390"
-      ],
-      "variantes": [
-        {
-          "id": "67898747420992",
-          "talla": "Negro / M",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -23182,13 +23140,6 @@
           "precio_costo": 41900.0,
           "precio_venta": 55000,
           "disponible": true
-        },
-        {
-          "id": "53139037716800",
-          "talla": "Negro / 2XL",
-          "precio_costo": 41900.0,
-          "precio_venta": 55000,
-          "disponible": true
         }
       ]
     },
@@ -24051,31 +24002,6 @@
         {
           "id": "53104309469504",
           "talla": "Verde Oscuro / M",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10254848196928",
-      "proveedor": "Punto Uno",
-      "marca": "Tommy Hilfiger",
-      "titulo": "Camiseta 778135 Tipo Polo Negra Para Hombre",
-      "slug": "camiseta-778135-tipo-polo-negro-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/bbd603fe1a3e5d086fcc58783f068f24.jpg?v=1788557167",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/bbd603fe1a3e5d086fcc58783f068f24.jpg?v=1788557167",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/0bb77aedfbc33ffe4c134c8dc5a70698.jpg?v=1788557169"
-      ],
-      "variantes": [
-        {
-          "id": "53104308715840",
-          "talla": "Negro / S",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
