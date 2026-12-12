@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T07:12:24.532172Z",
-  "total_productos": 1600,
+  "actualizado": "2026-12-12T12:56:52.675360Z",
+  "total_productos": 1594,
   "reglas_combo": {
     "gorras": {
       "unitario": 63000,
@@ -30,33 +30,6 @@
           "talla": "Blanco / M",
           "precio_costo": 47900.0,
           "precio_venta": 65000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10098731745600",
-      "proveedor": "Punto Uno",
-      "marca": "Nike",
-      "titulo": "Chaqueta Deportiva Blanco/Negro Para Hombre Ref. 1818",
-      "slug": "chaqueta-deportiva-blanco-negro-para-hombre-ref-1818",
-      "categoria": "Buzos y Chaquetas",
-      "subcategoria": "Chaquetas",
-      "linea": "urbano",
-      "precio_desde": 110000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/1818BlancaNegra.png?v=1776695144",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/1818BlancaNegra.png?v=1776695144",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/freepik__genera-un-imagen-de-alta-calidad-hiperrealista-de-__68225.png?v=1776695147",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/freepik__genera-un-imagen-de-alta-calidad-hiperrealista-de-__68223.png?v=1776695147",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/freepik__genera-un-imagen-de-alta-calidad-hiperrealista-de-__68224.png?v=1776695147"
-      ],
-      "variantes": [
-        {
-          "id": "51772414001472",
-          "talla": "Blanco/Negro / M",
-          "precio_costo": 81900.0,
-          "precio_venta": 110000,
           "disponible": true
         }
       ]
@@ -364,32 +337,6 @@
           "talla": "40 EUR",
           "precio_costo": 199900.0,
           "precio_venta": 270000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10268428239168",
-      "proveedor": "Punto Uno",
-      "marca": "New Era",
-      "titulo": "Camisa 50018 Manga Larga Blanca Para Hombre",
-      "slug": "camiseta-50018-manga-larga-blanco-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 110000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/5c4e9cd854d7717617e30cd131fad3f0.jpg?v=1789573896",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/5c4e9cd854d7717617e30cd131fad3f0.jpg?v=1789573896",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/a109858acb0604c0e001144b9c78e2f2.jpg?v=1789573898",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/08f77613d276ed7c6679c36e8a47b40e.jpg?v=1789573902"
-      ],
-      "variantes": [
-        {
-          "id": "53167024439616",
-          "talla": "Blanco / M",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
           "disponible": true
         }
       ]
@@ -1423,32 +1370,6 @@
       ]
     },
     {
-      "id": "15454200398144",
-      "proveedor": "Punto Uno",
-      "marca": "New Era",
-      "titulo": "Camiseta 918015 Tipo Polo Azul Claro Para Hombre",
-      "slug": "camiseta-918015-tipo-polo-azul-claro-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Polos",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918015-baby-blue-01.jpg?v=1793144486",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918015-baby-blue-01.jpg?v=1793144486",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918015-baby-blue-02.jpg?v=1793144486",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918015-baby-blue-03.jpg?v=1793144486"
-      ],
-      "variantes": [
-        {
-          "id": "67889571037504",
-          "talla": "Azul Claro / L",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "10263496425792",
       "proveedor": "Punto Uno",
       "marca": "Edición Penthouse",
@@ -1579,40 +1500,6 @@
           "talla": "Negro / M",
           "precio_costo": 37900.0,
           "precio_venta": 50000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15457083752768",
-      "proveedor": "Punto Uno",
-      "marca": "Lacoste",
-      "titulo": "Camisa 50019 Azul Oscuro Manga Larga Para Hombre",
-      "slug": "camisa-50019-azul-oscuro-manga-larga-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisas",
-      "linea": "clasico",
-      "precio_desde": 110000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_navy_frontal.jpg?v=1794601350",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_navy_frontal.jpg?v=1794601350",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_navy_trasera.jpg?v=1794601350",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_navy_detalle1.jpg?v=1794601350",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_navy_detalle2.jpg?v=1794601350"
-      ],
-      "variantes": [
-        {
-          "id": "67906532016448",
-          "talla": "M / Azul Oscuro",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
-          "disponible": true
-        },
-        {
-          "id": "67906531983680",
-          "talla": "XL / Azul Oscuro",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
           "disponible": true
         }
       ]
@@ -1844,30 +1731,6 @@
       ]
     },
     {
-      "id": "10236536455488",
-      "proveedor": "Punto Uno",
-      "marca": "Tommy Hilfiger",
-      "titulo": "Correa TOM H3222 Negro/Cafe Para Hombre",
-      "slug": "correa-tom-h3222-black-coffee-para-hombre",
-      "categoria": "Correas",
-      "subcategoria": "Correas",
-      "linea": "urbano",
-      "precio_desde": 75000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/74f0110d959295e7a4c9480ce50c4b48.jpg?v=1787088198",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/74f0110d959295e7a4c9480ce50c4b48.jpg?v=1787088198"
-      ],
-      "variantes": [
-        {
-          "id": "53035751768384",
-          "talla": "Negro/Café / 115",
-          "precio_costo": 54900.0,
-          "precio_venta": 75000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "10217804398912",
       "proveedor": "Punto Uno",
       "marca": "New Era",
@@ -2080,13 +1943,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM17_CAM17_Negra_04.jpg?v=1793981128"
       ],
       "variantes": [
-        {
-          "id": "68048926835008",
-          "talla": "S / Negro",
-          "precio_costo": 33000.0,
-          "precio_venta": 45000,
-          "disponible": true
-        },
         {
           "id": "68048926867776",
           "talla": "M / Negro",
@@ -9483,20 +9339,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "67905176764736",
-          "talla": "L / Verde Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905176928576",
-          "talla": "2XL / Verde Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -12598,13 +12440,6 @@
         {
           "id": "67905038844224",
           "talla": "M / Azul Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905038942528",
-          "talla": "2XL / Azul Oscuro",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -19636,13 +19471,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "67889571660096",
-          "talla": "Negro / XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -23051,32 +22879,6 @@
       ]
     },
     {
-      "id": "15402177429824",
-      "proveedor": "Punto Uno",
-      "marca": "Tommy Hilfiger",
-      "titulo": "Camiseta 185046 Tipo Polo Azul Claro Para Hombre",
-      "slug": "camiseta-185046-tipo-polo-azul-claro-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Polos",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/bfd2e402ac6e7ed3c2be096e52487a8f.jpg?v=1790789707",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/bfd2e402ac6e7ed3c2be096e52487a8f.jpg?v=1790789707",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/7a50f09d3d155ccb78bf6432945b7ad9.jpg?v=1790789710",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/fe4adce9b1cb48f87a84be99d7e1a7eb.jpg?v=1790789712"
-      ],
-      "variantes": [
-        {
-          "id": "67647381569856",
-          "talla": "Azul Claro / M",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "10280438759744",
       "proveedor": "Punto Uno",
       "marca": "Nike",
@@ -25805,13 +25607,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/b54df500273d72b6535f40eb8af5ba40.jpg?v=1788456842"
       ],
       "variantes": [
-        {
-          "id": "53094038798656",
-          "talla": "Blanco / S",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
-        },
         {
           "id": "53094038831424",
           "talla": "Blanco / M",
@@ -31340,13 +31135,6 @@
         {
           "id": "52880761913664",
           "talla": "Gris / S",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
-          "disponible": true
-        },
-        {
-          "id": "52880761946432",
-          "talla": "Gris / M",
           "precio_costo": 79900.0,
           "precio_venta": 110000,
           "disponible": true
