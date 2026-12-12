@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-12T01:09:00.872578Z",
-  "total_productos": 1610,
+  "actualizado": "2026-12-12T07:12:24.532172Z",
+  "total_productos": 1600,
   "reglas_combo": {
     "gorras": {
       "unitario": 63000,
@@ -10,31 +10,26 @@
   },
   "productos": [
     {
-      "id": "15455920456000",
+      "id": "10250218406208",
       "proveedor": "Punto Uno",
-      "marca": "Hugo Boss",
-      "titulo": "Camiseta 786499 Básica Negra Para Hombre",
-      "slug": "camiseta-786499-negra-para-hombre",
+      "marca": "Tommy Hilfiger",
+      "titulo": "Camiseta 788473 Oversize Blanca Para Hombre",
+      "slug": "camiseta-788473-oversize-blanco-para-hombre",
       "categoria": "Camisetas y Camisas",
       "subcategoria": "Camisetas",
       "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_01.jpg?v=1794432714",
+      "precio_desde": 65000,
+      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/df45633a30e5360c99f229db0b0ee0e9.jpg?v=1788188437",
       "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_01.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_02.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_03.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_04.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_05.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_06.jpg?v=1794432714",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786499_Negro_07.jpg?v=1794432714"
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/df45633a30e5360c99f229db0b0ee0e9.jpg?v=1788188437",
+        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/772b7bbfa2448f3d8f6e36389ca510fc.jpg?v=1788188441"
       ],
       "variantes": [
         {
-          "id": "67898769015104",
-          "talla": "M / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
+          "id": "53086865555776",
+          "talla": "Blanco / M",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
           "disponible": true
         }
       ]
@@ -62,33 +57,6 @@
           "talla": "Blanco/Negro / M",
           "precio_costo": 81900.0,
           "precio_venta": 110000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10141317529920",
-      "proveedor": "Punto Uno",
-      "marca": "Edición Penthouse",
-      "titulo": "Jean LE F085 Azul Para Hombre",
-      "slug": "jean-le-f085-azul-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Jeans",
-      "linea": "urbano",
-      "precio_desde": 140000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/F085_azul_1_frontal.jpg?v=1793724076",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/F085_azul_1_frontal.jpg?v=1793724076",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/F085_azul_2_atras.jpg?v=1793724076",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/F085_azul_3_detalle.jpg?v=1793724076",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/F085_azul_4_detalle2.jpg?v=1793724076"
-      ],
-      "variantes": [
-        {
-          "id": "52049055875392",
-          "talla": "Azul / 34",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
           "disponible": true
         }
       ]
@@ -151,35 +119,6 @@
       ]
     },
     {
-      "id": "15438190051648",
-      "proveedor": "Punto Uno",
-      "marca": "Adidas",
-      "titulo": "Camiseta Deportiva CAM41 Negra Para Hombre",
-      "slug": "camiseta-deportiva-negra-para-hombre-ref-cam41",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Deportivas",
-      "linea": "clasico",
-      "precio_desde": 50000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM41NEGRA.jpg?v=1792532947",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM41NEGRA.jpg?v=1792532947",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM41NEGRAModelo.jpg?v=1792532947",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM41NEGRAESPALDA.jpg?v=1792532947",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__genera-una-imagen-tipo-close-up-sobre-la-camiseta-__12946.jpg?v=1792532947",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__edita-esta-foto-para-foto-detalle-ecomerce-profeci__84028.jpg?v=1792532947",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__edita-esta-foto-para-foto-detalle-ecomerce-profeci__84029.jpg?v=1792532948"
-      ],
-      "variantes": [
-        {
-          "id": "67818691002688",
-          "talla": "Negro / L",
-          "precio_costo": 37900.0,
-          "precio_venta": 50000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15457020346688",
       "proveedor": "Punto Uno",
       "marca": "Diesel",
@@ -235,37 +174,6 @@
           "talla": "Gorras",
           "precio_costo": 24000.0,
           "precio_venta": 30000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15456733233472",
-      "proveedor": "Punto Uno",
-      "marca": "Off-White",
-      "titulo": "Camiseta 788422 Oversize Blanca Para Hombre",
-      "slug": "camiseta-788422-oversize-blanca-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "precio_desde": 65000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_01_8fc65405-7c76-4c45-96ec-47da4d565b15.jpg?v=1794256418",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_01_8fc65405-7c76-4c45-96ec-47da4d565b15.jpg?v=1794256418",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_02_95d6881a-4615-4cfd-a677-f814579fd3ac.jpg?v=1794256418",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_01.jpg?v=1794231866",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_02.jpg?v=1794231867",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_03.jpg?v=1794231867",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_04.jpg?v=1794231867",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_05.jpg?v=1794231867",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/788422_Blanca_det_06.jpg?v=1794231867"
-      ],
-      "variantes": [
-        {
-          "id": "67905170440512",
-          "talla": "2XL / Blanco",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
           "disponible": true
         }
       ]
@@ -374,33 +282,6 @@
       ]
     },
     {
-      "id": "15457021919552",
-      "proveedor": "Punto Uno",
-      "marca": "Diesel",
-      "titulo": "Jean DSL ZF049 Azul Para Hombre",
-      "slug": "jean-dsl-zf049-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Jeans",
-      "linea": "urbano",
-      "precio_desde": 140000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-1.jpg?v=1796406614",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-1.jpg?v=1796406614",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-2.jpg?v=1796406614",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-3.jpg?v=1796406615",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZF049-Azul-4.jpg?v=1796406615"
-      ],
-      "variantes": [
-        {
-          "id": "68091794719040",
-          "talla": "31",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15457131069760",
       "proveedor": "Punto Uno",
       "marca": "Psycho Bunny",
@@ -424,63 +305,6 @@
           "talla": "L / Blanco",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15455915999552",
-      "proveedor": "Punto Uno",
-      "marca": "Burberry",
-      "titulo": "Camiseta 185042 Tipo Polo Negra Para Hombre",
-      "slug": "camiseta-185042-tipo-polo-negra-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Polos",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185042-negra-formato-frontal.jpg?v=1795699864",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185042-negra-formato-frontal.jpg?v=1795699864",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185042-negra-formato-trasera.jpg?v=1795699864",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185042-Negra-3.jpg?v=1795637995",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185042-Negra-4.jpg?v=1795637995",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185042-Negra-5.jpg?v=1795637995",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185042-Negra-6.jpg?v=1795637995",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185042-Negra-7.jpg?v=1795637995"
-      ],
-      "variantes": [
-        {
-          "id": "67898748993856",
-          "talla": "S / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10268427747648",
-      "proveedor": "Punto Uno",
-      "marca": "Psycho Bunny",
-      "titulo": "Camisa 50021 Manga Larga Blanca Para Hombre",
-      "slug": "camiseta-50021-manga-larga-blanco-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 110000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/cc73320f42b3cccd5240645f1b38f598.jpg?v=1789574103",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/cc73320f42b3cccd5240645f1b38f598.jpg?v=1789574103",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/69d158bade5437044632749627546029.jpg?v=1789574105",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/7841e69c97bf45d8af3f6f38225ce099.jpg?v=1789574108",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/c469e07412e84da8242d5e5f9c0c62c6.jpg?v=1789574110"
-      ],
-      "variantes": [
-        {
-          "id": "53167022670144",
-          "talla": "Blanco / M",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
           "disponible": true
         }
       ]
@@ -1199,13 +1023,6 @@
       ],
       "variantes": [
         {
-          "id": "52009057354048",
-          "talla": "L",
-          "precio_costo": 41900.0,
-          "precio_venta": 55000,
-          "disponible": true
-        },
-        {
           "id": "52009057452352",
           "talla": "XL",
           "precio_costo": 41900.0,
@@ -1294,31 +1111,6 @@
       ]
     },
     {
-      "id": "10254848131392",
-      "proveedor": "Punto Uno",
-      "marca": "Tommy Hilfiger",
-      "titulo": "Camiseta 778112 Tipo Polo Gris Para Hombre",
-      "slug": "camiseta-778112-tipo-polo-gris-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/7676ff7dcc3a4e3ce1e22ee329b73d8d.jpg?v=1788557029",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/7676ff7dcc3a4e3ce1e22ee329b73d8d.jpg?v=1788557029",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/dd04416fb6f06d0f0d2592c93dcdfb69.jpg?v=1788557032"
-      ],
-      "variantes": [
-        {
-          "id": "53104308552000",
-          "talla": "Gris / L",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "10254848065856",
       "proveedor": "Punto Uno",
       "marca": "Tommy Hilfiger",
@@ -1337,31 +1129,6 @@
         {
           "id": "53104308289856",
           "talla": "Azul Oscuro / M",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10254848033088",
-      "proveedor": "Punto Uno",
-      "marca": "Tommy Hilfiger",
-      "titulo": "Camiseta 778112 Tipo Polo Blanco para hombre",
-      "slug": "camiseta-778112-tipo-polo-blanco-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/19cf750ba502e978f3309f7962903cd1.jpg?v=1788557025",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/19cf750ba502e978f3309f7962903cd1.jpg?v=1788557025",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/0afd12c68af8411c58f2cd2ae6af3c86.jpg?v=1788557027"
-      ],
-      "variantes": [
-        {
-          "id": "53104308126016",
-          "talla": "Blanco / L",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -1477,13 +1244,6 @@
           "precio_costo": 79900.0,
           "precio_venta": 110000,
           "disponible": true
-        },
-        {
-          "id": "67906532245824",
-          "talla": "XL / Blanco",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
-          "disponible": true
         }
       ]
     },
@@ -1510,31 +1270,6 @@
           "talla": "Negro / S",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10163520012608",
-      "proveedor": "Punto Uno",
-      "marca": "New Era",
-      "titulo": "Camiseta 786892 Estampada Blanca Para Hombre",
-      "slug": "camiseta-786892-basica-blanca-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 55000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/2691db7148f68429f89c2c731c3b4187.jpg?v=1782145426",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/2691db7148f68429f89c2c731c3b4187.jpg?v=1782145426",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/1eeb16fdcc1aa28c29abd7f7dadfbc68_510d4a14-983d-4058-a52f-ec4a7b281d43.jpg?v=1782145426"
-      ],
-      "variantes": [
-        {
-          "id": "52558907146560",
-          "talla": "Blanco / XL",
-          "precio_costo": 39900.0,
-          "precio_venta": 55000,
           "disponible": true
         }
       ]
@@ -1660,34 +1395,6 @@
       ]
     },
     {
-      "id": "15468650135872",
-      "proveedor": "Punto Uno",
-      "marca": "Hugo Boss",
-      "titulo": "Camiseta 786491 Blanca Para Hombre",
-      "slug": "camiseta-786491-blanca-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_01.jpg?v=1793815710",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_01.jpg?v=1793815710",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_02.jpg?v=1793815711",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_03.jpg?v=1793815710",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_04.jpg?v=1793815710",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Blanca_05.jpg?v=1793815711"
-      ],
-      "variantes": [
-        {
-          "id": "68009823502656",
-          "talla": "Blanco / L",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15468139184448",
       "proveedor": "Punto Uno",
       "marca": "Hugo Boss",
@@ -1706,13 +1413,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786491_Negra_extra_03.jpg?v=1793815879"
       ],
       "variantes": [
-        {
-          "id": "68001048985920",
-          "talla": "Negro / L",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
         {
           "id": "68001049018688",
           "talla": "Negro / XL",
@@ -1797,13 +1497,6 @@
           "precio_costo": 79900.0,
           "precio_venta": 110000,
           "disponible": true
-        },
-        {
-          "id": "53167025160512",
-          "talla": "Azul Oscuro / XL",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
-          "disponible": true
         }
       ]
     },
@@ -1828,33 +1521,6 @@
         {
           "id": "67907027861824",
           "talla": "Verde / S",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15456733987136",
-      "proveedor": "Punto Uno",
-      "marca": "Psycho Bunny",
-      "titulo": "Camiseta 185035 Tipo Polo Crema Para Hombre",
-      "slug": "camiseta-185035-tipo-polo-crema-para-hombre",
-      "categoria": "Polos",
-      "subcategoria": "Polos",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185035-cream-01.jpg?v=1793308369",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185035-cream-01.jpg?v=1793308369",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185035-cream-02.jpg?v=1793308368",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185035-cream-03.jpg?v=1793308368",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/185035-cream-04.jpg?v=1793308368"
-      ],
-      "variantes": [
-        {
-          "id": "67905172930880",
-          "talla": "Crema / XL",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -1938,13 +1604,6 @@
         {
           "id": "67906532016448",
           "talla": "M / Azul Oscuro",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
-          "disponible": true
-        },
-        {
-          "id": "67906531950912",
-          "talla": "L / Azul Oscuro",
           "precio_costo": 79900.0,
           "precio_venta": 110000,
           "disponible": true
@@ -2078,31 +1737,6 @@
       ]
     },
     {
-      "id": "15404060016960",
-      "proveedor": "Punto Uno",
-      "marca": "Psycho Bunny",
-      "titulo": "Camiseta 661107 Estampada Blanca Para Hombre",
-      "slug": "camiseta-661107-estampada-blanco-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/e223f033a3d28cb179628b4442c6f156.jpg?v=1790958477",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/e223f033a3d28cb179628b4442c6f156.jpg?v=1790958477",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/110478c7c73c83d4482f6e8440d746fa.jpg?v=1790958479"
-      ],
-      "variantes": [
-        {
-          "id": "67667834274112",
-          "talla": "Blanco / XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "10268427911488",
       "proveedor": "Punto Uno",
       "marca": "Psycho Bunny",
@@ -2179,13 +1813,6 @@
           "precio_costo": 79900.0,
           "precio_venta": 110000,
           "disponible": true
-        },
-        {
-          "id": "67906529263936",
-          "talla": "L / Azul Claro",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
-          "disponible": true
         }
       ]
     },
@@ -2236,63 +1863,6 @@
           "talla": "Negro/Café / 115",
           "precio_costo": 54900.0,
           "precio_venta": 75000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15457128546624",
-      "proveedor": "Punto Uno",
-      "marca": "Psycho Bunny",
-      "titulo": "Camiseta 661094 Azul Oscuro Para Hombre",
-      "slug": "camiseta-661094-azul-oscuro-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661094-Azul-Oscuro-Para-Hombre-1.jpg?v=1795266520",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661094-Azul-Oscuro-Para-Hombre-1.jpg?v=1795266520",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661094-Azul-Oscuro-Para-Hombre-2.jpg?v=1795266520",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661094-Azul-Oscuro-Para-Hombre-3.jpg?v=1795266520",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661094-Azul-Oscuro-Para-Hombre-4.jpg?v=1795266520",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661094-Azul-Oscuro-Para-Hombre-5.jpg?v=1795266519",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661094-Azul-Oscuro-Para-Hombre-6.jpg?v=1795266520",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/Camiseta-661094-Azul-Oscuro-Para-Hombre-7.jpg?v=1795266520"
-      ],
-      "variantes": [
-        {
-          "id": "67906773188928",
-          "talla": "L / Azul Oscuro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15457083523392",
-      "proveedor": "Punto Uno",
-      "marca": "Lacoste",
-      "titulo": "Camisa 50019 Negra Manga Larga Para Hombre",
-      "slug": "camisa-50019-negra-manga-larga-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisas",
-      "linea": "clasico",
-      "precio_desde": 110000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_black_frontal.jpg?v=1794601340",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_black_frontal.jpg?v=1794601340",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_black_trasera.jpg?v=1794601340",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_black_detalle1.jpg?v=1794601340",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/camisa-50019_black_detalle2.jpg?v=1794601341"
-      ],
-      "variantes": [
-        {
-          "id": "67906531098944",
-          "talla": "M / Negro",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
           "disponible": true
         }
       ]
@@ -2522,32 +2092,6 @@
           "talla": "M / Negro",
           "precio_costo": 33000.0,
           "precio_venta": 45000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10268428304704",
-      "proveedor": "Punto Uno",
-      "marca": "New Era",
-      "titulo": "Camisa 50018 Manga Larga Crema Para Hombre",
-      "slug": "camiseta-50018-manga-larga-crema-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 110000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/278bed011453f3298d2b6ca8df6b1ed2.jpg?v=1789573904",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/278bed011453f3298d2b6ca8df6b1ed2.jpg?v=1789573904",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/d1b38afc8931322a70af0418477d7c0b.jpg?v=1789573906",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/2424e85481ea4e763c60cc5813b00ed9.jpg?v=1789573908"
-      ],
-      "variantes": [
-        {
-          "id": "53167024701760",
-          "talla": "Crema / XL",
-          "precio_costo": 79900.0,
-          "precio_venta": 110000,
           "disponible": true
         }
       ]
@@ -3579,47 +3123,6 @@
       ]
     },
     {
-      "id": "15456726384960",
-      "proveedor": "Punto Uno",
-      "marca": "Nike",
-      "titulo": "Camiseta 786494 Verde Grisáceo Para Hombre",
-      "slug": "camiseta-786494-verde-grisaceo-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786494_Verde_Grisaceo_01.jpg?v=1793815797",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786494_Verde_Grisaceo_01.jpg?v=1793815797",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786494_Verde_Grisaceo_02.jpg?v=1793815796",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786494_Verde_Grisaceo_03.jpg?v=1793815796",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/786494_Verde_Grisaceo_04.jpg?v=1793815796"
-      ],
-      "variantes": [
-        {
-          "id": "67905118306624",
-          "talla": "S / Verde Grisáceo",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905118208320",
-          "talla": "XL / Verde Grisáceo",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905118273856",
-          "talla": "3XL / Verde Grisáceo",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
       "id": "15468649873728",
       "proveedor": "Punto Uno",
       "marca": "Nike",
@@ -3641,35 +3144,6 @@
           "id": "68009813836096",
           "talla": "Crema / S",
           "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "15438191395136",
-      "proveedor": "Punto Uno",
-      "marca": "Edición Penthouse",
-      "titulo": "Pantaloneta Deportiva Negra Para Hombre Ref. PAN33",
-      "slug": "pantaloneta-deportiva-negra-para-hombre-ref-pan33",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Pantalonetas Deportivas",
-      "linea": "urbano",
-      "precio_desde": 60000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN33Negro.jpg?v=1792532985",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN33Negro.jpg?v=1792532985",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN33NegroModelo.jpg?v=1792532985",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/PAN33Negroatras.jpg?v=1792532985",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__genera-una-imagen-tipo-close-up-sobre-la-pantalone__12931.jpg?v=1792532985",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__genera-una-imagen-tipo-macrodetalle-sobre-el-logo-__63138.jpg?v=1792532985",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/magnific__genera-una-imagen-tipo-macrodetalle-sobre-los-esta__63139.jpg?v=1792532985"
-      ],
-      "variantes": [
-        {
-          "id": "67818694902080",
-          "talla": "Negro / L",
-          "precio_costo": 42900.0,
           "precio_venta": 60000,
           "disponible": true
         }
@@ -4329,13 +3803,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "67906501509440",
-          "talla": "3XL / Crema",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -4418,31 +3885,6 @@
           "talla": "Crema / M",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10263496327488",
-      "proveedor": "Punto Uno",
-      "marca": "Burberry",
-      "titulo": "Camiseta 788432 Oversize Negra Para Hombre",
-      "slug": "camiseta-788432-oversize-negro-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 65000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/b0bbe8b4ed5402d3a2e891af6800fc1c.jpg?v=1789483295",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/b0bbe8b4ed5402d3a2e891af6800fc1c.jpg?v=1789483295",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/5b29d4a30fa9c6cb68d4d807379e5da8.jpg?v=1789483297"
-      ],
-      "variantes": [
-        {
-          "id": "53151016091968",
-          "talla": "Negro / M",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
           "disponible": true
         }
       ]
@@ -4568,33 +4010,6 @@
         {
           "id": "52109285359936",
           "talla": "Blanco / L",
-          "precio_costo": 41900.0,
-          "precio_venta": 55000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10152308375872",
-      "proveedor": "Punto Uno",
-      "marca": "Edición Penthouse",
-      "titulo": "Camiseta 881199 Oversize Negra Para Hombre",
-      "slug": "camiseta-881199-oversize-negro-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 55000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/881199negra_2.png?v=1781103135",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/881199negra_2.png?v=1781103135",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/f1b709fbf2fcef77c1a0d69176c5bb4e.jpg?v=1781100077",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/881199negra_1.png?v=1781103138",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/e174390e5c1bf508653fefea647494fe.jpg?v=1781100082"
-      ],
-      "variantes": [
-        {
-          "id": "52109285228864",
-          "talla": "Negro / XL",
           "precio_costo": 41900.0,
           "precio_venta": 55000,
           "disponible": true
@@ -4809,13 +4224,6 @@
           "precio_costo": 219900.0,
           "precio_venta": 295000,
           "disponible": true
-        },
-        {
-          "id": "68067889938752",
-          "talla": "44 EUR / Verde",
-          "precio_costo": 219900.0,
-          "precio_venta": 295000,
-          "disponible": true
         }
       ]
     },
@@ -5022,13 +4430,6 @@
         {
           "id": "67906128478528",
           "talla": "L / Blanco",
-          "precio_costo": 71900.0,
-          "precio_venta": 95000,
-          "disponible": true
-        },
-        {
-          "id": "67906128511296",
-          "talla": "XL / Blanco",
           "precio_costo": 71900.0,
           "precio_venta": 95000,
           "disponible": true
@@ -6072,40 +5473,6 @@
           "talla": "Azul Oscuro / M",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67647383896384",
-          "talla": "Azul Oscuro / XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        }
-      ]
-    },
-    {
-      "id": "10132272218432",
-      "proveedor": "Punto Uno",
-      "marca": "New Era",
-      "titulo": "Camiseta 881198 Oversize Blanca Para Hombre",
-      "slug": "camiseta-881198-oversize-blanco-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "precio_desde": 55000,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/881198Blancooversize.png?v=1778768549",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/881198Blancooversize.png?v=1778768549",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/881198Blancoatrasoversize.png?v=1778768548",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/d4cd52f91b9ef77254490ed5e389a72d.jpg?v=1778706652",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/cd7c29e7eb102769707d3c44664fd5c1.jpg?v=1778706655"
-      ],
-      "variantes": [
-        {
-          "id": "52009058074944",
-          "talla": "Blanco / L",
-          "precio_costo": 41900.0,
-          "precio_venta": 55000,
           "disponible": true
         }
       ]
@@ -8810,13 +8177,6 @@
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
-        },
-        {
-          "id": "67906910748992",
-          "talla": "XL / Negro",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
         }
       ]
     },
@@ -9488,13 +8848,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "67905081540928",
-          "talla": "XL / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -10028,13 +9381,6 @@
       ],
       "variantes": [
         {
-          "id": "67905178370368",
-          "talla": "32 / Negro",
-          "precio_costo": 105000.0,
-          "precio_venta": 140000,
-          "disponible": true
-        },
-        {
           "id": "67905178501440",
           "talla": "40 / Negro",
           "precio_costo": 105000.0,
@@ -10196,13 +9542,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "67905111556416",
-          "talla": "2XL / Blanco",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -10239,13 +9578,6 @@
         {
           "id": "67905111228736",
           "talla": "XL / Crema",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905111359808",
-          "talla": "2XL / Crema",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -10717,20 +10049,6 @@
           "disponible": true
         },
         {
-          "id": "67905105756480",
-          "talla": "XL / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905105887552",
-          "talla": "2XL / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67905105822016",
           "talla": "3XL / Negro",
           "precio_costo": 45900.0,
@@ -10888,13 +10206,6 @@
         {
           "id": "67905101496640",
           "talla": "XL / Negro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905101627712",
-          "talla": "2XL / Negro",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -12848,6 +12159,13 @@
         {
           "id": "68091788034368",
           "talla": "L / Gris Oscuro",
+          "precio_costo": 47900.0,
+          "precio_venta": 65000,
+          "disponible": true
+        },
+        {
+          "id": "68091788067136",
+          "talla": "XL / Gris Oscuro",
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
@@ -14821,13 +14139,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "68037824119104",
-          "talla": "XL / Azul Claro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -14852,13 +14163,6 @@
         {
           "id": "67905172504896",
           "talla": "S / Blanco",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "67905172406592",
-          "talla": "XL / Blanco",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -16089,13 +15393,6 @@
       ],
       "variantes": [
         {
-          "id": "67906513174848",
-          "talla": "39 EUR / Blanco",
-          "precio_costo": 219900.0,
-          "precio_venta": 295000,
-          "disponible": true
-        },
-        {
           "id": "67906513207616",
           "talla": "41 EUR / Blanco",
           "precio_costo": 219900.0,
@@ -16852,13 +16149,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/ZP-101_GREEN_11_Editorial_campana.jpg?v=1793386482"
       ],
       "variantes": [
-        {
-          "id": "67906512224576",
-          "talla": "39 EUR / Verde",
-          "precio_costo": 219900.0,
-          "precio_venta": 295000,
-          "disponible": true
-        },
         {
           "id": "67906512257344",
           "talla": "40 EUR / Verde",
@@ -18684,13 +17974,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/918016_Azul_Claro_04.jpg?v=1793885446"
       ],
       "variantes": [
-        {
-          "id": "68037826019648",
-          "talla": "S / Azul Claro",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
         {
           "id": "68037826052416",
           "talla": "M / Azul Claro",
@@ -20749,13 +20032,6 @@
       ],
       "variantes": [
         {
-          "id": "67818695164224",
-          "talla": "Negro / M",
-          "precio_costo": 42900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67818695196992",
           "talla": "Negro / L",
           "precio_costo": 42900.0,
@@ -21058,13 +20334,6 @@
           "disponible": true
         },
         {
-          "id": "67818692477248",
-          "talla": "Azul Oscuro / L",
-          "precio_costo": 42900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
           "id": "67818692510016",
           "talla": "Azul Oscuro / XL",
           "precio_costo": 42900.0,
@@ -21261,13 +20530,6 @@
         {
           "id": "67818690314560",
           "talla": "Azul Oscuro / L",
-          "precio_costo": 37900.0,
-          "precio_venta": 50000,
-          "disponible": true
-        },
-        {
-          "id": "67818690347328",
-          "talla": "Azul Oscuro / XL",
           "precio_costo": 37900.0,
           "precio_venta": 50000,
           "disponible": true
@@ -24354,13 +23616,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "53194149888320",
-          "talla": "Blanco / XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -25070,13 +24325,6 @@
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
-        },
-        {
-          "id": "53143517888832",
-          "talla": "Crema / XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
         }
       ]
     },
@@ -25479,13 +24727,6 @@
         "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/7ae04bda5c82c24e9a158d2e6eb3347a.jpg?v=1789075119"
       ],
       "variantes": [
-        {
-          "id": "53139038404928",
-          "talla": "Negro / S",
-          "precio_costo": 41900.0,
-          "precio_venta": 55000,
-          "disponible": true
-        },
         {
           "id": "53139038437696",
           "talla": "Negro / M",
@@ -32907,13 +32148,6 @@
           "precio_costo": 47900.0,
           "precio_venta": 65000,
           "disponible": true
-        },
-        {
-          "id": "52698950566208",
-          "talla": "Blanco / XL",
-          "precio_costo": 47900.0,
-          "precio_venta": 65000,
-          "disponible": true
         }
       ]
     },
@@ -33208,13 +32442,6 @@
         {
           "id": "52558905213248",
           "talla": "Azul Oscuro / XL",
-          "precio_costo": 45900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "52558905246016",
-          "talla": "Azul Oscuro / XXL",
           "precio_costo": 45900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -33836,6 +33063,13 @@
       ],
       "variantes": [
         {
+          "id": "52089367789888",
+          "talla": "Negro / S",
+          "precio_costo": 44900.0,
+          "precio_venta": 60000,
+          "disponible": true
+        },
+        {
           "id": "52089367822656",
           "talla": "Negro / M",
           "precio_costo": 44900.0,
@@ -33845,20 +33079,6 @@
         {
           "id": "52089367855424",
           "talla": "Negro / L",
-          "precio_costo": 44900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "52089367888192",
-          "talla": "Negro / XL",
-          "precio_costo": 44900.0,
-          "precio_venta": 60000,
-          "disponible": true
-        },
-        {
-          "id": "52089367920960",
-          "talla": "Negro / 2XL",
           "precio_costo": 44900.0,
           "precio_venta": 60000,
           "disponible": true
@@ -38351,13 +37571,6 @@
       ],
       "variantes": [
         {
-          "id": "50999347151168",
-          "talla": "L",
-          "precio_costo": 38000.0,
-          "precio_venta": 50000,
-          "disponible": true
-        },
-        {
           "id": "50999347183936",
           "talla": "XL",
           "precio_costo": 38000.0,
@@ -39174,13 +38387,6 @@
         {
           "id": "52551454490944",
           "talla": "Negro / S",
-          "precio_costo": 38000.0,
-          "precio_venta": 50000,
-          "disponible": true
-        },
-        {
-          "id": "48598604513600",
-          "talla": "Negro / XL",
           "precio_costo": 38000.0,
           "precio_venta": 50000,
           "disponible": true
@@ -45593,6 +44799,198 @@
       ]
     },
     {
+      "id": "rmc-7405",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7405",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-8",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485508.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485508.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7405",
+          "talla": "Cerrada 7 1-8 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7406",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7406",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-8",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485499.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485499.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7406",
+          "talla": "Cerrada 7 1-8 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7407",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7407",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-8",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485510.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485510.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7407",
+          "talla": "Cerrada 7 1-8 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7408",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7408",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-8",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485486.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485486.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7408",
+          "talla": "Cerrada 7 1-8 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7409",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7409",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-8",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485422.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485422.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7409",
+          "talla": "Cerrada 7 1-8 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7410",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7410",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-8",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485457.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039485457.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7410",
+          "talla": "Cerrada 7 1-8 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7411",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7411",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-8",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039573511.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039573511.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7411",
+          "talla": "Cerrada 7 1-8 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7412",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7412",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-8",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039573552.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039573552.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7412",
+          "talla": "Cerrada 7 1-8 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
       "id": "rmc-6000",
       "proveedor": "Rey Midas Caps",
       "marca": "Edición Penthouse",
@@ -45873,6 +45271,54 @@
       "variantes": [
         {
           "id": "6012",
+          "talla": "Cerrada 7 1-4 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7413",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7413",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-4",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039627766.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039627766.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7413",
+          "talla": "Cerrada 7 1-4 · Ajustable (32 disp.)",
+          "precio_costo": 55000.0,
+          "precio_venta": 63000,
+          "disponible": true
+        }
+      ]
+    },
+    {
+      "id": "rmc-7414",
+      "proveedor": "Rey Midas Caps",
+      "marca": "Edición Penthouse",
+      "titulo": "Gorra CERRADA Ref.106",
+      "slug": "gorra-7414",
+      "categoria": "Gorras",
+      "subcategoria": "Gorras Cerradas · Cerrada 7 1-4",
+      "linea": "urbano",
+      "precio_desde": 63000,
+      "imagen_principal": "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039627711.webp",
+      "galeria": [
+        "https://reymidascaps.s3.us-east-2.amazonaws.com/imgProductos/reymidas_1797039627711.webp"
+      ],
+      "variantes": [
+        {
+          "id": "7414",
           "talla": "Cerrada 7 1-4 · Ajustable (32 disp.)",
           "precio_costo": 55000.0,
           "precio_venta": 63000,
