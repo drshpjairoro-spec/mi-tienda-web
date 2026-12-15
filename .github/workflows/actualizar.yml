@@ -1,0 +1,46 @@
+name: Actualizar Catalogo Automatico
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: pip install pillow
+
+      - name: Ejecutar extractor de catalogo
+        env:
+          PROV_ROPA_NOMBRE: ${{ secrets.PROV_ROPA_NOMBRE }}
+          PROV_ROPA_URL: ${{ secrets.PROV_ROPA_URL }}
+          PROV_ROPA_MARGEN: ${{ secrets.PROV_ROPA_MARGEN }}
+          PROV_ROPA_REDONDEO: ${{ secrets.PROV_ROPA_REDONDEO }}
+          PROV_ROPA_PRECIO_CONFIRMADO: ${{ secrets.PROV_ROPA_PRECIO_CONFIRMADO }}
+          PROV_GORRAS_NOMBRE: ${{ secrets.PROV_GORRAS_NOMBRE }}
+          PROV_GORRAS_API: ${{ secrets.PROV_GORRAS_API }}
+          PROV_GORRAS_WEB: ${{ secrets.PROV_GORRAS_WEB }}
+          PRECIO_GORRA: ${{ secrets.PRECIO_GORRA }}
+          TERMINOS_OCULTOS: ${{ secrets.TERMINOS_OCULTOS }}
+        run: python scraper.py
+
+      - name: Guardar catalogo actualizado
+        run: |
+          git config --local user.email "bot@tienda.com"
+          git config --local user.name "Catalogo Bot"
+          git add catalogo.json img/
+          git diff --staged --quiet || git commit -m "Actualización automática de catálogo"
+          git push

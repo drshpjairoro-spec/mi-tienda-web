@@ -1,0 +1,18 @@
+# Costos y proveedores: nunca publicar
+catalogo.privado.json
+
+# Reglas internas
+CLAUDE.md
+.claude/
+
+# Pedidos con datos personales de clientes (cédulas, direcciones)
+server/data/
+
+# Secretos y sesiones
+.env
+.env.*
+!server/.env.ejemplo
+auth_baileys/
+
+__pycache__/
+node_modules/

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Ola Ole · Panel privado</title>
+  <link rel="stylesheet" href="/admin/admin.css" />
+  <script src="/admin/admin.js" defer></script>
+</head>
+<body>
+  <main class="login" id="login" hidden>
+    <form id="form-login">
+      <p class="marca">OLA OLE</p>
+      <h1>Panel privado</h1>
+      <label for="clave">Contraseña</label>
+      <input type="password" id="clave" autocomplete="current-password" required />
+      <p class="error" id="login-error" role="alert"></p>
+      <button class="btn primario" type="submit">Entrar</button>
+    </form>
+  </main>
+
+  <div class="app" id="app" hidden>
+    <header class="barra">
+      <span class="marca">OLA OLE <small>Pedidos</small></span>
+      <div class="acciones">
+        <span class="sutil" id="actualizado"></span>
+        <button class="btn" type="button" id="recargar">Actualizar</button>
+        <button class="btn" type="button" id="salir">Salir</button>
+      </div>
+    </header>
+    <p class="alerta" id="alerta-wompi" hidden></p>
+    <div class="filtros">
+      <div class="chips" id="f-estado" role="group" aria-label="Filtrar por estado"></div>
+      <div class="filtros-fila">
+        <label>Submarca <select id="f-vertical"></select></label>
+        <label class="crece">Buscar <input type="search" id="f-buscar" placeholder="Pedido, nombre, teléfono, cédula o guía" /></label>
+      </div>
+    </div>
+    <div class="cuerpo">
+      <section class="cola" aria-label="Cola de pedidos, más antiguos primero">
+        <ol id="lista"></ol>
+        <p class="sutil vacio" id="vacio" hidden>No hay pedidos con estos filtros.</p>
+      </section>
+      <section class="detalle" id="detalle" aria-live="polite">
+        <p class="sutil">Elige un pedido de la cola.</p>
+      </section>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

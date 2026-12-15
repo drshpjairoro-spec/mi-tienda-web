@@ -1,0 +1,383 @@
+"""Genera catalogo.json (público) y catalogo.privado.json (costos y proveedores).
+
+Los datos de proveedores (nombres, URLs, márgenes) llegan por variables de
+entorno: secretos de GitHub Actions o un archivo .env local. Nunca se escriben
+en este archivo, porque el repositorio y el sitio son públicos.
+"""
+import hashlib
+import json
+import os
+import re
+import urllib.request
+from datetime import datetime, timezone
+from urllib.parse import quote
+
+RAIZ = os.path.dirname(os.path.abspath(__file__))
+DIR_IMG = os.path.join(RAIZ, "img", "g")
+MIN_POR_PROVEEDOR = 50  # menos productos = algo falló; no se sobrescribe el catálogo
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+
+MARCAS_CONOCIDAS = [
+    ("Hugo Boss", ["hugo boss", "boss"]),
+    ("Lacoste", ["lacoste"]),
+    ("Tommy Hilfiger", ["tommy hilfiger", "tommy"]),
+    ("Psycho Bunny", ["psycho bunny", "psycho"]),
+    ("Diesel", ["diesel"]),
+    ("Monastery", ["monastery"]),
+    ("Amiri", ["amiri"]),
+    ("Balenciaga", ["balenciaga"]),
+    ("Off-White", ["off-white", "off white"]),
+    ("Palm Angels", ["palm angels"]),
+    ("Nike", ["nike", "jordan"]),
+    ("Adidas", ["adidas"]),
+    ("New Era", ["new era", "ny", "la", "mlb", "yankees", "dodgers"]),
+    ("Goorin Bros", ["goorin"]),
+    ("Louis Vuitton", ["louis vuitton", "lv"]),
+    ("Gucci", ["gucci"]),
+    ("Burberry", ["burberry"]),
+    ("Prada", ["prada"]),
+    ("Polo Ralph Lauren", ["ralph lauren", "polo ralph"])
+]
+
+PALABRAS_URBANO = ["oversize", "cargo", "street", "urban", "hoodie", "buzo", "gorra", "cap", "tenis", "sneaker", "baggy", "acid", "estampad", "snapback", "trucker"]
+PALABRAS_CLASICO = ["polo", "lino", "oxford", "camisa", "perfume", "locion", "fragancia", "elegante", "clasic", "formal", "mocasin", "reloj"]
+CATEGORIAS_DEPORTIVAS = {"Sudadera Deportiva", "Conjuntos Deportivos", "Licras", "Ropa Deportiva"}
+
+
+def cargar_env():
+    ruta = os.path.join(RAIZ, ".env")
+    if not os.path.exists(ruta):
+        return
+    with open(ruta, encoding="utf-8") as f:
+        for linea in f:
+            linea = linea.strip()
+            if not linea or linea.startswith("#") or "=" not in linea:
+                continue
+            clave, valor = linea.split("=", 1)
+            os.environ.setdefault(clave.strip(), valor.strip())
+
+
+def env(clave, defecto=None):
+    valor = os.environ.get(clave) or defecto
+    if not valor:
+        raise SystemExit(f"Falta la variable de entorno {clave}")
+    return valor
+
+
+def config():
+    return {
+        "ropa": {
+            "nombre": env("PROV_ROPA_NOMBRE"),
+            "url": env("PROV_ROPA_URL").rstrip("/"),
+            "margen": float(env("PROV_ROPA_MARGEN")),
+            "redondeo": int(env("PROV_ROPA_REDONDEO", "5000")),
+            # "1" cuando el dueño confirme los precios de venta de este proveedor
+            "precio_confirmado": env("PROV_ROPA_PRECIO_CONFIRMADO", "0") == "1",
+        },
+        "gorras": {
+            "nombre": env("PROV_GORRAS_NOMBRE"),
+            "api": env("PROV_GORRAS_API").rstrip("/"),
+            "web": env("PROV_GORRAS_WEB").rstrip("/"),
+            "precio": int(env("PRECIO_GORRA", "63000")),
+            "precio_confirmado": True,
+        },
+    }
+
+
+def detectar_marca(titulo, tags="", subcat=""):
+    texto = f"{titulo} {tags} {subcat}".lower()
+    for nombre_oficial, keywords in MARCAS_CONOCIDAS:
+        if any(k in texto for k in keywords):
+            return nombre_oficial
+    return "Edición Ola Ole"
+
+
+def clasificar_linea(titulo, categoria, tags=""):
+    texto = f"{titulo} {categoria} {tags}".lower()
+    if any(p in texto for p in PALABRAS_CLASICO):
+        return "clasico"
+    return "urbano"
+
+
+def vertical_de(categoria):
+    if categoria == "Gorras":
+        return "brim"
+    if categoria == "Perfumes":
+        return "escarlata"
+    if categoria in CATEGORIAS_DEPORTIVAS:
+        return "stayfit"
+    return "olaole"
+
+
+def calcular_precio(precio_base, margen, redondeo):
+    precio = float(precio_base) * margen
+    return int(round(precio / redondeo) * redondeo)
+
+
+def normalizar_categoria(cat_raw, titulo):
+    t = f"{cat_raw} {titulo}".lower()
+    if any(k in t for k in ["perfume", "locion", "fragancia", "eau de", "parfum"]):
+        return "Perfumes"
+    if any(k in t for k in ["tenis", "zapato", "sneaker", "calzado", "bota", "mocasin"]):
+        return "Calzado"
+    if any(k in t for k in ["jean", "pantalon", "cargo", "jogger", "bermuda", "pantaloneta", "short"]):
+        return "Pantalones y Jeans"
+    if any(k in t for k in ["polo"]):
+        return "Polos"
+    if any(k in t for k in ["hoodie", "buzo", "chaqueta", "saco", "abrigo"]):
+        return "Buzos y Chaquetas"
+    if any(k in t for k in ["gorra", "cap", "sombrero"]):
+        return "Gorras"
+    if any(k in t for k in ["camiseta", "t-shirt", "camisa", "oversize"]):
+        return "Camisetas y Camisas"
+    return cat_raw.strip().title() if cat_raw else "Accesorios"
+
+
+def fetch(url, web):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA,
+        "Accept": "application/json, text/plain, */*",
+        "Origin": web,
+        "Referer": web + "/",
+    })
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return resp.read()
+
+
+def fetch_json(url, web):
+    return json.loads(fetch(url, web).decode("utf-8"))
+
+
+def guardar_imagen(url, web):
+    """Copia la imagen al sitio propio (máx. 1000 px, JPEG) para que su URL no delate al proveedor."""
+    from io import BytesIO
+    from PIL import Image  # pip install pillow
+
+    os.makedirs(DIR_IMG, exist_ok=True)
+    nombre = hashlib.sha1(url.encode("utf-8")).hexdigest()[:16] + ".jpg"
+    destino = os.path.join(DIR_IMG, nombre)
+    if not os.path.exists(destino):
+        datos = fetch(url, web)
+        if not datos or len(datos) > 15_000_000:
+            raise ValueError("imagen inválida")
+        img = Image.open(BytesIO(datos))
+        if img.mode in ("RGBA", "LA", "P"):
+            fondo = Image.new("RGB", img.size, (255, 255, 255))
+            fondo.paste(img.convert("RGBA"), mask=img.convert("RGBA").split()[3])
+            img = fondo
+        img = img.convert("RGB")
+        img.thumbnail((1000, 1000))
+        img.save(destino, "JPEG", quality=82, optimize=True, progressive=True)
+    return "img/g/" + nombre
+
+
+def terminos_ocultos():
+    """Nombres que nunca deben aparecer en el catálogo público (nombres de proveedor y variantes)."""
+    extra = os.environ.get("TERMINOS_OCULTOS", "")
+    base = [os.environ.get("PROV_ROPA_NOMBRE", ""), os.environ.get("PROV_GORRAS_NOMBRE", "")]
+    terminos = [t.strip() for t in base + extra.split(",") if t.strip()]
+    return [
+        re.compile(r"\s*\b" + r"\s*".join(re.escape(parte) for parte in t.split()) + r"\b\s*", re.I)
+        for t in terminos
+    ]
+
+
+def limpiar(texto, patrones):
+    for patron in patrones:
+        texto = patron.sub(" ", texto)
+    return re.sub(r"\s{2,}", " ", texto).strip()
+
+
+def leer_ropa(cfg):
+    items = []
+    pagina = 1
+    while True:
+        endpoint = f"{cfg['url']}/products.json?limit=250&page={pagina}"
+        try:
+            productos = fetch_json(endpoint, cfg["url"]).get("products", [])
+        except Exception:
+            break
+        if not productos:
+            break
+
+        for prod in productos:
+            variantes = [
+                {
+                    "id": str(v["id"]),
+                    "talla": v["title"] if v["title"] != "Default Title" else (prod.get("product_type") or "Única"),
+                    "precio_costo": float(v["price"]),
+                    "precio_venta": calcular_precio(v["price"], cfg["margen"], cfg["redondeo"]),
+                    "disponible": v["available"]
+                }
+                for v in prod.get("variants", []) if v.get("available")
+            ]
+            imagenes = [img["src"] for img in prod.get("images", [])]
+            if not variantes or not imagenes:
+                continue
+
+            tags_str = " ".join(prod.get("tags", []))
+            cat = normalizar_categoria(prod.get("product_type", ""), prod["title"])
+            subcat = prod.get("product_type", "").strip().title() or cat
+            items.append({
+                "id": str(prod["id"]),
+                "marca": detectar_marca(prod["title"], tags_str, subcat),
+                "titulo": prod["title"],
+                "slug": prod["handle"],
+                "categoria": cat,
+                "subcategoria": subcat,
+                "linea": "urbano" if cat == "Gorras" else clasificar_linea(prod["title"], cat, tags_str),
+                "precio_desde": min(v["precio_venta"] for v in variantes),
+                "imagen_principal": imagenes[0],
+                "galeria": imagenes,
+                "variantes": variantes,
+                "_proveedor": cfg["nombre"],
+                "_combo": False,
+                "_precio_confirmado": cfg["precio_confirmado"],
+            })
+        pagina += 1
+    return items
+
+
+def leer_gorras(cfg):
+    items = []
+    ids_vistos = set()
+
+    secciones = fetch_json(f"{cfg['api']}/mostrarCategorias/categorias", cfg["web"])
+    for sec in secciones:
+        nom_seccion = str(sec.get("nomSeccion") or "General").strip().title()
+
+        for cat_obj in sec.get("categorias", []):
+            nom_cat_raw = str(cat_obj.get("nomCategoria") or "")
+            nom_cat_limpio = nom_cat_raw.strip().title()
+            if not nom_cat_limpio:
+                continue
+
+            endpoint = f"{cfg['api']}/mostrarCategorias/productos/{quote(nom_cat_raw)}?limit=500&offset=0&page=1"
+            try:
+                data = fetch_json(endpoint, cfg["web"])
+                productos = data.get("products", []) if isinstance(data, dict) else []
+            except Exception:
+                continue
+
+            for p in productos:
+                pid = str(p.get("idProducto"))
+                if not pid or pid in ids_vistos:
+                    continue
+                stock = int(p.get("stock") or 0)
+                img = p.get("imgProducto")
+                if stock <= 0 or not img:
+                    continue
+                try:
+                    img_propia = guardar_imagen(img, cfg["web"])
+                except Exception:
+                    continue
+
+                ids_vistos.add(pid)
+                nombre_raw = str(p.get("nomProducto") or nom_cat_limpio).strip()
+                ref = p.get("referencia")
+                items.append({
+                    "id": f"esc-{pid}",
+                    "marca": detectar_marca(nombre_raw, nom_seccion, nom_cat_limpio),
+                    "titulo": f"Gorra {nombre_raw} Ref.{ref}" if ref else f"Gorra {nombre_raw}",
+                    "slug": f"gorra-{pid}",
+                    "categoria": "Gorras",
+                    "subcategoria": f"{nom_seccion} · {nom_cat_limpio}",
+                    "linea": "urbano",
+                    "precio_desde": cfg["precio"],
+                    "imagen_principal": img_propia,
+                    "galeria": [img_propia],
+                    "variantes": [{
+                        "id": pid,
+                        "talla": f"{nom_cat_limpio} · Ajustable ({stock} disp.)",
+                        "precio_costo": float(p.get("precioU") or 0),  # 0 = costo desconocido (solo va al archivo privado)
+                        "precio_venta": cfg["precio"],
+                        "disponible": True
+                    }],
+                    "_proveedor": cfg["nombre"],
+                    "_combo": True,
+                    "_precio_confirmado": cfg["precio_confirmado"],
+                })
+    return items
+
+
+def cargar_medios():
+    """medios_ia.json: {"<id>": {"imagen_modelo_ia": "...", "imagen_recorte_3d": "..."}}"""
+    ruta = os.path.join(RAIZ, "medios_ia.json")
+    if not os.path.exists(ruta):
+        return {}
+    with open(ruta, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def separar_privado(productos, medios):
+    """Divide cada producto en su parte pública y la privada (costos, proveedor, precios sin confirmar)."""
+    publicos, privados = [], {}
+    ocultos = terminos_ocultos()
+    for p in productos:
+        for campo in ("titulo", "subcategoria", "marca"):
+            p[campo] = limpiar(p[campo], ocultos)
+        confirmado = p["_precio_confirmado"]
+        privados[p["id"]] = {
+            "proveedor": p["_proveedor"],
+            "gorra_fuera_combo": p["categoria"] == "Gorras" and not p["_combo"],
+            "costos": {v["id"]: v["precio_costo"] for v in p["variantes"]},
+            "precios_venta": {v["id"]: v["precio_venta"] for v in p["variantes"]},
+            "precio_desde": p["precio_desde"],
+        }
+        medio = medios.get(p["id"], {})
+        publicos.append({
+            "id": p["id"],
+            "marca": p["marca"],
+            "titulo": p["titulo"],
+            "slug": p["slug"],
+            "categoria": p["categoria"],
+            "subcategoria": p["subcategoria"],
+            "linea": p["linea"],
+            "vertical": vertical_de(p["categoria"]),
+            "combo": p["_combo"],
+            "precio_confirmado": confirmado,
+            "precio_desde": p["precio_desde"] if confirmado else None,
+            "imagen_principal": p["imagen_principal"],
+            "galeria": p["galeria"],
+            "imagen_modelo_ia": medio.get("imagen_modelo_ia"),
+            "imagen_recorte_3d": medio.get("imagen_recorte_3d"),
+            "variantes": [
+                {
+                    "id": v["id"],
+                    "talla": v["talla"],
+                    "precio_venta": v["precio_venta"] if confirmado else None,
+                    "disponible": v["disponible"],
+                }
+                for v in p["variantes"]
+            ],
+        })
+    return publicos, privados
+
+
+def guardar_json(ruta, datos):
+    with open(os.path.join(RAIZ, ruta), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=2)
+
+
+def extraer_catalogo():
+    cargar_env()
+    cfg = config()
+    ropa = leer_ropa(cfg["ropa"])
+    gorras = leer_gorras(cfg["gorras"])
+    for nombre, lote in (("ropa", ropa), ("gorras", gorras)):
+        if len(lote) < MIN_POR_PROVEEDOR:
+            raise SystemExit(f"Proveedor de {nombre}: solo {len(lote)} productos. No se actualiza el catálogo.")
+
+    publicos, privados = separar_privado(ropa + gorras, cargar_medios())
+    actualizado = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
+    guardar_json("catalogo.json", {
+        "actualizado": actualizado,
+        "total_productos": len(publicos),
+        "reglas_combo": {"gorras": {"unitario": 63000, "pack_2": 110000, "pack_3": 150000}},
+        "productos": publicos,
+    })
+    guardar_json("catalogo.privado.json", {"actualizado": actualizado, "productos": privados})
+
+
+if __name__ == "__main__":
+    extraer_catalogo()
