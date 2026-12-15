@@ -17,6 +17,8 @@ DIR_IMG = os.path.join(RAIZ, "img", "g")
 MIN_POR_PROVEEDOR = 50  # menos productos = algo falló; no se sobrescribe el catálogo
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 
+# Palabras clave de marca. Se buscan como palabras completas (nunca como pedazo de otra palabra:
+# "la" no debe encontrarse dentro de "blanca"). Los espacios aceptan también guion o nada ("off-white", "offwhite").
 MARCAS_CONOCIDAS = [
     ("Hugo Boss", ["hugo boss", "boss"]),
     ("Lacoste", ["lacoste"]),
@@ -26,18 +28,94 @@ MARCAS_CONOCIDAS = [
     ("Monastery", ["monastery"]),
     ("Amiri", ["amiri"]),
     ("Balenciaga", ["balenciaga"]),
-    ("Off-White", ["off-white", "off white"]),
+    ("Off-White", ["off white"]),
     ("Palm Angels", ["palm angels"]),
     ("Nike", ["nike", "jordan"]),
     ("Adidas", ["adidas"]),
-    ("New Era", ["new era", "ny", "la", "mlb", "yankees", "dodgers"]),
+    ("New Era", ["new era", "59fifty", "9fifty", "9forty", "39thirty"]),
     ("Goorin Bros", ["goorin"]),
-    ("Louis Vuitton", ["louis vuitton", "lv"]),
+    ("Louis Vuitton", ["louis vuitton"]),
     ("Gucci", ["gucci"]),
     ("Burberry", ["burberry"]),
     ("Prada", ["prada"]),
-    ("Polo Ralph Lauren", ["ralph lauren", "polo ralph"])
+    ("Polo Ralph Lauren", ["ralph lauren", "polo ralph"]),
+    ("Arc'teryx", ["arcteryx", "arc teryx", "arc'teryx"]),
+    ("The North Face", ["north face", "tnf"]),
+    ("Dsquared2", ["dsquared2", "dsquared", "dsquar2"]),
+    ("Calvin Klein", ["calvin klein"]),
+    ("Armani", ["armani", "emporio armani"]),
+    ("Versace", ["versace"]),
+    ("Dior", ["dior"]),
+    ("Chanel", ["chanel"]),
+    ("Carolina Herrera", ["carolina herrera"]),
+    ("Paco Rabanne", ["paco rabanne", "rabanne"]),
+    ("Jean Paul Gaultier", ["jean paul gaultier", "gaultier", "jpg"]),
+    ("Yves Saint Laurent", ["yves saint laurent", "ysl"]),
+    ("Tom Ford", ["tom ford"]),
+    ("Creed", ["creed"]),
+    ("Valentino", ["valentino"]),
+    ("Givenchy", ["givenchy"]),
+    ("Montblanc", ["montblanc", "mont blanc"]),
+    ("Azzaro", ["azzaro"]),
+    ("Dolce & Gabbana", ["dolce gabbana", "dolce & gabbana", "d&g"]),
+    ("Bvlgari", ["bvlgari", "bulgari"]),
+    ("Lattafa", ["lattafa"]),
+    ("Xerjoff", ["xerjoff"]),
+    ("Maison Margiela", ["margiela"]),
+    ("Puma", ["puma"]),
+    ("New Balance", ["new balance"]),
+    ("Under Armour", ["under armour"]),
+    ("On Running", ["on running", "on cloud"]),
+    ("Stüssy", ["stussy", "stüssy"]),
+    ("Carhartt", ["carhartt"]),
+    ("Essentials", ["fear of god", "essentials"]),
+    ("Chrome Hearts", ["chrome hearts"]),
+    ("Moncler", ["moncler"]),
+    ("Stone Island", ["stone island"]),
+    # Casas de perfume y sus líneas más conocidas (el nombre de la línea suele ir antes que la casa)
+    ("Le Labo", ["le labo"]),
+    ("Moschino", ["moschino"]),
+    ("Armaf", ["armaf"]),
+    ("Kayali", ["kayali"]),
+    ("Paris Hilton", ["paris hilton"]),
+    ("Ariana Grande", ["ariana grande"]),
+    ("Victoria's Secret", ["victoria's secret", "victorias secret"]),
+    ("Antonio Banderas", ["antonio banderas"]),
+    ("Al Haramain", ["al haramain"]),
+    ("Afnan", ["afnan"]),
+    ("Perry Ellis", ["perry ellis"]),
+    ("Rasasi", ["rasasi"]),
+    ("Maison Alhambra", ["maison alhambra"]),
+    ("Bharara", ["bharara", "baharara"]),
 ]
+# Líneas de perfume: solo cuentan en la categoría Perfumes (en ropa "Phantom" u "Odyssey" son otra cosa).
+MARCAS_SOLO_PERFUMES = [
+    ("Armaf", ["club de nuit", "odyssey"]),
+    ("Afnan", ["9pm"]),
+    ("Rasasi", ["hawas"]),
+    ("Lattafa", ["yara", "asad", "khamrah"]),
+    ("Armani", ["acqua di gio", "stronger with you"]),
+    ("Paco Rabanne", ["one million", "1 million", "invictus", "phantom"]),
+    ("Dior", ["sauvage"]),
+]
+# Si un perfume no trae casa reconocible no se presenta como producción propia.
+MARCA_PERFUME_DESCONOCIDA = "Otras casas"
+# Ligas y equipos: solo identifican New Era en gorras. "NY" y "LA" no se usan: en español "LA" es
+# un artículo ("Gorra LA FE") y en ropa son solo un estampado.
+MARCAS_SOLO_GORRAS = [
+    ("New Era", ["mlb", "nba", "nfl", "yankees", "dodgers", "lakers", "bulls", "red sox", "white sox", "mets", "cubs", "raiders"]),
+]
+MARCA_PROPIA = "Edición Ola Ole"
+
+
+def _patron_marca(clave):
+    partes = [re.escape(p) for p in clave.lower().split()]
+    return re.compile(r"(?<![\w&'])" + r"[\s\-]*".join(partes) + r"(?![\w&'])", re.I)
+
+
+_MARCAS = [(nombre, [_patron_marca(k) for k in claves]) for nombre, claves in MARCAS_CONOCIDAS]
+_MARCAS_GORRAS = [(nombre, [_patron_marca(k) for k in claves]) for nombre, claves in MARCAS_SOLO_GORRAS]
+_MARCAS_PERFUMES = [(nombre, [_patron_marca(k) for k in claves]) for nombre, claves in MARCAS_SOLO_PERFUMES]
 
 PALABRAS_URBANO = ["oversize", "cargo", "street", "urban", "hoodie", "buzo", "gorra", "cap", "tenis", "sneaker", "baggy", "acid", "estampad", "snapback", "trucker"]
 PALABRAS_CLASICO = ["polo", "lino", "oxford", "camisa", "perfume", "locion", "fragancia", "elegante", "clasic", "formal", "mocasin", "reloj"]
@@ -84,12 +162,32 @@ def config():
     }
 
 
-def detectar_marca(titulo, tags="", subcat=""):
-    texto = f"{titulo} {tags} {subcat}".lower()
-    for nombre_oficial, keywords in MARCAS_CONOCIDAS:
-        if any(k in texto for k in keywords):
-            return nombre_oficial
-    return "Edición Ola Ole"
+def _primera_marca(texto, tabla):
+    """Marca cuya palabra clave aparece primero en el texto (la más a la izquierda)."""
+    mejor, pos = None, None
+    for nombre, patrones in tabla:
+        for p in patrones:
+            m = p.search(texto)
+            if m and (pos is None or m.start() < pos):
+                mejor, pos = nombre, m.start()
+    return mejor
+
+
+def detectar_marca(titulo, tags="", subcat="", categoria=""):
+    """El título manda; luego subcategoría y etiquetas. Siglas de equipos solo cuentan en gorras."""
+    texto_apostrofe = lambda t: re.sub(r"[’`´]", "'", str(t or ""))
+    for texto in (titulo, subcat, tags):
+        texto = texto_apostrofe(texto)
+        if not texto.strip():
+            continue
+        marca = _primera_marca(texto, _MARCAS)
+        if not marca and categoria == "Gorras":
+            marca = _primera_marca(texto, _MARCAS_GORRAS)
+        if not marca and categoria == "Perfumes":
+            marca = _primera_marca(texto, _MARCAS_PERFUMES)
+        if marca:
+            return marca
+    return MARCA_PERFUME_DESCONOCIDA if categoria == "Perfumes" else MARCA_PROPIA
 
 
 def clasificar_linea(titulo, categoria, tags=""):
@@ -220,7 +318,7 @@ def leer_ropa(cfg):
             subcat = prod.get("product_type", "").strip().title() or cat
             items.append({
                 "id": str(prod["id"]),
-                "marca": detectar_marca(prod["title"], tags_str, subcat),
+                "marca": detectar_marca(prod["title"], tags_str, subcat, cat),
                 "titulo": prod["title"],
                 "slug": prod["handle"],
                 "categoria": cat,
@@ -278,7 +376,7 @@ def leer_gorras(cfg):
                 ref = p.get("referencia")
                 items.append({
                     "id": f"esc-{pid}",
-                    "marca": detectar_marca(nombre_raw, nom_seccion, nom_cat_limpio),
+                    "marca": detectar_marca(nombre_raw, nom_seccion, nom_cat_limpio, "Gorras"),
                     "titulo": f"Gorra {nombre_raw} Ref.{ref}" if ref else f"Gorra {nombre_raw}",
                     "slug": f"gorra-{pid}",
                     "categoria": "Gorras",
