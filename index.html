@@ -4,368 +4,495 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ola Ole — Lujo urbano</title>
-  <meta name="description" content="Ola Ole: colección urbana, gorras Brim, perfumes Escarlata y ropa deportiva Stay Fit. Envíos a toda Colombia." />
-  <meta name="theme-color" content="#0a0908" />
+  <meta name="description" content="Casa Ola Ole: colección urbana, gorras Brim, perfumes Escarlata y ropa deportiva Stay Fit. Precios a la vista y envíos a toda Colombia." />
+  <meta name="theme-color" content="#eeebe5" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0908'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' fill='%23c9a86a' text-anchor='middle'%3EO%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111010'/%3E%3Ccircle cx='23' cy='32' r='10' fill='none' stroke='%23eeebe5' stroke-width='4'/%3E%3Ccircle cx='41' cy='32' r='10' fill='none' stroke='%23eeebe5' stroke-width='4'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet" />
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet" />
   <script src="https://checkout.wompi.co/widget.js" defer></script>
   <style>
-    /* ===== Tokens ===== */
+    /* ===== Tokens: papel, tinta y un acento por casa ===== */
     :root {
-      --bg: #0a0908; --surface: #141210; --surface-2: #1c1916;
-      --text: #f4efe8; --muted: #b3a99b; --line: #2b2723; --line-2: #3d3731;
-      --acento: #c9a86a; --acento-txt: #0a0908;
-      --error: #ff8f80;
-      --serif: "Bodoni Moda", Didot, "Times New Roman", serif;
-      --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --papel: #eeebe5; --papel-2: #e4e0d8; --papel-3: #d9d4ca;
+      --tinta: #111010; --tinta-2: #2a2826; --gris: #5b5751; --linea: #cdc7bc;
+      --acento: #2b4a43; --error: #a3201c;
+      --fuente: "Archivo", "Helvetica Neue", Arial, sans-serif;
       --ease: cubic-bezier(0.23, 1, 0.32, 1);
-      --max: 1320px;
+      --ease-io: cubic-bezier(0.77, 0, 0.175, 1);
+      --max: 1440px;
+      --margen: clamp(18px, 4vw, 56px);
     }
-    [data-marca="brim"]      { --acento: #d6cbb4; }
-    [data-marca="escarlata"] { --acento: #e0525a; }
-    [data-marca="stayfit"]   { --acento: #bcd862; }
+    [data-marca="brim"]      { --acento: #6e5330; }
+    [data-marca="escarlata"] { --acento: #a8202a; }
+    [data-marca="stayfit"]   { --acento: #3d5f14; }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     [hidden] { display: none !important; }
-    html { font-size: 112.5%; -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    html { font-size: 112.5%; -webkit-text-size-adjust: 100%; }
     html:has(dialog[open]) { overflow: hidden; }
-    body { background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.5; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+    body { background: var(--papel); color: var(--tinta); font-family: var(--fuente); font-stretch: 100%; line-height: 1.5; overflow-x: hidden; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
     img { display: block; max-width: 100%; }
-    button, input, select { font: inherit; color: inherit; }
+    button, input, select, textarea { font: inherit; color: inherit; }
     button { cursor: pointer; background: none; border: 0; }
+    button, input, select, textarea { border-radius: 0; }
     a { color: inherit; }
-    :focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; }
+    :focus-visible { outline: 2px solid var(--tinta); outline-offset: 3px; }
+    ::selection { background: var(--tinta); color: var(--papel); }
     .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-    .salto { position: absolute; left: 12px; top: -80px; z-index: 100; background: var(--text); color: var(--bg); padding: 12px 18px; font-weight: 700; }
+    .salto { position: absolute; left: 12px; top: -80px; z-index: 100; background: var(--tinta); color: var(--papel); padding: 12px 18px; font-weight: 700; }
     .salto:focus { top: 12px; }
-    .envoltura { max-width: var(--max); margin: 0 auto; padding: 0 clamp(18px, 4vw, 48px); }
-    .kicker { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--acento); font-weight: 600; }
+    .envoltura { max-width: var(--max); margin: 0 auto; padding: 0 var(--margen); }
+    .kicker { font-size: 0.72rem; font-stretch: 112%; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 600; color: var(--gris); }
+    .kicker b { color: var(--acento); font-weight: 700; }
+    .ico { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.25; stroke-linecap: square; }
 
     /* ===== Botones ===== */
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 0 26px; font-weight: 600; font-size: 1rem; letter-spacing: 0.01em; text-decoration: none; transition: transform 160ms var(--ease), background-color 200ms var(--ease), border-color 200ms var(--ease), color 200ms var(--ease); }
-    .btn:active { transform: scale(0.97); }
-    .btn-primario { background: var(--text); color: var(--bg); }
-    .btn-primario:hover { background: var(--acento); color: var(--acento-txt); }
-    .btn-secundario { border: 1px solid var(--line-2); color: var(--text); }
-    .btn-secundario:hover { border-color: var(--text); }
-    .btn-wa { background: #1fae55; color: #fff; }
-    .btn-wa:hover { background: #22c25e; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 56px; padding: 0 28px; font-weight: 600; font-size: 0.95rem; font-stretch: 108%; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; transition: transform 160ms var(--ease), background-color 220ms var(--ease), color 220ms var(--ease), border-color 220ms var(--ease); }
+    .btn:active { transform: scale(0.98); }
+    .btn:disabled { opacity: 0.5; cursor: wait; }
+    .btn-primario { background: var(--tinta); color: var(--papel); }
+    .btn-primario:hover { background: var(--acento); }
+    .btn-secundario { border: 1px solid var(--tinta); }
+    .btn-secundario:hover { background: var(--tinta); color: var(--papel); }
+    .btn-wa { background: #0f5132; color: #fff; }
+    .btn-wa:hover { background: #0b3f27; }
     .btn-ancho { width: 100%; }
-    .enlace { text-decoration: underline; text-underline-offset: 4px; color: var(--text); font-weight: 600; }
+    .btn .flecha { width: 18px; height: 18px; transition: transform 220ms var(--ease); }
+    .btn:hover .flecha { transform: translateX(4px); }
+    .enlace { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; font-weight: 600; color: inherit; }
 
-    /* ===== Aviso + cabecera ===== */
-    .aviso { background: var(--surface); border-bottom: 1px solid var(--line); text-align: center; font-size: 0.8rem; padding: 9px 16px; color: var(--muted); }
-    .aviso strong { color: var(--text); font-weight: 600; }
-    .cabecera { position: sticky; top: 0; z-index: 40; background: rgb(10 9 8 / 0.9); backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
-    .cab-fila { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
-    .logo { font-family: var(--serif); font-size: 1.65rem; font-weight: 600; letter-spacing: 0.14em; text-decoration: none; }
-    .cab-acciones { display: flex; gap: 6px; align-items: center; }
-    .btn-cab { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 14px; font-weight: 600; font-size: 0.9rem; text-decoration: none; border: 1px solid transparent; transition: border-color 200ms var(--ease); }
-    .btn-cab:hover { border-color: var(--line-2); }
-    .btn-cab svg { width: 22px; height: 22px; flex: none; }
-    .btn-carrito { background: var(--text); color: var(--bg); }
-    .btn-carrito:hover { background: var(--acento); color: var(--acento-txt); border-color: transparent; }
-    .contador { min-width: 24px; height: 24px; padding: 0 6px; border-radius: 12px; background: var(--bg); color: var(--text); font-size: 0.78rem; display: inline-grid; place-items: center; font-variant-numeric: tabular-nums; }
+    /* ===== Progreso de lectura y ticker ===== */
+    .progreso { position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 70; pointer-events: none; }
+    .progreso span { display: block; height: 100%; background: var(--acento); transform: scaleX(0); transform-origin: left; }
+    .ticker { background: var(--tinta); color: var(--papel); overflow: hidden; font-size: 0.74rem; font-stretch: 112%; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 500; }
+    .ticker-pista { display: flex; width: max-content; animation: ticker 48s linear infinite; }
+    .ticker:hover .ticker-pista { animation-play-state: paused; }
+    .ticker ul { display: flex; list-style: none; }
+    .ticker li { display: flex; align-items: center; gap: 28px; padding: 11px 28px 11px 0; white-space: nowrap; }
+    .ticker li::after { content: ""; width: 5px; height: 5px; background: var(--papel); opacity: 0.5; }
+    @keyframes ticker { to { transform: translateX(-50%); } }
+
+    /* ===== Cabecera ===== */
+    .cabecera { position: sticky; top: 0; z-index: 40; background: rgb(238 235 229 / 0.92); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--linea); }
+    .cab-fila { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 24px; min-height: 68px; }
+    .logo { display: inline-flex; align-items: center; min-height: 48px; font-weight: 800; font-stretch: 125%; font-size: 1.2rem; letter-spacing: 0.08em; text-decoration: none; white-space: nowrap; }
+    .verticales { display: flex; justify-content: center; gap: 4px; }
+    .vert { position: relative; display: inline-flex; align-items: center; min-height: 48px; padding: 0 14px; text-decoration: none; font-size: 0.8rem; font-stretch: 112%; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: var(--gris); transition: color 200ms var(--ease); white-space: nowrap; }
+    .vert::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 10px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform 320ms var(--ease); }
+    .vert:hover { color: var(--tinta); }
+    .vert:hover::after { transform: scaleX(1); transform-origin: left; }
+    .vert[aria-current="page"] { color: var(--tinta); }
+    .vert[aria-current="page"]::after { transform: scaleX(1); background: var(--acento); height: 2px; }
+    .cab-acciones { display: flex; gap: 2px; align-items: center; justify-content: flex-end; }
+    .btn-cab { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 12px; font-weight: 600; font-size: 0.8rem; font-stretch: 108%; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; }
+    .btn-cab:hover { text-decoration: underline; text-underline-offset: 5px; }
+    .btn-carrito { background: var(--tinta); color: var(--papel); padding: 0 16px; }
+    .btn-carrito:hover { background: var(--acento); text-decoration: none; }
+    .contador { min-width: 22px; height: 22px; padding: 0 5px; background: var(--papel); color: var(--tinta); font-size: 0.72rem; display: inline-grid; place-items: center; font-variant-numeric: tabular-nums; letter-spacing: 0; }
     .contador.pulso { animation: pulso 420ms var(--ease); }
-    @keyframes pulso { 40% { transform: scale(1.3); } }
-    .logo { white-space: nowrap; }
-    @media (max-width: 560px) {
-      .btn-cab .txt-opc { display: none; }
-      .logo { font-size: 1.2rem; letter-spacing: 0.1em; }
-      .btn-cab { padding: 0 10px; }
+    @keyframes pulso { 40% { transform: scale(1.28); } }
+    @media (max-width: 1060px) {
+      .cab-fila { grid-template-columns: 1fr auto; }
+      .verticales { grid-column: 1 / -1; order: 3; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 calc(var(--margen) * -1); padding: 0 calc(var(--margen) - 14px); border-top: 1px solid var(--linea); }
+      .verticales::-webkit-scrollbar { display: none; }
     }
-    @media (max-width: 400px) { #btn-ayuda .txt-ayuda { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } }
+    @media (max-width: 620px) { .btn-cab .txt-opc { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .btn-cab { padding: 0 10px; } .logo { font-size: 1.05rem; } .cab-fila { gap: 8px 12px; } .btn-carrito { padding: 0 12px; } }
+    @media (max-width: 440px) { #btn-buscar { display: none; } } /* el buscador está en el catálogo; así el carrito conserva su texto */
 
-    .verticales { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding-bottom: 10px; }
-    .verticales::-webkit-scrollbar { display: none; }
-    .vert { flex: none; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: 58px; padding: 6px 16px; text-decoration: none; border-bottom: 2px solid transparent; transition: border-color 200ms var(--ease), opacity 200ms var(--ease); opacity: 0.72; }
-    .vert:hover { opacity: 1; }
-    .vert[aria-current="page"] { opacity: 1; border-bottom-color: var(--acento); }
-    .vert-nombre { font-family: var(--serif); font-size: 1.08rem; font-weight: 600; line-height: 1.15; white-space: nowrap; }
-    .vert-nombre small { font-family: var(--sans); font-size: 0.68rem; font-weight: 500; color: var(--muted); letter-spacing: 0.04em; }
-    .vert-sub { font-size: 0.72rem; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; }
+    /* ===== Revelado coreografiado ===== */
+    .l { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+    .l > span { display: inline-block; transform: translateY(108%); transition: transform 1000ms var(--ease) calc(var(--i, 0) * 90ms + 80ms); }
+    .listo .l > span { transform: none; }
+    .c { display: inline-block; transform: translateY(102%); transition: transform 1100ms var(--ease) calc(var(--i, 0) * 45ms + 200ms); }
+    .listo .c { transform: none; }
+    .c.esp { width: 0.2em; }
+    .aparece { opacity: 0; transform: translateY(18px); transition: opacity 700ms var(--ease) var(--d, 0ms), transform 900ms var(--ease) var(--d, 0ms); }
+    .listo .aparece, .aparece.visto { opacity: 1; transform: none; }
+    .telon { clip-path: inset(100% 0 0 0); transition: clip-path 1200ms var(--ease-io) var(--d, 0ms); }
+    .listo .telon, .telon.visto { clip-path: inset(0 0 0 0); }
 
     /* ===== Hero ===== */
-    .hero { display: grid; grid-template-columns: 1fr; gap: 28px; padding-top: clamp(28px, 6vw, 72px); padding-bottom: clamp(36px, 6vw, 80px); align-items: center; }
-    @media (min-width: 900px) { .hero { grid-template-columns: 1.05fr 1fr; gap: 56px; } }
-    .hero-titulo { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, 7.4vw, 5.6rem); line-height: 0.98; letter-spacing: -0.02em; margin: 18px 0 22px; text-wrap: balance; }
-    .hero-titulo em { font-style: italic; color: var(--acento); }
-    .hero-sub { font-size: 1.12rem; color: var(--muted); max-width: 34ch; }
+    .hero { padding-top: clamp(28px, 5vw, 72px); overflow: hidden; }
+    .hero-grid { display: grid; gap: 32px; align-items: end; }
+    @media (min-width: 980px) { .hero-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 24px; } .hero-texto { grid-column: 1 / 7; padding-bottom: 40px; } .hero-fig { grid-column: 7 / 13; } }
+    .hero-titulo { font-weight: 800; font-stretch: 75%; font-size: clamp(3rem, 8.2vw, 8.4rem); line-height: 0.88; letter-spacing: -0.015em; text-transform: uppercase; margin: 20px 0 26px; }
+    .hero-titulo em { font-style: italic; font-weight: 300; font-stretch: 100%; text-transform: none; letter-spacing: -0.03em; color: var(--acento); }
+    .hero-sub { font-size: 1.08rem; color: var(--tinta-2); max-width: 38ch; }
     .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-    .hero-visual { position: relative; }
-    .escenario { position: relative; aspect-ratio: 4 / 5; background: radial-gradient(120% 80% at 50% 38%, #24201c 0%, #121110 55%, var(--bg) 100%); border: 1px solid var(--line); overflow: hidden; }
-    .escenario .respaldo { position: absolute; inset: 12% 14% 18%; width: 72%; height: 70%; object-fit: contain; transition: opacity 400ms var(--ease); }
-    .escenario .respaldo.fuera { opacity: 0; }
-    .escenario::after { content: ""; position: absolute; left: 18%; right: 18%; bottom: 10%; height: 7%; border-radius: 50%; background: radial-gradient(closest-side, rgb(0 0 0 / 0.65), transparent); pointer-events: none; }
-    .escenario.con-3d::after { display: none; }
-    .lienzo-3d { position: absolute; inset: 0; width: 100% !important; height: 100% !important; cursor: grab; touch-action: none; }
-    .lienzo-3d:active { cursor: grabbing; }
-    .hero-pie { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 14px; }
-    .hero-pie p { font-size: 0.88rem; color: var(--muted); }
-    .hero-pie strong { color: var(--text); font-weight: 600; display: block; }
+    .hero-fig { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: end; }
+    .marco { position: relative; aspect-ratio: 4 / 5; background: var(--papel-2); overflow: hidden; }
+    /* A sangre: la foto llena el marco 4:5 y desaparece la "caja" gris de la foto de mayorista */
+    .marco img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-foto { grid-column: 2 / 7; grid-row: 1; }
+    .hero-foto-2 { grid-column: 1 / 3; grid-row: 1; align-self: end; margin-bottom: 12%; z-index: 2; box-shadow: 0 0 0 10px var(--papel); will-change: transform; }
+    .hero-fig figcaption { grid-column: 2 / 7; display: flex; justify-content: space-between; gap: 16px; padding-top: 12px; font-size: 0.82rem; color: var(--gris); }
+    .hero-fig figcaption strong { color: var(--tinta); font-weight: 600; display: block; }
+    .hero-fig figcaption button { text-align: left; }
+    @media (max-width: 979px) { .hero-foto-2 { display: none; } .hero-foto, .hero-fig figcaption { grid-column: 1 / -1; } }
+    .gigante { display: block; white-space: nowrap; font-weight: 900; font-stretch: 62%; line-height: 0.8; letter-spacing: -0.02em; text-transform: uppercase; overflow: hidden; padding-top: 0.04em; user-select: none; }
+    .hero .gigante { margin-top: clamp(28px, 4vw, 56px); color: var(--tinta); }
+    .hero .gigante .c:nth-child(odd) { color: var(--tinta); }
 
-    /* ===== Combo Brim (gorras) ===== */
-    .combo { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
-    .combo-grid { display: grid; grid-template-columns: 1fr; padding-top: 28px; padding-bottom: 28px; gap: 18px; align-items: center; }
-    @media (min-width: 900px) { .combo-grid { grid-template-columns: 1.1fr 2fr; } }
-    .combo h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.1; }
-    .combo-ops { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    .combo-op { border: 1px solid var(--line-2); padding: 16px 14px; }
-    .combo-op.destacado { border-color: var(--acento); }
-    .combo-op .n { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; }
-    .combo-op .p { font-family: var(--serif); font-size: clamp(1.2rem, 2.6vw, 1.6rem); font-weight: 600; margin: 4px 0; font-variant-numeric: tabular-nums; }
-    .combo-op .e { font-size: 0.82rem; }
-    .combo-op.destacado .e { color: var(--acento); font-weight: 600; }
+    /* ===== Combo Brim ===== */
+    .combo { background: var(--tinta); color: var(--papel); }
+    .combo-grid { display: grid; gap: 28px; padding-top: clamp(48px, 7vw, 96px); padding-bottom: clamp(48px, 7vw, 96px); }
+    @media (min-width: 980px) { .combo-grid { grid-template-columns: 5fr 7fr; align-items: end; } }
+    .combo .kicker { color: #b9b2a6; }
+    .combo h2 { font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: clamp(2.4rem, 5.4vw, 4.8rem); line-height: 0.9; margin-top: 16px; }
+    .combo h2 em { font-style: italic; font-weight: 300; font-stretch: 100%; text-transform: none; }
+    .combo-nota { margin-top: 18px; color: #c9c2b6; max-width: 40ch; }
+    .combo-ops { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #3a3734; }
+    .combo-op { padding: 22px 16px 4px 0; border-right: 1px solid #3a3734; padding-left: 16px; }
+    .combo-op:first-child { padding-left: 0; }
+    .combo-op:last-child { border-right: 0; }
+    .combo-op .n { font-weight: 900; font-stretch: 62%; font-size: clamp(4rem, 9vw, 8rem); line-height: 0.85; font-variant-numeric: tabular-nums; }
+    .combo-op .u { font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: #b9b2a6; margin-top: 6px; }
+    .combo-op .p { font-size: clamp(1rem, 2vw, 1.3rem); font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 14px; }
+    .combo-op .e { font-size: 0.82rem; color: #c9c2b6; }
+    .combo-op.destacado .e { color: var(--papel); font-weight: 600; }
+
+    /* ===== Compromisos ===== */
+    .compromisos { padding-top: clamp(56px, 8vw, 120px); padding-bottom: clamp(24px, 4vw, 48px); }
+    .compromisos h2 { font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: clamp(2rem, 4.6vw, 4rem); line-height: 0.92; max-width: 16ch; }
+    .compromisos h2 em { font-style: italic; font-weight: 300; font-stretch: 100%; text-transform: none; color: var(--acento); }
+    .lista-comp { list-style: none; margin-top: clamp(28px, 4vw, 56px); border-top: 1px solid var(--tinta); }
+    .lista-comp li { display: grid; grid-template-columns: 56px 1fr; gap: 8px 24px; padding: 22px 0; border-bottom: 1px solid var(--linea); }
+    @media (min-width: 860px) { .lista-comp li { grid-template-columns: 90px 4fr 7fr; align-items: baseline; } }
+    .lista-comp .num { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em; color: var(--gris); font-variant-numeric: tabular-nums; }
+    .lista-comp h3 { font-size: 1.15rem; font-weight: 700; font-stretch: 100%; }
+    .lista-comp p { color: var(--tinta-2); grid-column: 2; }
+    @media (min-width: 860px) { .lista-comp p { grid-column: 3; } }
 
     /* ===== Catálogo ===== */
-    .catalogo { padding-top: clamp(40px, 6vw, 72px); padding-bottom: 80px; }
-    .cat-cab { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 22px; }
-    .cat-cab h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.05; }
-    .cat-cab p { color: var(--muted); font-size: 0.92rem; }
-    .filtros { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 14px; }
+    .catalogo { padding-top: clamp(48px, 6vw, 96px); padding-bottom: 96px; }
+    .cat-cab { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 24px; margin-bottom: 28px; }
+    .cat-cab h2 { font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: clamp(2.2rem, 5vw, 4.4rem); line-height: 0.9; }
+    .cat-cab p { color: var(--gris); font-size: 0.86rem; letter-spacing: 0.08em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
+    .filtros { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 8px; }
     @media (min-width: 760px) { .filtros { grid-template-columns: 2fr 1fr 1fr; } }
-    .campo { display: flex; flex-direction: column; gap: 6px; font-size: 0.82rem; color: var(--muted); font-weight: 500; }
-    .campo input, .campo select { min-height: 54px; background: var(--surface); border: 1px solid var(--line-2); padding: 0 16px; font-size: 1rem; color: var(--text); border-radius: 0; appearance: none; transition: border-color 200ms var(--ease); }
-    .campo select { background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%); background-position: calc(100% - 22px) 52%, calc(100% - 16px) 52%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 40px; }
-    .campo input:focus, .campo select:focus { border-color: var(--text); outline: none; }
-    .campo input::placeholder { color: #857c71; }
-    .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 4px 0 18px; }
+    .campo { display: flex; flex-direction: column; gap: 6px; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gris); font-weight: 600; }
+    .campo input, .campo select { min-height: 54px; background: transparent; border: 0; border-bottom: 1px solid var(--tinta); padding: 0 4px; font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--tinta); border-radius: 0; appearance: none; font-weight: 400; }
+    .campo select { background-image: linear-gradient(45deg, transparent 50%, var(--tinta) 50%), linear-gradient(135deg, var(--tinta) 50%, transparent 50%); background-position: calc(100% - 14px) 52%, calc(100% - 8px) 52%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 32px; }
+    .campo input:focus, .campo select:focus { outline: none; border-bottom-width: 2px; }
+    .campo input::placeholder { color: #7d776e; }
+    .chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 16px 0 26px; }
     .chips::-webkit-scrollbar { display: none; }
-    .chip { flex: none; min-height: 46px; padding: 0 18px; border: 1px solid var(--line-2); font-size: 0.9rem; font-weight: 500; transition: background-color 200ms var(--ease), border-color 200ms var(--ease), color 200ms var(--ease); }
-    .chip:hover { border-color: var(--text); }
-    .chip[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+    .chip { flex: none; min-height: 44px; padding: 0 16px; border: 1px solid var(--linea); font-size: 0.82rem; font-weight: 500; transition: background-color 200ms var(--ease), border-color 200ms var(--ease), color 200ms var(--ease); }
+    .chip:hover { border-color: var(--tinta); }
+    .chip[aria-pressed="true"] { background: var(--tinta); color: var(--papel); border-color: var(--tinta); }
     .chip span { opacity: 0.6; margin-left: 6px; font-variant-numeric: tabular-nums; }
 
-    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 14px; }
-    @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 20px; } }
-    @media (min-width: 1100px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 12px; }
+    @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 20px; } }
+    @media (min-width: 1180px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
     .tarjeta { display: flex; flex-direction: column; cursor: pointer; }
-    .t-media { position: relative; aspect-ratio: 4 / 5; background: var(--surface-2); overflow: hidden; }
-    .t-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 700ms var(--ease), opacity 400ms var(--ease); }
-    .t-media img.alt { opacity: 0; }
+    .tarjeta.aparece { transition-delay: calc(var(--k, 0) * 60ms); }
+    .t-media { position: relative; }
+    .t-media .marco img { position: absolute; inset: 0; transition: transform 900ms var(--ease), opacity 500ms var(--ease); }
+    .t-media .marco img.alt { opacity: 0; }
     @media (hover: hover) {
-      .tarjeta:hover .t-media img:first-child { transform: scale(1.035); }
-      .tarjeta:hover .t-media img.alt { opacity: 1; }
+      .tarjeta:hover .marco img:first-child { transform: scale(1.04); }
+      .tarjeta:hover .marco img.alt { opacity: 1; }
+      .tarjeta:hover .marco.doble img:first-child { opacity: 0; }
     }
-    .sello { position: absolute; left: 10px; top: 10px; background: var(--acento); color: var(--acento-txt); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 5px 9px; }
-    .t-info { display: flex; flex-direction: column; gap: 4px; padding-top: 14px; flex: 1; }
-    .t-marca { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
-    .t-titulo { font-size: 0.98rem; font-weight: 500; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .t-precio { font-size: 1.05rem; font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 2px; }
-    .por-confirmar { font-size: 0.88rem; font-weight: 500; color: var(--muted); }
-    .t-btn { margin-top: 10px; min-height: 50px; padding: 0 14px; font-size: 0.92rem; }
-    .vacio { text-align: center; padding: 60px 20px; color: var(--muted); }
+    @media (hover: none) {
+      .marco.doble { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+      .marco.doble::-webkit-scrollbar { display: none; }
+      .t-media .marco.doble img { position: relative; flex: 0 0 100%; scroll-snap-align: start; opacity: 1; }
+      .puntos { display: flex; }
+    }
+    .puntos { display: none; position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); gap: 5px; pointer-events: none; }
+    .puntos i { width: 5px; height: 5px; background: var(--tinta); opacity: 0.3; }
+    .puntos i:first-child { opacity: 0.9; }
+    .sello { position: absolute; left: 0; top: 0; background: var(--tinta); color: var(--papel); font-size: 0.64rem; font-weight: 700; font-stretch: 112%; letter-spacing: 0.12em; text-transform: uppercase; padding: 6px 9px; z-index: 2; }
+    .t-info { display: grid; gap: 3px; padding-top: 14px; }
+    .t-marca { font-size: 0.68rem; font-stretch: 112%; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gris); font-weight: 600; }
+    .t-titulo { font-size: 0.95rem; font-weight: 500; line-height: 1.3; }
+    .t-titulo button { min-height: 44px; text-align: left; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .t-precio { font-size: 1rem; font-weight: 700; font-variant-numeric: tabular-nums; margin-top: 2px; }
+    .por-confirmar { font-size: 0.86rem; font-weight: 600; color: var(--tinta-2); }
+    .t-tallas { font-size: 0.76rem; color: var(--gris); letter-spacing: 0.06em; }
+    .vacio { padding: 60px 0; color: var(--gris); }
     .vacio .btn { margin-top: 16px; }
-    .mas { display: flex; margin: 48px auto 0; }
+    .mas { display: flex; margin: 56px auto 0; }
 
     /* ===== Pie ===== */
-    .pie { border-top: 1px solid var(--line); padding: 56px 0 120px; color: var(--muted); font-size: 0.92rem; }
-    .pie-grid { display: grid; gap: 32px; grid-template-columns: 1fr; }
+    .pie { background: var(--tinta); color: #c9c2b6; padding: clamp(56px, 7vw, 96px) 0 0; font-size: 0.92rem; overflow: hidden; }
+    .pie-grid { display: grid; gap: 36px; grid-template-columns: 1fr; }
     @media (min-width: 760px) { .pie-grid { grid-template-columns: 1fr 1fr; } }
-    @media (min-width: 1040px) { .pie-grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; } }
-    .pie .logo { color: var(--text); display: inline-block; margin-bottom: 10px; }
-    .pie h3 { color: var(--text); font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 12px; }
-    .pie ul { list-style: none; display: grid; gap: 8px; }
-    .pie a { text-decoration: none; }
-    .pie a:hover { color: var(--text); }
+    @media (min-width: 1060px) { .pie-grid { grid-template-columns: 1.5fr 1fr 1fr 1.2fr; } }
+    .pie h3 { color: var(--papel); font-size: 0.72rem; font-stretch: 112%; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 14px; }
+    .pie ul { list-style: none; display: grid; gap: 4px; }
+    .pie a, .pie-legal { text-decoration: none; display: inline-flex; min-height: 36px; align-items: center; text-align: left; }
+    .pie a:hover, .pie-legal:hover { color: var(--papel); text-decoration: underline; text-underline-offset: 4px; }
+    .pie-intro p { max-width: 34ch; color: var(--papel); font-size: 1.05rem; }
+    .pie-legal-aviso { border-top: 1px solid #34312e; margin-top: 44px; padding-top: 20px; font-size: 0.82rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    .pie-legal-aviso a { text-decoration: underline; text-underline-offset: 3px; display: inline; min-height: 0; }
+    .pie .gigante { color: var(--papel); margin-top: 32px; margin-bottom: -0.1em; }
 
-    .pie-legal { color: var(--muted); text-align: left; padding: 4px 0; min-height: 32px; }
-    .pie-legal:hover { color: var(--text); text-decoration: underline; text-underline-offset: 4px; }
-    .pie-legal-aviso { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 20px; font-size: 0.84rem; color: var(--muted); }
-    .pie-legal-aviso a { text-decoration: underline; text-underline-offset: 3px; }
+    /* ===== Diálogos ===== */
+    dialog { background: none; border: 0; padding: 0; color: inherit; max-width: none; max-height: none; }
+    dialog::backdrop { background: rgb(17 16 16 / 0.55); }
+    .cerrar { position: absolute; top: 10px; right: 10px; z-index: 5; width: 48px; height: 48px; display: grid; place-items: center; background: var(--papel); border: 1px solid var(--tinta); }
+    .cerrar:hover { background: var(--tinta); color: var(--papel); }
+    @keyframes aparecer { from { opacity: 0; transform: translateY(16px); } }
 
-    /* ===== Documentos legales ===== */
-    .legal { width: min(760px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; background: var(--surface); border: 1px solid var(--line); overflow: auto; position: relative; }
-    .legal[open] { animation: aparecer 320ms var(--ease); }
-    .legal-cuerpo { padding: clamp(28px, 5vw, 52px); padding-top: 64px; line-height: 1.65; color: var(--muted); }
+    .legal { width: min(760px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; background: var(--papel); overflow: auto; position: relative; }
+    .legal[open] { animation: aparecer 360ms var(--ease); }
+    .legal-cuerpo { padding: clamp(28px, 5vw, 56px); padding-top: 68px; line-height: 1.65; color: var(--tinta-2); }
     .legal-cuerpo:focus { outline: none; }
-    .legal-cuerpo h2 { font-family: "Bodoni Moda", Georgia, serif; color: var(--text); font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.15; margin-bottom: 6px; }
-    .legal-cuerpo .vigencia { font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 24px; }
-    .legal-cuerpo h3 { color: var(--text); font-size: 1rem; margin: 26px 0 8px; }
+    .legal-cuerpo h2 { font-weight: 800; font-stretch: 75%; text-transform: uppercase; color: var(--tinta); font-size: clamp(1.8rem, 4.4vw, 2.6rem); line-height: 0.95; margin-bottom: 10px; }
+    .legal-cuerpo .vigencia { font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gris); margin-bottom: 24px; }
+    .legal-cuerpo h3 { color: var(--tinta); font-size: 1rem; margin: 26px 0 8px; }
     .legal-cuerpo p, .legal-cuerpo li { font-size: 0.97rem; }
     .legal-cuerpo ul { padding-left: 1.2em; display: grid; gap: 6px; }
-    .legal-cuerpo a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
-    .legal-cuerpo strong { color: var(--text); }
-    @media (max-width: 640px) { .legal { width: 100vw; max-height: 100dvh; height: 100dvh; border: 0; } }
+    .legal-cuerpo a { color: var(--tinta); text-decoration: underline; text-underline-offset: 3px; }
+    .legal-cuerpo strong { color: var(--tinta); }
+    @media (max-width: 640px) { .legal { width: 100vw; max-height: 100dvh; height: 100dvh; } }
 
-    /* ===== Aceptación en checkout ===== */
-    .acepto { display: grid; grid-template-columns: 28px 1fr; gap: 10px 12px; align-items: start; margin-top: 20px; padding: 16px; border: 1px solid var(--line-2); }
-    .acepto input { width: 24px; height: 24px; margin-top: 2px; accent-color: var(--acento, var(--text)); cursor: pointer; }
-    .acepto label { font-size: 0.92rem; line-height: 1.5; cursor: pointer; }
+    /* ===== Ficha lookbook ===== */
+    .ficha { width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; background: var(--papel); overflow: auto; position: relative; overscroll-behavior: contain; }
+    .ficha[open] { animation: aparecer 420ms var(--ease); }
+    .ficha .cerrar { position: fixed; top: 14px; right: 14px; }
+    .ficha-grid { display: grid; grid-template-columns: 1fr; min-height: 100%; }
+    @media (min-width: 980px) { .ficha-grid { grid-template-columns: 7fr 5fr; } .ficha-info { position: sticky; top: 0; align-self: start; max-height: 100dvh; overflow: auto; } }
+    .ficha-media { position: relative; background: var(--papel-2); }
+    .tipo-foto { position: absolute; top: 14px; left: 14px; z-index: 3; display: inline-flex; background: var(--papel); border: 1px solid var(--tinta); }
+    .tipo-foto button { min-height: 44px; padding: 0 16px; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+    .tipo-foto button[aria-pressed="true"] { background: var(--tinta); color: var(--papel); }
+    .galeria { display: grid; gap: 2px; }
+    .g-item { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: var(--papel-2); cursor: zoom-in; }
+    .g-item img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; padding: 5%; transition: transform 260ms var(--ease); }
+    .g-item img.cubre { object-fit: cover; padding: 0; mix-blend-mode: normal; }
+    .g-item .pista-zoom { position: absolute; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 8px; background: var(--papel); padding: 8px 12px; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; pointer-events: none; transition: opacity 200ms var(--ease); }
+    .g-item.lupa .pista-zoom { opacity: 0; }
+    .galeria-cuenta { display: none; }
+    @media (max-width: 979px) {
+      .galeria { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; gap: 0; }
+      .galeria::-webkit-scrollbar { display: none; }
+      .g-item { flex: 0 0 100%; scroll-snap-align: start; }
+      .galeria-cuenta { display: block; position: absolute; left: 14px; bottom: 14px; background: var(--papel); padding: 6px 10px; font-size: 0.76rem; font-weight: 600; font-variant-numeric: tabular-nums; z-index: 2; }
+    }
+    .glb { padding: 14px; border-top: 1px solid var(--linea); }
+    .glb model-viewer { width: 100%; aspect-ratio: 1; background: var(--papel-2); }
+    .ficha-info { padding: clamp(28px, 4vw, 56px); padding-top: clamp(28px, 5vw, 80px); display: flex; flex-direction: column; gap: 20px; }
+    .ficha-info h2 { font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: clamp(2rem, 3.6vw, 3.2rem); line-height: 0.92; padding-right: 48px; }
+    .ficha-precio { font-size: 1.45rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .ficha-precio.por-confirmar { font-size: 1.05rem; }
+    .selector { border: 0; display: grid; gap: 10px; }
+    .selector legend { display: flex; justify-content: space-between; width: 100%; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 10px; }
+    .selector legend output { color: var(--gris); letter-spacing: 0.04em; text-transform: none; font-size: 0.86rem; font-weight: 500; }
+    .ops { display: flex; flex-wrap: wrap; gap: 6px; }
+    .op { position: relative; }
+    .op input { position: absolute; opacity: 0; pointer-events: none; }
+    .op span { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-height: 50px; min-width: 58px; padding: 6px 14px; border: 1px solid var(--linea); font-weight: 600; font-size: 0.9rem; text-align: center; transition: border-color 160ms var(--ease), background-color 160ms var(--ease), color 160ms var(--ease); cursor: pointer; }
+    .op span:hover { border-color: var(--tinta); }
+    .op span small { font-weight: 500; color: var(--gris); font-size: 0.72rem; }
+    .op input:checked + span { border-color: var(--tinta); background: var(--tinta); color: var(--papel); }
+    .op input:checked + span small { color: var(--papel); }
+    .op input:disabled + span { opacity: 0.35; text-decoration: line-through; cursor: not-allowed; }
+    .op input:focus-visible + span { outline: 2px solid var(--tinta); outline-offset: 2px; }
+    .combo-sel .op span { min-width: 0; flex: 1; width: 100%; }
+    .combo-sel .ops { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .btn-guia { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.06em; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; align-self: flex-start; }
+    .aviso-error { color: var(--error); font-size: 0.9rem; font-weight: 600; min-height: 1.4em; }
+    .aviso-error:empty { min-height: 0; }
+    .notas { list-style: none; display: grid; border-top: 1px solid var(--tinta); font-size: 0.9rem; color: var(--tinta-2); }
+    .notas li { display: grid; grid-template-columns: 22px 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--linea); }
+    .notas .ico { width: 20px; height: 20px; margin-top: 1px; }
+    .notas strong { color: var(--tinta); }
+
+    /* ===== Zoom de detalle ===== */
+    .zoom { width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; background: var(--papel-2); overflow: hidden; }
+    .zoom-lienzo { position: absolute; inset: 0; overflow: hidden; touch-action: none; cursor: grab; display: grid; place-items: center; }
+    .zoom-lienzo:active { cursor: grabbing; }
+    .zoom-lienzo img { max-width: 100%; max-height: 100%; object-fit: contain; mix-blend-mode: multiply; transform-origin: center; will-change: transform; user-select: none; -webkit-user-drag: none; }
+    .zoom-ctrl { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); display: flex; align-items: center; background: var(--papel); border: 1px solid var(--tinta); }
+    .zoom-ctrl button { min-width: 52px; min-height: 52px; display: grid; place-items: center; padding: 0 14px; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    .zoom-ctrl button:hover { background: var(--tinta); color: var(--papel); }
+    .zoom-ctrl output { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; font-weight: 600; font-size: 0.86rem; }
+    .zoom-ctrl .sep { width: 1px; align-self: stretch; background: var(--linea); }
+
+    /* ===== Guía de tallas ===== */
+    .guia { width: min(720px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; background: var(--papel); overflow: auto; position: relative; }
+    .guia[open] { animation: aparecer 360ms var(--ease); }
+    .guia-cuerpo { padding: clamp(28px, 5vw, 52px); padding-top: 68px; display: grid; gap: 22px; }
+    .guia h2 { font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: clamp(1.8rem, 4.4vw, 2.6rem); line-height: 0.95; }
+    .pestanas { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pestanas button { min-height: 44px; padding: 0 16px; border: 1px solid var(--linea); font-size: 0.82rem; font-weight: 600; }
+    .pestanas button[aria-selected="true"] { background: var(--tinta); color: var(--papel); border-color: var(--tinta); }
+    .horma { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--tinta); }
+    .horma button { min-height: 52px; font-weight: 600; font-size: 0.86rem; border-right: 1px solid var(--tinta); }
+    .horma button:last-child { border-right: 0; }
+    .horma button[aria-pressed="true"] { background: var(--tinta); color: var(--papel); }
+    .reco { display: grid; gap: 12px; padding: 18px; background: var(--papel-2); }
+    .reco label { font-size: 0.74rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; }
+    .reco select { min-height: 50px; border: 1px solid var(--tinta); background: var(--papel); padding: 0 12px; border-radius: 0; }
+    .reco output { font-size: 1.05rem; }
+    .reco output strong { font-size: 1.4rem; font-weight: 800; }
+    .tabla { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: 0.92rem; }
+    .tabla th, .tabla td { text-align: left; padding: 12px 8px; border-bottom: 1px solid var(--linea); }
+    .tabla th { font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gris); font-weight: 600; border-bottom-color: var(--tinta); }
+    .tabla tr.marcada td { background: var(--tinta); color: var(--papel); }
+    .guia-nota { font-size: 0.86rem; color: var(--gris); }
+    @media (max-width: 640px) { .guia { width: 100vw; max-height: 100dvh; height: 100dvh; } }
+
+    /* ===== Carrito y checkout ===== */
+    .carrito { margin: 0 0 0 auto; width: min(480px, 100vw); height: 100dvh; max-height: 100dvh; background: var(--papel); flex-direction: column; }
+    .carrito[open] { display: flex; animation: deslizar 380ms var(--ease); }
+    @keyframes deslizar { from { transform: translateX(40px); opacity: 0; } }
+    .carrito-cab { display: flex; align-items: center; justify-content: space-between; padding: 14px 14px 14px 24px; border-bottom: 1px solid var(--tinta); }
+    .carrito-cab h2 { font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: 1.8rem; line-height: 1; }
+    .carrito-cab .cerrar { position: static; }
+    .carrito-cab .pasos { font-size: 0.7rem; color: var(--gris); letter-spacing: 0.12em; text-transform: uppercase; margin-top: 6px; }
+    .lineas { flex: 1; overflow-y: auto; padding: 4px 24px; }
+    .linea { display: grid; grid-template-columns: 80px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--linea); }
+    .linea img { width: 80px; height: 100px; object-fit: contain; background: var(--papel-2); mix-blend-mode: multiply; padding: 4px; }
+    .linea h3 { font-size: 0.92rem; font-weight: 600; line-height: 1.3; }
+    .linea .det { font-size: 0.8rem; color: var(--gris); margin-top: 2px; }
+    .linea-pie { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+    .cantidad { display: inline-flex; align-items: center; border: 1px solid var(--tinta); }
+    .cantidad button { width: 44px; height: 44px; font-size: 1.1rem; }
+    .cantidad button:hover { background: var(--tinta); color: var(--papel); }
+    .cantidad output { min-width: 28px; text-align: center; font-variant-numeric: tabular-nums; font-weight: 600; }
+    .quitar { font-size: 0.8rem; text-decoration: underline; text-underline-offset: 3px; color: var(--gris); min-height: 44px; padding: 0 2px; }
+    .linea .precio { font-weight: 700; font-variant-numeric: tabular-nums; }
+    .carrito-vacio { color: var(--gris); padding: 56px 0; display: grid; gap: 16px; justify-items: start; }
+    .resumen { padding: 20px 24px 24px; border-top: 1px solid var(--tinta); background: var(--papel-2); display: grid; gap: 10px; }
+    .fila { display: flex; justify-content: space-between; gap: 12px; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+    .fila.ahorro { color: var(--acento); font-weight: 600; }
+    .fila.total { font-size: 1.2rem; font-weight: 800; padding-top: 10px; border-top: 1px solid var(--tinta); }
+    .gratis { color: var(--acento); font-weight: 800; letter-spacing: 0.08em; }
+    .pista { font-size: 0.86rem; border: 1px solid var(--tinta); padding: 10px 12px; background: var(--papel); }
+    .pista button { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .caja-pago { border: 1px solid var(--tinta); padding: 16px; display: grid; gap: 6px; font-size: 0.9rem; background: var(--papel-2); }
+    .caja-pago strong { font-variant-numeric: tabular-nums; }
+    .paso { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+    .paso-cuerpo { flex: 1; overflow-y: auto; padding: 20px 24px; display: grid; gap: 14px; align-content: start; }
+    .paso-pie { padding: 16px 24px 24px; border-top: 1px solid var(--tinta); background: var(--papel-2); display: grid; gap: 10px; }
+    .paso-intro { color: var(--tinta-2); font-size: 0.92rem; }
+    .campos { display: grid; gap: 16px; }
+    .campo-f { display: grid; gap: 6px; }
+    .campo-f label { font-weight: 600; font-size: 0.86rem; }
+    .campo-f input, .campo-f select, .campo-f textarea { width: 100%; min-height: 52px; background: #f6f4f0; border: 1px solid var(--linea); border-bottom-color: var(--tinta); border-radius: 0; padding: 12px 14px; font-size: 1rem; color: var(--tinta); resize: vertical; transition: border-color 160ms var(--ease); }
+    .campo-f select { appearance: none; }
+    .campo-f input:focus, .campo-f select:focus, .campo-f textarea:focus { border-color: var(--tinta); outline: 1px solid var(--tinta); }
+    .campo-f [aria-invalid="true"] { border-color: var(--error); }
+    .err { color: var(--error); font-size: 0.86rem; font-weight: 600; }
+    .err:empty { display: none; }
+    .pago-ref { font-weight: 800; font-stretch: 75%; text-transform: uppercase; font-size: 1.8rem; line-height: 1; }
+    .meta-envio { display: grid; gap: 10px; padding-bottom: 8px; }
+    .meta-txt { font-size: 0.86rem; color: var(--tinta-2); }
+    .meta-envio.logrado .meta-txt { color: var(--acento); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.76rem; }
+    .barra { height: 4px; background: var(--papel-3); overflow: hidden; }
+    .barra span { display: block; height: 100%; background: var(--tinta); transform: scaleX(0); transform-origin: left; transition: transform 900ms var(--ease), background-color 300ms var(--ease); }
+    .logrado .barra span { background: var(--acento); }
+    .acepto { display: grid; grid-template-columns: 28px 1fr; gap: 10px 12px; align-items: start; margin-top: 18px; padding: 16px; border: 1px solid var(--tinta); }
+    .acepto input { width: 24px; height: 24px; margin-top: 2px; accent-color: var(--tinta); cursor: pointer; }
+    .acepto label { font-size: 0.9rem; line-height: 1.5; cursor: pointer; }
     .acepto .enlace { font-size: inherit; padding: 0; }
     .acepto .err { grid-column: 2; }
     .acepto:has([aria-invalid="true"]) { border-color: var(--error); }
 
-    /* ===== Diálogos ===== */
-    dialog { background: none; border: 0; padding: 0; color: inherit; max-width: none; max-height: none; }
-    dialog::backdrop { background: rgb(5 4 4 / 0.74); backdrop-filter: blur(4px); }
-    .cerrar { position: absolute; top: 10px; right: 10px; z-index: 5; width: 48px; height: 48px; display: grid; place-items: center; font-size: 1.5rem; line-height: 1; background: rgb(10 9 8 / 0.7); border: 1px solid var(--line-2); }
-    .cerrar:hover { border-color: var(--text); }
-
-    .ficha { width: min(1120px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; background: var(--surface); border: 1px solid var(--line); overflow: auto; position: relative; }
-    .ficha[open] { animation: aparecer 320ms var(--ease); }
-    @keyframes aparecer { from { opacity: 0; transform: translateY(14px) scale(0.985); } }
-    .ficha-grid { display: grid; grid-template-columns: 1fr; }
-    @media (min-width: 900px) { .ficha-grid { grid-template-columns: 1.15fr 1fr; } }
-    @media (max-width: 899px) { .ficha { width: 100vw; max-height: 100dvh; height: 100dvh; border: 0; } }
-    .vista { position: relative; aspect-ratio: 1 / 1; background: radial-gradient(110% 80% at 50% 40%, #24201c, #0f0e0d 70%); overflow: hidden; }
-    .vista > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-    .vista-3d, .vista-lupa { position: absolute; inset: 0; }
-    .vista-lupa { overflow: hidden; cursor: zoom-in; touch-action: none; background: #f4f2ef; }
-    .vista-lupa img { width: 100%; height: 100%; object-fit: contain; transition: transform 160ms var(--ease); }
-    .vista-estado { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); background: rgb(10 9 8 / 0.85); border: 1px solid var(--line-2); padding: 10px 16px; font-size: 0.88rem; text-align: center; width: max-content; max-width: 90%; }
-    .modos { display: flex; border-bottom: 1px solid var(--line); }
-    .modo { flex: 1; min-height: 52px; font-weight: 600; font-size: 0.92rem; color: var(--muted); border-bottom: 2px solid transparent; transition: color 200ms var(--ease), border-color 200ms var(--ease); }
-    .modo[aria-selected="true"] { color: var(--text); border-bottom-color: var(--acento); }
-    .modo:disabled { opacity: 0.35; cursor: not-allowed; }
-    .ctrl-3d { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
-    .ctrl-3d button { flex: 1; min-height: 46px; border: 1px solid var(--line-2); font-size: 0.85rem; font-weight: 600; white-space: nowrap; padding: 0 8px; }
-    .ctrl-3d button:hover { border-color: var(--text); }
-    .miniaturas { display: flex; gap: 8px; padding: 12px; overflow-x: auto; }
-    .miniaturas button { flex: none; width: 64px; height: 64px; border: 2px solid transparent; opacity: 0.6; transition: opacity 200ms var(--ease), border-color 200ms var(--ease); }
-    .miniaturas button[aria-pressed="true"] { opacity: 1; border-color: var(--acento); }
-    .miniaturas img { width: 100%; height: 100%; object-fit: cover; }
-    .ficha-info { padding: clamp(24px, 4vw, 44px); display: flex; flex-direction: column; gap: 18px; }
-    .ficha-info h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.1; padding-right: 48px; }
-    .ficha-precio { font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-    .ficha-precio.por-confirmar { font-size: 1.1rem; }
-    .tallas { border: 0; }
-    .tallas legend { font-weight: 600; margin-bottom: 10px; }
-    .ops { display: flex; flex-wrap: wrap; gap: 8px; }
-    .op { position: relative; }
-    .op input { position: absolute; opacity: 0; pointer-events: none; }
-    .op span { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-height: 52px; min-width: 64px; padding: 6px 16px; border: 1px solid var(--line-2); font-weight: 600; font-size: 0.92rem; text-align: center; transition: border-color 160ms var(--ease), background-color 160ms var(--ease); cursor: pointer; }
-    .op span small { font-weight: 500; color: var(--muted); font-size: 0.75rem; }
-    .op input:checked + span { border-color: var(--text); background: var(--text); color: var(--bg); }
-    .op input:checked + span small { color: var(--bg); }
-    .op input:focus-visible + span { outline: 2px solid var(--acento); outline-offset: 2px; }
-    .aviso-error { color: var(--error); font-size: 0.9rem; font-weight: 600; min-height: 1.4em; }
-    .notas { list-style: none; display: grid; gap: 10px; border-top: 1px solid var(--line); padding-top: 18px; font-size: 0.92rem; color: var(--muted); }
-    .notas li { padding-left: 18px; position: relative; }
-    .notas li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 6px; height: 6px; background: var(--acento); }
-    .notas strong { color: var(--text); }
-
-    .carrito { margin: 0 0 0 auto; width: min(460px, 100vw); height: 100dvh; background: var(--surface); border-left: 1px solid var(--line); flex-direction: column; }
-    .carrito[open] { display: flex; animation: deslizar 320ms var(--ease); }
-    @keyframes deslizar { from { transform: translateX(28px); opacity: 0; } }
-    .carrito-cab { display: flex; align-items: center; justify-content: space-between; padding: 14px 14px 14px 22px; border-bottom: 1px solid var(--line); }
-    .carrito-cab h2 { font-family: var(--serif); font-weight: 500; font-size: 1.6rem; }
-    .carrito-cab .cerrar { position: static; }
-    .lineas { flex: 1; overflow-y: auto; padding: 8px 22px; }
-    .linea { display: grid; grid-template-columns: 76px 1fr; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-    .linea img { width: 76px; height: 95px; object-fit: cover; background: var(--surface-2); }
-    .linea h3 { font-size: 0.92rem; font-weight: 500; line-height: 1.35; }
-    .linea .det { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
-    .linea-pie { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
-    .cantidad { display: inline-flex; align-items: center; border: 1px solid var(--line-2); }
-    .cantidad button { width: 44px; height: 44px; font-size: 1.2rem; }
-    .cantidad output { min-width: 28px; text-align: center; font-variant-numeric: tabular-nums; font-weight: 600; }
-    .quitar { font-size: 0.82rem; text-decoration: underline; text-underline-offset: 3px; color: var(--muted); min-height: 44px; padding: 0 4px; }
-    .linea .precio { font-weight: 700; font-variant-numeric: tabular-nums; }
-    .carrito-vacio { text-align: center; color: var(--muted); padding: 56px 10px; display: grid; gap: 16px; justify-items: center; }
-    .resumen { padding: 18px 22px 22px; border-top: 1px solid var(--line); background: var(--bg); display: grid; gap: 10px; }
-    .fila { display: flex; justify-content: space-between; gap: 12px; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
-    .fila.ahorro { color: var(--acento); }
-    .fila.total { font-size: 1.2rem; font-weight: 700; padding-top: 8px; border-top: 1px solid var(--line); }
-    .gratis { color: var(--acento); font-weight: 700; letter-spacing: 0.06em; }
-    .pista { font-size: 0.86rem; border: 1px dashed var(--acento); padding: 10px 12px; }
-    .pista button { color: var(--acento); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-    .caja-pago { border: 1px solid var(--acento); padding: 14px; display: grid; gap: 6px; font-size: 0.9rem; }
-    .caja-pago strong { font-variant-numeric: tabular-nums; }
-
-    /* Checkout */
-    .carrito-cab .pasos { font-size: 0.76rem; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 2px; }
-    .paso { flex: 1; min-height: 0; display: flex; flex-direction: column; }
-    .paso-cuerpo { flex: 1; overflow-y: auto; padding: 18px 22px; display: grid; gap: 14px; align-content: start; }
-    .paso-pie { padding: 16px 22px 22px; border-top: 1px solid var(--line); background: var(--bg); display: grid; gap: 10px; }
-    .paso-intro { color: var(--muted); font-size: 0.92rem; }
-    .campos { display: grid; gap: 14px; }
-    .campo-f { display: grid; gap: 6px; }
-    .campo-f label { font-weight: 600; font-size: 0.92rem; }
-    .campo-f input, .campo-f select, .campo-f textarea { width: 100%; min-height: 52px; background: var(--bg); border: 1px solid var(--line-2); border-radius: 0; padding: 12px 14px; font-size: 1rem; color: var(--text); resize: vertical; transition: border-color 160ms var(--ease); }
-    .campo-f select { appearance: none; }
-    .campo-f input:focus, .campo-f select:focus, .campo-f textarea:focus { border-color: var(--text); outline: none; }
-    .campo-f [aria-invalid="true"] { border-color: var(--error); }
-    .err { color: var(--error); font-size: 0.86rem; font-weight: 600; }
-    .err:empty { display: none; }
-    .pago-ref { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; line-height: 1.15; }
-    .meta-envio { display: grid; gap: 9px; padding-bottom: 8px; }
-    .meta-txt { font-size: 0.86rem; color: var(--muted); }
-    .meta-envio.logrado .meta-txt { color: var(--acento); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.78rem; }
-    .barra { height: 2px; background: var(--line-2); overflow: hidden; }
-    .barra span { display: block; height: 100%; background: var(--acento); transform: scaleX(0); transform-origin: left; transition: transform 600ms var(--ease); }
-
-    .toast { position: fixed; left: 50%; bottom: 22px; z-index: 90; transform: translate(-50%, 140%); background: var(--text); color: var(--bg); padding: 10px 10px 10px 20px; display: flex; align-items: center; gap: 16px; font-weight: 600; font-size: 0.95rem; box-shadow: 0 12px 40px rgb(0 0 0 / 0.45); transition: transform 360ms var(--ease); max-width: calc(100vw - 28px); }
+    .toast { position: fixed; left: 50%; bottom: 22px; z-index: 90; transform: translate(-50%, 160%); background: var(--tinta); color: var(--papel); padding: 8px 8px 8px 20px; display: flex; align-items: center; gap: 16px; font-weight: 600; font-size: 0.92rem; transition: transform 420ms var(--ease); max-width: calc(100vw - 28px); }
     .toast.visible { transform: translate(-50%, 0); }
-    .toast button { min-height: 44px; padding: 0 16px; background: var(--bg); color: var(--text); font-weight: 600; white-space: nowrap; }
+    .toast button { min-height: 44px; padding: 0 16px; background: var(--papel); color: var(--tinta); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; }
+
+    /* ===== Telón entre casas ===== */
+    .cortina { position: fixed; inset: 0; z-index: 85; background: var(--tinta); color: var(--papel); display: grid; place-items: center; clip-path: inset(100% 0 0 0); pointer-events: none; }
+    .cortina span { font-weight: 900; font-stretch: 62%; text-transform: uppercase; font-size: clamp(4rem, 18vw, 16rem); line-height: 0.85; letter-spacing: -0.02em; }
 
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0ms !important; }
+      .l > span, .c, .aparece { transform: none !important; opacity: 1 !important; }
+      .telon { clip-path: none !important; }
+      .ticker-pista { animation: none; flex-wrap: wrap; }
     }
   </style>
 </head>
 <body>
+  <div class="progreso" aria-hidden="true"><span id="progreso"></span></div>
   <a class="salto" href="#catalogo">Saltar al catálogo</a>
 
-  <div class="aviso">Envíos a toda Colombia por <strong>$16.000</strong> · <strong>Gratis</strong> en compras superiores a $200.000 y en combos de gorras Brim</div>
+  <!-- Iconos SVG de línea fina -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
+    <symbol id="i-ayuda" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M4 12h15M14 7l5 5-5 5"/></symbol>
+    <symbol id="i-regla" viewBox="0 0 24 24"><path d="M3 15.5 15.5 3 21 8.5 8.5 21 3 15.5Z"/><path d="m7 11.5 2 2M10 8.5l2 2M13 5.5l2 2"/></symbol>
+    <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6"/></symbol>
+    <symbol id="i-camion" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></symbol>
+    <symbol id="i-cambio" viewBox="0 0 24 24"><path d="M4 9h14l-4-4M20 15H6l4 4"/></symbol>
+    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-mas" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-menos" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  </svg>
+
+  <div class="ticker" role="region" aria-label="Condiciones de compra">
+    <div class="ticker-pista" id="ticker"></div>
+  </div>
 
   <header class="cabecera">
-    <div class="envoltura">
-      <div class="cab-fila">
-        <a href="#olaole" class="logo" aria-label="Ola Ole, inicio">OLA OLE</a>
-        <div class="cab-acciones">
-          <a class="btn-cab" id="btn-ayuda" href="#" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21a9 9 0 1 0-7.8-4.5L3 21l4.6-1.2A9 9 0 0 0 12 21Z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.3M12 16.5v.01"/></svg>
-            <span class="txt-ayuda">Ayuda<span class="txt-opc"> por WhatsApp</span></span>
-          </a>
-          <button class="btn-cab btn-carrito" id="btn-carrito" type="button" aria-haspopup="dialog">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
-            <span>Carrito</span>
-            <span class="contador" id="contador" aria-label="productos en el carrito">0</span>
-          </button>
-        </div>
+    <div class="envoltura cab-fila">
+      <a href="#olaole" class="logo" aria-label="Ola Ole, inicio">OLA OLE</a>
+      <nav class="verticales" id="nav-verticales" aria-label="Casas de Ola Ole"></nav>
+      <div class="cab-acciones">
+        <button class="btn-cab" id="btn-buscar" type="button"><svg class="ico" aria-hidden="true"><use href="#i-buscar"/></svg><span class="txt-opc">Buscar</span></button>
+        <a class="btn-cab" id="btn-ayuda" href="#" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-ayuda"/></svg><span class="txt-opc">Ayuda</span></a>
+        <button class="btn-cab btn-carrito" id="btn-carrito" type="button" aria-haspopup="dialog">
+          <svg class="ico" aria-hidden="true"><use href="#i-bolsa"/></svg><span>Carrito</span>
+          <span class="contador" id="contador">0</span>
+        </button>
       </div>
-      <nav class="verticales" id="nav-verticales" aria-label="Colecciones"></nav>
     </div>
   </header>
 
   <main>
-    <section class="envoltura hero" id="hero" aria-labelledby="hero-titulo">
-      <div>
-        <p class="kicker" id="hero-kicker"></p>
-        <h1 class="hero-titulo" id="hero-titulo"></h1>
-        <p class="hero-sub" id="hero-sub"></p>
-        <div class="hero-cta">
-          <button class="btn btn-primario" id="hero-cta" type="button">Ver la colección</button>
-          <button class="btn btn-secundario" id="hero-pieza" type="button" hidden>Ver esta pieza</button>
+    <section class="hero" id="hero" aria-labelledby="hero-titulo">
+      <div class="envoltura hero-grid">
+        <div class="hero-texto">
+          <p class="kicker aparece" id="hero-kicker"></p>
+          <h1 class="hero-titulo" id="hero-titulo"></h1>
+          <p class="hero-sub aparece" id="hero-sub" style="--d: 380ms"></p>
+          <div class="hero-cta aparece" style="--d: 480ms">
+            <button class="btn btn-primario" id="hero-cta" type="button">Ver la colección <svg class="ico flecha" aria-hidden="true"><use href="#i-flecha"/></svg></button>
+            <button class="btn btn-secundario" id="hero-pieza" type="button" hidden>Ver esta pieza</button>
+          </div>
         </div>
+        <figure class="hero-fig">
+          <div class="marco hero-foto telon" style="--d: 120ms"><img id="hero-img" alt="" fetchpriority="high" /></div>
+          <div class="marco hero-foto-2 telon" id="hero-foto-2" style="--d: 360ms"><img id="hero-img-2" alt="" /></div>
+          <figcaption class="aparece" style="--d: 600ms"><span id="hero-caption"></span><span id="hero-casa"></span></figcaption>
+        </figure>
       </div>
-      <figure class="hero-visual">
-        <div class="escenario" id="hero-escenario">
-          <img class="respaldo" id="hero-img" alt="" />
-        </div>
-        <figcaption class="hero-pie">
-          <p id="hero-caption"></p>
-          <p id="hero-ayuda-3d" hidden>Arrastra para girar</p>
-        </figcaption>
-      </figure>
+      <div class="envoltura"><p class="gigante" id="hero-gigante" aria-hidden="true"></p></div>
     </section>
 
     <section class="combo" id="combo" aria-labelledby="combo-titulo" hidden>
       <div class="envoltura combo-grid">
         <div>
-          <p class="kicker">Brim by Ola Ole</p>
-          <h2 id="combo-titulo">Entre más gorras, mejor precio y envío gratis</h2>
+          <p class="kicker" id="combo-kicker"></p>
+          <h2 id="combo-titulo">Se llevan <em>de a dos.</em></h2>
+          <p class="combo-nota">Mezcla las referencias marcadas como Combo. El descuento y el envío gratis se aplican solos en el carrito.</p>
         </div>
-        <div class="combo-ops" id="combo-ops"></div>
+        <ol class="combo-ops" id="combo-ops"></ol>
       </div>
+    </section>
+
+    <section class="envoltura compromisos" aria-labelledby="comp-titulo">
+      <p class="kicker">La casa <b>·</b> Cómo compramos aquí</p>
+      <h2 id="comp-titulo" style="margin-top:16px">Lo que otros esconden, <em>aquí está a la vista.</em></h2>
+      <ol class="lista-comp">
+        <li class="aparece"><span class="num">01</span><h3>Precio a la vista</h3><p>Si el precio está confirmado, lo ves antes de escribirnos. Si no, la ficha lo dice claro y te lo damos por WhatsApp. Sin "precio al interno".</p></li>
+        <li class="aparece"><span class="num">02</span><h3>Tallas sin adivinar</h3><p>Cada prenda trae guía de tallas y horma: regular u oversize, con una recomendación en un clic.</p></li>
+        <li class="aparece"><span class="num">03</span><h3>El total antes de pagar</h3><p id="comp-envio">Envío a toda Colombia, visible en el carrito. Gratis en compras superiores a $200.000 y en combos de gorras.</p></li>
+        <li class="aparece"><span class="num">04</span><h3>Compra protegida</h3><p>Cambios, garantía y retracto según la Ley 1480. Tus datos se tratan según la Ley 1581 y nunca se publican.</p></li>
+      </ol>
     </section>
 
     <section class="envoltura catalogo" id="catalogo" aria-labelledby="cat-titulo">
@@ -400,12 +527,12 @@
 
   <footer class="pie">
     <div class="envoltura pie-grid">
-      <div>
-        <span class="logo">OLA OLE</span>
-        <p>Lujo urbano. Envíos a toda Colombia por $16.000; gratis en compras superiores a $200.000 y en combos de gorras.</p>
+      <div class="pie-intro">
+        <h3>Casa Ola Ole</h3>
+        <p>Lujo urbano sin ruido. Cuatro casas, un solo carrito y envíos a toda Colombia.</p>
       </div>
       <div>
-        <h3>Colecciones</h3>
+        <h3>Casas</h3>
         <ul id="pie-verticales"></ul>
       </div>
       <div>
@@ -413,7 +540,7 @@
         <ul>
           <li>Pago en línea, Nequi o transferencia</li>
           <li><a href="#" id="pie-ayuda" target="_blank" rel="noopener">Ayuda por WhatsApp</a></li>
-          <li>© <span id="anio"></span> Ola Ole</li>
+          <li><button type="button" class="pie-legal" id="pie-guia">Guía de tallas</button></li>
         </ul>
       </div>
       <div>
@@ -426,55 +553,70 @@
         </ul>
       </div>
     </div>
-    <div class="envoltura pie-legal-aviso">
-      <p>Cumplimos la Ley 1480 de 2011 (Estatuto del Consumidor) y la Ley 1581 de 2012 (protección de datos personales). Vigila: <a href="https://www.sic.gov.co" target="_blank" rel="noopener noreferrer">Superintendencia de Industria y Comercio (SIC)</a>.</p>
+    <div class="envoltura">
+      <div class="pie-legal-aviso">
+        <p>Cumplimos la Ley 1480 de 2011 (Estatuto del Consumidor) y la Ley 1581 de 2012 (protección de datos personales). Vigila: <a href="https://www.sic.gov.co" target="_blank" rel="noopener noreferrer">Superintendencia de Industria y Comercio (SIC)</a>.</p>
+        <p>© <span id="anio"></span> Ola Ole</p>
+      </div>
+      <p class="gigante" id="pie-gigante" aria-hidden="true">OLA OLE</p>
     </div>
   </footer>
 
+  <div class="cortina" id="cortina" aria-hidden="true"><span id="cortina-txt"></span></div>
+
   <!-- Documentos legales -->
   <dialog class="legal" id="legal" aria-labelledby="legal-titulo">
-    <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+    <button class="cerrar" type="button" data-cerrar aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
     <article class="legal-cuerpo" id="legal-cuerpo" tabindex="-1"></article>
   </dialog>
 
-  <!-- Ficha de producto -->
+  <!-- Ficha de producto tipo lookbook -->
   <dialog class="ficha" id="ficha" aria-labelledby="ficha-titulo">
-    <button class="cerrar" type="button" data-cerrar aria-label="Cerrar">×</button>
+    <button class="cerrar" type="button" data-cerrar aria-label="Cerrar ficha"><svg class="ico" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
     <div class="ficha-grid">
-      <div>
-        <div class="vista" id="vista">
-          <img id="vista-foto" alt="" />
-          <div class="vista-3d" id="vista-3d" hidden></div>
-          <div class="vista-lupa" id="vista-lupa" hidden><img id="lupa-img" alt="" /></div>
-          <p class="vista-estado" id="vista-estado" role="status" hidden></p>
+      <div class="ficha-media">
+        <div class="tipo-foto" id="tipo-foto" role="group" aria-label="Tipo de foto" hidden>
+          <button type="button" data-tipo="estudio" aria-pressed="true">Estudio</button>
+          <button type="button" data-tipo="modelo" aria-pressed="false">Modelo</button>
         </div>
-        <div class="modos" role="tablist" aria-label="Forma de ver el producto">
-          <button class="modo" role="tab" type="button" data-modo="foto" aria-selected="true">Foto</button>
-          <button class="modo" role="tab" type="button" data-modo="3d" aria-selected="false">3D 360°</button>
-          <button class="modo" role="tab" type="button" data-modo="lupa" aria-selected="false">Lupa</button>
-        </div>
-        <div class="ctrl-3d" id="ctrl-3d" hidden>
-          <button type="button" data-ctrl="izq">← Girar</button>
-          <button type="button" data-ctrl="der">Girar →</button>
-          <button type="button" data-ctrl="mas">+ Acercar</button>
-          <button type="button" data-ctrl="menos">− Alejar</button>
-          <button type="button" data-ctrl="reset">Reiniciar</button>
-        </div>
-        <div class="miniaturas" id="miniaturas"></div>
+        <div class="galeria" id="galeria"></div>
+        <p class="galeria-cuenta" id="galeria-cuenta" aria-live="polite"></p>
+        <!-- Contenedor .glb: 3D real solo para gorras Brim y perfumes Escarlata cuando exista modelo_glb -->
+        <div class="glb" id="glb" hidden></div>
       </div>
       <div class="ficha-info">
         <p class="kicker" id="ficha-marca"></p>
         <h2 id="ficha-titulo"></h2>
         <p class="ficha-precio" id="ficha-precio"></p>
-        <fieldset class="tallas">
-          <legend id="ficha-legend">Elige una opción</legend>
-          <div class="ops" id="ficha-ops"></div>
+        <div id="ficha-selectores"></div>
+        <button class="btn-guia" id="abrir-guia" type="button"><svg class="ico" aria-hidden="true"><use href="#i-regla"/></svg>Guía de tallas y horma</button>
+        <fieldset class="selector combo-sel" id="combo-sel" hidden>
+          <legend><span>¿Cuántas gorras?</span><output id="combo-salida"></output></legend>
+          <div class="ops" id="combo-ops-ficha"></div>
         </fieldset>
         <p class="aviso-error" id="ficha-error" role="alert"></p>
         <button class="btn btn-primario btn-ancho" id="ficha-agregar" type="button">Agregar al carrito</button>
         <ul class="notas" id="ficha-notas"></ul>
       </div>
     </div>
+  </dialog>
+
+  <!-- Zoom de detalle -->
+  <dialog class="zoom" id="zoom" aria-label="Detalle de la foto">
+    <div class="zoom-lienzo" id="zoom-lienzo"><img id="zoom-img" alt="" draggable="false" /></div>
+    <div class="zoom-ctrl">
+      <button type="button" data-z="menos" aria-label="Alejar"><svg class="ico" aria-hidden="true"><use href="#i-menos"/></svg></button>
+      <output id="zoom-nivel">100%</output>
+      <button type="button" data-z="mas" aria-label="Acercar"><svg class="ico" aria-hidden="true"><use href="#i-mas"/></svg></button>
+      <span class="sep"></span>
+      <button type="button" data-cerrar>Cerrar</button>
+    </div>
+  </dialog>
+
+  <!-- Guía de tallas y horma -->
+  <dialog class="guia" id="guia" aria-labelledby="guia-titulo">
+    <button class="cerrar" type="button" data-cerrar aria-label="Cerrar guía"><svg class="ico" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
+    <div class="guia-cuerpo" id="guia-cuerpo"></div>
   </dialog>
 
   <!-- Carrito y checkout -->
@@ -484,7 +626,7 @@
         <h2 id="carrito-titulo">Tu pedido</h2>
         <p class="pasos" id="pasos"></p>
       </div>
-      <button class="cerrar" type="button" data-cerrar aria-label="Cerrar carrito">×</button>
+      <button class="cerrar" type="button" data-cerrar aria-label="Cerrar carrito"><svg class="ico" aria-hidden="true"><use href="#i-cerrar"/></svg></button>
     </div>
 
     <section class="paso" id="paso-carrito">
@@ -573,19 +715,20 @@
       { id: "referencias", label: "Barrio y referencias (opcional)", auto: "address-line2", max: 200, ph: "Barrio, conjunto, torre o cómo llegar", area: true, opcional: true },
     ];
     const CATALOGO_REMOTO = "https://drshpjairoro-spec.github.io/mi-tienda-web/catalogo.json";
-    const THREE_URL = "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js";
+    const MODEL_VIEWER_URL = "https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"; // solo se carga si un producto trae modelo_glb
     const POR_PAGINA = 24;
     const CLAVE_CARRITO = "olaole_carrito_v1";
     // Datos del responsable para los documentos legales (Ley 1581 exige identificarlo). Completar antes de vender.
     const LEGAL = { responsable: "Ola Ole", documento: "", correo: "", domicilio: "Colombia" };
     const LEGAL_VERSION = "2026-12-15";
 
+    // titulo: líneas separadas por "|"; lo que va entre * se escribe en cursiva.
     const VERTICALES = {
-      olaole:    { nombre: "Ola Ole", sub: "Colección", kicker: "Ola Ole · Colección principal", titulo: "Lujo urbano,<br><em>sin ruido.</em>", texto: "Camisetas, polos, jeans, buzos y calzado de marcas que se reconocen sin decir nada.", catalogo: "Colección principal" },
-      brim:      { nombre: NOMBRE_GORRAS, sub: "Gorras", kicker: `${NOMBRE_GORRAS} by Ola Ole · Gorras`, titulo: "La gorra<br><em>se lleva de a dos.</em>", texto: "", catalogo: `Gorras ${NOMBRE_GORRAS}` },
-      escarlata: { nombre: NOMBRE_PERFUMES, sub: "Perfumes", kicker: `${NOMBRE_PERFUMES} by Ola Ole · Perfumes`, titulo: "Una firma<br><em>que se queda.</em>", texto: "Fragancias para el día, para la noche y para lo que venga después.", catalogo: `Perfumes ${NOMBRE_PERFUMES}` },
-      stayfit:   { nombre: NOMBRE_DEPORTIVA, sub: "Ropa deportiva", kicker: `${NOMBRE_DEPORTIVA} by Ola Ole · Deportiva`, titulo: "Hecha para<br><em>moverse.</em>", texto: "Sudaderas, conjuntos y licras para entrenar y para la calle.", catalogo: NOMBRE_DEPORTIVA },
-      todo:      { nombre: "Ver todo", sub: "Toda la tienda", kicker: "Ola Ole · Toda la tienda", titulo: "Todo Ola Ole,<br><em>en un lugar.</em>", texto: "Colección principal, gorras, perfumes y deportiva. Usa los filtros para ir directo.", catalogo: "Toda la tienda" },
+      olaole:    { nombre: "Ola Ole", gigante: "Ola Ole", kicker: "Casa Ola Ole · Colección principal", titulo: "Lujo urbano|*sin ruido.*", texto: "Camisetas, polos, jeans, buzos y calzado de marcas que se reconocen sin decir nada.", catalogo: "Colección" },
+      brim:      { nombre: NOMBRE_GORRAS, gigante: NOMBRE_GORRAS, kicker: `${NOMBRE_GORRAS} by Ola Ole · Gorras`, titulo: "La gorra|*se lleva de a dos.*", texto: "", catalogo: `${NOMBRE_GORRAS} · Gorras` },
+      escarlata: { nombre: NOMBRE_PERFUMES, gigante: NOMBRE_PERFUMES, kicker: `${NOMBRE_PERFUMES} by Ola Ole · Perfumes`, titulo: "Una firma|*que se queda.*", texto: "Fragancias para el día, para la noche y para lo que venga después.", catalogo: `${NOMBRE_PERFUMES} · Perfumes` },
+      stayfit:   { nombre: NOMBRE_DEPORTIVA, gigante: NOMBRE_DEPORTIVA, kicker: `${NOMBRE_DEPORTIVA} by Ola Ole · Deportiva`, titulo: "Hecha para|*moverse.*", texto: "Sudaderas, conjuntos y licras para entrenar y para la calle.", catalogo: `${NOMBRE_DEPORTIVA} · Deportiva` },
+      todo:      { nombre: "Todo", gigante: "Ola Ole", kicker: "Casa Ola Ole · Toda la tienda", titulo: "Toda la casa,|*en un lugar.*", texto: "Colección principal, gorras, perfumes y deportiva. Usa los filtros para ir directo.", catalogo: "Toda la tienda" },
     };
     const CATEGORIAS_DEPORTIVAS = new Set(["Sudadera Deportiva", "Conjuntos Deportivos", "Licras", "Ropa Deportiva"]);
     let COMBO = { 1: 63000, 2: 110000, 3: 150000 };
@@ -595,8 +738,8 @@
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const cop = (v) => new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 }).format(v);
     const reduceMov = matchMedia("(prefers-reduced-motion: reduce)");
-    const anim = () => (!reduceMov.matches && window.gsap ? window.gsap : null);
     const waLink = (texto) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto)}`;
+    const icono = (id, cls = "") => `<svg class="ico ${cls}" aria-hidden="true"><use href="#i-${id}"/></svg>`;
     let baseImg = location.href;
 
     function urlImg(u) {
@@ -609,13 +752,26 @@
       const limpio = x.split("?")[0].replace(/(_\d+x\d+|_small|_medium|_large|_grande|_master)(\.(jpe?g|png|webp))$/i, "$2");
       return `${limpio}?width=${ancho}`;
     }
+    // Fotos de estudio (fondo claro) se integran al papel; fotos de ambiente (img/g) llenan el marco.
+    const ajuste = (u) => (/(^|\/)img\/g\//.test(String(u || "")) ? "cubre" : "");
     const verticalDe = (p) => p.vertical || (p.categoria === "Gorras" ? "brim" : p.categoria === "Perfumes" ? "escarlata" : CATEGORIAS_DEPORTIVAS.has(p.categoria) ? "stayfit" : "olaole");
     const conPrecio = (p) => p.precio_confirmado === true && Number.isFinite(p.precio_desde);
     const esCombo = (p) => p.combo === true && conPrecio(p);
     const fotoPrincipal = (p) => p.imagen_modelo_ia || p.imagen_principal;
+    const fotosEstudio = (p) => [...new Set([p.imagen_principal, ...(p.galeria || [])].filter(Boolean))];
     function textoPrecio(p) {
       const precios = p.variantes.map((v) => v.precio_venta).filter(Number.isFinite);
       return new Set(precios).size > 1 ? `Desde ${cop(Math.min(...precios))}` : cop(p.precio_desde);
+    }
+    // Títulos de vitrina: sin códigos internos de mayorista (el original queda en p.ref para búsqueda y consultas).
+    function tituloLimpio(t) {
+      const x = String(t || "").replace(/\bRef\.?\s*\S+/gi, "").replace(/\s*\b(1\.1|r[eé]plica|aaa)\b/gi, "").replace(/\s+-\s*\d+\s*$/, "")
+        .replace(/\b(?:[A-Z]{1,5}\d{2,}[A-Z]?|\d{4,})\b/g, "").replace(/\s{2,}/g, " ").trim();
+      return x.length >= 4 ? x : String(t || "").trim();
+    }
+    function limpiarTalla(t) {
+      const x = String(t || "").replace(/\s*\(\s*\d+\s*disp\.?\s*\)/gi, "").replace(/\b(Marcas\s*)?1\.1\b\s*·?\s*/gi, "").replace(/^\s*·\s*|\s*·\s*$/g, "").trim();
+      return x || "Talla única";
     }
 
     let toastTimer;
@@ -644,38 +800,101 @@
       throw new Error("No se pudo cargar el catálogo");
     }
 
+    /* ================= Movimiento ================= */
+    const lineasTitulo = (t) => t.split("|").map((l, i) => {
+      const html = esc(l).replace(/\*(.+?)\*/g, "<em>$1</em>");
+      return `<span class="l"><span style="--i:${i}">${html}</span></span>`;
+    }).join("");
+    const letras = (t) => [...String(t).toUpperCase()].map((ch, i) => ch === " " ? `<span class="c esp" style="--i:${i}"></span>` : `<span class="c" style="--i:${i}">${esc(ch)}</span>`).join("");
+
+    // Ajusta la palabra monumental al ancho disponible.
+    function ajustarGigante(el) {
+      if (!el || !el.textContent.trim()) return;
+      el.style.fontSize = "100px"; el.style.width = "max-content";
+      const ancho = el.getBoundingClientRect().width;
+      el.style.width = "";
+      const disponible = el.clientWidth;
+      if (ancho > 0 && disponible > 0) el.style.fontSize = `${Math.floor((disponible / ancho) * 100 * 0.995)}px`;
+    }
+    const gigantes = () => ["#hero-gigante", "#pie-gigante"].forEach((s) => ajustarGigante($(s)));
+
+    function reproducir(el) {
+      el.classList.remove("listo");
+      void el.offsetWidth;
+      requestAnimationFrame(() => el.classList.add("listo"));
+    }
+
+    const observador = "IntersectionObserver" in window ? new IntersectionObserver((entradas) => {
+      for (const e of entradas) if (e.isIntersecting) { e.target.classList.add("visto"); observador.unobserve(e.target); }
+    }, { rootMargin: "0px 0px -8% 0px" }) : null;
+    const observar = (nodos) => nodos.forEach((n) => (observador && !reduceMov.matches ? observador.observe(n) : n.classList.add("visto")));
+
+    // Telón entre casas: cubre, cambia el contenido y descubre.
+    let enTransicion = false;
+    async function telon(nombre, cambio) {
+      const c = $("#cortina");
+      if (reduceMov.matches || !c.animate || enTransicion) { cambio(); return; }
+      enTransicion = true;
+      $("#cortina-txt").textContent = nombre;
+      const op = { duration: 520, easing: "cubic-bezier(0.77, 0, 0.175, 1)", fill: "forwards" };
+      try {
+        await c.animate([{ clipPath: "inset(100% 0 0 0)" }, { clipPath: "inset(0 0 0 0)" }], op).finished;
+        cambio();
+        window.scrollTo(0, 0);
+        await c.animate([{ clipPath: "inset(0 0 0 0)" }, { clipPath: "inset(0 0 100% 0)" }], { ...op, delay: 140 }).finished;
+      } finally { c.getAnimations().forEach((a) => a.cancel()); enTransicion = false; }
+    }
+
     /* ================= Navegación ================= */
     function pintarNav() {
-      const items = Object.entries(VERTICALES).map(([k, v]) => {
-        const nombre = k === "olaole" || k === "todo" ? esc(v.nombre) : `${esc(v.nombre)} <small>by Ola Ole</small>`;
-        return `<a class="vert" href="#${k}" ${k === estado.vertical ? 'aria-current="page"' : ""}><span class="vert-nombre">${nombre}</span><span class="vert-sub">${esc(v.sub)}</span></a>`;
-      });
-      $("#nav-verticales").innerHTML = items.join("");
+      $("#nav-verticales").innerHTML = Object.entries(VERTICALES).map(([k, v]) =>
+        `<a class="vert" href="#${k}" ${k === estado.vertical ? 'aria-current="page"' : ""}>${esc(v.nombre)}</a>`).join("");
       $("#pie-verticales").innerHTML = Object.entries(VERTICALES).filter(([k]) => k !== "todo")
         .map(([k, v]) => `<li><a href="#${k}">${esc(v.nombre)}${k === "olaole" ? "" : " by Ola Ole"}</a></li>`).join("");
     }
 
-    function cambiarVertical(v, desplazar = false) {
+    function cambiarVertical(v, conTelon = false) {
       if (!VERTICALES[v]) return;
-      estado.vertical = v; estado.categoria = "Todas"; estado.marca = "Todas";
-      document.documentElement.dataset.marca = v === "todo" ? "olaole" : v;
-      pintarNav(); pintarHero(); pintarCombo(); pintarFiltros(); aplicarFiltros();
-      if (desplazar) $("#hero").scrollIntoView({ behavior: reduceMov.matches ? "auto" : "smooth" });
+      const aplicar = () => {
+        estado.vertical = v; estado.categoria = "Todas"; estado.marca = "Todas";
+        document.documentElement.dataset.marca = v === "todo" ? "olaole" : v;
+        pintarNav(); pintarHero(); pintarCombo(); pintarFiltros(); aplicarFiltros();
+      };
+      if (conTelon) telon(VERTICALES[v].gigante, aplicar); else aplicar();
     }
 
-    /* ================= Hero con pedestal 3D ================= */
-    let visorHero = null, heroToken = 0;
+    function pintarTicker() {
+      const items = [
+        `Envíos a toda Colombia · ${cop(ENVIO_BASE)}`,
+        `Envío gratis en compras superiores a ${cop(ENVIO_GRATIS_DESDE)}`,
+        `${NOMBRE_GORRAS}: 2 gorras ${cop(COMBO[2])} · 3 gorras ${cop(COMBO[3])} con envío gratis`,
+        "Paga en línea, por Nequi o transferencia",
+        "Cambios y retracto: 5 días hábiles",
+        "Guía de tallas en cada prenda",
+      ];
+      const ul = `<ul>${items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>`;
+      $("#ticker").innerHTML = ul + ul.replace("<ul>", '<ul aria-hidden="true">');
+    }
+
+    /* ================= Hero ================= */
+    let heroToken = 0;
     function candidatosHero(v) {
-      const lista = estado.productos.filter((p) => v === "todo" || verticalDe(p) === v);
-      const peso = (p) => (p.imagen_recorte_3d ? 4 : 0) + (esCombo(p) ? 2 : 0) + (conPrecio(p) ? 1 : 0);
-      return [...lista].sort((a, b) => peso(b) - peso(a));
+      const lista = estado.productos.filter((p) => (v === "todo" || verticalDe(p) === v));
+      const peso = (p) => (p.imagen_modelo_ia ? 8 : 0) + (conPrecio(p) ? 4 : 0) + Math.min(3, (p.galeria || []).length);
+      return [...lista].sort((a, b) => peso(b) - peso(a)).slice(0, 24);
     }
-    const fuente3d = (p) => (p.imagen_recorte_3d ? urlImg(p.imagen_recorte_3d) : img(p.imagen_principal, 1200));
-
+    function cargarImagen(src) {
+      return new Promise((ok, mal) => {
+        const im = new Image();
+        im.crossOrigin = "anonymous"; im.decoding = "async";
+        im.onload = () => ok(im); im.onerror = () => mal(new Error("imagen"));
+        im.src = src;
+      });
+    }
     // Descarta imágenes de relleno (un solo color) para no destacarlas.
-    async function esPlana(p) {
+    async function esPlana(u) {
       try {
-        const im = await cargarImagen(img(p.imagen_principal, 200));
+        const im = await cargarImagen(img(u, 200));
         const c = document.createElement("canvas"); c.width = c.height = 24;
         const cx = c.getContext("2d", { willReadFrequently: true });
         cx.drawImage(im, 0, 0, 24, 24);
@@ -685,64 +904,59 @@
         return Math.sqrt(s2 / n - (s / n) ** 2) < 10;
       } catch { return false; }
     }
-
-    function mostrarHeroProducto(p) {
-      const foto = $("#hero-img");
-      foto.src = img(p.imagen_recorte_3d || p.imagen_principal, 1000);
-      foto.alt = p.titulo;
-      $("#hero-caption").innerHTML = `<strong>${esc(p.titulo)}</strong>${conPrecio(p) ? esc(textoPrecio(p)) : "Precio por confirmar"}`;
-      $("#hero-pieza").hidden = false;
-      $("#hero-pieza").onclick = () => abrirFicha(p);
+    function ponerImg(el, u, ancho) {
+      el.className = ajuste(u);
+      el.src = img(u, ancho);
     }
 
     async function heroVisual(token, lista) {
-      for (const p of lista.slice(0, 6)) {
+      const dia = Math.floor(Date.now() / 864e5);
+      const orden = lista.map((_, i) => lista[(i + dia) % lista.length]);
+      let principal = null;
+      for (const p of orden.slice(0, 8)) {
         if (token !== heroToken) return;
-        if (!(await esPlana(p))) { if (token === heroToken) mostrarHeroProducto(p); break; }
+        if (!(await esPlana(fotoPrincipal(p)))) { principal = p; break; }
       }
-      if (reduceMov.matches || !soportaWebGL()) return;
-      // Pedestal 3D solo con una pieza cuya silueta se pueda aislar; si ninguna, queda la foto.
-      for (const p of lista.slice(0, 8)) {
-        if (token !== heroToken) return;
-        try { await recortar(fuente3d(p), !!p.imagen_recorte_3d); } catch { continue; }
-        const vis = await crearVisor($("#hero-escenario"), p, { auto: true, rueda: false }).catch(() => null);
-        if (!vis) return;
-        if (token !== heroToken) return vis.destruir();
-        mostrarHeroProducto(p);
-        visorHero = vis;
-        $("#hero-escenario").classList.add("con-3d"); $("#hero-img").classList.add("fuera"); $("#hero-ayuda-3d").hidden = false;
-        return;
-      }
+      if (!principal || token !== heroToken) return;
+      ponerImg($("#hero-img"), fotoPrincipal(principal), 1200);
+      $("#hero-img").alt = principal.titulo;
+      $("#hero-caption").innerHTML = `<button type="button" id="hero-cap-btn"><strong>${esc(principal.titulo)}</strong>${conPrecio(principal) ? esc(textoPrecio(principal)) : "Precio por confirmar"}</button>`;
+      $("#hero-cap-btn").onclick = () => abrirFicha(principal);
+      $("#hero-pieza").hidden = false;
+      $("#hero-pieza").onclick = () => abrirFicha(principal);
+      const segunda = orden.find((p) => p !== principal && p.categoria === principal.categoria) || orden.find((p) => p !== principal);
+      $("#hero-foto-2").hidden = !segunda;
+      if (segunda) { ponerImg($("#hero-img-2"), fotoPrincipal(segunda), 600); $("#hero-img-2").alt = ""; }
     }
+
     function pintarHero() {
       const v = VERTICALES[estado.vertical];
-      $("#hero-kicker").textContent = v.kicker;
-      $("#hero-titulo").innerHTML = v.titulo;
+      $("#hero-kicker").innerHTML = esc(v.kicker).replace(" · ", " <b>·</b> ");
+      $("#hero-titulo").innerHTML = lineasTitulo(v.titulo);
       $("#hero-sub").textContent = estado.vertical === "brim"
         ? `1 gorra ${cop(COMBO[1])}. 2 gorras ${cop(COMBO[2])}. 3 gorras ${cop(COMBO[3])}. En combo, el envío es gratis.`
         : v.texto;
-      const g = anim();
-      if (g) g.fromTo(["#hero-kicker", "#hero-titulo", "#hero-sub", ".hero-cta"], { autoAlpha: 0, y: 24 }, { autoAlpha: 1, y: 0, duration: 0.9, ease: "power3.out", stagger: 0.08, overwrite: true });
-
+      $("#hero-gigante").innerHTML = letras(v.gigante);
+      $("#hero-casa").textContent = estado.vertical === "olaole" || estado.vertical === "todo" ? "Casa Ola Ole" : `${v.nombre} by Ola Ole`;
+      ajustarGigante($("#hero-gigante"));
       const token = ++heroToken, lista = candidatosHero(estado.vertical);
-      visorHero?.destruir(); visorHero = null;
-      $("#hero-escenario").classList.remove("con-3d"); $("#hero-img").classList.remove("fuera");
-      $("#hero-ayuda-3d").hidden = true; $("#hero-pieza").hidden = true;
-      $("#hero-img").removeAttribute("src"); $("#hero-caption").textContent = "";
+      $("#hero-pieza").hidden = true; $("#hero-caption").textContent = "";
+      $("#hero-img").removeAttribute("src"); $("#hero-img-2").removeAttribute("src");
+      reproducir($("#hero"));
       if (!lista.length) return;
-      const correr = () => heroVisual(token, lista);
-      ("requestIdleCallback" in window) ? requestIdleCallback(correr, { timeout: 1200 }) : setTimeout(correr, 200);
+      heroVisual(token, lista);
     }
 
     function pintarCombo() {
       const ver = estado.vertical === "brim" || estado.vertical === "todo";
       $("#combo").hidden = !ver;
       if (!ver) return;
+      $("#combo-kicker").innerHTML = `${esc(NOMBRE_GORRAS)} by Ola Ole <b>·</b> Combos`;
       $("#combo-ops").innerHTML = [
-        [1, "+ envío $16.000", false],
+        [1, `+ envío ${cop(ENVIO_BASE)}`, false],
         [2, "Envío gratis", true],
         [3, "Envío gratis", true],
-      ].map(([n, e, d]) => `<div class="combo-op ${d ? "destacado" : ""}"><p class="n">${n} gorra${n > 1 ? "s" : ""}</p><p class="p">${cop(COMBO[n])}</p><p class="e">${e}</p></div>`).join("");
+      ].map(([n, e, d]) => `<li class="combo-op ${d ? "destacado" : ""}"><p class="n">${n}</p><p class="u">${n > 1 ? "gorras" : "gorra"}</p><p class="p">${cop(COMBO[n])}</p><p class="e">${e}</p></li>`).join("");
     }
 
     /* ================= Filtros y grilla ================= */
@@ -766,19 +980,18 @@
       let lista = deVertical().filter((p) => {
         if (estado.categoria !== "Todas" && p.categoria !== estado.categoria) return false;
         if (estado.marca !== "Todas" && p.marca !== estado.marca) return false;
-        const texto = normalizar(`${p.titulo} ${p.marca} ${p.categoria} ${p.subcategoria}`);
+        const texto = normalizar(`${p.ref} ${p.marca} ${p.categoria} ${p.subcategoria}`);
         return palabras.every((w) => texto.includes(w));
       });
       if (estado.orden !== "rec") {
         const dir = estado.orden === "menor" ? 1 : -1;
         lista = [...lista].sort((a, b) => (conPrecio(b) - conPrecio(a)) || (conPrecio(a) ? dir * (a.precio_desde - b.precio_desde) : 0));
       } else {
-        lista = [...lista].sort((a, b) => (!!b.imagen_modelo_ia - !!a.imagen_modelo_ia) || (conPrecio(b) - conPrecio(a)));
+        lista = [...lista].sort((a, b) => (!!b.imagen_modelo_ia - !!a.imagen_modelo_ia) || (conPrecio(b) - conPrecio(a)) || (Math.min(3, (b.galeria || []).length) - Math.min(3, (a.galeria || []).length)));
       }
       estado.filtrados = lista; estado.mostrados = 0;
-      limpiarRevelado();
       $("#grid").innerHTML = "";
-      $("#cat-conteo").textContent = `${lista.length} ${lista.length === 1 ? "producto" : "productos"}`;
+      $("#cat-conteo").textContent = `${lista.length} ${lista.length === 1 ? "pieza" : "piezas"}`;
       $("#vacio").hidden = lista.length > 0;
       if (!lista.length && estado.vertical !== "todo" && estado.texto) {
         $("#vacio-txt").innerHTML = `No hay resultados aquí. <button class="enlace" type="button" id="buscar-todo">Buscar en toda la tienda</button>`;
@@ -788,19 +1001,58 @@
       mostrarMas();
     }
 
-    function tarjeta(p, i) {
-      const foto = fotoPrincipal(p), alt = p.galeria?.find((g) => g !== foto);
-      return `<article class="tarjeta" data-i="${i}">
+    /* ---- Variantes: color y talla ---- */
+    const ORDEN_TALLAS = ["XXS", "XS", "S", "M", "L", "XL", "XXL", "2XL", "3XL", "4XL"];
+    const ES_TALLA = /^(XXS|XS|S|M|L|XL|XXL|2XL|3XL|4XL|\d{2}(\.5)?|[67](\s?\d\/\d)?|Única|Talla única.*)$/i;
+    function partir(v) {
+      const t = v.talla.split(" / ").map((s) => s.trim());
+      if (t.length !== 2) return null;
+      const i = t.findIndex((x) => ES_TALLA.test(x));
+      if (i < 0 || ES_TALLA.test(t[1 - i])) return null;
+      return { talla: t[i].toUpperCase(), color: t[1 - i] };
+    }
+    const ordenTalla = (a, b) => {
+      const ia = ORDEN_TALLAS.indexOf(a), ib = ORDEN_TALLAS.indexOf(b);
+      if (ia >= 0 && ib >= 0) return ia - ib;
+      const na = parseFloat(a), nb = parseFloat(b);
+      return Number.isFinite(na) && Number.isFinite(nb) ? na - nb : a.localeCompare(b, "es");
+    };
+    // Devuelve { modo: "doble", colores, tallas, mapa } o { modo: "simple" }
+    function estructura(p) {
+      const partes = p.variantes.map(partir);
+      if (p.variantes.length >= 1 && partes.every(Boolean)) {
+        const colores = [...new Set(partes.map((x) => x.color))];
+        const tallas = [...new Set(partes.map((x) => x.talla))].sort(ordenTalla);
+        const mapa = new Map(p.variantes.map((v, i) => [`${partes[i].color}|${partes[i].talla}`, v]));
+        return { modo: "doble", colores, tallas, mapa };
+      }
+      return { modo: "simple" };
+    }
+    function resumenTallas(p) {
+      const e = estructura(p);
+      if (e.modo === "doble") return `${e.tallas.join(" · ")}${e.colores.length > 1 ? ` — ${e.colores.length} colores` : ""}`;
+      if (p.categoria === "Perfumes") return "";
+      const t = p.variantes.map((v) => v.talla);
+      return t.length > 1 && t.length <= 8 && t.every((x) => x.length <= 6) ? t.join(" · ") : t.length === 1 ? t[0] : `${t.length} opciones`;
+    }
+
+    function tarjeta(p, i, k) {
+      const fotos = fotosEstudio(p), a = fotoPrincipal(p), b = p.imagen_modelo_ia ? p.imagen_principal : fotos.find((f) => f !== a);
+      const tallas = resumenTallas(p);
+      return `<article class="tarjeta aparece" data-i="${i}" style="--k:${k % 4}">
         <div class="t-media">
-          <img src="${esc(img(foto, 700))}" alt="${esc(p.titulo)}" loading="lazy" decoding="async" width="560" height="700" />
-          ${alt ? `<img class="alt" src="${esc(img(alt, 700))}" alt="" loading="lazy" decoding="async" />` : ""}
+          <div class="marco ${b ? "doble" : ""}">
+            <img class="${ajuste(a)}" src="${esc(img(a, 700))}" alt="${esc(p.titulo)}" loading="lazy" decoding="async" width="560" height="700" />
+            ${b ? `<img class="alt ${ajuste(b)}" src="${esc(img(b, 700))}" alt="" loading="lazy" decoding="async" width="560" height="700" />` : ""}
+          </div>
+          ${b ? `<span class="puntos" aria-hidden="true"><i></i><i></i></span>` : ""}
           ${esCombo(p) ? `<span class="sello">Combo 2x · 3x</span>` : ""}
         </div>
         <div class="t-info">
           <p class="t-marca">${esc(p.marca)}</p>
-          <h3 class="t-titulo">${esc(p.titulo)}</h3>
+          <h3 class="t-titulo"><button type="button" data-i="${i}">${esc(p.titulo)}</button></h3>
           ${conPrecio(p) ? `<p class="t-precio">${esc(textoPrecio(p))}</p>` : `<p class="t-precio por-confirmar">Precio por confirmar</p>`}
-          <button class="btn btn-secundario t-btn" type="button" data-i="${i}">${conPrecio(p) ? "Ver y elegir" : "Ver producto"}</button>
+          ${tallas ? `<p class="t-tallas">${esc(tallas)}</p>` : ""}
         </div>
       </article>`;
     }
@@ -808,386 +1060,235 @@
     function mostrarMas() {
       const lote = estado.filtrados.slice(estado.mostrados, estado.mostrados + POR_PAGINA);
       const grid = $("#grid"), antes = grid.children.length;
-      grid.insertAdjacentHTML("beforeend", lote.map((p, k) => tarjeta(p, estado.mostrados + k)).join(""));
+      grid.insertAdjacentHTML("beforeend", lote.map((p, k) => tarjeta(p, estado.mostrados + k, k)).join(""));
       estado.mostrados += lote.length;
       $("#btn-mas").hidden = estado.mostrados >= estado.filtrados.length;
-      revelar([...grid.children].slice(antes));
+      observar([...grid.children].slice(antes));
     }
 
-    let disparadores = [];
-    function revelar(nodos) {
-      const g = anim();
-      if (!g || !window.ScrollTrigger || !nodos.length) return;
-      g.set(nodos, { autoAlpha: 0, y: 26 });
-      disparadores.push(...ScrollTrigger.batch(nodos, {
-        start: "top 96%", once: true,
-        onEnter: (b) => g.to(b, { autoAlpha: 1, y: 0, duration: 0.7, ease: "power3.out", stagger: 0.06, overwrite: true }),
-      }));
-    }
-    function limpiarRevelado() { disparadores.forEach((t) => t.kill()); disparadores = []; }
-
-    /* ================= Recorte de silueta (sin fondo) ================= */
-    const cacheRecortes = new Map();
-    function cargarImagen(src) {
-      return new Promise((ok, mal) => {
-        const im = new Image();
-        im.crossOrigin = "anonymous"; im.decoding = "async";
-        im.onload = () => ok(im); im.onerror = () => mal(new Error("imagen"));
-        im.src = src;
-      });
-    }
-
-    // Aísla la prenda: si la imagen ya trae transparencia se usa tal cual; si no, se quita el
-    // fondo liso por relleno desde los bordes. Si el fondo no es liso, no hay 3D (nunca se gira el rectángulo).
-    function recortar(src, yaTransparente) {
-      const clave = `${src}|${yaTransparente}`;
-      if (!cacheRecortes.has(clave)) cacheRecortes.set(clave, (async () => {
-        const im = await cargarImagen(src);
-        const s = Math.min(1, 900 / Math.max(im.naturalWidth, im.naturalHeight));
-        const w = Math.max(1, Math.round(im.naturalWidth * s)), h = Math.max(1, Math.round(im.naturalHeight * s));
-        const lienzo = document.createElement("canvas"); lienzo.width = w; lienzo.height = h;
-        const cx = lienzo.getContext("2d", { willReadFrequently: true });
-        cx.drawImage(im, 0, 0, w, h);
-        const datos = cx.getImageData(0, 0, w, h), d = datos.data, n = w * h;
-        const fondo = new Uint8Array(n);
-
-        if (yaTransparente) {
-          for (let i = 0; i < n; i++) fondo[i] = d[i * 4 + 3] < 128 ? 1 : 0;
-        } else {
-          const borde = [];
-          for (let x = 0; x < w; x++) borde.push(x, x + (h - 1) * w);
-          for (let y = 1; y < h - 1; y++) borde.push(y * w, y * w + w - 1);
-          const mediana = (c) => { const v = borde.map((i) => d[i * 4 + c]).sort((a, b) => a - b); return v[v.length >> 1]; };
-          const bg = [mediana(0), mediana(1), mediana(2)];
-          const dist = (i) => { const r = d[i * 4] - bg[0], g = d[i * 4 + 1] - bg[1], b = d[i * 4 + 2] - bg[2]; return Math.sqrt(r * r + g * g + b * b); };
-          // Solo fondos de estudio muy limpios; con fotos caseras el recorte sale roto y se prefiere la foto.
-          if (borde.filter((i) => dist(i) < 22).length / borde.length < 0.96) throw new Error("fondo no liso");
-          const TOL = 34, cola = new Int32Array(n);
-          let ini = 0, fin = 0;
-          for (const i of borde) if (!fondo[i] && dist(i) < TOL) { fondo[i] = 1; cola[fin++] = i; }
-          while (ini < fin) {
-            const i = cola[ini++], x = i % w;
-            if (x > 0 && !fondo[i - 1] && dist(i - 1) < TOL) { fondo[i - 1] = 1; cola[fin++] = i - 1; }
-            if (x < w - 1 && !fondo[i + 1] && dist(i + 1) < TOL) { fondo[i + 1] = 1; cola[fin++] = i + 1; }
-            if (i >= w && !fondo[i - w] && dist(i - w) < TOL) { fondo[i - w] = 1; cola[fin++] = i - w; }
-            if (i < n - w && !fondo[i + w] && dist(i + w) < TOL) { fondo[i + w] = 1; cola[fin++] = i + w; }
-          }
-        }
-
-        let x0 = w, y0 = h, x1 = -1, y1 = -1, cuenta = 0;
-        for (let i = 0; i < n; i++) {
-          if (fondo[i]) continue;
-          cuenta++;
-          const x = i % w, y = (i / w) | 0;
-          if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y;
-        }
-        if (cuenta / n < 0.04 || cuenta / n > 0.96) throw new Error("silueta no válida");
-
-        if (!yaTransparente) {
-          // contrae 2 px la silueta para eliminar el halo del fondo
-          for (let pasada = 0; pasada < 2; pasada++) {
-            const borde1 = [];
-            for (let i = 0; i < n; i++) {
-              if (fondo[i]) continue;
-              const x = i % w;
-              if ((x > 0 && fondo[i - 1]) || (x < w - 1 && fondo[i + 1]) || (i >= w && fondo[i - w]) || (i < n - w && fondo[i + w])) borde1.push(i);
-            }
-            for (const i of borde1) fondo[i] = 1;
-          }
-          // borde suave de 1 px
-          for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-            let suma = 0, c = 0;
-            for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
-              const xx = x + dx, yy = y + dy;
-              if (xx >= 0 && yy >= 0 && xx < w && yy < h) { suma += fondo[yy * w + xx] ? 0 : 1; c++; }
-            }
-            d[(y * w + x) * 4 + 3] = Math.round((255 * suma) / c);
-          }
-          cx.putImageData(datos, 0, 0);
-        }
-
-        const pad = Math.round(Math.max(x1 - x0, y1 - y0) * 0.04);
-        const sx = Math.max(0, x0 - pad), sy = Math.max(0, y0 - pad);
-        const cw = Math.min(w, x1 + pad + 1) - sx, ch = Math.min(h, y1 + pad + 1) - sy;
-        const recorte = document.createElement("canvas"); recorte.width = cw; recorte.height = ch;
-        recorte.getContext("2d").drawImage(lienzo, sx, sy, cw, ch, 0, 0, cw, ch);
-        return { canvas: recorte, ancho: cw, alto: ch };
-      })());
-      const promesa = cacheRecortes.get(clave);
-      promesa.catch(() => cacheRecortes.delete(clave));
-      return promesa;
-    }
-
-    function difuminar(src, w, h, r, pasadas) {
-      const a = Float32Array.from(src), b = new Float32Array(a.length), div = 2 * r + 1;
-      for (let p = 0; p < pasadas; p++) {
-        for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-          let s = 0; for (let k = -r; k <= r; k++) { const xx = x + k; if (xx >= 0 && xx < w) s += a[y * w + xx]; }
-          b[y * w + x] = s / div;
-        }
-        for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
-          let s = 0; for (let k = -r; k <= r; k++) { const yy = y + k; if (yy >= 0 && yy < h) s += b[yy * w + x]; }
-          a[y * w + x] = s / div;
-        }
-      }
-      return a;
-    }
-
-    /* ================= Visor 3D (solo la silueta) ================= */
-    let threePromesa = null;
-    const cargarThree = () => (threePromesa ??= import(THREE_URL));
-    let webgl = null;
-    function soportaWebGL() {
-      if (webgl === null) { try { const c = document.createElement("canvas"); webgl = !!(c.getContext("webgl2") || c.getContext("webgl")); } catch { webgl = false; } }
-      return webgl;
-    }
-
-    async function crearVisor(contenedor, p, opc) {
-      if (!soportaWebGL()) throw new Error("sin WebGL");
-      const fuente = p.imagen_recorte_3d ? urlImg(p.imagen_recorte_3d) : img(p.imagen_principal, 1200);
-      const [THREE, rec] = await Promise.all([cargarThree(), recortar(fuente, !!p.imagen_recorte_3d)]);
-      return new Visor(THREE, contenedor, rec, { ...opc, brillo: p.categoria === "Perfumes" });
-    }
-
-    class Visor {
-      constructor(T, cont, rec, opc) {
-        this.T = T; this.cont = cont; this.limpiezas = []; this.raf = 0; this.visible = false;
-        const r = (this.renderer = new T.WebGLRenderer({ antialias: true, alpha: true }));
-        r.setPixelRatio(Math.min(devicePixelRatio, 2));
-        r.outputColorSpace = T.SRGBColorSpace;
-        r.toneMapping = T.ACESFilmicToneMapping;
-        r.toneMappingExposure = 1.05;
-        r.domElement.className = "lienzo-3d";
-        r.domElement.setAttribute("role", "img");
-        r.domElement.setAttribute("aria-label", "Vista 3D del producto. Arrastra para girar.");
-        cont.appendChild(r.domElement);
-
-        const escena = (this.escena = new T.Scene());
-        this.cam = new T.PerspectiveCamera(30, 1, 0.1, 50);
-        this.dist = this.dist0 = 4.6;
-        const acento = new T.Color(getComputedStyle(document.documentElement).getPropertyValue("--acento").trim() || "#c9a86a");
-        escena.add(new T.HemisphereLight(0xfff4e6, 0x0a0908, 1.2));
-        const luz = new T.DirectionalLight(0xffffff, 2.4); luz.position.set(2.5, 4, 3.5); escena.add(luz);
-        const contra = new T.DirectionalLight(acento, 2.4); contra.position.set(-3, 2, -3); escena.add(contra);
-        const relleno = new T.DirectionalLight(0xffffff, 0.7); relleno.position.set(-2, 1, 3); escena.add(relleno);
-
-        // Pedestal de piedra oscura con filo del color de la marca
-        const piedra = new T.Mesh(new T.CylinderGeometry(0.92, 0.98, 0.16, 96), new T.MeshStandardMaterial({ color: 0x171513, roughness: 0.55, metalness: 0.25 }));
-        piedra.position.y = -0.08;
-        const filo = new T.Mesh(new T.TorusGeometry(0.925, 0.006, 8, 160), new T.MeshStandardMaterial({ color: acento, roughness: 0.3, metalness: 1 }));
-        filo.rotation.x = Math.PI / 2;
-        const cs = document.createElement("canvas"); cs.width = cs.height = 128;
-        const g2 = cs.getContext("2d"), grad = g2.createRadialGradient(64, 64, 0, 64, 64, 64);
-        grad.addColorStop(0, "rgba(0,0,0,0.6)"); grad.addColorStop(1, "rgba(0,0,0,0)");
-        g2.fillStyle = grad; g2.fillRect(0, 0, 128, 128);
-        const sombra = new T.Mesh(new T.PlaneGeometry(1.5, 0.8), new T.MeshBasicMaterial({ map: new T.CanvasTexture(cs), transparent: true, depthWrite: false }));
-        sombra.rotation.x = -Math.PI / 2; sombra.position.y = 0.003;
-        escena.add(piedra, filo, sombra);
-
-        this.pieza = this.crearPieza(rec, opc.brillo);
-        escena.add(this.pieza);
-
-        this.rotY = -0.4; this.rotX = 0.08; this.vel = 0; this.auto = !!opc.auto; this.punteros = new Map();
-        this.eventos(opc.rueda !== false);
-        this.ro = new ResizeObserver(() => this.ajustar()); this.ro.observe(cont);
-        this.io = new IntersectionObserver(([e]) => { this.visible = e.isIntersecting; this.iniciar(); }); this.io.observe(cont);
-        this.ajustar();
-      }
-
-      // Malla con volumen a partir de la silueta: el alfa difuminado da el relieve; frente y dorso se cierran en el contorno.
-      crearPieza(rec, brillo) {
-        const T = this.T, asp = rec.ancho / rec.alto;
-        const alto = asp > 1 ? 1.45 / asp : 1.45, ancho = alto * asp;
-        const gw = 96, gh = Math.max(8, Math.round(gw / asp));
-        const c = document.createElement("canvas"); c.width = gw; c.height = gh;
-        const cx = c.getContext("2d", { willReadFrequently: true });
-        cx.drawImage(rec.canvas, 0, 0, gw, gh);
-        const px = cx.getImageData(0, 0, gw, gh).data;
-        const alfa = new Float32Array(gw * gh);
-        for (let i = 0; i < alfa.length; i++) alfa[i] = px[i * 4 + 3] / 255;
-        const altura = difuminar(alfa, gw, gh, 4, 3);
-
-        const geo = new T.PlaneGeometry(ancho, alto, gw - 1, gh - 1);
-        const pos = geo.attributes.position, prof = Math.min(ancho, alto) * 0.16;
-        for (let k = 0; k < pos.count; k++) pos.setZ(k, prof * Math.sqrt(Math.max(0, (altura[k] - 0.5) * 2)));
-        geo.computeVertexNormals();
-
-        const tex = new T.CanvasTexture(rec.canvas);
-        tex.colorSpace = T.SRGBColorSpace;
-        tex.anisotropy = this.renderer.capabilities.getMaxAnisotropy();
-        const mat = new T.MeshStandardMaterial({ map: tex, alphaTest: 0.5, roughness: brillo ? 0.22 : 0.8, metalness: brillo ? 0.08 : 0 });
-        const frente = new T.Mesh(geo, mat);
-        const dorso = new T.Mesh(geo, mat.clone());
-        dorso.material.color.setScalar(0.42);
-        dorso.scale.z = -1;
-        const pieza = new T.Group();
-        pieza.add(frente, dorso);
-        pieza.position.y = alto / 2 + 0.03;
-        this.objetivo = new T.Vector3(0, alto / 2 + 0.03, 0);
-        return pieza;
-      }
-
-      on(el, ev, fn, o) { el.addEventListener(ev, fn, o); this.limpiezas.push(() => el.removeEventListener(ev, fn, o)); }
-
-      eventos(rueda) {
-        const el = this.renderer.domElement;
-        this.on(el, "pointerdown", (e) => {
-          el.setPointerCapture(e.pointerId);
-          this.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY });
-          this.auto = false; this.vel = 0; this.iniciar();
-        });
-        this.on(el, "pointermove", (e) => {
-          const prev = this.punteros.get(e.pointerId);
-          if (!prev) return;
-          if (this.punteros.size === 2) {
-            const [a, b] = [...this.punteros.values()], antes = Math.hypot(a.x - b.x, a.y - b.y);
-            prev.x = e.clientX; prev.y = e.clientY;
-            const [c, d] = [...this.punteros.values()], ahora = Math.hypot(c.x - d.x, c.y - d.y);
-            if (antes > 0 && ahora > 0) this.zoom(antes / ahora);
-            return;
-          }
-          const dx = e.clientX - prev.x, dy = e.clientY - prev.y;
-          prev.x = e.clientX; prev.y = e.clientY;
-          this.rotY += dx * 0.011; this.vel = dx * 0.011;
-          this.rotX = Math.max(-0.3, Math.min(0.45, this.rotX + dy * 0.006));
-          this.iniciar();
-        });
-        const soltar = (e) => this.punteros.delete(e.pointerId);
-        this.on(el, "pointerup", soltar);
-        this.on(el, "pointercancel", soltar);
-        if (rueda) this.on(el, "wheel", (e) => { e.preventDefault(); this.zoom(e.deltaY > 0 ? 1.08 : 0.92); }, { passive: false });
-      }
-
-      zoom(f) { this.dist = Math.max(2.4, Math.min(6.5, this.dist * f)); this.iniciar(); }
-      girar(rad) { this.auto = false; this.vel = rad * 0.06; this.iniciar(); }
-      reiniciar() { this.rotY = -0.4; this.rotX = 0.08; this.dist = this.dist0; this.vel = 0; this.iniciar(); }
-
-      ajustar() {
-        const w = this.cont.clientWidth, h = this.cont.clientHeight;
-        if (!w || !h) return;
-        this.renderer.setSize(w, h, false);
-        this.cam.aspect = w / h; this.cam.updateProjectionMatrix();
-        this.iniciar();
-      }
-
-      iniciar() { if (!this.raf && this.visible && !this.muerto) this.raf = requestAnimationFrame(this.cuadro); }
-
-      cuadro = () => {
-        this.raf = 0;
-        const arrastrando = this.punteros.size > 0;
-        if (!arrastrando) {
-          this.rotY += this.vel; this.vel *= 0.94;
-          if (Math.abs(this.vel) < 0.0004) this.vel = 0;
-          if (this.auto) this.rotY += 0.0045;
-        }
-        this.pieza.rotation.y = this.rotY;
-        this.cam.position.set(0, this.objetivo.y + 0.2 + Math.sin(this.rotX) * this.dist, Math.cos(this.rotX) * this.dist);
-        this.cam.lookAt(this.objetivo);
-        this.renderer.render(this.escena, this.cam);
-        if (this.auto || this.vel || arrastrando) this.iniciar();
-      };
-
-      destruir() {
-        this.muerto = true;
-        cancelAnimationFrame(this.raf);
-        this.ro.disconnect(); this.io.disconnect();
-        this.limpiezas.forEach((f) => f());
-        this.escena.traverse((o) => {
-          o.geometry?.dispose();
-          if (o.material) [].concat(o.material).forEach((m) => { m.map?.dispose(); m.dispose(); });
-        });
-        this.renderer.dispose(); this.renderer.forceContextLoss(); this.renderer.domElement.remove();
-      }
-    }
-
-    /* ================= Ficha de producto ================= */
+    /* ================= Ficha lookbook ================= */
     const ficha = $("#ficha");
-    let actual = null, visorFicha = null, fotoActual = "", fichaToken = 0;
+    let actual = null, tipoFoto = "estudio", eleccion = { color: null, talla: null, vid: null }, cantidadCombo = 2, estru = { modo: "simple" };
+
+    function tipoGuia(p) {
+      if (p.categoria === "Gorras") return "gorras";
+      if (p.categoria === "Calzado") return "calzado";
+      if (p.categoria === "Pantalones y Jeans") return "pantalones";
+      if (["Perfumes", "Bolsos", "Correas"].includes(p.categoria)) return null;
+      return "superiores";
+    }
 
     function abrirFicha(p) {
-      actual = p; fichaToken++;
-      const v = verticalDe(p), nombreV = v === "olaole" ? "Ola Ole" : `${VERTICALES[v].nombre} by Ola Ole`;
-      $("#ficha-marca").textContent = `${p.marca} · ${nombreV}`;
+      if (!p) return;
+      actual = p; tipoFoto = "estudio"; eleccion = { color: null, talla: null, vid: null }; cantidadCombo = 2;
+      const v = verticalDe(p), nombreV = v === "olaole" ? "Casa Ola Ole" : `${VERTICALES[v].nombre} by Ola Ole`;
+      $("#ficha-marca").innerHTML = `${esc(p.marca)} <b>·</b> ${esc(nombreV)}`;
       $("#ficha-titulo").textContent = p.titulo;
       $("#ficha-error").textContent = "";
-
-      const fotos = [...new Set([p.imagen_modelo_ia, ...(p.galeria || [])].filter(Boolean))];
-      $("#miniaturas").innerHTML = fotos.length > 1 ? fotos.map((f, i) =>
-        `<button type="button" data-foto="${esc(f)}" aria-pressed="${i === 0}" aria-label="Foto ${i + 1}"><img src="${esc(img(f, 160))}" alt="" loading="lazy" /></button>`).join("") : "";
-      ponerFoto(fotos[0] || p.imagen_principal);
-
-      const unica = p.variantes.length === 1;
-      const preciosDistintos = new Set(p.variantes.map((x) => x.precio_venta)).size > 1;
-      $("#ficha-legend").textContent = p.categoria === "Gorras" ? "Opción" : p.categoria === "Perfumes" ? "Presentación" : "Elige tu talla";
-      $("#ficha-ops").innerHTML = p.variantes.map((x) => `<label class="op"><input type="radio" name="variante" value="${esc(x.id)}" ${unica ? "checked" : ""} /><span>${esc(x.talla)}${conPrecio(p) && preciosDistintos ? `<small>${cop(x.precio_venta)}</small>` : ""}</span></label>`).join("");
-      actualizarPrecioFicha();
-
+      $("#tipo-foto").hidden = !p.imagen_modelo_ia;
+      pintarGaleria();
+      estru = estructura(p);
+      if (p.variantes.length === 1) eleccion.vid = p.variantes[0].id;
+      if (estru.modo === "doble" && estru.colores.length === 1) eleccion.color = estru.colores[0];
+      if (estru.modo === "doble" && estru.tallas.length === 1) eleccion.talla = estru.tallas[0];
+      pintarSelectores();
+      $("#abrir-guia").hidden = !tipoGuia(p);
+      const combo = esCombo(p);
+      $("#combo-sel").hidden = !combo;
+      if (combo) pintarComboFicha();
       $("#ficha-agregar").textContent = conPrecio(p) ? "Agregar al carrito" : "Consultar precio por WhatsApp";
       $("#ficha-agregar").className = conPrecio(p) ? "btn btn-primario btn-ancho" : "btn btn-wa btn-ancho";
       const notas = [];
-      if (!conPrecio(p)) notas.push("Estamos confirmando el precio de este producto. Escríbenos y te lo damos por WhatsApp.");
-      else if (esCombo(p)) notas.push(`<strong>Combo ${NOMBRE_GORRAS}:</strong> 2 gorras por ${cop(COMBO[2])} o 3 por ${cop(COMBO[3])}, con <strong>envío gratis</strong>.`);
-      else notas.push(`Envío a toda Colombia: <strong>${cop(ENVIO_BASE)}</strong>. <strong>Gratis</strong> en compras superiores a ${cop(ENVIO_GRATIS_DESDE)}.`);
-      notas.push(`¿Dudas con la talla o el producto? <a class="enlace" href="${waLink(`Hola Ola Ole, tengo una pregunta sobre: ${p.titulo}`)}" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a>`);
-      $("#ficha-notas").innerHTML = notas.map((n) => `<li>${n}</li>`).join("");
-
-      cambiarModo("foto");
-      const modo3d = $('[data-modo="3d"]');
-      modo3d.disabled = !soportaWebGL();
+      if (!conPrecio(p)) notas.push([ "ayuda", "Estamos confirmando el precio de este producto. Escríbenos y te lo damos por WhatsApp." ]);
+      else if (combo) notas.push([ "camion", `<strong>Combo ${esc(NOMBRE_GORRAS)}:</strong> 2 gorras por ${cop(COMBO[2])} o 3 por ${cop(COMBO[3])}, con <strong>envío gratis</strong>. Puedes mezclar referencias.` ]);
+      else notas.push([ "camion", `Envío a toda Colombia: <strong>${cop(ENVIO_BASE)}</strong>. <strong>Gratis</strong> en compras superiores a ${cop(ENVIO_GRATIS_DESDE)}.` ]);
+      notas.push([ "cambio", `Cambios y retracto dentro de 5 días hábiles. <button type="button" class="enlace" data-legal="cambios">Ver política</button>` ]);
+      notas.push([ "escudo", `¿Dudas con la talla o el producto? <a class="enlace" href="${waLink(`Hola Ola Ole, tengo una pregunta sobre: ${p.ref}`)}" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a>` ]);
+      $("#ficha-notas").innerHTML = notas.map(([i, n]) => `<li>${icono(i)}<span>${n}</span></li>`).join("");
+      prepararGLB(p);
       if (!ficha.open) ficha.showModal();
+      ficha.scrollTop = 0; $("#galeria").scrollLeft = 0;
     }
 
-    function ponerFoto(f) {
-      fotoActual = f;
-      $("#vista-foto").src = img(f, 1400);
-      $("#vista-foto").alt = actual.titulo;
-      $("#lupa-img").src = img(f, 2400);
-      document.querySelectorAll("#miniaturas button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.foto === f)));
+    function pintarGaleria() {
+      const p = actual;
+      const fotos = tipoFoto === "modelo" && p.imagen_modelo_ia ? [p.imagen_modelo_ia] : fotosEstudio(p);
+      $("#galeria").innerHTML = fotos.map((f, i) =>
+        `<button type="button" class="g-item" data-zoom="${esc(f)}" aria-label="Ampliar foto ${i + 1} de ${fotos.length}">
+          <img class="${ajuste(f)}" src="${esc(img(f, 1200))}" data-hi="${esc(img(f, 2200))}" alt="${i === 0 ? esc(p.titulo) : ""}" ${i > 1 ? 'loading="lazy"' : ""} decoding="async" draggable="false" />
+          <span class="pista-zoom">${icono("lupa")}Ampliar</span>
+        </button>`).join("");
+      $("#galeria-cuenta").textContent = fotos.length > 1 ? `1 / ${fotos.length}` : "";
+      document.querySelectorAll("#tipo-foto button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.tipo === tipoFoto)));
+    }
+
+    function pintarSelectores() {
+      const p = actual, cont = $("#ficha-selectores");
+      const preciosDistintos = new Set(p.variantes.map((x) => x.precio_venta)).size > 1;
+      const sufijo = (v) => (conPrecio(p) && preciosDistintos && v ? `<small>${cop(v.precio_venta)}</small>` : "");
+      if (estru.modo === "doble") {
+        const { colores, tallas, mapa } = estru;
+        const colorOps = colores.map((c) => `<label class="op"><input type="radio" name="color" value="${esc(c)}" ${c === eleccion.color ? "checked" : ""} /><span>${esc(c)}</span></label>`).join("");
+        const tallaOps = tallas.map((t) => {
+          const v = eleccion.color ? mapa.get(`${eleccion.color}|${t}`) : null;
+          const existe = eleccion.color ? !!v : colores.some((c) => mapa.has(`${c}|${t}`));
+          return `<label class="op"><input type="radio" name="talla" value="${esc(t)}" ${t === eleccion.talla && existe ? "checked" : ""} ${existe ? "" : "disabled"} /><span>${esc(t)}${sufijo(v)}</span></label>`;
+        }).join("");
+        cont.innerHTML = `<fieldset class="selector"><legend><span>Color</span><output>${esc(eleccion.color || "Elige un color")}</output></legend><div class="ops">${colorOps}</div></fieldset>
+          <fieldset class="selector" style="margin-top:18px"><legend><span>Talla</span><output>${esc(eleccion.talla || "Elige tu talla")}</output></legend><div class="ops">${tallaOps}</div></fieldset>`;
+      } else {
+        const legend = p.categoria === "Gorras" ? "Opción" : p.categoria === "Perfumes" ? "Presentación" : "Talla";
+        const unica = p.variantes.length === 1;
+        cont.innerHTML = `<fieldset class="selector"><legend><span>${legend}</span></legend><div class="ops">${p.variantes.map((x) =>
+          `<label class="op"><input type="radio" name="variante" value="${esc(x.id)}" ${unica || x.id === eleccion.vid ? "checked" : ""} /><span>${esc(x.talla)}${sufijo(x)}</span></label>`).join("")}</div></fieldset>`;
+      }
+      actualizarPrecioFicha();
+    }
+
+    function varianteElegida() {
+      if (estru.modo === "doble") {
+        const v = eleccion.color && eleccion.talla ? estru.mapa.get(`${eleccion.color}|${eleccion.talla}`) : null;
+        return v || null;
+      }
+      return actual.variantes.find((x) => x.id === eleccion.vid) || null;
     }
 
     function actualizarPrecioFicha() {
       const el = $("#ficha-precio");
       if (!conPrecio(actual)) { el.textContent = "Precio por confirmar"; el.classList.add("por-confirmar"); return; }
       el.classList.remove("por-confirmar");
-      const elegido = $('#ficha-ops input:checked');
-      const v = elegido && actual.variantes.find((x) => x.id === elegido.value);
+      const v = varianteElegida();
       el.textContent = v ? cop(v.precio_venta) : textoPrecio(actual);
     }
 
-    function estadoVista(texto) { const e = $("#vista-estado"); e.textContent = texto || ""; e.hidden = !texto; }
-
-    function cambiarModo(modo) {
-      document.querySelectorAll(".modo").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.modo === modo)));
-      $("#vista-foto").hidden = modo !== "foto";
-      $("#vista-lupa").hidden = modo !== "lupa";
-      $("#vista-3d").hidden = modo !== "3d";
-      $("#ctrl-3d").hidden = true;
-      estadoVista("");
-      if (modo !== "3d") { visorFicha?.destruir(); visorFicha = null; return; }
-      if (visorFicha) { $("#ctrl-3d").hidden = false; return; }
-      const token = fichaToken;
-      estadoVista("Preparando vista 3D…");
-      crearVisor($("#vista-3d"), actual, { auto: !reduceMov.matches, rueda: true }).then((v) => {
-        if (token !== fichaToken || $("#vista-3d").hidden) return v.destruir();
-        visorFicha = v; estadoVista(""); $("#ctrl-3d").hidden = false;
-      }).catch(() => {
-        if (token !== fichaToken) return;
-        cambiarModo("foto");
-        $('[data-modo="3d"]').disabled = true;
-        estadoVista("Este producto aún no tiene vista 3D. Usa la foto o la lupa.");
-        setTimeout(() => { if (token === fichaToken) estadoVista(""); }, 4500);
-      });
+    function pintarComboFicha() {
+      $("#combo-ops-ficha").innerHTML = [1, 2, 3].map((n) =>
+        `<label class="op"><input type="radio" name="cantidad-combo" value="${n}" ${n === cantidadCombo ? "checked" : ""} /><span>${n}<small>${cop(COMBO[n])}</small></span></label>`).join("");
+      $("#combo-salida").textContent = cantidadCombo > 1 ? "Envío gratis" : `+ envío ${cop(ENVIO_BASE)}`;
     }
 
-    function cerrarFicha() { fichaToken++; visorFicha?.destruir(); visorFicha = null; }
+    // 3D real (.glb) listo para gorras Brim y perfumes Escarlata. Sin modelo, no hay 3D: nunca se gira una foto.
+    function prepararGLB(p) {
+      const slot = $("#glb"), v = verticalDe(p);
+      const src = p.modelo_glb && (v === "brim" || v === "escarlata") ? urlImg(p.modelo_glb) : "";
+      slot.innerHTML = ""; slot.hidden = !src;
+      if (!src) return;
+      slot.innerHTML = `<button class="btn btn-secundario btn-ancho" type="button" id="ver-3d">Ver en 3D</button>`;
+      $("#ver-3d").onclick = async () => {
+        try {
+          await import(MODEL_VIEWER_URL);
+          slot.innerHTML = `<model-viewer src="${esc(src)}" alt="${esc(p.titulo)} en 3D" camera-controls touch-action="pan-y" shadow-intensity="1" environment-image="neutral" exposure="1"></model-viewer>`;
+        } catch { slot.innerHTML = `<p class="paso-intro">No pudimos cargar la vista 3D. Usa las fotos y el zoom.</p>`; }
+      };
+    }
 
-    const lupa = $("#vista-lupa"), lupaImg = $("#lupa-img");
-    lupa.addEventListener("pointermove", (e) => {
-      const r = lupa.getBoundingClientRect();
-      lupaImg.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
-      lupaImg.style.transform = "scale(2.6)";
+    /* ---- Lupa en la galería (ratón) ---- */
+    const galeria = $("#galeria");
+    galeria.addEventListener("pointermove", (e) => {
+      if (e.pointerType !== "mouse") return;
+      const item = e.target.closest(".g-item");
+      if (!item) return;
+      const im = item.querySelector("img"), r = item.getBoundingClientRect();
+      if (im.dataset.hi && im.src !== im.dataset.hi) { im.src = im.dataset.hi; }
+      item.classList.add("lupa");
+      im.style.transformOrigin = `${((e.clientX - r.left) / r.width) * 100}% ${((e.clientY - r.top) / r.height) * 100}%`;
+      im.style.transform = "scale(2.2)";
     });
-    lupa.addEventListener("pointerleave", () => { lupaImg.style.transform = "scale(1)"; });
+    galeria.addEventListener("pointerout", (e) => {
+      const item = e.target.closest(".g-item");
+      if (!item || item.contains(e.relatedTarget)) return;
+      item.classList.remove("lupa");
+      const im = item.querySelector("img"); im.style.transform = "";
+    });
+    galeria.addEventListener("scroll", () => {
+      const n = galeria.children.length;
+      if (n > 1) $("#galeria-cuenta").textContent = `${Math.round(galeria.scrollLeft / galeria.clientWidth) + 1} / ${n}`;
+    }, { passive: true });
+    galeria.addEventListener("click", (e) => { const b = e.target.closest("[data-zoom]"); if (b) abrirZoom(b.dataset.zoom); });
+
+    /* ---- Zoom de detalle a pantalla completa ---- */
+    const zoom = $("#zoom"), zImg = $("#zoom-img"), zLienzo = $("#zoom-lienzo");
+    const z = { s: 1, x: 0, y: 0, punteros: new Map(), dist: 0 };
+    function aplicarZoom() {
+      const maxX = Math.max(0, (zImg.clientWidth * z.s - zLienzo.clientWidth) / 2), maxY = Math.max(0, (zImg.clientHeight * z.s - zLienzo.clientHeight) / 2);
+      z.x = Math.max(-maxX, Math.min(maxX, z.x)); z.y = Math.max(-maxY, Math.min(maxY, z.y));
+      zImg.style.transform = `translate(${z.x}px, ${z.y}px) scale(${z.s})`;
+      $("#zoom-nivel").textContent = `${Math.round(z.s * 100)}%`;
+    }
+    const escalar = (f) => { z.s = Math.max(1, Math.min(5, z.s * f)); if (z.s === 1) { z.x = 0; z.y = 0; } aplicarZoom(); };
+    function abrirZoom(u) {
+      z.s = 1; z.x = 0; z.y = 0;
+      zImg.src = img(u, 2400); zImg.alt = actual ? `${actual.titulo}, detalle` : "";
+      zImg.style.mixBlendMode = ajuste(u) ? "normal" : "";
+      aplicarZoom();
+      if (!zoom.open) zoom.showModal();
+    }
+    zLienzo.addEventListener("pointerdown", (e) => { zLienzo.setPointerCapture(e.pointerId); z.punteros.set(e.pointerId, { x: e.clientX, y: e.clientY }); });
+    zLienzo.addEventListener("pointermove", (e) => {
+      const prev = z.punteros.get(e.pointerId);
+      if (!prev) return;
+      if (z.punteros.size === 2) {
+        const [a, b] = [...z.punteros.values()], antes = Math.hypot(a.x - b.x, a.y - b.y);
+        prev.x = e.clientX; prev.y = e.clientY;
+        const [c, d] = [...z.punteros.values()], ahora = Math.hypot(c.x - d.x, c.y - d.y);
+        if (antes > 0) escalar(ahora / antes);
+        return;
+      }
+      z.x += e.clientX - prev.x; z.y += e.clientY - prev.y; prev.x = e.clientX; prev.y = e.clientY;
+      aplicarZoom();
+    });
+    const soltarZ = (e) => z.punteros.delete(e.pointerId);
+    zLienzo.addEventListener("pointerup", soltarZ); zLienzo.addEventListener("pointercancel", soltarZ);
+    zLienzo.addEventListener("wheel", (e) => { e.preventDefault(); escalar(e.deltaY > 0 ? 0.88 : 1.14); }, { passive: false });
+    zLienzo.addEventListener("dblclick", () => { if (z.s > 1) { z.s = 1; z.x = 0; z.y = 0; aplicarZoom(); } else escalar(2.5); });
+    document.querySelector(".zoom-ctrl").addEventListener("click", (e) => { const b = e.target.closest("[data-z]"); if (b) escalar(b.dataset.z === "mas" ? 1.5 : 1 / 1.5); });
+
+    /* ---- Guía de tallas y horma ---- */
+    const GUIAS = {
+      superiores: { nombre: "Camisetas, polos y buzos", cols: ["Talla", "Ancho de pecho", "Largo"], filas: [["S", "50 cm", "70 cm"], ["M", "53 cm", "72 cm"], ["L", "56 cm", "74 cm"], ["XL", "59 cm", "76 cm"], ["2XL", "62 cm", "78 cm"]], horma: true, como: "Mide de axila a axila con la prenda estirada sobre una mesa, y el largo desde el punto más alto del hombro." },
+      pantalones: { nombre: "Pantalones y jeans", cols: ["Talla", "Cintura", "Cadera"], filas: [["28", "72 cm", "90 cm"], ["30", "76 cm", "94 cm"], ["32", "81 cm", "99 cm"], ["34", "86 cm", "104 cm"], ["36", "91 cm", "109 cm"], ["38", "96 cm", "114 cm"]], horma: true, como: "Mide tu cintura donde normalmente usas el pantalón, sin apretar la cinta." },
+      calzado: { nombre: "Calzado", cols: ["Colombia / EU", "US hombre", "Largo del pie"], filas: [["38", "6", "24 cm"], ["39", "6.5", "24.5 cm"], ["40", "7.5", "25.5 cm"], ["41", "8", "26 cm"], ["42", "9", "27 cm"], ["43", "10", "28 cm"], ["44", "10.5", "28.5 cm"]], horma: false, como: "Párate sobre una hoja, marca el talón y el dedo más largo, y mide la distancia." },
+      gorras: { nombre: "Gorras", cols: ["Talla", "Contorno de cabeza"], filas: [["Ajustable / snapback", "55 a 60 cm"], ["7", "55,8 cm"], ["7 1/8", "56,8 cm"], ["7 1/4", "57,7 cm"], ["7 3/8", "58,7 cm"], ["7 1/2", "59,6 cm"], ["7 5/8", "60,6 cm"]], horma: false, como: "Pasa la cinta métrica por la frente, un dedo arriba de las cejas, y por encima de las orejas." },
+    };
+    const guiaEstado = { tipo: "superiores", horma: "regular", habitual: "M" };
+    function recomendar() {
+      const g = GUIAS[guiaEstado.tipo], tallas = g.filas.map((f) => f[0]);
+      const i = tallas.indexOf(guiaEstado.habitual);
+      if (i < 0) return null;
+      const d = guiaEstado.horma === "oversize" ? 1 : 0;
+      return tallas[Math.min(tallas.length - 1, i + d)];
+    }
+    function pintarGuia() {
+      const g = GUIAS[guiaEstado.tipo];
+      if (g.horma && !g.filas.some((f) => f[0] === guiaEstado.habitual)) guiaEstado.habitual = g.filas[Math.floor(g.filas.length / 2) - (g.filas.length > 5 ? 1 : 0)][0];
+      const reco = g.horma ? recomendar() : null;
+      const textoHorma = { ajustada: "Pide tu talla de siempre. Las prendas de horma regular quedan cerca del cuerpo sin apretar.", regular: "Pide tu talla de siempre.", oversize: "Para el efecto oversize, sube una talla: hombros caídos y largo extra." }[guiaEstado.horma];
+      $("#guia-cuerpo").innerHTML = `
+        <p class="kicker">Guía de tallas y horma</p>
+        <h2 id="guia-titulo">${esc(g.nombre)}</h2>
+        <div class="pestanas" role="tablist" aria-label="Tipo de producto">${Object.entries(GUIAS).map(([k, x]) => `<button type="button" role="tab" data-guia="${k}" aria-selected="${k === guiaEstado.tipo}">${esc(x.nombre.split(",")[0])}</button>`).join("")}</div>
+        ${g.horma ? `<div><p class="kicker" style="margin-bottom:10px">¿Cómo te gusta que te quede?</p>
+          <div class="horma" role="group" aria-label="Horma">${["ajustada", "regular", "oversize"].map((h) => `<button type="button" data-horma="${h}" aria-pressed="${h === guiaEstado.horma}">${h[0].toUpperCase() + h.slice(1)}</button>`).join("")}</div></div>
+          <div class="reco"><label for="guia-habitual">Tu talla habitual</label>
+            <select id="guia-habitual">${g.filas.map((f) => `<option ${f[0] === guiaEstado.habitual ? "selected" : ""}>${esc(f[0])}</option>`).join("")}</select>
+            <output for="guia-habitual" aria-live="polite">Te recomendamos <strong>${esc(reco)}</strong>. ${esc(textoHorma)}</output></div>` : ""}
+        <table class="tabla"><thead><tr>${g.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead>
+          <tbody>${g.filas.map((f) => `<tr class="${f[0] === reco ? "marcada" : ""}">${f.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>
+        <p class="guia-nota"><strong>Cómo medir:</strong> ${esc(g.como)}</p>
+        <p class="guia-nota">Medidas de referencia de horma regular; cada referencia puede variar ±2 cm. Si dudas entre dos tallas, escríbenos por WhatsApp con tu estatura y peso y te decimos cuál pedir.</p>`;
+    }
+    function abrirGuia(tipo) {
+      if (tipo) guiaEstado.tipo = tipo;
+      pintarGuia();
+      const d = $("#guia");
+      if (!d.open) d.showModal();
+    }
+    $("#guia").addEventListener("click", (e) => {
+      const t = e.target.closest("[data-guia]"), h = e.target.closest("[data-horma]");
+      if (t) { guiaEstado.tipo = t.dataset.guia; pintarGuia(); $(`[data-guia="${guiaEstado.tipo}"]`).focus(); }
+      else if (h) { guiaEstado.horma = h.dataset.horma; pintarGuia(); $(`[data-horma="${guiaEstado.horma}"]`).focus(); }
+    });
+    $("#guia").addEventListener("change", (e) => { if (e.target.id === "guia-habitual") { guiaEstado.habitual = e.target.value; pintarGuia(); $("#guia-habitual").focus(); } });
 
     /* ================= Carrito ================= */
     let carrito = leerCarrito();
@@ -1540,15 +1641,26 @@
     irPaso("carrito");
 
     /* ================= Eventos ================= */
+    function agregarCantidad(p, vid, n) {
+      if (n > 1) {
+        const it = carrito.find((x) => x.pid === p.id && x.vid === vid);
+        if (it) it.cantidad = Math.min(10, it.cantidad + n - 1); else carrito.push({ pid: p.id, vid, cantidad: n - 1 });
+      }
+      agregar(p, vid);
+    }
     function abrirCarrito() {
       pintarCarrito();
       if (pasoActual === "datos" && !carrito.length) irPaso("carrito");
       if (!$("#carrito").open) $("#carrito").showModal();
     }
+    const irCatalogo = () => $("#catalogo").scrollIntoView({ behavior: reduceMov.matches ? "auto" : "smooth" });
 
     $("#btn-carrito").addEventListener("click", abrirCarrito);
+    $("#btn-buscar").addEventListener("click", () => { irCatalogo(); setTimeout(() => $("#f-texto").focus({ preventScroll: true }), reduceMov.matches ? 0 : 500); });
     $("#toast-btn").addEventListener("click", () => { $("#toast").classList.remove("visible"); if (ficha.open) ficha.close(); abrirCarrito(); });
-    $("#hero-cta").addEventListener("click", () => $("#catalogo").scrollIntoView({ behavior: reduceMov.matches ? "auto" : "smooth" }));
+    $("#hero-cta").addEventListener("click", irCatalogo);
+    $("#abrir-guia").addEventListener("click", () => abrirGuia(actual && tipoGuia(actual)));
+    $("#pie-guia").addEventListener("click", () => abrirGuia("superiores"));
 
     document.addEventListener("click", (e) => {
       const legal = e.target.closest("[data-legal]");
@@ -1559,15 +1671,20 @@
       if (e.target.id === "ir-gorras") { $("#carrito").close(); location.hash = "brim"; return; }
       if (e.target.id === "buscar-todo") { const t = estado.texto; cambiarVertical("todo"); estado.texto = t; $("#f-texto").value = t; aplicarFiltros(); }
     });
-    for (const d of [ficha, $("#carrito")]) {
+    for (const d of [ficha, $("#carrito"), $("#legal"), $("#guia")]) {
       d.addEventListener("click", (e) => { if (e.target === d) d.close(); });   // clic fuera del contenido
     }
-    ficha.addEventListener("close", cerrarFicha);
 
     $("#grid").addEventListener("click", (e) => {
       const t = e.target.closest("[data-i]");
       if (t) abrirFicha(estado.filtrados[Number(t.dataset.i)]);
     });
+    $("#grid").addEventListener("scroll", (e) => {
+      const m = e.target.closest?.(".marco.doble");
+      if (!m) return;
+      const i = Math.round(m.scrollLeft / m.clientWidth);
+      m.parentElement.querySelectorAll(".puntos i").forEach((p, k) => (p.style.opacity = k === i ? "0.9" : "0.3"));
+    }, { capture: true, passive: true });
     $("#f-categorias").addEventListener("click", (e) => {
       const b = e.target.closest("[data-cat]");
       if (!b) return;
@@ -1582,19 +1699,25 @@
     $("#limpiar").addEventListener("click", () => { estado.categoria = "Todas"; estado.marca = "Todas"; estado.texto = ""; $("#f-texto").value = ""; pintarFiltros(); aplicarFiltros(); });
     $("#btn-mas").addEventListener("click", mostrarMas);
 
-    document.querySelector(".modos").addEventListener("click", (e) => { const b = e.target.closest("[data-modo]"); if (b && !b.disabled) cambiarModo(b.dataset.modo); });
-    $("#ctrl-3d").addEventListener("click", (e) => {
-      const c = e.target.closest("[data-ctrl]")?.dataset.ctrl;
-      if (!c || !visorFicha) return;
-      ({ izq: () => visorFicha.girar(-0.8), der: () => visorFicha.girar(0.8), mas: () => visorFicha.zoom(0.85), menos: () => visorFicha.zoom(1.18), reset: () => visorFicha.reiniciar() })[c]();
+    $("#tipo-foto").addEventListener("click", (e) => { const b = e.target.closest("[data-tipo]"); if (b && b.dataset.tipo !== tipoFoto) { tipoFoto = b.dataset.tipo; pintarGaleria(); } });
+    $("#ficha-selectores").addEventListener("change", (e) => {
+      const t = e.target;
+      $("#ficha-error").textContent = "";
+      if (t.name === "color") { eleccion.color = t.value; if (eleccion.talla && !estru.mapa.has(`${eleccion.color}|${eleccion.talla}`)) eleccion.talla = null; pintarSelectores(); $(`#ficha-selectores input[name="color"][value="${CSS.escape(t.value)}"]`)?.focus(); }
+      else if (t.name === "talla") { eleccion.talla = t.value; pintarSelectores(); $(`#ficha-selectores input[name="talla"][value="${CSS.escape(t.value)}"]`)?.focus(); }
+      else if (t.name === "variante") { eleccion.vid = t.value; actualizarPrecioFicha(); }
     });
-    $("#miniaturas").addEventListener("click", (e) => { const b = e.target.closest("[data-foto]"); if (b) { ponerFoto(b.dataset.foto); cambiarModo($("#vista-lupa").hidden ? "foto" : "lupa"); } });
-    $("#ficha-ops").addEventListener("change", () => { $("#ficha-error").textContent = ""; actualizarPrecioFicha(); });
+    $("#combo-ops-ficha").addEventListener("change", (e) => { cantidadCombo = Number(e.target.value) || 1; pintarComboFicha(); $(`#combo-ops-ficha input[value="${cantidadCombo}"]`)?.focus(); });
     $("#ficha-agregar").addEventListener("click", () => {
-      const p = actual, elegido = $("#ficha-ops input:checked");
-      if (!conPrecio(p)) { window.open(waLink(`Hola Ola Ole, quiero el precio de: ${p.titulo}${elegido ? ` (${elegido.nextElementSibling.textContent})` : ""}`), "_blank", "noopener"); return; }
-      if (!elegido) { $("#ficha-error").textContent = "Elige una opción para continuar."; $("#ficha-ops input")?.focus(); return; }
-      agregar(p, elegido.value);
+      const p = actual, v = varianteElegida();
+      if (!conPrecio(p)) { window.open(waLink(`Hola Ola Ole, quiero el precio de: ${p.ref}${v ? ` (${v.talla})` : ""}`), "_blank", "noopener"); return; }
+      if (!v) {
+        const falta = estru.modo === "doble" ? (!eleccion.color ? "Elige un color" : "Elige tu talla") : "Elige una opción";
+        $("#ficha-error").textContent = `${falta} para continuar.`;
+        $("#ficha-selectores input:not(:disabled)")?.focus();
+        return;
+      }
+      agregarCantidad(p, v.id, esCombo(p) ? cantidadCombo : 1);
     });
 
     $("#lineas").addEventListener("click", (e) => {
@@ -1614,31 +1737,49 @@
 
     const ALIAS = { luciana: "escarlata", deportiva: "stayfit", gorras: "brim" }; // enlaces viejos
     const rutaHash = () => { const h = location.hash.slice(1); return ALIAS[h] || h; };
-    window.addEventListener("hashchange", () => { const v = rutaHash(); if (VERTICALES[v]) cambiarVertical(v, true); });
+    window.addEventListener("hashchange", () => { const v = rutaHash(); if (VERTICALES[v] && v !== estado.vertical) cambiarVertical(v, true); });
+
+    // Barra de progreso de lectura y paralaje leve de la segunda foto.
+    let marcoScroll = 0;
+    window.addEventListener("scroll", () => {
+      if (marcoScroll) return;
+      marcoScroll = requestAnimationFrame(() => {
+        marcoScroll = 0;
+        const h = document.documentElement.scrollHeight - innerHeight;
+        $("#progreso").style.transform = `scaleX(${h > 0 ? Math.min(1, scrollY / h) : 0})`;
+        if (!reduceMov.matches && scrollY < innerHeight * 1.2) $("#hero-foto-2").style.transform = `translateY(${scrollY * -0.12}px)`;
+      });
+    }, { passive: true });
+    let redim;
+    window.addEventListener("resize", () => { clearTimeout(redim); redim = setTimeout(gigantes, 120); });
 
     /* ================= Inicio ================= */
     const ayuda = waLink("Hola Ola Ole, necesito ayuda con una compra.");
     $("#btn-ayuda").href = ayuda; $("#pie-ayuda").href = ayuda;
     $("#anio").textContent = new Date().getFullYear();
-    if (window.gsap && window.ScrollTrigger) window.gsap.registerPlugin(window.ScrollTrigger);
+    $("#pie-gigante").innerHTML = letras("Ola Ole");
+    pintarTicker();
+    observar([...document.querySelectorAll(".lista-comp .aparece")]);
+    new IntersectionObserver(([e], o) => { if (e.isIntersecting) { $(".pie").classList.add("listo"); o.disconnect(); } }).observe($("#pie-gigante"));
+    document.fonts?.ready.then(gigantes);
 
     try {
       const data = await cargarCatalogo();
       const g = data.reglas_combo?.gorras;
       if (g) COMBO = { 1: g.unitario, 2: g.pack_2, 3: g.pack_3 };
       estado.productos = data.productos.filter((p) => Array.isArray(p.variantes) && p.variantes.some((v) => v.disponible) && p.imagen_principal)
-        .map((p) => ({ ...p, variantes: p.variantes.filter((v) => v.disponible) }));
+        .map((p) => ({ ...p, ref: p.titulo, titulo: tituloLimpio(p.titulo), variantes: p.variantes.filter((v) => v.disponible).map((v) => ({ ...v, talla: limpiarTalla(v.talla) })) }));
       estado.porId = new Map(estado.productos.map((p) => [p.id, p]));
+      pintarTicker();
       const inicial = rutaHash();
       cambiarVertical(VERTICALES[inicial] ? inicial : "olaole");
       pintarCarrito();
-      const g2 = anim();
-      if (g2 && window.ScrollTrigger) g2.to("#hero-escenario", { yPercent: -5, ease: "none", scrollTrigger: { trigger: "#hero", start: "top top", end: "bottom top", scrub: true } });
     } catch {
       $("#cat-conteo").textContent = "";
       $("#grid").innerHTML = `<p class="vacio">No pudimos cargar el catálogo. Recarga la página o <a class="enlace" href="${ayuda}" target="_blank" rel="noopener">escríbenos por WhatsApp</a>.</p>`;
       pintarNav(); pintarHero();
     }
+    gigantes();
   </script>
 </body>
 </html>

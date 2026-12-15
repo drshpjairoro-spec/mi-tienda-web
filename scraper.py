@@ -248,7 +248,8 @@ def leer_gorras(cfg):
 
         for cat_obj in sec.get("categorias", []):
             nom_cat_raw = str(cat_obj.get("nomCategoria") or "")
-            nom_cat_limpio = nom_cat_raw.strip().title()
+            # sin etiquetas de mayorista ("1.1", "réplica") en datos públicos
+            nom_cat_limpio = re.sub(r"\s*\b(1\.1|r[eé]plica|aaa)\b", "", nom_cat_raw, flags=re.I).strip().title() or "Gorras"
             if not nom_cat_limpio:
                 continue
 
@@ -273,7 +274,7 @@ def leer_gorras(cfg):
                     continue
 
                 ids_vistos.add(pid)
-                nombre_raw = str(p.get("nomProducto") or nom_cat_limpio).strip()
+                nombre_raw = re.sub(r"\s*\b(1\.1|r[eé]plica|aaa)\b", "", str(p.get("nomProducto") or ""), flags=re.I).strip() or nom_cat_limpio
                 ref = p.get("referencia")
                 items.append({
                     "id": f"esc-{pid}",
@@ -288,7 +289,7 @@ def leer_gorras(cfg):
                     "galeria": [img_propia],
                     "variantes": [{
                         "id": pid,
-                        "talla": f"{nom_cat_limpio} · Ajustable ({stock} disp.)",
+                        "talla": "Talla única · Ajustable",  # el stock del proveedor no se publica
                         "precio_costo": float(p.get("precioU") or 0),  # 0 = costo desconocido (solo va al archivo privado)
                         "precio_venta": cfg["precio"],
                         "disponible": True
@@ -301,7 +302,7 @@ def leer_gorras(cfg):
 
 
 def cargar_medios():
-    """medios_ia.json: {"<id>": {"imagen_modelo_ia": "...", "imagen_recorte_3d": "..."}}"""
+    """medios_ia.json: {"<id>": {"imagen_modelo_ia": "...", "imagen_recorte_3d": "...", "modelo_glb": "modelos/<slug>.glb"}}"""
     ruta = os.path.join(RAIZ, "medios_ia.json")
     if not os.path.exists(ruta):
         return {}
@@ -341,6 +342,7 @@ def separar_privado(productos, medios):
             "galeria": p["galeria"],
             "imagen_modelo_ia": medio.get("imagen_modelo_ia"),
             "imagen_recorte_3d": medio.get("imagen_recorte_3d"),
+            "modelo_glb": medio.get("modelo_glb"),  # 3D real (.glb) para gorras Brim y perfumes Escarlata
             "variantes": [
                 {
                     "id": v["id"],

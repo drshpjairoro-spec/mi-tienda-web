@@ -1,0 +1,177 @@
+// Prueba E2E de la tienda (servida por server.js con CSP real) + auditoría de diseño anti-cliché de 24 puntos.
+const { spawn } = require("child_process"), fs = require("fs"), path = require("path"), crypto = require("crypto");
+const [raiz, dir, edge] = process.argv.slice(2);
+const sal = crypto.randomBytes(16);
+const HASH = `scrypt$32768$8$1$${sal.toString("base64")}$${crypto.scryptSync("x".repeat(14), sal, 32, { N: 32768, r: 8, p: 1, maxmem: 128 * 1024 * 1024 }).toString("base64")}`;
+const datos = path.join(dir, "datos-e2e"); fs.rmSync(datos, { recursive: true, force: true });
+const P = 8787, shots = path.join(dir, "capturas"); fs.mkdirSync(shots, { recursive: true });
+const hijos = [
+  spawn(process.execPath, [path.join(raiz, "server", "server.js")], { env: { ...process.env, PORT: String(P), ADMIN_PASSWORD_HASH: HASH, COOKIE_SECURE: "0", DATA_DIR: datos, ORIGEN_TIENDA: `http://localhost:${P}`, SERVIR_TIENDA: "1" }, stdio: "ignore" }),
+  spawn(edge, ["--headless=new", `--user-data-dir=${path.join(dir, "edge-e2e")}`, "--remote-debugging-port=9336", "--hide-scrollbars", "--no-first-run", "about:blank"], { stdio: "ignore" }),
+];
+const fin = (c) => { hijos.forEach((h) => { try { h.kill(); } catch {} }); process.exit(c); };
+setTimeout(() => { console.log("TIMEOUT"); fin(1); }, 240000);
+const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+(async () => {
+  let ws;
+  for (let i = 0; i < 60 && !ws; i++) { try { const t = await (await fetch("http://127.0.0.1:9336/json/new?about:blank", { method: "PUT" })).json(); ws = new WebSocket(t.webSocketDebuggerUrl); } catch { await espera(250); } }
+  await new Promise((r) => ws.addEventListener("open", r));
+  let id = 0; const pend = new Map(), errores = [], fallidas = [], urls = new Map();
+  ws.addEventListener("message", (e) => {
+    const m = JSON.parse(e.data);
+    if (m.id && pend.has(m.id)) { pend.get(m.id)(m); pend.delete(m.id); }
+    if (m.method === "Runtime.exceptionThrown") errores.push("EXC " + (m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text));
+    if (m.method === "Log.entryAdded" && ["error"].includes(m.params.entry.level)) errores.push(`LOG[${m.params.entry.source}] ${m.params.entry.text} ${m.params.entry.url || ""}`);
+    if (m.method === "Runtime.consoleAPICalled" && m.params.type === "error") errores.push("CONSOLE " + m.params.args.map((a) => a.value || a.description).join(" "));
+    if (m.method === "Network.loadingFailed" && m.params.errorText !== "net::ERR_ABORTED") fallidas.push(`${m.params.blockedReason || m.params.errorText} ${m.params.requestId}`);
+    if (m.method === "Network.requestWillBeSent") urls.set(m.params.requestId, m.params.request.url);
+  });
+  const cdp = (method, params = {}) => new Promise((r) => { const i = ++id; pend.set(i, r); ws.send(JSON.stringify({ id: i, method, params })); });
+  const ev = async (expr) => { const r = await cdp("Runtime.evaluate", { expression: expr, awaitPromise: true, returnByValue: true }); return r.result?.exceptionDetails ? "EXC " + (r.result.exceptionDetails.exception?.description || r.result.exceptionDetails.text) : r.result?.result?.value; };
+  const foto = async (n, full = false) => { const r = await cdp("Page.captureScreenshot", { format: "jpeg", quality: 70, captureBeyondViewport: full }); fs.writeFileSync(path.join(shots, n), Buffer.from(r.result.data, "base64")); };
+  const vista = (w, h, movil) => cdp("Emulation.setDeviceMetricsOverride", { width: w, height: h, deviceScaleFactor: 1, mobile: movil });
+  await cdp("Runtime.enable"); await cdp("Log.enable"); await cdp("Page.enable"); await cdp("Network.enable");
+  await cdp("Page.addScriptToEvaluateOnNewDocument", { source: `window.__csp=[];document.addEventListener('securitypolicyviolation',e=>window.__csp.push(e.violatedDirective+' '+e.blockedURI))` });
+
+  /* ---------- Escritorio ---------- */
+  await vista(1440, 900, false);
+  await cdp("Page.navigate", { url: `http://localhost:${P}/#olaole` }); await espera(6000);
+  await foto("d1-hero-olaole.jpg");
+  console.log("carga:", await ev(`JSON.stringify({tarjetas: document.querySelectorAll('.tarjeta').length, fuentes: [...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family).filter((v,i,a)=>a.indexOf(v)===i), heroImg: !!document.querySelector('#hero-img').currentSrc, titulo: document.querySelector('#hero-titulo').innerText.replace(/\\n/g,' / '), gigante: document.querySelector('#hero-gigante').style.fontSize})`));
+  await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop - 80)`); await espera(1500);
+  await foto("d2-catalogo.jpg");
+  await ev(`window.scrollTo(0, document.querySelector('.compromisos').offsetTop - 60)`); await espera(1200);
+  await foto("d3-compromisos.jpg");
+  // Ficha con color y talla
+  const idx = await ev(`(() => { const i = [...document.querySelectorAll('.tarjeta')].findIndex(t => / · /.test(t.querySelector('.t-tallas')?.textContent || '')); return i < 0 ? 0 : i; })()`);
+  await ev(`document.querySelectorAll('.tarjeta')[${idx}].click()`); await espera(2000);
+  console.log("ficha:", await ev(`JSON.stringify({abierta: ficha.open, fotos: document.querySelectorAll('#galeria .g-item').length, selectores: [...document.querySelectorAll('#ficha-selectores legend span')].map(x=>x.textContent), guia: !document.querySelector('#abrir-guia').hidden, precio: document.querySelector('#ficha-precio').textContent, boton: document.querySelector('#ficha-agregar').textContent})`));
+  await foto("d4-ficha.jpg");
+  await ev(`(() => { const c = document.querySelector('#ficha-selectores input[name=color]'); c && c.click(); })()`); await espera(300);
+  console.log("tallas tras color:", await ev(`JSON.stringify([...document.querySelectorAll('#ficha-selectores input[name=talla]')].map(i => i.value + (i.disabled ? '(x)' : '')))`));
+  // Lupa con ratón
+  await ev(`(() => { const it = document.querySelector('.g-item'); const r = it.getBoundingClientRect(); it.dispatchEvent(new PointerEvent('pointermove', {bubbles: true, pointerType: 'mouse', clientX: r.left + r.width * 0.6, clientY: r.top + r.height * 0.4})); })()`); await espera(900);
+  console.log("lupa:", await ev(`document.querySelector('.g-item img').style.transform`));
+  await foto("d5-lupa.jpg");
+  // Zoom a pantalla completa
+  await ev(`document.querySelector('.g-item').click()`); await espera(1200);
+  await ev(`document.querySelector('[data-z=mas]').click(); document.querySelector('[data-z=mas]').click()`); await espera(500);
+  console.log("zoom:", await ev(`document.querySelector('#zoom').open + ' ' + document.querySelector('#zoom-nivel').textContent`));
+  await foto("d6-zoom.jpg");
+  await ev(`document.querySelector('#zoom').close()`);
+  // Guía de tallas
+  await ev(`document.querySelector('#abrir-guia').click()`); await espera(500);
+  await ev(`document.querySelector('[data-horma=oversize]').click()`); await espera(200);
+  console.log("guía:", await ev(`document.querySelector('#guia').open + ' · ' + document.querySelector('.reco output')?.textContent`));
+  await foto("d7-guia.jpg");
+  await ev(`document.querySelector('#guia').close(); ficha.close()`);
+  // Transición a Brim con telón
+  await ev(`location.hash = 'brim'`); await espera(400);
+  await foto("d8-telon.jpg");
+  await espera(2600);
+  await foto("d9-hero-brim.jpg");
+  console.log("brim:", await ev(`JSON.stringify({marca: document.documentElement.dataset.marca, combo: !document.querySelector('#combo').hidden, tarjetas: document.querySelectorAll('.tarjeta').length, talla1: null})`));
+  // Combo desde ficha: 2 gorras
+  await ev(`(() => { const t = [...document.querySelectorAll('.tarjeta')].find(t => t.querySelector('.sello')); t.click(); })()`); await espera(1200);
+  console.log("ficha gorra:", await ev(`JSON.stringify({combo: !document.querySelector('#combo-sel').hidden, opciones: [...document.querySelectorAll('#ficha-selectores .op span')].map(s=>s.textContent), precio: document.querySelector('#ficha-precio').textContent})`));
+  await foto("d10-ficha-gorra.jpg");
+  await ev(`document.querySelector('#ficha-agregar').click()`); await espera(500);
+  await ev(`ficha.close(); document.querySelector('#btn-carrito').click()`); await espera(900);
+  console.log("carrito:", await ev(`JSON.stringify({lineas: document.querySelectorAll('.linea').length, cant: document.querySelector('.linea output')?.textContent, envio: document.querySelector('#r-envio').textContent, total: document.querySelector('#r-total').textContent, meta: document.querySelector('#meta-txt').textContent, talla: document.querySelector('.linea .det')?.textContent})`));
+  await foto("d11-carrito.jpg");
+  await ev(`document.querySelector('#ir-datos').click()`); await espera(300);
+  await ev(`(() => { const s = (id, v) => { const el = document.querySelector('#c-' + id); el.value = v; el.dispatchEvent(new Event('input', {bubbles: true})); };
+    s('nombre', 'Ana Pérez Gómez'); s('cedula', '1020304050'); s('telefono', '3001234567'); s('departamento', 'Antioquia'); s('ciudad', 'Medellín'); s('direccion', 'Calle 10 # 20-30'); })()`);
+  await ev(`document.querySelector('#confirmar-datos').click()`); await espera(500);
+  console.log("sin casilla:", await ev(`document.querySelector('#e-acepto').textContent`));
+  await ev(`document.querySelector('#c-acepto').click(); document.querySelector('#confirmar-datos').click()`); await espera(2500);
+  console.log("pedido:", await ev(`JSON.stringify({pago: !document.querySelector('#paso-pago').hidden, ref: document.querySelector('#pago-ref').textContent, total: document.querySelector('#p-total').textContent, envio: document.querySelector('#p-envio').textContent, error: document.querySelector('#datos-error').textContent})`));
+  await foto("d12-pago.jpg");
+  await ev(`document.querySelector('#carrito').close()`);
+  for (const t of ["terminos", "privacidad", "cambios", "pqrs"]) {
+    await ev(`document.querySelector('.pie [data-legal="${t}"]').click()`); await espera(300);
+    console.log(`legal ${t}:`, await ev(`document.querySelector('#legal').open + ' · ' + document.querySelector('#legal-titulo')?.textContent`));
+    await ev(`document.querySelector('#legal').close()`);
+  }
+  await ev(`window.scrollTo(0, document.body.scrollHeight)`); await espera(1800);
+  await foto("d13-pie.jpg");
+
+  /* ---------- Auditoría de diseño anti-cliché (24 puntos) ---------- */
+  await ev(`window.scrollTo(0, 0); location.hash = 'olaole'`); await espera(3500);
+  const auditoria = await ev(`(() => {
+    const R = [], ok = (n, c, d = '') => R.push([n, !!c, d]);
+    const todos = [...document.querySelectorAll('body *')];
+    const vis = (el) => { const r = el.getBoundingClientRect(); const s = getComputedStyle(el); return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none'; };
+    const texto = document.body.innerText + ' ' + document.title;
+    ok('01 Cero emojis en la interfaz', !/\\p{Extended_Pictographic}/u.test(texto.replace(/[©®™]/g, '')));
+    ok('02 Iconos SVG de línea (sin fuentes de iconos)', document.querySelectorAll('svg use').length > 5 && ![...document.styleSheets].some(s => /font-?awesome|material-icons/i.test(s.href || '')));
+    const fam = [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family).filter((v,i,a)=>a.indexOf(v)===i);
+    ok('03 Máximo 2 familias tipográficas', fam.length <= 2, fam.join(', '));
+    const grad = todos.filter(e => /gradient/.test(getComputedStyle(e).backgroundImage) && e.tagName !== 'SELECT');
+    ok('04 Sin degradados decorativos', grad.length === 0, grad.length + ' elementos');
+    const vidrio = todos.filter(e => { const b = getComputedStyle(e).backdropFilter; return b && b !== 'none'; }).filter(e => !e.matches('.cabecera'));
+    ok('05 Sin glassmorphism (solo cabecera fija)', vidrio.length === 0, vidrio.map(e => e.className).join(' '));
+    const redondos = todos.filter(e => !e.matches('input[type=radio], input[type=checkbox]') && parseFloat(getComputedStyle(e).borderTopLeftRadius) > 4);
+    ok('06 Sin bordes redondeados grandes', redondos.length === 0, redondos.slice(0,3).map(e => e.tagName + '.' + e.getAttribute('class')).join(' '));
+    const sombras = todos.filter(e => { const s = getComputedStyle(e).boxShadow; return s !== 'none' && !/0px 0px 0px/.test(s); });
+    ok('07 Sin sombras difusas genéricas', sombras.length === 0, sombras.slice(0,3).map(e => e.className).join(' '));
+    ok('08 Sin frases vacías de plantilla', !/eleva tu estilo|descubre la experiencia|experiencia única|calidad premium|lo mejor de lo mejor|no te lo pierdas|increíble/i.test(texto));
+    ok('09 Sin urgencia falsa, reseñas o stock inventado', !/solo quedan|últimas unidades|★|reseñas|disp\\.|\\b1\\.1\\b|réplica|cuenta regresiva/i.test(texto));
+    const centrados = [...document.querySelectorAll('main p, main h1, main h2, main h3')].filter(e => vis(e) && getComputedStyle(e).textAlign === 'center');
+    ok('10 Composición no centrada por defecto', centrados.length <= 2, centrados.length + ' bloques centrados');
+    const marcos = [...document.querySelectorAll('.tarjeta .marco')].slice(0, 24).map(m => { const r = m.getBoundingClientRect(); return Math.round(r.width / r.height * 100) / 100; });
+    ok('11 Fotos en formato uniforme 4:5', marcos.length > 0 && marcos.every(x => Math.abs(x - 0.8) < 0.02), marcos.slice(0,4).join(' '));
+    const tarjetas = [...document.querySelectorAll('.tarjeta')];
+    ok('12 Cada tarjeta muestra precio o "Precio por confirmar"', tarjetas.length > 0 && tarjetas.every(t => /\\$|Precio por confirmar/.test(t.querySelector('.t-precio')?.textContent || '')));
+    ok('13 Tallas visibles desde la grilla', tarjetas.filter(t => t.querySelector('.t-tallas')).length / Math.max(1, tarjetas.length) > 0.8);
+    const chicos = [...document.querySelectorAll('header a, header button, .chip, .btn, .tarjeta .t-titulo button')].filter(vis).filter(e => { const r = e.getBoundingClientRect(); return r.height < 44; });
+    ok('14 Zonas táctiles de 44px o más', chicos.length === 0, chicos.slice(0,4).map(e => e.textContent.trim().slice(0,20)).join(' | '));
+    ok('15 Texto base de 18px', getComputedStyle(document.documentElement).fontSize === '18px');
+    const lum = (c) => { const m = c.match(/\\d+(\\.\\d+)?/g).slice(0,3).map(Number).map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126*m[0] + 0.7152*m[1] + 0.0722*m[2]; };
+    const contraste = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
+    const fondo = getComputedStyle(document.body).backgroundColor;
+    const gris = contraste(getComputedStyle(document.querySelector('.t-marca')).color, fondo), precio = contraste(getComputedStyle(document.querySelector('.t-precio:not(.por-confirmar)') || document.querySelector('.t-precio')).color, fondo);
+    ok('16 Contraste: texto secundario ≥ 4.5:1 y precio ≥ 7:1', gris >= 4.5 && precio >= 7, gris.toFixed(1) + ' / ' + precio.toFixed(1));
+    ok('17 Foco visible definido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /focus-visible/.test(r.selectorText || '')); } catch { return false; } }));
+    ok('18 Respeta movimiento reducido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /prefers-reduced-motion/.test(r.conditionText || r.media?.mediaText || '')); } catch { return false; } }));
+    ok('19 Imágenes de producto con texto alternativo', [...document.querySelectorAll('.tarjeta img:not(.alt)')].every(i => i.alt.length > 3));
+    ok('20 Sin 3D falso (no WebGL sobre fotos, sin Three.js)', !document.querySelector('canvas') && ![...document.scripts].some(s => /three/.test(s.src)));
+    ok('21 Sin desbordamiento horizontal', document.documentElement.scrollWidth <= innerWidth);
+    ok('22 Un solo acento por casa', new Set([...document.querySelectorAll('.kicker b, .vert[aria-current] ')].map(e => getComputedStyle(e).color)).size <= 2);
+    ok('23 Títulos sin códigos de mayorista', tarjetas.every(t => !/Ref\\.|\\b\\d{4,}\\b/.test(t.querySelector('.t-titulo').textContent)));
+    ok('24 Sin costos ni proveedores en la página', !/precio_costo|_proveedor|gorra_fuera_combo|multiplicador/i.test(document.documentElement.outerHTML.replace(/<script[\\s\\S]*?<\\/script>/g, '').replace(/<style[\\s\\S]*?<\\/style>/g, '')));
+    return JSON.stringify(R);
+  })()`);
+  let puntaje = 0;
+  try {
+    const R = JSON.parse(auditoria);
+    console.log("\nAUDITORÍA DE DISEÑO (escritorio)");
+    for (const [n, b, d] of R) { if (b) puntaje++; console.log(`${b ? "OK  " : "FALLA"} ${n}${d ? "  [" + d + "]" : ""}`); }
+    console.log(`PUNTAJE: ${puntaje}/24`);
+  } catch { console.log("auditoría:", auditoria); }
+
+  /* ---------- Celular ---------- */
+  await vista(390, 844, true);
+  await cdp("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
+  await cdp("Page.navigate", { url: `http://localhost:${P}/#stayfit` }); await espera(5500);
+  await foto("m1-hero-stayfit.jpg");
+  console.log("anchos:", await ev(`JSON.stringify({iw: innerWidth, cw: document.documentElement.clientWidth, vv: visualViewport.width, esc: visualViewport.scale, fuera: [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > document.documentElement.clientWidth + 1 && !e.closest('.ticker, .verticales, .marco.doble, dialog, .cortina, .toast')).slice(0, 8).map(e => e.tagName + '.' + (e.getAttribute('class')||'') + ' ' + Math.round(e.getBoundingClientRect().right))})`));
+  console.log("móvil:", await ev(`JSON.stringify({desborde: document.documentElement.scrollWidth - innerWidth, tarjetas: document.querySelectorAll('.tarjeta').length, nav: getComputedStyle(document.querySelector('.verticales')).overflowX})`));
+  await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop - 60)`); await espera(1500);
+  await foto("m2-catalogo.jpg");
+  await ev(`document.querySelector('.tarjeta').click()`); await espera(1500);
+  await foto("m3-ficha.jpg");
+  await ev(`document.querySelector('#ficha').scrollTo(0, 600)`); await espera(500);
+  await foto("m4-ficha-info.jpg");
+  await ev(`ficha.close(); location.hash = 'escarlata'`); await espera(3500);
+  await foto("m5-escarlata.jpg");
+  await cdp("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });
+  await cdp("Page.reload"); await espera(4500);
+  console.log("movimiento reducido:", await ev(`JSON.stringify({tituloVisible: getComputedStyle(document.querySelector('#hero-titulo .l > span')).transform, ticker: getComputedStyle(document.querySelector('.ticker-pista')).animationName})`));
+
+  console.log("\nCSP:", await ev(`JSON.stringify(window.__csp)`));
+  const bloqueadas = fallidas.map((f) => { const i = f.lastIndexOf(" "); return `${f.slice(0, i)} ${urls.get(f.slice(i + 1)) || ""}`; });
+  console.log("Recursos fallidos:", bloqueadas.length ? "\n" + [...new Set(bloqueadas)].join("\n") : "ninguno");
+  console.log("Errores:", errores.length ? "\n" + [...new Set(errores)].join("\n") : "ninguno");
+  fin(0);
+})().catch((e) => { console.log("FALLO", e); fin(1); });
