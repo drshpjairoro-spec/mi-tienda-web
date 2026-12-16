@@ -1,8 +1,9 @@
 "use strict";
-/* Panel Admin de Ola Ole: cola cronológica de pedidos, filtros, detalle, guías y estados. */
+/* Panel Admin de Jalea: cola cronológica de pedidos, filtros, detalle, guías y estados. */
 const $ = (s) => document.querySelector(s);
 const cop = (v) => new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 }).format(v || 0);
-const VERTICALES = { olaole: "Ola Ole", brim: "Brim (gorras)", escarlata: "Escarlata (perfumes)", stayfit: "Stay Fit (deportiva)" };
+const VERTICALES = { jalea: "Jalea", visaje: "Visaje (gorras)", escarlata: "Escarlata (perfumes)", stayfit: "Stay Fit (deportiva)" };
+const VERTICALES_VIEJAS = { olaole: "Jalea", brim: "Visaje (gorras)" }; // pedidos anteriores al cambio de nombre
 const TRANSPORTADORAS = ["Servientrega", "Interrapidísimo", "Coordinadora", "Envía", "TCC", "Deprisa", "99 Minutos"];
 const FLETE_REAL = 16000;
 
@@ -112,7 +113,7 @@ function pintarLista() {
       h("span", { class: `espera${activo(p) && e.horas > 24 ? " tarde" : ""}` }, activo(p) ? `espera ${e.texto}` : fecha(p.creado)),
       h("strong", {}, p.cliente.nombre),
       h("span", { class: "f-total" }, cop(p.total)),
-      h("span", { class: "f-sub" }, h("span", { class: `estado e-${p.estado}` }, ESTADOS[p.estado]), ` · ${p.cliente.ciudad} · ${verticalesDe(p).map((v) => VERTICALES[v] || v).join(", ")}`)));
+      h("span", { class: "f-sub" }, h("span", { class: `estado e-${p.estado}` }, ESTADOS[p.estado]), ` · ${p.cliente.ciudad} · ${verticalesDe(p).map((v) => VERTICALES[v] || VERTICALES_VIEJAS[v] || v).join(", ")}`)));
   }));
 }
 
@@ -133,8 +134,8 @@ function textoTransportadora(p) {
 function waCliente(p) {
   const nombre = p.cliente.nombre.split(" ")[0];
   const msg = p.guia
-    ? `Hola ${nombre}, tu pedido ${p.id} de Ola Ole ya va en camino${p.guia.transportadora ? ` con ${p.guia.transportadora}` : ""}. Número de guía: ${p.guia.numero}.`
-    : `Hola ${nombre}, te escribimos de Ola Ole por tu pedido ${p.id}.`;
+    ? `Hola ${nombre}, tu pedido ${p.id} de Jalea ya va en camino${p.guia.transportadora ? ` con ${p.guia.transportadora}` : ""}. Número de guía: ${p.guia.numero}.`
+    : `Hola ${nombre}, te escribimos de Jalea por tu pedido ${p.id}.`;
   return `https://wa.me/57${p.cliente.telefono}?text=${encodeURIComponent(msg)}`;
 }
 

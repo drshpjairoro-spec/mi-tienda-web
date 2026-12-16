@@ -105,7 +105,7 @@ MARCA_PERFUME_DESCONOCIDA = "Otras casas"
 MARCAS_SOLO_GORRAS = [
     ("New Era", ["mlb", "nba", "nfl", "yankees", "dodgers", "lakers", "bulls", "red sox", "white sox", "mets", "cubs", "raiders"]),
 ]
-MARCA_PROPIA = "Edición Ola Ole"
+MARCA_PROPIA = "Edición Jalea"
 
 
 def _patron_marca(clave):
@@ -199,12 +199,12 @@ def clasificar_linea(titulo, categoria, tags=""):
 
 def vertical_de(categoria):
     if categoria == "Gorras":
-        return "brim"
+        return "visaje"
     if categoria == "Perfumes":
         return "escarlata"
     if categoria in CATEGORIAS_DEPORTIVAS:
         return "stayfit"
-    return "olaole"
+    return "jalea"
 
 
 def calcular_precio(precio_base, margen, redondeo):
@@ -440,7 +440,7 @@ def separar_privado(productos, medios):
             "galeria": p["galeria"],
             "imagen_modelo_ia": medio.get("imagen_modelo_ia"),
             "imagen_recorte_3d": medio.get("imagen_recorte_3d"),
-            "modelo_glb": medio.get("modelo_glb"),  # 3D real (.glb) para gorras Brim y perfumes Escarlata
+            "modelo_glb": medio.get("modelo_glb"),  # 3D real (.glb) para gorras Visaje y perfumes Escarlata
             "variantes": [
                 {
                     "id": v["id"],

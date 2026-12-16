@@ -1,6 +1,6 @@
 "use strict";
 /**
- * Servidor de pedidos y Panel Admin privado de Ola Ole.
+ * Servidor de pedidos y Panel Admin privado de Jalea.
  * Sin dependencias (Node 20+). Ejecutar: node server/server.js
  * Configuración: variables de entorno o server/.env (ver server/.env.ejemplo).
  */
@@ -200,7 +200,7 @@ function cotizar(items) {
     if (!p || !v || p.precio_confirmado !== true || !Number.isFinite(v.precio_venta)) throw new ErrorCliente("Uno de los productos ya no está disponible. Revisa tu carrito.", 409);
     const pv = privado[p.id] || {};
     return {
-      pid: p.id, vid: v.id, titulo: p.titulo, talla: v.talla, categoria: p.categoria, vertical: p.vertical || "olaole",
+      pid: p.id, vid: v.id, titulo: p.titulo, talla: v.talla, categoria: p.categoria, vertical: p.vertical || "jalea",
       combo: p.combo === true, cantidad: it.cantidad, precio: v.precio_venta,
       proveedor: pv.proveedor || null, costo: pv.costos?.[v.id] ?? null,
     };
@@ -260,7 +260,7 @@ function guardar() {
 function nuevoId() {
   const f = new Date(Date.now() - 5 * 3600_000).toISOString().slice(0, 10).replace(/-/g, ""); // fecha Colombia
   let id;
-  do { id = `OLA-${f}-${crypto.randomBytes(4).toString("hex").slice(0, 5).toUpperCase()}`; } while (pedidos.some((p) => p.id === id));
+  do { id = `JAL-${f}-${crypto.randomBytes(4).toString("hex").slice(0, 5).toUpperCase()}`; } while (pedidos.some((p) => p.id === id));
   return id;
 }
 function cambiarEstado(p, nuevo, por, nota = "") {
@@ -415,7 +415,7 @@ async function rutasAdmin(req, res, url) {
   if (url.pathname === "/api/admin/pedidos" && req.method === "GET") {
     return enviar(res, 200, { pedidos, estados: ESTADOS, wompi: { firma: !!CFG.wompiIntegridad, webhook: !!CFG.wompiEventos } });
   }
-  const m = url.pathname.match(/^\/api\/admin\/pedidos\/(OLA-\d{8}-[A-F0-9]{5})$/);
+  const m = url.pathname.match(/^\/api\/admin\/pedidos\/((?:JAL|OLA)-\d{8}-[A-F0-9]{5})$/);
   if (m && req.method === "PATCH") {
     const p = pedidos.find((x) => x.id === m[1]);
     if (!p) throw new ErrorCliente("Pedido no encontrado", 404);
@@ -510,5 +510,5 @@ process.on("unhandledRejection", (e) => console.error("Promesa sin manejar:", e)
 
 cargarCatalogo().then(() => {
   setInterval(cargarCatalogo, 10 * 60_000).unref();
-  servidor.listen(CFG.puerto, () => console.log(`Ola Ole pedidos escuchando en :${CFG.puerto} (${catalogo.porId.size} productos)`));
+  servidor.listen(CFG.puerto, () => console.log(`Jalea pedidos escuchando en :${CFG.puerto} (${catalogo.porId.size} productos)`));
 });

@@ -5,6 +5,7 @@ const sal = crypto.randomBytes(16);
 const HASH = `scrypt$32768$8$1$${sal.toString("base64")}$${crypto.scryptSync("x".repeat(14), sal, 32, { N: 32768, r: 8, p: 1, maxmem: 128 * 1024 * 1024 }).toString("base64")}`;
 const datos = path.join(dir, "datos-e2e"); fs.rmSync(datos, { recursive: true, force: true });
 const P = 8787, shots = path.join(dir, "capturas"); fs.mkdirSync(shots, { recursive: true });
+fs.rmSync(path.join(dir, "edge-e2e"), { recursive: true, force: true }); // perfil limpio: antojos y carrito vacíos
 const hijos = [
   spawn(process.execPath, [path.join(raiz, "server", "server.js")], { env: { ...process.env, PORT: String(P), ADMIN_PASSWORD_HASH: HASH, COOKIE_SECURE: "0", DATA_DIR: datos, ORIGEN_TIENDA: `http://localhost:${P}`, SERVIR_TIENDA: "1" }, stdio: "ignore" }),
   spawn(edge, ["--headless=new", `--user-data-dir=${path.join(dir, "edge-e2e")}`, "--remote-debugging-port=9336", "--hide-scrollbars", "--no-first-run", "about:blank"], { stdio: "ignore" }),
@@ -35,8 +36,8 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 
   /* ---------- Escritorio ---------- */
   await vista(1440, 900, false);
-  await cdp("Page.navigate", { url: `http://localhost:${P}/#olaole` }); await espera(6000);
-  await foto("d1-hero-olaole.jpg");
+  await cdp("Page.navigate", { url: `http://localhost:${P}/#jalea` }); await espera(6000);
+  await foto("d1-hero-jalea.jpg");
   console.log("carga:", await ev(`JSON.stringify({tarjetas: document.querySelectorAll('.tarjeta').length, fuentes: [...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family).filter((v,i,a)=>a.indexOf(v)===i), heroImg: !!document.querySelector('#hero-img').currentSrc, titulo: document.querySelector('#hero-titulo').innerText.replace(/\\n/g,' / '), gigante: document.querySelector('#hero-gigante').style.fontSize})`));
   await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop - 80)`); await espera(1500);
   await foto("d2-catalogo.jpg");
@@ -65,16 +66,35 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   console.log("guía:", await ev(`document.querySelector('#guia').open + ' · ' + document.querySelector('.reco output')?.textContent`));
   await foto("d7-guia.jpg");
   await ev(`document.querySelector('#guia').close(); ficha.close()`);
-  // Transición a Brim con telón
-  await ev(`location.hash = 'brim'`); await espera(400);
-  await foto("d8-telon.jpg");
+  // Antojos: guardar desde la grilla
+  await ev(`document.querySelector('.tarjeta .btn-antojo').click()`); await espera(300);
+  await ev(`document.querySelector('#btn-antojos').click()`); await espera(500);
+  console.log("antojos:", await ev(`JSON.stringify({abierto: document.querySelector('#antojos').open, items: document.querySelectorAll('#lista-antojos li').length, contador: document.querySelector('#contador-antojos').textContent})`));
+  await foto("d7b-antojos.jpg");
+  await ev(`document.querySelector('#antojos').close()`);
+  // Escenario de perfumes Escarlata
+  await ev(`location.hash = 'escarlata'`); await espera(3800);
+  await ev(`document.querySelector('#escenario').scrollIntoView()`); await espera(1500);
+  const p0 = await ev(`document.querySelector('#esc-info h3').textContent`);
+  await ev(`document.querySelector('#esc-sig').click()`); await espera(900);
+  await ev(`document.querySelector('#pista-frascos').dispatchEvent(new WheelEvent('wheel', {deltaY: 120, bubbles: true, cancelable: true}))`); await espera(900);
+  console.log("escenario:", await ev(`JSON.stringify({visible: !document.querySelector('#escenario').hidden, frascos: document.querySelectorAll('.frasco').length, pos: document.querySelector('#esc-pos').textContent, cambio: document.querySelector('#esc-info h3').textContent !== ${JSON.stringify(p0)}, imgs: [...document.querySelectorAll('.frasco img')].filter(i => i.complete && i.naturalWidth).length})`));
+  await foto("d8-escenario.jpg");
+  // Transición a Visaje con telón
+  await ev(`location.hash = 'visaje'`); await espera(400);
+  await foto("d8b-telon.jpg");
   await espera(2600);
-  await foto("d9-hero-brim.jpg");
-  console.log("brim:", await ev(`JSON.stringify({marca: document.documentElement.dataset.marca, combo: !document.querySelector('#combo').hidden, tarjetas: document.querySelectorAll('.tarjeta').length, talla1: null})`));
-  // Combo desde ficha: 2 gorras
-  await ev(`(() => { const t = [...document.querySelectorAll('.tarjeta')].find(t => t.querySelector('.sello')); t.click(); })()`); await espera(1200);
+  await foto("d9-hero-visaje.jpg");
+  console.log("visaje:", await ev(`JSON.stringify({marca: document.documentElement.dataset.marca, combo: !document.querySelector('#combo').hidden, escenario: !document.querySelector('#escenario').hidden, tarjetas: document.querySelectorAll('.tarjeta').length})`));
+  // Combo desde ficha: 2 gorras, con visor de ángulos y zoom
+  await ev(`(() => { const t = [...document.querySelectorAll('.tarjeta')].find(t => t.querySelector('.sello') && t.querySelector('.marco.doble')) || [...document.querySelectorAll('.tarjeta')].find(t => t.querySelector('.sello')); t.click(); })()`); await espera(1800);
+  const ang0 = await ev(`document.querySelector('#visor-img').alt`);
+  await ev(`document.querySelector('[data-v=der]').click()`); await espera(700);
+  await ev(`document.querySelector('[data-v=mas]').click(); document.querySelector('[data-v=mas]').click()`); await espera(500);
+  console.log("visor:", await ev(`JSON.stringify({visible: !document.querySelector('#visor-gorra').hidden, galeriaOculta: document.querySelector('#galeria').hidden, antes: ${JSON.stringify(ang0)}, ahora: document.querySelector('#visor-img').alt, zoom: document.querySelector('#visor-nivel').textContent, transform: document.querySelector('#visor-img').style.transform})`));
+  await foto("d10-visor-gorra.jpg");
+  await ev(`document.querySelector('[data-v=reset]').click()`);
   console.log("ficha gorra:", await ev(`JSON.stringify({combo: !document.querySelector('#combo-sel').hidden, opciones: [...document.querySelectorAll('#ficha-selectores .op span')].map(s=>s.textContent), precio: document.querySelector('#ficha-precio').textContent})`));
-  await foto("d10-ficha-gorra.jpg");
   await ev(`document.querySelector('#ficha-agregar').click()`); await espera(500);
   await ev(`ficha.close(); document.querySelector('#btn-carrito').click()`); await espera(900);
   console.log("carrito:", await ev(`JSON.stringify({lineas: document.querySelectorAll('.linea').length, cant: document.querySelector('.linea output')?.textContent, envio: document.querySelector('#r-envio').textContent, total: document.querySelector('#r-total').textContent, meta: document.querySelector('#meta-txt').textContent, talla: document.querySelector('.linea .det')?.textContent})`));
@@ -97,7 +117,8 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await foto("d13-pie.jpg");
 
   /* ---------- Auditoría de diseño anti-cliché (24 puntos) ---------- */
-  await ev(`window.scrollTo(0, 0); location.hash = 'olaole'`); await espera(3500);
+  await ev(`window.scrollTo(0, 0); location.hash = 'jalea'`); await espera(3500);
+  await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop)`); await espera(2500); // fotos de la grilla cargadas y encuadradas
   const auditoria = await ev(`(() => {
     const R = [], ok = (n, c, d = '') => R.push([n, !!c, d]);
     const todos = [...document.querySelectorAll('body *')];
@@ -111,8 +132,10 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
     ok('04 Sin degradados decorativos', grad.length === 0, grad.length + ' elementos');
     const vidrio = todos.filter(e => { const b = getComputedStyle(e).backdropFilter; return b && b !== 'none'; }).filter(e => !e.matches('.cabecera'));
     ok('05 Sin glassmorphism (solo cabecera fija)', vidrio.length === 0, vidrio.map(e => e.className).join(' '));
-    const redondos = todos.filter(e => !e.matches('input[type=radio], input[type=checkbox]') && parseFloat(getComputedStyle(e).borderTopLeftRadius) > 4);
-    ok('06 Sin bordes redondeados grandes', redondos.length === 0, redondos.slice(0,3).map(e => e.tagName + '.' + e.getAttribute('class')).join(' '));
+    // Sistema Jalea: píldora (999px), círculo (50%) y dos radios de tarjeta (12px y 20-24px). Nada fuera de esa escala.
+    const radios = todos.filter(e => !e.matches('input[type=radio], input[type=checkbox], .hero-titulo span')).map(e => getComputedStyle(e).borderTopLeftRadius).filter(r => r !== '0px');
+    const fuera = radios.filter(r => !/^(999px|50%|10px|12px|20px|24px)$/.test(r));
+    ok('06 Radios solo de la escala del sistema', fuera.length === 0, [...new Set(fuera)].join(' '));
     const sombras = todos.filter(e => { const s = getComputedStyle(e).boxShadow; return s !== 'none' && !/0px 0px 0px/.test(s); });
     ok('07 Sin sombras difusas genéricas', sombras.length === 0, sombras.slice(0,3).map(e => e.className).join(' '));
     ok('08 Sin frases vacías de plantilla', !/eleva tu estilo|descubre la experiencia|experiencia única|calidad premium|lo mejor de lo mejor|no te lo pierdas|increíble/i.test(texto));
@@ -120,7 +143,9 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
     const centrados = [...document.querySelectorAll('main p, main h1, main h2, main h3')].filter(e => vis(e) && getComputedStyle(e).textAlign === 'center');
     ok('10 Composición no centrada por defecto', centrados.length <= 2, centrados.length + ' bloques centrados');
     const marcos = [...document.querySelectorAll('.tarjeta .marco')].slice(0, 24).map(m => { const r = m.getBoundingClientRect(); return Math.round(r.width / r.height * 100) / 100; });
-    ok('11 Fotos en formato uniforme 4:5', marcos.length > 0 && marcos.every(x => Math.abs(x - 0.8) < 0.02), marcos.slice(0,4).join(' '));
+    const fotosGrid = [...document.querySelectorAll('.tarjeta .marco img:not(.alt)')].filter(i => i.complete && i.naturalWidth);
+    const sinEncuadre = fotosGrid.filter(i => !i.dataset.fit);
+    ok('11 Fotos 4:5 uniformes y encuadradas una por una', marcos.length > 0 && marcos.every(x => Math.abs(x - 0.8) < 0.02) && fotosGrid.length > 0 && sinEncuadre.length === 0, marcos.slice(0,3).join(' ') + ' · encuadradas ' + (fotosGrid.length - sinEncuadre.length) + '/' + fotosGrid.length);
     const tarjetas = [...document.querySelectorAll('.tarjeta')];
     ok('12 Cada tarjeta muestra precio o "Precio por confirmar"', tarjetas.length > 0 && tarjetas.every(t => /\\$|Precio por confirmar/.test(t.querySelector('.t-precio')?.textContent || '')));
     ok('13 Tallas visibles desde la grilla', tarjetas.filter(t => t.querySelector('.t-tallas')).length / Math.max(1, tarjetas.length) > 0.8);
@@ -173,5 +198,13 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   const bloqueadas = fallidas.map((f) => { const i = f.lastIndexOf(" "); return `${f.slice(0, i)} ${urls.get(f.slice(i + 1)) || ""}`; });
   console.log("Recursos fallidos:", bloqueadas.length ? "\n" + [...new Set(bloqueadas)].join("\n") : "ninguno");
   console.log("Errores:", errores.length ? "\n" + [...new Set(errores)].join("\n") : "ninguno");
+
+  /* ---------- Panel Admin: login, pedido recién creado y cambio de estado ---------- */
+  await cdp("Emulation.setEmulatedMedia", { features: [] });
+  await vista(1280, 860, false);
+  await cdp("Page.navigate", { url: `http://localhost:${P}/admin` }); await espera(2000);
+  await ev(`(() => { const i = document.querySelector('input[type=password]'); i.value = ${JSON.stringify("x".repeat(14))}; i.dispatchEvent(new Event('input', {bubbles: true})); i.form.requestSubmit(); })()`); await espera(2500);
+  console.log("admin:", await ev(`JSON.stringify({titulo: document.title, pedidos: document.querySelectorAll('#lista li, #lista tr, [data-id]').length, texto: document.body.innerText.match(/JAL-\\d{8}-[A-F0-9]{5}/)?.[0] || null, filtro: [...document.querySelectorAll('#f-vertical option')].map(o => o.textContent)})`));
+  await foto("a1-admin.jpg");
   fin(0);
 })().catch((e) => { console.log("FALLO", e); fin(1); });
