@@ -622,6 +622,44 @@
     .cortina { position: fixed; inset: 0; z-index: 85; background: var(--relleno); color: var(--sobre-relleno); display: grid; place-items: center; clip-path: inset(100% 0 0 0); pointer-events: none; }
     .cortina span { font-family: var(--display); font-weight: 900; font-size: clamp(3rem, 14vw, 13rem); line-height: 0.85; letter-spacing: -0.06em; }
 
+    /* ===== Acabado editorial: tarjetas, botones y sellos (solo transform/opacity: 60 fps, sin blur) ===== */
+    .t-media { border-radius: var(--r); isolation: isolate; transform: translate3d(0, 0, 0); transition: transform 420ms var(--ease); }
+    .t-media::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; box-shadow: inset 0 0 0 1.5px var(--esmeralda), 0 0 0 4px var(--menta); opacity: 0; transition: opacity 420ms var(--ease); pointer-events: none; }
+    .t-media .marco { box-shadow: inset 0 0 0 1px rgb(17 17 17 / 0.06); }
+    .t-rapido { position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 3; min-height: 46px; border-radius: 999px; background: var(--cacao); color: #fff; font-family: var(--display); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.01em; display: flex; align-items: center; justify-content: center; gap: 8px; opacity: 0; transform: translate3d(0, 10px, 0); transition: opacity 260ms var(--ease), transform 360ms var(--ease), background-color 200ms var(--ease); }
+    .t-rapido:hover { background: var(--esmeralda); }
+    .t-rapido:active { transform: translate3d(0, 0, 0) scale(0.97); }
+    @media (hover: hover) {
+      .tarjeta:hover .t-media, .tarjeta:focus-within .t-media { transform: translate3d(0, -4px, 0); }
+      .tarjeta:hover .t-media::after, .tarjeta:focus-within .t-media::after { opacity: 1; }
+      .tarjeta:hover .t-rapido, .tarjeta:focus-within .t-rapido { opacity: 1; transform: translate3d(0, 0, 0); }
+      .tarjeta:hover .sello-venta, .tarjeta:focus-within .sello-venta { opacity: 0; }
+    }
+    @media (hover: none) { .t-rapido { display: none; } }
+    .t-info { gap: 4px; padding: 14px 2px 0; }
+    .t-marca { font-size: 0.68rem; letter-spacing: 0.16em; color: var(--gris); }
+    .t-titulo { font-size: 0.97rem; font-weight: 500; line-height: 1.32; letter-spacing: -0.005em; color: var(--cacao); }
+    .t-titulo button { min-height: 44px; padding: 0; }
+    .t-precio { font-size: 1.08rem; font-weight: 800; letter-spacing: -0.02em; margin-top: 4px; color: var(--cacao); }
+    .t-tallas { font-size: 0.76rem; letter-spacing: 0.02em; }
+    @media (max-width: 640px) { .t-marca { font-size: 0.62rem; letter-spacing: 0.08em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .t-precio { font-size: 1.02rem; } .t-info { padding-top: 10px; } }
+    .sello { transform: none; top: 12px; left: 12px; padding: 7px 11px 6px; font-size: 0.64rem; letter-spacing: 0.1em; background: rgb(255 255 255 / 0.96); color: var(--esmeralda); box-shadow: inset 0 0 0 1.5px var(--esmeralda); }
+    .sello-venta { background: var(--cacao); color: #fff; box-shadow: none; transition: opacity 200ms var(--ease); }
+    .btn { position: relative; letter-spacing: 0.005em; transition: transform 180ms var(--ease), background-color 200ms var(--ease), box-shadow 200ms var(--ease), color 200ms var(--ease); -webkit-tap-highlight-color: transparent; }
+    .btn-primario { box-shadow: none; }
+    .btn-primario:hover { box-shadow: 0 0 0 4px var(--menta); }
+    .btn:active { transform: translate3d(0, 1px, 0) scale(0.98); }
+    .btn:focus-visible, .t-rapido:focus-visible { outline: 3px solid var(--esmeralda); outline-offset: 3px; }
+    .pack-card { padding: 20px; gap: 12px; }
+    .pack-card:hover { transform: translate3d(0, -4px, 0); }
+    .pack-precio s { font-size: 0.92rem; color: var(--gris); text-decoration-thickness: 1.5px; }
+    .pack-precio strong { font-size: 1.55rem; letter-spacing: -0.03em; color: var(--cacao); }
+    .pack-ahorro span { min-height: 28px; padding: 0 11px; font-size: 0.72rem; letter-spacing: 0.02em; box-shadow: inset 0 0 0 1px rgb(15 81 50 / 0.18); }
+    .pack-ahorro span.envio { box-shadow: none; font-size: 0.68rem; letter-spacing: 0.1em; }
+    .pack-nombres { color: var(--cacao-2); font-size: 0.84rem; line-height: 1.45; }
+    .chip, .chip-marca { transition: background-color 200ms var(--ease), color 200ms var(--ease), box-shadow 200ms var(--ease), transform 180ms var(--ease); }
+    .chip:active, .chip-marca:active { transform: scale(0.97); }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0ms !important; }
       .l > span, .c, .aparece { transform: none !important; opacity: 1 !important; }
@@ -1920,6 +1958,7 @@
           </div>
           ${b ? `<span class="puntos" aria-hidden="true"><i></i><i></i></span>` : ""}
           ${esCombo(p) ? `<span class="sello">Combo 2x · 3x</span>` : ""}${sellos(p)}
+          <button class="t-rapido" type="button" data-i="${i}" tabindex="-1" aria-hidden="true">${esCombo(p) ? "Agregar · elegir combo" : "Elegir talla y comprar"}</button>
           <button class="btn-antojo" type="button" data-antojo="${esc(p.id)}" aria-pressed="${esAntojo(p.id)}" aria-label="Guardar ${esc(p.titulo)} en mis antojos">${icono("gota")}</button>
         </div>
         <div class="t-info">
