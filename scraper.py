@@ -104,6 +104,7 @@ MARCA_PERFUME_DESCONOCIDA = "Otras casas"
 # un artículo ("Gorra LA FE") y en ropa son solo un estampado.
 MARCAS_SOLO_GORRAS = [
     ("New Era", ["mlb", "nba", "nfl", "yankees", "dodgers", "lakers", "bulls", "red sox", "white sox", "mets", "cubs", "raiders"]),
+    ("KTM", ["ktm"]),
 ]
 MARCA_PROPIA = "Edición Samarian Jelly"
 
@@ -280,6 +281,9 @@ def guardar_imagen(url, web):
     os.makedirs(DIR_IMG, exist_ok=True)
     nombre = hashlib.sha1(url.encode("utf-8")).hexdigest()[:16] + ".jpg"
     destino = os.path.join(DIR_IMG, nombre)
+    # Un archivo diminuto (marcador 1x1 del proveedor) se borra y se vuelve a descargar.
+    if os.path.exists(destino) and os.path.getsize(destino) < 2048:
+        os.remove(destino)
     if not os.path.exists(destino):
         datos = fetch(url, web)
         if not datos or len(datos) > 15_000_000:
@@ -289,6 +293,8 @@ def guardar_imagen(url, web):
             fondo = Image.new("RGB", img.size, (255, 255, 255))
             fondo.paste(img.convert("RGBA"), mask=img.convert("RGBA").split()[3])
             img = fondo
+        if min(img.size) < 300:
+            raise ValueError("imagen diminuta")  # sin foto real no se publica el producto
         img = img.convert("RGB")
         img.thumbnail((1000, 1000))
         img.save(destino, "JPEG", quality=82, optimize=True, progressive=True)

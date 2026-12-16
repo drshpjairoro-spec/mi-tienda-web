@@ -82,7 +82,9 @@
     .cab-fila { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 20px; min-height: 70px; }
     .logo { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; text-decoration: none; font-family: var(--display); font-weight: 900; font-size: 1.12rem; letter-spacing: -0.02em; line-height: 0.95; text-transform: uppercase; }
     .logo-txt span { display: inline; }
-    .tarro { width: 40px; height: 46px; flex: none; overflow: hidden; }
+    .logo-txt { display: grid; gap: 5px; }
+    .logo-txt .logo-sub { display: block; font-size: 0.5em; font-weight: 800; letter-spacing: 0.34em; color: var(--esmeralda); }
+    .tarro { width: 52px; height: 60px; flex: none; overflow: hidden; }
     .tarro .t-cuchara { animation: cuchara 5s cubic-bezier(0.45, 0, 0.25, 1) infinite; will-change: transform; }
     .tarro .t-hilo { transform-box: fill-box; transform-origin: 50% 100%; animation: hilo 5s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
     .tarro .t-onda { transform-box: fill-box; transform-origin: 50% 50%; animation: onda 5s ease-out infinite; }
@@ -111,7 +113,7 @@
       .verticales { grid-column: 1 / -1; order: 3; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 calc(var(--margen) * -1); padding: 6px var(--margen) 10px; }
       .verticales::-webkit-scrollbar { display: none; }
     }
-    @media (max-width: 640px) { .btn-cab .txt-opc { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .btn-cab { padding: 0 10px; } .logo { font-size: 0.86rem; gap: 6px; } .logo-txt span { display: block; } .tarro { width: 32px; height: 37px; } .cab-fila { gap: 8px 10px; } }
+    @media (max-width: 640px) { .btn-cab .txt-opc { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .btn-cab { padding: 0 10px; } .logo { font-size: 0.86rem; gap: 6px; } .logo-txt span { display: block; } .logo-txt { gap: 3px; } .logo-txt .logo-sub { font-size: 0.56em; letter-spacing: 0.22em; } .tarro { width: 40px; height: 46px; } .cab-fila { gap: 8px 10px; } }
     @media (max-width: 440px) { #btn-buscar, #btn-ayuda { display: none; } }
 
     /* ===== Revelado ===== */
@@ -149,6 +151,33 @@
     .hero-fig figcaption strong { display: block; font-weight: 800; }
     .sello-casa { flex: none; display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border-radius: 999px; background: var(--esmeralda); color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
     @media (max-width: 979px) { .hero-foto-2 { display: none; } .hero-foto, .hero-fig figcaption { grid-column: 1 / -1; } .hero-foto { transform: rotate(1deg); } }
+    /* ===== Portada: El Morro de Santa Marta + tarro grande ===== */
+    .morro { position: relative; margin-top: clamp(18px, 3vw, 36px); height: clamp(170px, 24vw, 300px); }
+    .morro[hidden] { display: none; }
+    .morro-escena { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: var(--r) var(--r) 0 0; }
+    .morro .ola { animation: ola 9s linear infinite; will-change: transform; }
+    .morro .ola-2 { animation-duration: 13s; animation-direction: reverse; }
+    @keyframes ola { from { transform: translateX(0); } to { transform: translateX(-120px); } }
+    .morro .faro-luz { animation: faro 3.2s ease-in-out infinite; }
+    @keyframes faro { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    .tarro.tarro-grande { position: absolute; right: clamp(8px, 5vw, 72px); bottom: 6%; width: auto; height: 118%; overflow: visible; filter: none; }
+    .tarro-grande .t-remover { transform-box: view-box; transform-origin: 36px 26px; animation: remover 7s ease-in-out infinite; }
+    @keyframes remover { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
+    .tarro-grande .t-brillo { animation: brillo 6s ease-in-out infinite; }
+    @keyframes brillo { 0%, 60% { transform: translateX(-40px); } 85%, 100% { transform: translateX(46px); } }
+    @media (max-width: 640px) { .tarro.tarro-grande { height: 100%; right: 4px; } }
+    /* Rotador de la vitrina del hero */
+    .hero-foto img, .hero-foto-2 img { transition: opacity 320ms var(--ease); }
+    .hero-fig.rot-fuera .hero-foto img, .hero-fig.rot-fuera .hero-foto-2 img { opacity: 0; }
+    .rot-ctrl { display: inline-flex; align-items: center; gap: 6px; flex: none; }
+    .rot-ctrl button { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; box-shadow: inset 0 0 0 2px var(--cacao); }
+    .rot-ctrl button:hover { background: var(--cacao); color: var(--crema); }
+    .rot-ctrl output { min-width: 46px; text-align: center; font-variant-numeric: tabular-nums; font-weight: 800; font-size: 0.8rem; }
+    .rot-casas { grid-column: 2 / 7; display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; }
+    .rot-casas[hidden] { display: none; }
+    .rot-casas button { min-height: 40px; padding: 0 14px; border-radius: 999px; font-weight: 800; font-size: 0.8rem; box-shadow: inset 0 0 0 1.5px var(--cacao); }
+    .rot-casas button[aria-pressed="true"] { background: var(--cacao); color: var(--crema); }
+    @media (max-width: 979px) { .rot-casas { grid-column: 1 / -1; } }
     .gigante { display: block; white-space: nowrap; font-family: var(--display); font-weight: 900; line-height: 0.82; letter-spacing: -0.06em; overflow: hidden; padding-top: 0.06em; user-select: none; }
     .hero .gigante { margin-top: clamp(20px, 3vw, 40px); }
     .goteo { display: block; width: 100%; height: clamp(36px, 6vw, 80px); color: var(--menta); margin-bottom: -1px; transition: color 400ms var(--ease); }
@@ -157,10 +186,30 @@
     /* ===== Packs Brim ===== */
     .combo { padding-top: clamp(48px, 7vw, 96px); padding-bottom: clamp(48px, 7vw, 96px); }
     .combo-grid { display: grid; gap: 28px; }
-    @media (min-width: 980px) { .combo-grid { grid-template-columns: 5fr 7fr; align-items: center; } }
+    @media (min-width: 980px) { .combo-grid { grid-template-columns: 4fr 8fr; align-items: center; } }
     .combo h2 { font-family: var(--display); font-weight: 900; font-size: clamp(2.1rem, 4.6vw, 4rem); line-height: 0.95; letter-spacing: -0.04em; margin-top: 14px; }
     .combo-nota { margin-top: 16px; color: var(--cacao-2); max-width: 42ch; }
-    .combo-ops { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .combo-ops { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .pack-card { position: relative; display: grid; gap: 10px; align-content: start; padding: 18px; border-radius: var(--r); background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); transition: transform 240ms var(--ease), box-shadow 240ms var(--ease); }
+    .pack-card:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 2px var(--esmeralda); }
+    .pack-fotos { position: relative; display: flex; justify-content: center; height: 170px; margin-bottom: 6px; }
+    .pack-foto { position: relative; width: 46%; height: 100%; margin: 0 -9%; border-radius: var(--r-s); overflow: hidden; background: #F2F1ED; box-shadow: 0 0 0 4px var(--blanco); transition: transform 320ms var(--ease), margin 320ms var(--ease); }
+    .pack-foto img { width: 100%; height: 100%; object-fit: contain; padding: 8%; }
+    .pack-foto:nth-child(1) { transform: rotate(-6deg); z-index: 1; } .pack-foto:nth-child(2) { transform: rotate(3deg) translateY(6px); z-index: 2; } .pack-foto:nth-child(3) { transform: rotate(8deg); z-index: 3; }
+    .pack-card:hover .pack-foto, .pack-card:focus-within .pack-foto { transform: none; margin: 0 1%; }
+    .pack-foto .cambiar { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); padding: 4px 10px; border-radius: 999px; background: var(--cacao); color: #fff; font-size: 0.68rem; font-weight: 800; opacity: 0; transition: opacity 200ms var(--ease); white-space: nowrap; }
+    .pack-foto:hover .cambiar, .pack-foto:focus-visible .cambiar { opacity: 1; }
+    .pack-card h3 { font-family: var(--display); font-weight: 900; font-size: 1.35rem; letter-spacing: -0.03em; }
+    .pack-precio { display: flex; align-items: baseline; gap: 10px; font-variant-numeric: tabular-nums; }
+    .pack-precio s { color: var(--gris); font-weight: 600; }
+    .pack-precio strong { font-family: var(--display); font-size: 1.4rem; font-weight: 900; }
+    .pack-ahorro { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+    .pack-ahorro span { min-height: 30px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 999px; background: var(--menta); color: var(--acento-txt); font-size: 0.74rem; font-weight: 800; }
+    .pack-ahorro span.envio { background: var(--esmeralda); color: #fff; letter-spacing: 0.06em; text-transform: uppercase; }
+    .pack-nombres { font-size: 0.82rem; color: var(--gris); }
+    .pack-acciones { display: grid; gap: 8px; margin-top: 4px; }
+    .pack-acciones .btn { width: 100%; justify-content: center; }
+    .pack-otra { min-height: 44px; font-weight: 800; font-size: 0.86rem; text-decoration: underline; text-underline-offset: 4px; }
     .combo-op { position: relative; border-radius: var(--r); padding: 22px 18px 20px; background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); transition: transform 200ms var(--ease); }
     .combo-op:hover { transform: translateY(-3px); }
     .pack-btn { position: absolute; inset: 0; z-index: 1; border-radius: var(--r); cursor: pointer; }
@@ -589,7 +638,7 @@
           <path d="M19.5 37v18" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
           <path d="M19.5 59v2" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
         </svg>
-        <span class="logo-txt"><span>Samarian</span> <span>Jelly</span></span>
+        <span class="logo-txt"><span><span>Samarian</span> <span>Jelly</span></span><span class="logo-sub">Opulent Closet</span></span>
       </a>
       <nav class="verticales" id="nav-verticales" aria-label="Secciones de la tienda"></nav>
       <div class="cab-acciones">
@@ -617,10 +666,54 @@
         <figure class="hero-fig">
           <div class="marco hero-foto telon" style="--d: 120ms"><img id="hero-img" alt="" crossorigin="anonymous" data-enc fetchpriority="high" /></div>
           <div class="marco hero-foto-2 telon" id="hero-foto-2" style="--d: 360ms"><img id="hero-img-2" alt="" crossorigin="anonymous" data-enc /></div>
-          <figcaption class="aparece" style="--d: 600ms"><span id="hero-caption"></span><span class="sello-casa" id="hero-casa"></span></figcaption>
+          <figcaption class="aparece" style="--d: 600ms"><span id="hero-caption"></span><span class="rot-ctrl" id="rot-ctrl" hidden><button type="button" id="rot-ant" aria-label="Producto anterior"><svg class="ico" aria-hidden="true"><use href="#i-izq"/></svg></button><output id="rot-pos"></output><button type="button" id="rot-sig" aria-label="Producto siguiente"><svg class="ico" aria-hidden="true"><use href="#i-der"/></svg></button></span><span class="sello-casa" id="hero-casa"></span></figcaption>
+          <div class="rot-casas" id="rot-casas" role="group" aria-label="Ver productos de" hidden></div>
         </figure>
       </div>
-      <div class="envoltura"><p class="gigante" id="hero-gigante" aria-hidden="true"></p></div>
+      <div class="envoltura"><p class="gigante" id="hero-gigante" aria-hidden="true"></p>
+        <div class="morro" id="hero-morro" hidden>
+          <svg class="morro-escena" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" role="img" aria-label="El Morro de Santa Marta con su faro sobre el mar Caribe">
+            <path d="M0 170 70 140l60 14 70-44 60 26 90-58 80 46 70-22 80 40 90-30 70 24 80-48 90 52 80-20 70 26 60-30 80 34 50-14v84H0Z" fill="#C9E3D4"/>
+            <circle cx="250" cy="74" r="38" fill="#F8F7F4"/>
+            <rect y="176" width="1200" height="84" fill="#146C43"/>
+            <path d="M560 182c30-10 52-42 78-66 12-11 18-30 36-36 20-7 34 4 44 16 30 34 74 58 120 84 14 2 20 2 30 2Z" fill="#0F5132"/>
+            <path d="M612 158c18-6 30-22 44-34m50-28c16 12 30 30 52 44" stroke="#0b3d26" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <rect x="676" y="40" width="12" height="42" fill="#F8F7F4"/>
+            <rect x="676" y="54" width="12" height="6" fill="#111"/>
+            <rect x="672" y="30" width="20" height="11" rx="2" fill="#111"/>
+            <path d="M670 30h24l-12-10Z" fill="#111"/>
+            <circle class="faro-luz" cx="682" cy="35" r="9" fill="#E8F3EE"/>
+            <path d="M600 196h160M640 212h90" stroke="#0F5132" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+            <g class="ola"><path d="M-20 206q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#E8F3EE" stroke-width="3" fill="none" opacity=".7"/></g>
+            <g class="ola ola-2"><path d="M-140 236q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#F8F7F4" stroke-width="3" fill="none" opacity=".5"/></g>
+          </svg>
+          <svg class="tarro tarro-grande" viewBox="0 -34 64 106" aria-hidden="true">
+            <defs><clipPath id="tarro-dentro-g"><path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z"/></clipPath></defs>
+            <ellipse cx="32" cy="69" rx="24" ry="2.6" fill="#0b3d26" opacity=".35"/>
+            <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="#E8F3EE"/>
+            <g class="t-remover"><g class="t-cuchara">
+              <rect x="34.6" y="-34" width="2.8" height="46" rx="1.4" fill="#8f6136"/>
+              <ellipse cx="36" cy="16" rx="5.2" ry="6.6" fill="#c08b55"/>
+              <path d="M31.4 12.6h9.2M30.9 16h10.2M31.4 19.4h9.2" stroke="#7d5128" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="36" cy="23.2" r="1.6" fill="#c08b55"/>
+            </g></g>
+            <rect class="t-hilo" x="35.3" y="24.4" width="1.4" height="16" rx="0.7" fill="#198754"/>
+            <g clip-path="url(#tarro-dentro-g)">
+              <rect x="10" y="40" width="44" height="32" fill="#0F5132" opacity="0.86"/>
+              <rect x="10" y="40" width="44" height="3" fill="#2a8a5e" opacity="0.9"/>
+              <circle class="t-burbuja" cx="22" cy="60" r="1.3" fill="#E8F3EE"/>
+              <circle class="t-burbuja" cx="29" cy="63" r="0.9" fill="#E8F3EE"/>
+              <circle class="t-burbuja" cx="44" cy="61" r="1.1" fill="#E8F3EE"/>
+              <ellipse class="t-onda" cx="36" cy="40.8" rx="5" ry="1.3" fill="none" stroke="#E8F3EE" stroke-width="0.9"/>
+              <path class="t-brillo" d="M20 30h5l-9 40h-5Z" fill="#fff" opacity=".35"/>
+            </g>
+            <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="none" stroke="#111" stroke-width="1.6"/>
+            <rect x="12" y="25.5" width="40" height="6" rx="3" fill="#F8F7F4" stroke="#111" stroke-width="1.6"/>
+            <path d="M19.5 37v18" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+            <path d="M19.5 59v2" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+          </svg>
+        </div>
+      </div>
       <svg class="goteo" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v22c-40 0-52 30-80 30s-30-30-70-30-58 46-96 46-44-46-90-46-40 18-74 18-36-18-82-18-54 52-96 52-50-52-100-52-38 24-70 24-34-24-80-24-50 40-92 40-46-40-96-40-40 20-76 20-36-20-82-20-46 34-84 34-44-34-90-34-30 14-60 14S94 22 60 22 30 22 0 22Z"/></svg>
     </section>
 
@@ -648,8 +741,8 @@
       <div class="combo-grid">
         <div>
           <p class="etiqueta" id="combo-kicker"></p>
-          <h2 id="combo-titulo">Una sola es poquito. Llévalas de a dos.</h2>
-          <p class="combo-nota">Mezcla las gorras marcadas como Combo. El descuento y el envío gratis se aplican solos en el carrito.</p>
+          <h2 id="combo-titulo">Combos listos para llevar.</h2>
+          <p class="combo-nota">Ya vienen armados con gorras reales. Cambia la que no te guste y agrégalo con un toque: el descuento y el envío gratis se aplican solos.</p>
         </div>
         <ol class="combo-ops" id="combo-ops"></ol>
       </div>
@@ -1123,10 +1216,18 @@
     /* ================= Hero ================= */
     let heroToken = 0;
     function candidatosHero(v) {
-      const casa = v === "todo" ? "samarian" : v; // la portada general muestra ropa con varias fotos
-      const lista = estado.productos.filter((p) => verticalDe(p) === casa && (!usaGenero() || deGenero(p)));
+      // Portada: solo productos con precio real, mezclando casas. Casas: sus productos, con precio primero.
+      if (v === "todo") {
+        const conP = estado.productos.filter(conPrecio), grupos = new Map();
+        conP.forEach((p) => { const c = verticalDe(p); if (!grupos.has(c)) grupos.set(c, []); grupos.get(c).push(p); });
+        const pesoP = (p) => (p.imagen_modelo_ia ? 8 : 0) + Math.min(3, (p.galeria || []).length);
+        const listas = [...grupos.values()].map((l) => l.sort((a, b) => pesoP(b) - pesoP(a)).slice(0, 8));
+        const mezcla = []; for (let i = 0; i < 8; i++) listas.forEach((l) => l[i] && mezcla.push(l[i]));
+        return mezcla;
+      }
+      const lista = estado.productos.filter((p) => verticalDe(p) === v && (!usaGenero() || deGenero(p)));
       const peso = (p) => (p.imagen_modelo_ia ? 8 : 0) + (conPrecio(p) ? 4 : 0) + Math.min(3, (p.galeria || []).length);
-      return [...lista].sort((a, b) => peso(b) - peso(a)).slice(0, 24);
+      return [...lista].sort((a, b) => peso(b) - peso(a)).slice(0, 12);
     }
     function cargarImagen(src) {
       return new Promise((ok, mal) => { const im = new Image(); im.crossOrigin = "anonymous"; im.decoding = "async"; im.onload = () => ok(im); im.onerror = () => mal(new Error("imagen")); im.src = src; });
@@ -1142,19 +1243,39 @@
       } catch { return false; }
     }
     function ponerImg(el, u, ancho) { el.removeAttribute("data-fit"); el.style.backgroundColor = ""; el.src = img(u, ancho); }
-    async function heroVisual(token, lista) {
+    // Vitrina del hero: rotador con cambio automático suave, flechas y casas. Nunca muestra "Precio por confirmar".
+    const rot = { lista: [], todos: [], i: 0, timer: 0, casa: null, visible: true, encima: false };
+    function heroVisual(token, lista) {
       const dia = Math.floor(Date.now() / 864e5);
-      const orden = lista.map((_, i) => lista[(i + dia) % lista.length]);
-      let principal = null;
-      for (const p of orden.slice(0, 8)) { if (token !== heroToken) return; if (!(await esPlana(fotoPrincipal(p)))) { principal = p; break; } }
-      if (!principal || token !== heroToken) return;
-      ponerImg($("#hero-img"), fotoPrincipal(principal), 1200); $("#hero-img").alt = principal.titulo;
-      $("#hero-caption").innerHTML = `<button type="button" id="hero-cap-btn"><strong>${esc(principal.titulo)}</strong>${conPrecio(principal) ? esc(textoPrecio(principal)) : "Precio por confirmar"}</button>`;
-      $("#hero-cap-btn").onclick = () => abrirFicha(principal);
-      $("#hero-pieza").hidden = false; $("#hero-pieza").onclick = () => abrirFicha(principal);
-      const segunda = orden.find((p) => p !== principal && p.categoria === principal.categoria) || orden.find((p) => p !== principal);
-      $("#hero-foto-2").hidden = !segunda;
-      if (segunda) ponerImg($("#hero-img-2"), fotoPrincipal(segunda), 600);
+      rot.todos = lista.map((_, i) => lista[(i + dia) % lista.length]);
+      const casas = [...new Set(rot.todos.map(verticalDe))];
+      $("#rot-casas").hidden = estado.vertical !== "todo" || casas.length < 2;
+      $("#rot-casas").innerHTML = casas.map((c) => `<button type="button" data-casa="${c}" aria-pressed="false">${esc(VERTICALES[c].nav)}</button>`).join("");
+      rot.casa = null; rot.lista = rot.todos; rot.i = 0;
+      $("#rot-ctrl").hidden = rot.lista.length < 2;
+      mostrarRot(token, true); programarRot();
+    }
+    function mostrarRot(token = heroToken, inicial = false) {
+      const p = rot.lista[rot.i]; if (!p) return;
+      const poner = () => {
+        if (token !== heroToken) return;
+        ponerImg($("#hero-img"), fotoPrincipal(p), 1200); $("#hero-img").alt = p.titulo;
+        const segunda = rot.lista[(rot.i + 1) % rot.lista.length];
+        $("#hero-foto-2").hidden = !segunda || segunda === p;
+        if (segunda && segunda !== p) ponerImg($("#hero-img-2"), fotoPrincipal(segunda), 600);
+        $("#hero-caption").innerHTML = `<button type="button" id="hero-cap-btn"><strong>${esc(p.titulo)}</strong>${conPrecio(p) ? esc(textoPrecio(p)) : "Ver detalles"}</button>`;
+        $("#hero-cap-btn").onclick = () => abrirFicha(p);
+        $("#hero-pieza").hidden = false; $("#hero-pieza").onclick = () => abrirFicha(p);
+        $("#rot-pos").textContent = `${rot.i + 1} / ${rot.lista.length}`;
+        $(".hero-fig").classList.remove("rot-fuera");
+      };
+      if (inicial || reduceMov.matches) poner(); else { $(".hero-fig").classList.add("rot-fuera"); setTimeout(poner, 320); }
+    }
+    function pasarRot(d) { if (!rot.lista.length) return; rot.i = (rot.i + d + rot.lista.length) % rot.lista.length; mostrarRot(); programarRot(); }
+    function programarRot() {
+      clearInterval(rot.timer);
+      if (reduceMov.matches || rot.lista.length < 2) return;
+      rot.timer = setInterval(() => { if (rot.visible && !rot.encima && !document.hidden && !$("#ficha").open) pasarRot(1); }, 5500);
     }
     function pintarHero() {
       const v = VERTICALES[estado.vertical];
@@ -1163,22 +1284,45 @@
       $("#hero-sub").textContent = estado.vertical === "brim"
         ? `1 gorra ${cop(COMBO[1])}. 2 gorras ${cop(COMBO[2])}. 3 gorras ${cop(COMBO[3])}. En combo, el envío es gratis.`
         : v.texto;
-      $("#hero-gigante").innerHTML = letras(v.gigante);
+      const portada = estado.vertical === "todo";
+      $("#hero-morro").hidden = !portada; $("#hero-gigante").hidden = portada;
+      $("#hero-gigante").innerHTML = portada ? "" : letras(v.gigante);
       $("#hero-casa").textContent = estado.vertical === "samarian" || estado.vertical === "todo" ? NOMBRE_TIENDA : `${v.nombre} by Samarian Jelly`;
-      ajustarGigante($("#hero-gigante"));
+      if (!portada) ajustarGigante($("#hero-gigante"));
       const token = ++heroToken, lista = candidatosHero(estado.vertical);
+      clearInterval(rot.timer); $("#rot-ctrl").hidden = true; $("#rot-casas").hidden = true;
       $("#hero-pieza").hidden = true; $("#hero-caption").textContent = "";
       $("#hero-img").removeAttribute("src"); $("#hero-img-2").removeAttribute("src");
       reproducir($("#hero"));
       if (lista.length) heroVisual(token, lista);
     }
+    // Combos ya armados con productos reales con precio (hoy: gorras Brim propias). Cambiar una pieza o agregar en 1 toque.
+    const packs = { 2: [], 3: [] };
+    const piezasCombo = () => estado.productos.filter((p) => esCombo(p) && p.variantes.some((v) => v.disponible !== false));
+    function armarPack(n, fijas = []) {
+      const base = piezasCombo(), elegidas = [...fijas];
+      for (let t = 0; elegidas.length < n && t < 200; t++) { const p = base[Math.floor(Math.random() * base.length)]; if (p && !elegidas.includes(p) && fotoPrincipal(p)) elegidas.push(p); }
+      packs[n] = elegidas;
+    }
+    function tarjetaPack(n) {
+      const l = packs[n], normal = COMBO[1] * n, ahorro = normal - COMBO[n];
+      return `<li class="pack-card" data-n="${n}">
+        <div class="pack-fotos">${l.map((p, k) => `<button type="button" class="pack-foto" data-cambiar="${k}" aria-label="Cambiar ${esc(p.titulo)} por otra gorra"><img src="${img(fotoPrincipal(p), 400)}" alt="" loading="lazy" /><span class="cambiar">Cambiar</span></button>`).join("")}</div>
+        <p class="etiqueta">${n === 2 ? "Dúo" : "Trío"} ${esc(NOMBRE_GORRAS)}</p>
+        <h3>${n} gorras listas</h3>
+        <p class="pack-precio"><s aria-label="Antes">${cop(normal)}</s><strong>${cop(COMBO[n])}</strong></p>
+        <p class="pack-ahorro"><span>Ahorras ${cop(ahorro)}</span><span class="envio">Envío gratis</span></p>
+        <p class="pack-nombres">${l.map((p) => esc(p.titulo)).join(" · ")}</p>
+        <div class="pack-acciones"><button type="button" class="btn btn-primario" data-agregar-pack="${n}">Agregar al carrito</button><button type="button" class="pack-otra" data-otro-pack="${n}">Ver otra combinación</button></div>
+      </li>`;
+    }
     function pintarCombo() {
-      const ver = estado.vertical === "brim" || estado.vertical === "todo";
+      const ver = (estado.vertical === "brim" || estado.vertical === "todo") && piezasCombo().length >= 3;
       $("#combo").hidden = !ver;
       if (!ver) return;
-      $("#combo-kicker").textContent = `${NOMBRE_GORRAS} by Samarian Jelly · Packs`;
-      $("#combo-ops").innerHTML = [[1, `+ envío ${cop(ENVIO_BASE)}`, false, ""], [2, "Envío gratis", true, "El favorito"], [3, "Envío gratis", true, "Mejor precio"]]
-        .map(([n, e, d, chapa]) => `<li class="combo-op ${d ? "destacado" : ""}" data-pack="${n}"><button type="button" class="pack-btn" data-pack="${n}" aria-label="Armar pack de ${n} ${n > 1 ? "gorras" : "gorra"} por ${cop(COMBO[n])}"></button>${chapa ? `<span class="chapa">${chapa}</span>` : ""}<p class="n">${n}</p><p class="u">${n > 1 ? "gorras" : "gorra"}</p><p class="p">${cop(COMBO[n])}</p><p class="e">${e}</p><p class="elige">Elegir ${n > 1 ? `mis ${n} gorras` : "mi gorra"}</p></li>`).join("");
+      $("#combo-kicker").textContent = `${NOMBRE_GORRAS} by Samarian Jelly · Combos`;
+      [2, 3].forEach((n) => { if (packs[n].length !== n) armarPack(n); });
+      $("#combo-ops").innerHTML = tarjetaPack(2) + tarjetaPack(3) + `<li class="pack-card"><p class="etiqueta">Arma el tuyo</p><h3>Elige tus gorras</h3><p class="pack-precio"><strong>${cop(COMBO[1])}</strong><span>por gorra</span></p><p class="pack-nombres">Mezcla las referencias que quieras: con 2 o más el precio baja solo y el envío es gratis.</p><div class="pack-acciones"><button type="button" class="btn btn-secundario pack-btn-ver" data-pack="2">Ver gorras</button></div></li>`;
     }
 
     /* ================= Escenario de perfumes (Escarlata) ================= */
@@ -2062,6 +2206,17 @@
     $("#btn-buscar").addEventListener("click", () => { if (estado.vertical === "escarlata") { history.replaceState(null, "", "#todo"); cambiarVertical("todo"); } irCatalogo(); setTimeout(() => $("#f-texto").focus({ preventScroll: true }), reduceMov.matches ? 0 : 500); });
     $("#toast-btn").addEventListener("click", () => { $("#toast").classList.remove("visible"); if (ficha.open) ficha.close(); abrirCarrito(); });
     $("#hero-cta").addEventListener("click", irCatalogo);
+    $("#rot-ant").addEventListener("click", () => pasarRot(-1));
+    $("#rot-sig").addEventListener("click", () => pasarRot(1));
+    $("#rot-casas").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-casa]"); if (!b) return;
+      const misma = rot.casa === b.dataset.casa; rot.casa = misma ? null : b.dataset.casa;
+      document.querySelectorAll("#rot-casas button").forEach((x) => x.setAttribute("aria-pressed", String(x === b && !misma)));
+      rot.lista = rot.casa ? rot.todos.filter((p) => verticalDe(p) === rot.casa) : rot.todos; rot.i = 0; mostrarRot(); programarRot();
+    });
+    $(".hero-fig").addEventListener("pointerenter", () => { rot.encima = true; });
+    $(".hero-fig").addEventListener("pointerleave", () => { rot.encima = false; });
+    new IntersectionObserver((es) => { rot.visible = es[0].isIntersecting; }).observe($("#hero"));
     $("#abrir-guia").addEventListener("click", () => abrirGuia(actual && tipoGuia(actual)));
     $("#pie-guia").addEventListener("click", () => abrirGuia("superiores"));
     $("#ficha-antojo").addEventListener("click", () => actual && alternarAntojo(actual));
@@ -2085,7 +2240,17 @@
     $("#f-categorias").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (!b) return; estado.categoria = b.dataset.cat; document.querySelectorAll("#f-categorias .chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b))); aplicarFiltros(); });
     $("#f-marca").addEventListener("change", (e) => { estado.marca = e.target.value; pintarFiltros(); aplicarFiltros(); });
     $("#f-marcas").addEventListener("click", (e) => { const b = e.target.closest("[data-marca-chip]"); if (!b) return; estado.marca = b.dataset.marcaChip; pintarFiltros(); aplicarFiltros(); $(`[data-marca-chip="${CSS.escape(estado.marca)}"]`)?.focus(); });
-    $("#combo-ops").addEventListener("click", (e) => { const b = e.target.closest(".pack-btn"); if (!b) return; estado.comboPreferido = Number(b.dataset.pack); toast(`Pack de ${b.dataset.pack}: elige tus gorras (puedes mezclar referencias).`); if (estado.vertical !== "brim") location.hash = "brim"; else irCatalogo(); setTimeout(irCatalogo, 1200); });
+    $("#combo-ops").addEventListener("click", (e) => {
+      const card = e.target.closest(".pack-card"), n = Number(card?.dataset.n);
+      const cambiar = e.target.closest("[data-cambiar]");
+      if (cambiar && n) { const k = Number(cambiar.dataset.cambiar), base = piezasCombo(); let otra; for (let t = 0; t < 50; t++) { otra = base[Math.floor(Math.random() * base.length)]; if (!packs[n].includes(otra)) break; } packs[n][k] = otra; pintarCombo(); return; }
+      if (e.target.closest("[data-otro-pack]") && n) { armarPack(n); pintarCombo(); return; }
+      if (e.target.closest("[data-agregar-pack]") && n) {
+        packs[n].forEach((p) => { const v = p.variantes.find((x) => x.disponible !== false) || p.variantes[0]; const it = carrito.find((x) => x.pid === p.id && x.vid === v.id); if (it) it.cantidad = Math.min(10, it.cantidad + 1); else carrito.push({ pid: p.id, vid: v.id, cantidad: 1 }); });
+        if (pasoActual !== "carrito") irPaso("carrito");
+        guardarCarrito(); pintarCarrito(); abrirCarrito(); return;
+      }
+      const b = e.target.closest(".pack-btn-ver"); if (!b) return; estado.comboPreferido = Number(b.dataset.pack); toast(`Pack de ${b.dataset.pack}: elige tus gorras (puedes mezclar referencias).`); if (estado.vertical !== "brim") location.hash = "brim"; else irCatalogo(); setTimeout(irCatalogo, 1200); });
     $("#f-orden").addEventListener("change", (e) => { estado.orden = e.target.value; aplicarFiltros(); });
     let busquedaTimer;
     $("#f-texto").addEventListener("input", (e) => { clearTimeout(busquedaTimer); busquedaTimer = setTimeout(() => { estado.texto = e.target.value.trim(); aplicarFiltros(); }, 180); });
