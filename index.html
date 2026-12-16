@@ -178,13 +178,15 @@
     .esc-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px; }
     .esc-cab h2 { font-family: var(--display); font-weight: 900; font-size: clamp(1.9rem, 4vw, 3.4rem); letter-spacing: -0.04em; line-height: 0.95; }
     .esc-cab p { color: #d9c7b5; max-width: 40ch; font-size: 0.95rem; }
-    .pista-frascos { position: relative; height: clamp(300px, 46vw, 500px); margin-top: 24px; perspective: 1100px; touch-action: pan-y; cursor: grab; user-select: none; }
+    .pista-frascos { position: relative; height: clamp(300px, 46vw, 500px); margin-top: 24px; perspective: 1100px; touch-action: pan-y; cursor: grab; user-select: none; contain: layout paint; }
     .pista-frascos:active { cursor: grabbing; }
-    .frasco { position: absolute; left: 50%; bottom: 8%; width: clamp(150px, 24vw, 280px); aspect-ratio: 3 / 4; margin-left: calc(clamp(150px, 24vw, 280px) / -2); transform-style: preserve-3d; transition: transform 560ms var(--ease), opacity 420ms var(--ease), filter 420ms var(--ease); }
+    .frasco { position: absolute; left: 50%; bottom: 8%; width: clamp(150px, 24vw, 280px); aspect-ratio: 3 / 4; margin-left: calc(clamp(150px, 24vw, 280px) / -2); transform-style: preserve-3d; will-change: transform, opacity; transition: transform 520ms var(--ease), opacity 420ms var(--ease); }
     .frasco button { width: 100%; height: 100%; display: grid; place-items: end center; }
-    .frasco img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 28px 26px rgb(0 0 0 / 0.6)); pointer-events: none; -webkit-user-drag: none; }
-    .frasco img.marco-foto { border-radius: var(--r-s); background: #f3ece4; padding: 8%; }
-    .frasco::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: -4%; height: 8%; border-radius: 50%; background: rgb(0 0 0 / 0.55); filter: blur(10px); z-index: -1; }
+    .frasco img { max-width: 100%; max-height: 100%; object-fit: contain; pointer-events: none; -webkit-user-drag: none; }
+    /* Foto completa sobre tarjeta blanca cuando el recorte no es seguro: nunca un frasco mordido. */
+    .frasco img.marco-foto { width: 100%; height: 100%; border-radius: var(--r); background: #fff; padding: 6%; }
+    .frasco::after { content: ""; position: absolute; left: 16%; right: 16%; bottom: -3%; height: 5%; border-radius: 50%; background: rgb(0 0 0 / 0.4); z-index: -1; }
+    [data-modo="hombre"] .frasco::after, .escenario:not([data-modo]) .frasco::after { background: rgb(0 0 0 / 0.55); }
     .esc-info { display: grid; gap: 14px; justify-items: center; text-align: center; margin-top: 18px; min-height: 190px; }
     .esc-info .casa { color: #9fd8bb; }
     .esc-info h3 { font-family: var(--display); font-weight: 800; font-size: clamp(1.3rem, 2.6vw, 2rem); letter-spacing: -0.03em; line-height: 1.05; max-width: 22ch; }
@@ -206,26 +208,26 @@
     .genero-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-bottom: 18px; }
     .genero-fila .etiqueta { color: var(--gris); }
     .escenario { transition: background-color 800ms var(--ease), color 800ms var(--ease); }
-    .escenario::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 900ms var(--ease);
-      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cg fill='%237a4a2e'%3E%3Cpath d='M400 0C330 40 300 90 290 160c40-50 70-60 110-60Z'/%3E%3Cpath d='M400 60c-90 10-140 50-170 120 50-40 100-50 170-40Z'/%3E%3Cpath d='M400 130c-70 0-120 30-150 90 45-30 95-35 150-25Z'/%3E%3Cpath d='M380 0c-40 60-50 120-40 190 20-60 40-90 80-120Z'/%3E%3C/g%3E%3C/svg%3E") no-repeat right -40px top -30px / min(520px, 60vw),
-        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cg fill='%237a4a2e'%3E%3Cpath d='M0 400c60-50 90-110 90-190-30 60-60 80-90 90Z'/%3E%3Cpath d='M0 330c80-20 130-70 150-150-45 50-95 65-150 60Z'/%3E%3Cpath d='M0 260c60-10 100-40 120-100-40 35-80 45-120 40Z'/%3E%3C/g%3E%3C/svg%3E") no-repeat left -30px bottom -20px / min(440px, 50vw);
-      filter: blur(3px); }
-    .escenario[data-modo="mujer"] { background: #FDF6F2; color: #2b1a14; }
-    .escenario[data-modo="mujer"]::after { opacity: 0.13; }
-    .escenario[data-modo="mujer"] .esc-kicker, .escenario[data-modo="mujer"] .esc-info .casa { color: #b4532a; }
-    .escenario[data-modo="mujer"] .esc-cab p:not(.etiqueta), .escenario[data-modo="mujer"] .esc-info .notas-olf { color: #6b4a3c; }
-    .escenario[data-modo="mujer"] .genero-switch button[aria-pressed="true"] { background: #b4532a; color: #fff; }
-    .escenario[data-modo="mujer"] .esc-nav button, .escenario[data-modo="mujer"] .esc-acciones .btn-secundario { color: #2b1a14; box-shadow: inset 0 0 0 2px #2b1a14; }
-    .escenario[data-modo="mujer"] .esc-nav button:hover, .escenario[data-modo="mujer"] .esc-acciones .btn-secundario:hover { background: #2b1a14; color: #FDF6F2; }
-    .escenario[data-modo="mujer"] .btn-miel { background: #b4532a; }
-    .escenario[data-modo="mujer"] .btn-miel:hover { background: #9c4522; }
-    .escenario[data-modo="mujer"] .frasco img { filter: drop-shadow(0 26px 22px rgb(122 74 46 / 0.3)); }
-    .escenario[data-modo="mujer"] .frasco::after { background: rgb(122 74 46 / 0.22); }
-    .escenario[data-modo="mujer"] .frasco img.marco-foto { background: #fff; }
+    /* Modo Mujer: mismo verde esmeralda de la marca + selva tropical (enredaderas, monsteras) con brisa suave. */
+    .escenario[data-modo="mujer"] { background: #0B3324; }
+    .selva { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+    .hero > .envoltura, .escenario > .envoltura { position: relative; z-index: 1; }
+    .selva .cuelga, .selva .mata { position: absolute; transition: transform 1100ms var(--ease), opacity 700ms var(--ease); opacity: 0; }
+    .selva .cuelga { top: -6px; transform: translate3d(0, -105%, 0); }
+    .selva .mata { bottom: -8px; transform: translate3d(0, 105%, 0); }
+    [data-selva="on"] > .selva .cuelga, [data-selva="on"] > .selva .mata { opacity: 1; transform: translate3d(0, 0, 0); }
+    .selva svg { display: block; overflow: visible; }
+    .selva .brisa { transform-box: fill-box; animation: brisa 7s ease-in-out infinite; will-change: transform; }
+    .selva .cuelga .brisa { transform-origin: 50% 0; }
+    .selva .mata .brisa { transform-origin: 50% 100%; }
+    @keyframes brisa { 0%, 100% { transform: rotate(-2.2deg); } 50% { transform: rotate(2.6deg); } }
+    .hero .selva .cuelga { opacity: 0; }
+    [data-selva="on"].hero > .selva .cuelga { opacity: 0.95; }
+    @media (max-width: 700px) { .selva .s-oculta-movil { display: none; } }
     /* Stay Fit: atlético sobrio (hombre) o arena perla, salvia y terracota (mujer). Solo en esa casa. */
     body { transition: background-color 600ms var(--ease); }
     [data-marca="stayfit"][data-genero="hombre"] { --menta: #E4E3DF; --crema-2: #ECEBE7; }
-    [data-marca="stayfit"][data-genero="mujer"] { --menta: #F3ECE2; --crema: #FAF7F2; --crema-2: #E3E9DF; --linea: #e6dccf; --esmeralda: #B4532A; --esmeralda-2: #9C4522; --relleno: #B4532A; --acento-txt: #9C4522; }
+    [data-marca="stayfit"][data-genero="mujer"] { --menta: #E3F1E8; }
     /* Ficha: referencia de fit y medidas rápidas */
     .fit-ref { display: flex; gap: 10px; align-items: center; padding: 12px 14px; border-radius: var(--r-s); background: var(--menta); font-weight: 700; font-size: 0.92rem; }
     .medidas { margin-top: 14px; }
@@ -601,6 +603,7 @@
 
   <main>
     <section class="hero" id="hero" aria-labelledby="hero-titulo">
+      <div class="selva" aria-hidden="true"></div>
       <div class="envoltura hero-grid">
         <div class="hero-texto">
           <p class="etiqueta aparece" id="hero-kicker"></p>
@@ -622,12 +625,13 @@
     </section>
 
     <section class="escenario" id="escenario" aria-labelledby="esc-titulo" hidden>
+      <div class="selva" aria-hidden="true"></div>
       <div class="envoltura">
         <div class="esc-cab">
           <div><p class="etiqueta esc-kicker">Escarlata by Samarian Jelly · Escenario</p><h2 id="esc-titulo" style="margin-top:12px">Pasa los frascos,<br />encuentra tu firma.</h2></div>
           <div class="esc-lado">
             <div class="genero-switch" role="group" aria-label="Perfumes para"><button type="button" class="sw-genero" data-g="hombre" aria-pressed="true">Hombre</button><button type="button" class="sw-genero" data-g="mujer" aria-pressed="false">Mujer</button></div>
-            <p>Desliza, usa las flechas o la rueda del ratón. Los unisex aparecen en ambos.</p>
+            <p>Arrastra los frascos a un lado, toca uno lateral o usa las flechas. Los unisex aparecen en ambos.</p>
           </div>
         </div>
         <div class="pista-frascos" id="pista-frascos" role="listbox" aria-label="Perfumes Escarlata" tabindex="0"></div>
@@ -917,13 +921,41 @@
     const usaGenero = () => estado.vertical === "escarlata" || estado.vertical === "stayfit";
     const deGenero = (p) => { const g = generoDe(p); return g === estado.genero || g === "unisex"; };
     // En modo Mujer el halo mezcla el color del frasco con coral y dorado de atardecer.
-    const haloModo = (h) => estado.genero === "mujer" ? h.split(" ").map(Number).map((v, i) => Math.round(v * 0.4 + [255, 150, 100][i] * 0.6)).join(" ") : h;
+    const haloModo = (h) => h;
+    // Selva tropical (SVG plano, sin degradados): enredaderas colgantes arriba y monsteras/matas abajo.
+    const HOJAS = ["#1d7a4c", "#2b9a62", "#14603b", "#3fb277", "#0f5132"];
+    function hojaMonstera(id, color) {
+      return `<svg viewBox="0 0 100 110" width="100%" height="100%"><defs><mask id="${id}"><path fill="#fff" d="M50 104C22 100 3 78 4 52 5 26 24 8 46 10c2 0 4 1 4 3 0-2 2-3 4-3 22-2 41 16 42 42 1 26-18 48-46 52Z"/><g fill="#000"><path d="M4 44 40 52 4 60Z"/><path d="M8 76 42 64 18 92Z"/><path d="M14 22 44 44 30 14Z"/><path d="M96 44 60 52 96 60Z"/><path d="M92 76 58 64 82 92Z"/><path d="M86 22 56 44 70 14Z"/><ellipse cx="30" cy="58" rx="5" ry="3"/><ellipse cx="70" cy="58" rx="5" ry="3"/><ellipse cx="34" cy="34" rx="4" ry="2.5"/><ellipse cx="66" cy="34" rx="4" ry="2.5"/></g></mask></defs><path mask="url(#${id})" fill="${color}" d="M50 104C22 100 3 78 4 52 5 26 24 8 46 10c2 0 4 1 4 3 0-2 2-3 4-3 22-2 41 16 42 42 1 26-18 48-46 52Z"/><path d="M50 13V104" stroke="#0a3d26" stroke-width="1.6" fill="none" opacity=".55"/></svg>`;
+    }
+    function enredadera(alto, semilla) {
+      let hojas = "", y = 14, k = semilla;
+      while (y < alto - 8) { const lado = k % 2 ? 1 : -1, c = HOJAS[k % HOJAS.length], tam = 9 + (k * 7) % 6;
+        hojas += `<ellipse cx="${20 + lado * 7}" cy="${y}" rx="${tam}" ry="${tam * 0.5}" fill="${c}" transform="rotate(${lado * 38} ${20 + lado * 7} ${y})"/>`; y += 13 + (k * 5) % 7; k++; }
+      return `<svg viewBox="0 0 40 ${alto}" width="64" height="${Math.round(alto * 1.6)}"><g class="brisa" style="animation-duration:${6 + (semilla % 4)}s;animation-delay:-${semilla}s"><path d="M20 0C${14 + semilla % 6} ${alto * 0.3} ${26 - semilla % 5} ${alto * 0.6} 20 ${alto}" stroke="#145c3b" stroke-width="2" fill="none"/>${hojas}</g></svg>`;
+    }
+    function mata(id, ancho, giros, semilla) {
+      return `<div class="brisa" style="width:${ancho}px;height:${ancho * 1.1}px;position:relative;animation-duration:${7 + semilla}s;animation-delay:-${semilla * 1.3}s">${giros.map((g, i) => `<div style="position:absolute;left:${g[0]}%;bottom:0;width:${g[2]}%;height:${g[2] * 1.1}%;transform:rotate(${g[1]}deg);transform-origin:50% 100%">${hojaMonstera(`${id}-${i}`, HOJAS[(semilla + i) % HOJAS.length])}</div>`).join("")}</div>`;
+    }
+    function pintarSelva() {
+      const on = usaGenero() && estado.genero === "mujer";
+      [[$("#escenario"), "e"], [$("#hero"), "h"]].forEach(([sec, p]) => {
+        const capa = sec.querySelector(".selva"), activo = on && (p === "e" ? estado.vertical === "escarlata" : estado.vertical === "stayfit");
+        if (activo && !capa.dataset.lista) {
+          capa.dataset.lista = "1";
+          const lianas = p === "e" ? [[0, 230, 1], [3, 150, 2], [55, 120, 3, true], [61, 190, 4, true], [91, 210, 5], [95, 140, 6, true]] : [[0, 190, 1], [3, 120, 2, true], [55, 150, 3, true], [96, 170, 4]];
+          capa.innerHTML = `<div class="cuelga" style="left:-70px;transition-delay:80ms"><div style="transform:rotate(180deg)">${mata(`${p}c1`, 230, [[30, 32, 66], [4, -6, 60], [44, -40, 52]], 4)}</div></div><div class="cuelga" style="right:-70px;transition-delay:160ms"><div style="transform:rotate(180deg)">${mata(`${p}c2`, 250, [[0, -30, 64], [30, 8, 62], [20, 40, 50]], 5)}</div></div>` + lianas.map(([x, alto, s, ocultar]) => `<div class="cuelga${ocultar ? " s-oculta-movil" : ""}" style="left:${x}%;transition-delay:${s * 70}ms">${enredadera(alto, s)}</div>`).join("") +
+            `<div class="mata" style="left:-40px;transition-delay:200ms">${mata(`${p}m1`, 260, [[0, -38, 62], [26, -8, 70], [46, 26, 56]], 1)}</div>` +
+            `<div class="mata" style="right:-40px;transition-delay:320ms">${mata(`${p}m2`, 280, [[40, 36, 62], [14, 6, 72], [0, -24, 54]], 2)}</div>`;
+        }
+        requestAnimationFrame(() => { sec.dataset.selva = activo ? "on" : "off"; });
+      });
+    }
     function cambiarGenero(g) {
       if (g === estado.genero) return;
       estado.genero = g; estado.categoria = "Todas"; estado.marca = "Todas"; esc3.activo = 0;
       document.documentElement.dataset.genero = g;
       document.querySelectorAll(".sw-genero").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === g)));
-      pintarHero(); pintarEscenario(); pintarFiltros(); aplicarFiltros();
+      pintarHero(); pintarEscenario(); pintarFiltros(); aplicarFiltros(); pintarSelva();
     }
     const MARCAS_FINALES = ["Edición Samarian Jelly", "Otras casas"];
     // Orden de secciones: más piezas primero; edición propia y "Otras casas" al final.
@@ -1068,6 +1100,8 @@
         document.documentElement.dataset.marca = v;
         document.documentElement.dataset.genero = estado.genero;
         $("#genero-cat").hidden = !usaGenero();
+        $("#catalogo").hidden = v === "escarlata"; // un solo escenario: sin lista repetida de perfumes
+        pintarSelva();
         pintarNav(); pintarHero(); pintarEscenario(); pintarCombo(); pintarFiltros(); aplicarFiltros();
       };
       if (conTelon) telon(VERTICALES[v].gigante, aplicar); else aplicar();
@@ -1164,6 +1198,7 @@
         const bg = [med(0), med(1), med(2)];
         const dist = (i) => Math.hypot(d[i * 4] - bg[0], d[i * 4 + 1] - bg[1], d[i * 4 + 2] - bg[2]);
         if (borde.filter((i) => dist(i) < 26).length / borde.length < 0.9) throw new Error("fondo no liso");
+        const bgClaro = (bg[0] + bg[1] + bg[2]) / 3 > 200;
         // Fondo = conectado al borde y parecido al fondo; también la sombra de estudio (gris claro sin color).
         const sombra = (i) => { const R = d[i * 4], G = d[i * 4 + 1], B = d[i * 4 + 2], mx = Math.max(R, G, B), mn = Math.min(R, G, B); return mx - mn < 14 && mn > 150 && dist(i) < 95; };
         const esFondo = (i) => dist(i) < 30 || sombra(i);
@@ -1179,21 +1214,38 @@
           r += d[i * 4]; g += d[i * 4 + 1]; bl += d[i * 4 + 2]; cnt++;
         }
         if (cnt / n < 0.05) throw new Error("silueta vacía");
+        // Recorte seguro: si en el contorno hay piezas claras (tapas, cajas o tubos blancos) pegadas al fondo,
+        // el relleno se las comería. En ese caso se usa la foto completa en tarjeta.
+        let contorno = 0, claros = 0, quitadoDentro = 0;
+        let x1 = w, x2 = 0, y1 = h, y2 = 0;
+        for (let i = 0; i < n; i++) if (!fondo[i]) { const x = i % w, y = (i / w) | 0; if (x < x1) x1 = x; if (x > x2) x2 = x; if (y < y1) y1 = y; if (y > y2) y2 = y; }
+        for (let i = 0; i < n; i++) {
+          const x = i % w, y = (i / w) | 0;
+          if (fondo[i]) { if (x > x1 && x < x2 && y > y1 && y < y2) quitadoDentro++; continue; }
+          if (!((x > 0 && fondo[i - 1]) || (x < w - 1 && fondo[i + 1]) || (i >= w && fondo[i - w]) || (i + w < n && fondo[i + w]))) continue;
+          contorno++;
+          const R = d[i * 4], G = d[i * 4 + 1], B = d[i * 4 + 2];
+          if (bgClaro && Math.min(R, G, B) > 205) claros++;
+        }
+        const caja = (x2 - x1 + 1) * (y2 - y1 + 1);
+        if (claros / contorno > 0.12) throw new Error("pieza clara pegada al fondo");
+        if (quitadoDentro / caja > 0.45 && cnt / caja < 0.4) throw new Error("silueta con huecos");
         cx.putImageData(datos, 0, 0);
         const halo = [r, g, bl].map((v) => Math.round(v / cnt));
         // un halo casi negro o casi blanco no se ve: se lleva hacia el rojo de la casa
         const lum = (halo[0] + halo[1] + halo[2]) / 3;
         const tono = lum < 40 || lum > 225 ? [20, 140, 90] : halo;
         return { src: c.toDataURL("image/png"), halo: tono.join(" ") };
-      })().catch(() => ({ src: img(u, 700), halo: "20 140 90", marco: true })));
+      })().catch(() => ({ src: img(u, 1200), halo: "20 140 90", marco: true })));
       return esc3.recortes.get(u);
     }
     function pintarEscenario() {
       const ver = estado.vertical === "escarlata";
       $("#escenario").hidden = !ver;
       if (!ver) return;
-      esc3.lista = deVertical().slice(0, 60);
+      esc3.lista = deVertical();
       $("#escenario").dataset.modo = estado.genero;
+      pintarSelva();
       esc3.activo = Math.min(esc3.activo, Math.max(0, esc3.lista.length - 1));
       $("#pista-frascos").innerHTML = esc3.lista.map((p, i) =>
         `<div class="frasco" data-f="${i}" role="option" aria-selected="false"><button type="button" tabindex="-1" aria-label="${esc(p.titulo)}"><img alt="" draggable="false" /></button></div>`).join("");
@@ -1209,9 +1261,9 @@
         let o = k - esc3.activo;
         if (o > n / 2) o -= n; if (o < -n / 2) o += n;
         const a = Math.abs(o), visible = a <= 3;
-        el.style.transform = `translateX(${o * ancho * 0.2}px) translateZ(${-a * 150}px) rotateY(${o * -24}deg) scale(${a === 0 ? 1.08 : 1 - a * 0.08})`;
-        el.style.opacity = visible ? String(1 - a * 0.26) : "0";
-        el.style.filter = a ? `brightness(${1 - a * 0.22})` : "none";
+        el.style.transform = `translate3d(${o * ancho * 0.2}px, 0, ${-a * 150}px) rotateY(${o * -24}deg) scale(${a === 0 ? 1.08 : 1 - a * 0.08})`;
+        el.style.opacity = visible ? (a <= 2 ? "1" : "0.6") : "0";
+        el.style.visibility = a <= 4 ? "visible" : "hidden";
         el.style.zIndex = String(10 - a);
         el.style.pointerEvents = visible ? "auto" : "none";
         el.setAttribute("aria-selected", String(a === 0));
@@ -1234,7 +1286,7 @@
         ${conPrecio(p) ? `<button class="btn btn-secundario" type="button" data-esc-agregar>Agregar al carrito</button>` : `<a class="btn btn-secundario" href="${waLink(`Hola ${NOMBRE_TIENDA}, quiero el precio y las notas de: ${p.ref}`)}" target="_blank" rel="noopener">Preguntar por WhatsApp</a>`}</div>`;
     }
     (() => {
-      const pista = $("#pista-frascos"); let x0 = null, movido = false, rueda = 0;
+      const pista = $("#pista-frascos"); let x0 = null, movido = false;
       pista.addEventListener("pointerdown", (e) => { x0 = e.clientX; movido = false; pista.setPointerCapture(e.pointerId); });
       pista.addEventListener("pointermove", (e) => { if (x0 === null) return; const dx = e.clientX - x0; if (Math.abs(dx) > 60) { moverEscenario(esc3.activo + (dx < 0 ? 1 : -1)); x0 = e.clientX; movido = true; } });
       pista.addEventListener("pointerup", (e) => {
@@ -1242,7 +1294,6 @@
         x0 = null;
       });
       pista.addEventListener("pointercancel", () => { x0 = null; });
-      pista.addEventListener("wheel", (e) => { const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY; rueda += d; if (Math.abs(rueda) > 80) { moverEscenario(esc3.activo + Math.sign(rueda)); rueda = 0; } e.preventDefault(); }, { passive: false });
       pista.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { moverEscenario(esc3.activo + 1); e.preventDefault(); } if (e.key === "ArrowLeft") { moverEscenario(esc3.activo - 1); e.preventDefault(); } if (e.key === "Enter") abrirFicha(esc3.lista[esc3.activo]); });
       $("#esc-ant").addEventListener("click", () => moverEscenario(esc3.activo - 1));
       $("#esc-sig").addEventListener("click", () => moverEscenario(esc3.activo + 1));
@@ -2003,12 +2054,12 @@
       agregar(p, vid);
     }
     function abrirCarrito() { pintarCarrito(); if (pasoActual === "datos" && !carrito.length) irPaso("carrito"); if (!$("#carrito").open) $("#carrito").showModal(); }
-    const irCatalogo = () => $("#catalogo").scrollIntoView({ behavior: reduceMov.matches ? "auto" : "smooth" });
+    const irCatalogo = () => $(estado.vertical === "escarlata" ? "#escenario" : "#catalogo").scrollIntoView({ behavior: reduceMov.matches ? "auto" : "smooth" });
 
     $("#btn-carrito").addEventListener("click", abrirCarrito);
     $("#btn-antojos").addEventListener("click", abrirAntojos);
     $("#pie-antojos").addEventListener("click", abrirAntojos);
-    $("#btn-buscar").addEventListener("click", () => { irCatalogo(); setTimeout(() => $("#f-texto").focus({ preventScroll: true }), reduceMov.matches ? 0 : 500); });
+    $("#btn-buscar").addEventListener("click", () => { if (estado.vertical === "escarlata") { history.replaceState(null, "", "#todo"); cambiarVertical("todo"); } irCatalogo(); setTimeout(() => $("#f-texto").focus({ preventScroll: true }), reduceMov.matches ? 0 : 500); });
     $("#toast-btn").addEventListener("click", () => { $("#toast").classList.remove("visible"); if (ficha.open) ficha.close(); abrirCarrito(); });
     $("#hero-cta").addEventListener("click", irCatalogo);
     $("#abrir-guia").addEventListener("click", () => abrirGuia(actual && tipoGuia(actual)));
