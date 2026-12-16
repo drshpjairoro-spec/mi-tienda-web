@@ -17,7 +17,9 @@ try {
 
 const RAIZ = path.join(__dirname, "..", "..");
 const DIR = process.env.DATA_DIR ? path.resolve(process.env.DATA_DIR) : path.join(__dirname, "..", "data");
-const FIJOS_MES = Number(process.env.FIJOS_MES) || 0;
+// Fijos: FIJOS_MES (COP) o, si falta, Claude Pro en USD x TRM. CPA_OBJETIVO: costo de pauta por venta.
+const FIJOS_MES = Number(process.env.FIJOS_MES) || (Number(process.env.CLAUDE_USD_MES || 20) * Number(process.env.TRM || 4000));
+const CPA_OBJETIVO = Number(process.env.CPA_OBJETIVO) || 0;
 const VENDIDO = new Set(["pagado", "en_camino", "entregado"]);
 const cop = (v) => new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 }).format(v);
 const diaColombia = (iso) => new Date(Date.parse(iso) - 5 * 3600_000).toISOString().slice(0, 10);
@@ -37,6 +39,8 @@ function reporteDiario(almacen, dia) {
     }
   }
   const margen = ingresos - costos - comision - envioAbsorbido;
+  const pauta = CPA_OBJETIVO * vendidos.length, fijosDia = FIJOS_MES / 30;
+  const neto = margen - pauta - fijosDia;
   const pendientes = pedidos.filter((p) => p.estado === "pendiente");
   const porDespachar = pedidos.filter((p) => p.estado === "pagado");
   return [
@@ -46,7 +50,9 @@ function reporteDiario(almacen, dia) {
     `- Ventas por casa: ${Object.entries(porCasa).map(([k, v]) => `${k} ${cop(v)}`).join(" · ") || "sin ventas"}`,
     `- Costo de producto: ${cop(costos)}${sinCosto ? ` (${sinCosto} líneas sin costo cargado: margen incompleto)` : ""}`,
     `- Comisión Wompi estimada: ${cop(comision)} · fletes: ${cop(envioAbsorbido)}`,
-    `- **Margen antes de pauta: ${cop(margen)}**${FIJOS_MES ? ` · fijos del día: ${cop(FIJOS_MES / 30)}` : ""}`,
+    `- **Margen antes de pauta: ${cop(margen)}**`,
+    `- Pauta estimada (CPA objetivo ${CPA_OBJETIVO ? cop(CPA_OBJETIVO) : "sin definir"}): ${cop(pauta)} · fijos del día (Claude + hosting): ${cop(fijosDia)}`,
+    `- **Ganancia neta estimada del día: ${cop(neto)}**`,
     "", `## Cola`,
     `- Pendientes de pago: ${pendientes.length} · pagados por pedir/despachar: ${porDespachar.length}`,
     "", "_Interno: contiene costos. No compartir ni subir a git._", "",

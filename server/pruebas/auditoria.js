@@ -40,7 +40,7 @@ const crudo = (texto) => new Promise((r) => { const s = net.connect(PUERTO, "127
 
   console.log("— Manipulación de precios y esquema —");
   let res = await pedir({ items: [{ pid: gorra.id, vid: vg.id, cantidad: 2, precio: 1, precio_venta: 1 }], cliente, consentimiento: CONS, total: 1, envio: 0, subtotal: 1 });
-  let d = await res.json(); ok(res.status === 201 && d.total === 110000, `precios enviados por el navegador ignorados: total real ${d.total} (se mandó 1)`);
+  let d = await res.json(); ok(res.status === 201 && d.total === cat.reglas_combo.gorras.pack_2, `precios enviados por el navegador ignorados: total real ${d.total} (se mandó 1)`);
   res = await pedir({ items: [{ pid: sinPrecio.id, vid: sinPrecio.variantes[0].id, cantidad: 1 }], cliente, consentimiento: CONS }); ok(res.status === 409, `producto sin precio confirmado → ${res.status}`);
   res = await pedir({ items: [{ pid: gorra.id, vid: vg.id, cantidad: -3 }], cliente, consentimiento: CONS }); ok(res.status === 400, `cantidad negativa → ${res.status}`);
   res = await pedir({ items: [{ pid: gorra.id, vid: vg.id, cantidad: 1.5 }], cliente, consentimiento: CONS }); ok(res.status === 400, `cantidad decimal → ${res.status}`);

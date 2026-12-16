@@ -105,7 +105,7 @@ MARCA_PERFUME_DESCONOCIDA = "Otras casas"
 MARCAS_SOLO_GORRAS = [
     ("New Era", ["mlb", "nba", "nfl", "yankees", "dodgers", "lakers", "bulls", "red sox", "white sox", "mets", "cubs", "raiders"]),
 ]
-MARCA_PROPIA = "Edición Jalea"
+MARCA_PROPIA = "Edición Samarian Jelly"
 
 
 def _patron_marca(clave):
@@ -156,7 +156,7 @@ def config():
             "nombre": env("PROV_GORRAS_NOMBRE"),
             "api": env("PROV_GORRAS_API").rstrip("/"),
             "web": env("PROV_GORRAS_WEB").rstrip("/"),
-            "precio": int(env("PRECIO_GORRA", "63000")),
+            "precio": int(env("PRECIO_GORRA", "62900")),
             "precio_confirmado": True,
         },
     }
@@ -199,12 +199,12 @@ def clasificar_linea(titulo, categoria, tags=""):
 
 def vertical_de(categoria):
     if categoria == "Gorras":
-        return "visaje"
+        return "brim"
     if categoria == "Perfumes":
         return "escarlata"
     if categoria in CATEGORIAS_DEPORTIVAS:
         return "stayfit"
-    return "jalea"
+    return "samarian"
 
 
 def calcular_precio(precio_base, margen, redondeo):
@@ -374,9 +374,12 @@ def leer_gorras(cfg):
                 ids_vistos.add(pid)
                 nombre_raw = re.sub(r"\s*\b(1\.1|r[eé]plica|aaa)\b", "", str(p.get("nomProducto") or ""), flags=re.I).strip() or nom_cat_limpio
                 ref = p.get("referencia")
+                marca = detectar_marca(nombre_raw, nom_seccion, nom_cat_limpio, "Gorras")
+                # Política: sin precio ni combo para gorras con marcas registradas de terceros (no originales).
+                propia = marca == MARCA_PROPIA
                 items.append({
                     "id": f"esc-{pid}",
-                    "marca": detectar_marca(nombre_raw, nom_seccion, nom_cat_limpio, "Gorras"),
+                    "marca": marca,
                     "titulo": f"Gorra {nombre_raw} Ref.{ref}" if ref else f"Gorra {nombre_raw}",
                     "slug": f"gorra-{pid}",
                     "categoria": "Gorras",
@@ -393,8 +396,8 @@ def leer_gorras(cfg):
                         "disponible": True
                     }],
                     "_proveedor": cfg["nombre"],
-                    "_combo": True,
-                    "_precio_confirmado": cfg["precio_confirmado"],
+                    "_combo": propia,
+                    "_precio_confirmado": cfg["precio_confirmado"] and propia,
                 })
     return items
 
@@ -440,7 +443,7 @@ def separar_privado(productos, medios):
             "galeria": p["galeria"],
             "imagen_modelo_ia": medio.get("imagen_modelo_ia"),
             "imagen_recorte_3d": medio.get("imagen_recorte_3d"),
-            "modelo_glb": medio.get("modelo_glb"),  # 3D real (.glb) para gorras Visaje y perfumes Escarlata
+            "modelo_glb": medio.get("modelo_glb"),  # 3D real (.glb) para gorras Brim y perfumes Escarlata
             "variantes": [
                 {
                     "id": v["id"],
@@ -473,7 +476,7 @@ def extraer_catalogo():
     guardar_json("catalogo.json", {
         "actualizado": actualizado,
         "total_productos": len(publicos),
-        "reglas_combo": {"gorras": {"unitario": 63000, "pack_2": 110000, "pack_3": 150000}},
+        "reglas_combo": {"gorras": {"unitario": int(env("PRECIO_GORRA", "62900")), "pack_2": int(env("PACK2_GORRAS", "114900")), "pack_3": int(env("PACK3_GORRAS", "159900"))}},
         "productos": publicos,
     })
     guardar_json("catalogo.privado.json", {"actualizado": actualizado, "productos": privados})

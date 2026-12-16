@@ -36,8 +36,11 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 
   /* ---------- Escritorio ---------- */
   await vista(1440, 900, false);
-  await cdp("Page.navigate", { url: `http://localhost:${P}/#jalea` }); await espera(6000);
-  await foto("d1-hero-jalea.jpg");
+  await cdp("Page.navigate", { url: `http://localhost:${P}/#todo` }); await espera(6000);
+  await foto("d1-hero-todo.jpg");
+  console.log("logo:", await ev(`JSON.stringify({texto: document.querySelector('.logo').innerText.replace(/\\s+/g,' '), letrasEnTarro: document.querySelectorAll('.tarro text').length, animaciones: document.querySelector('.tarro').getAnimations({subtree: true}).map(a => a.animationName).filter((v,i,a)=>a.indexOf(v)===i), cuchara: getComputedStyle(document.querySelector('.t-cuchara')).transform})`));
+  console.log("marcas:", await ev(`JSON.stringify({chips: document.querySelectorAll('.chip-marca').length, secciones: [...document.querySelectorAll('.marca-sec h3')].map(h => h.textContent).slice(0, 6), nav: [...document.querySelectorAll('.vert')].map(a => a.textContent)})`));
+  await ev(`location.hash = 'samarian'`); await espera(3500);
   console.log("carga:", await ev(`JSON.stringify({tarjetas: document.querySelectorAll('.tarjeta').length, fuentes: [...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family).filter((v,i,a)=>a.indexOf(v)===i), heroImg: !!document.querySelector('#hero-img').currentSrc, titulo: document.querySelector('#hero-titulo').innerText.replace(/\\n/g,' / '), gigante: document.querySelector('#hero-gigante').style.fontSize})`));
   await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop - 80)`); await espera(1500);
   await foto("d2-catalogo.jpg");
@@ -80,12 +83,13 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await ev(`document.querySelector('#pista-frascos').dispatchEvent(new WheelEvent('wheel', {deltaY: 120, bubbles: true, cancelable: true}))`); await espera(900);
   console.log("escenario:", await ev(`JSON.stringify({visible: !document.querySelector('#escenario').hidden, frascos: document.querySelectorAll('.frasco').length, pos: document.querySelector('#esc-pos').textContent, cambio: document.querySelector('#esc-info h3').textContent !== ${JSON.stringify(p0)}, imgs: [...document.querySelectorAll('.frasco img')].filter(i => i.complete && i.naturalWidth).length})`));
   await foto("d8-escenario.jpg");
-  // Transición a Visaje con telón
-  await ev(`location.hash = 'visaje'`); await espera(400);
+  // Transición a Brim con telón
+  await ev(`location.hash = 'brim'`); await espera(400);
   await foto("d8b-telon.jpg");
   await espera(2600);
-  await foto("d9-hero-visaje.jpg");
-  console.log("visaje:", await ev(`JSON.stringify({marca: document.documentElement.dataset.marca, combo: !document.querySelector('#combo').hidden, escenario: !document.querySelector('#escenario').hidden, tarjetas: document.querySelectorAll('.tarjeta').length})`));
+  await foto("d9-hero-brim.jpg");
+  await ev(`document.querySelector('#combo').scrollIntoView()`); await espera(1200); await foto("d9b-packs.jpg");
+  console.log("brim:", await ev(`JSON.stringify({marca: document.documentElement.dataset.marca, combo: !document.querySelector('#combo').hidden, escenario: !document.querySelector('#escenario').hidden, tarjetas: document.querySelectorAll('.tarjeta').length})`));
   // Combo desde ficha: 2 gorras, con visor de ángulos y zoom
   await ev(`(() => { const t = [...document.querySelectorAll('.tarjeta')].find(t => t.querySelector('.sello') && t.querySelector('.marco.doble')) || [...document.querySelectorAll('.tarjeta')].find(t => t.querySelector('.sello')); t.click(); })()`); await espera(1800);
   const ang0 = await ev(`document.querySelector('#visor-img').alt`);
@@ -117,7 +121,7 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await foto("d13-pie.jpg");
 
   /* ---------- Auditoría de diseño anti-cliché (24 puntos) ---------- */
-  await ev(`window.scrollTo(0, 0); location.hash = 'jalea'`); await espera(3500);
+  await ev(`window.scrollTo(0, 0); location.hash = 'todo'`); await espera(3500);
   await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop)`); await espera(2500); // fotos de la grilla cargadas y encuadradas
   const auditoria = await ev(`(() => {
     const R = [], ok = (n, c, d = '') => R.push([n, !!c, d]);
@@ -161,7 +165,8 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
     ok('18 Respeta movimiento reducido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /prefers-reduced-motion/.test(r.conditionText || r.media?.mediaText || '')); } catch { return false; } }));
     ok('19 Imágenes de producto con texto alternativo', [...document.querySelectorAll('.tarjeta img:not(.alt)')].every(i => i.alt.length > 3));
     ok('20 Sin 3D falso (no WebGL sobre fotos, sin Three.js)', !document.querySelector('canvas') && ![...document.scripts].some(s => /three/.test(s.src)));
-    ok('21 Sin desbordamiento horizontal', document.documentElement.scrollWidth <= innerWidth);
+    const anchos = todos.filter(e => vis(e) && e.getBoundingClientRect().right > innerWidth + 1 && !e.closest('.ticker, .verticales, .marcas-barra, .chips, .marco.doble, dialog, .cortina, .toast'));
+    ok('21 Sin desbordamiento horizontal', document.documentElement.scrollWidth <= innerWidth, anchos.slice(0, 4).map(e => e.tagName + '.' + (e.getAttribute('class') || '') + ' ' + Math.round(e.getBoundingClientRect().right)).join(' | '));
     ok('22 Un solo acento por casa', new Set([...document.querySelectorAll('.kicker b, .vert[aria-current] ')].map(e => getComputedStyle(e).color)).size <= 2);
     ok('23 Títulos sin códigos de mayorista', tarjetas.every(t => !/Ref\\.|\\b\\d{4,}\\b/.test(t.querySelector('.t-titulo').textContent)));
     ok('24 Sin costos ni proveedores en la página', !/precio_costo|_proveedor|gorra_fuera_combo|multiplicador/i.test(document.documentElement.outerHTML.replace(/<script[\\s\\S]*?<\\/script>/g, '').replace(/<style[\\s\\S]*?<\\/style>/g, '')));
@@ -204,7 +209,7 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await vista(1280, 860, false);
   await cdp("Page.navigate", { url: `http://localhost:${P}/admin` }); await espera(2000);
   await ev(`(() => { const i = document.querySelector('input[type=password]'); i.value = ${JSON.stringify("x".repeat(14))}; i.dispatchEvent(new Event('input', {bubbles: true})); i.form.requestSubmit(); })()`); await espera(2500);
-  console.log("admin:", await ev(`JSON.stringify({titulo: document.title, pedidos: document.querySelectorAll('#lista li, #lista tr, [data-id]').length, texto: document.body.innerText.match(/JAL-\\d{8}-[A-F0-9]{5}/)?.[0] || null, filtro: [...document.querySelectorAll('#f-vertical option')].map(o => o.textContent)})`));
+  console.log("admin:", await ev(`JSON.stringify({titulo: document.title, pedidos: document.querySelectorAll('#lista li, #lista tr, [data-id]').length, texto: document.body.innerText.match(/SJ-\\d{8}-[A-F0-9]{5}/)?.[0] || null, filtro: [...document.querySelectorAll('#f-vertical option')].map(o => o.textContent)})`));
   await foto("a1-admin.jpg");
   fin(0);
 })().catch((e) => { console.log("FALLO", e); fin(1); });

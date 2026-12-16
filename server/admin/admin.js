@@ -1,9 +1,9 @@
 "use strict";
-/* Panel Admin de Jalea: cola cronológica de pedidos, filtros, detalle, guías y estados. */
+/* Panel Admin de Samarian Jelly: cola cronológica de pedidos, filtros, detalle, guías y estados. */
 const $ = (s) => document.querySelector(s);
 const cop = (v) => new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 }).format(v || 0);
-const VERTICALES = { jalea: "Jalea", visaje: "Visaje (gorras)", escarlata: "Escarlata (perfumes)", stayfit: "Stay Fit (deportiva)" };
-const VERTICALES_VIEJAS = { olaole: "Jalea", brim: "Visaje (gorras)" }; // pedidos anteriores al cambio de nombre
+const VERTICALES = { samarian: "Samarian Jelly (ropa y tenis)", brim: "Brim (gorras)", escarlata: "Escarlata (perfumes)", stayfit: "Stay Fit (deportiva)" };
+const VERTICALES_VIEJAS = { olaole: "Samarian Jelly (ropa y tenis)", jalea: "Samarian Jelly (ropa y tenis)", visaje: "Brim (gorras)" }; // pedidos anteriores al cambio de nombre
 const TRANSPORTADORAS = ["Servientrega", "Interrapidísimo", "Coordinadora", "Envía", "TCC", "Deprisa", "99 Minutos"];
 const FLETE_REAL = 16000;
 
@@ -134,8 +134,8 @@ function textoTransportadora(p) {
 function waCliente(p) {
   const nombre = p.cliente.nombre.split(" ")[0];
   const msg = p.guia
-    ? `Hola ${nombre}, tu pedido ${p.id} de Jalea ya va en camino${p.guia.transportadora ? ` con ${p.guia.transportadora}` : ""}. Número de guía: ${p.guia.numero}.`
-    : `Hola ${nombre}, te escribimos de Jalea por tu pedido ${p.id}.`;
+    ? `Hola ${nombre}, tu pedido ${p.id} de Samarian Jelly ya va en camino${p.guia.transportadora ? ` con ${p.guia.transportadora}` : ""}. Número de guía: ${p.guia.numero}.`
+    : `Hola ${nombre}, te escribimos de Samarian Jelly por tu pedido ${p.id}.`;
   return `https://wa.me/57${p.cliente.telefono}?text=${encodeURIComponent(msg)}`;
 }
 

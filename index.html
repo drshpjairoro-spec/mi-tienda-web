@@ -1,25 +1,26 @@
 <!DOCTYPE html>
-<html lang="es" data-marca="jalea">
+<html lang="es" data-marca="todo">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Jalea — Lo bueno se antoja</title>
-  <meta name="description" content="Jalea: ropa urbana, gorras Visaje, perfumes Escarlata y ropa deportiva Stay Fit. Precios a la vista, guía de tallas y envíos a toda Colombia." />
-  <meta name="theme-color" content="#ffb000" />
+  <title>Samarian Jelly — Ropa, tenis, gorras y perfumes</title>
+  <meta name="description" content="Samarian Jelly, desde Santa Marta: ropa y tenis, gorras Brim, perfumes Escarlata y deportivo Stay Fit. Guía de tallas y envíos a toda Colombia." />
+  <meta name="theme-color" content="#0F5132" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 56 18v28L32 60 8 46V18Z' fill='%23ffb000'/%3E%3Cpath d='M32 18c6 9 10 15 10 21a10 10 0 0 1-20 0c0-6 4-12 10-21Z' fill='%231c130c'/%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='12' y='20' width='40' height='40' rx='8' fill='%230F5132'/%3E%3Crect x='10' y='14' width='44' height='9' rx='4' fill='%23111111'/%3E%3Crect x='30' y='2' width='4' height='26' rx='2' fill='%23b98552'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..900&family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet" />
   <script src="https://checkout.wompi.co/widget.js" defer></script>
   <style>
-    /* ===== Tokens: crema, cacao y miel; un color de relleno por casa ===== */
+    /* ===== Tokens: marfil, carbón y verde esmeralda (unisex) ===== */
     :root {
-      --crema: #fff5e6; --crema-2: #f8e9d2; --crema-3: #efdcbf;
-      --cacao: #1c130c; --cacao-2: #3a2a1e; --gris: #6b5644; --linea: #e6d2b3;
-      --miel: #ffb000; --miel-2: #e89400;
-      --relleno: var(--miel); --sobre-relleno: var(--cacao); --acento-txt: #8a4b00;
+      --crema: #F8F7F4; --crema-2: #F2F1ED; --crema-3: #E9E7E1; --blanco: #FFFFFF;
+      --cacao: #111111; --cacao-2: #2b2b2b; --gris: #5a5d5b; --linea: #e2e0da;
+      --miel: #E8F3EE; --miel-2: #146C43; --menta: #E8F3EE;
+      --esmeralda: #0F5132; --esmeralda-2: #146C43;
+      --relleno: var(--esmeralda); --sobre-relleno: #FFFFFF; --acento-txt: #0F5132;
       --error: #b3001b;
       --display: "Unbounded", "Arial Black", sans-serif;
       --texto: "Archivo", "Helvetica Neue", Arial, sans-serif;
@@ -28,9 +29,6 @@
       --max: 1440px; --margen: clamp(16px, 4vw, 56px);
       --r: 20px; --r-s: 12px;
     }
-    [data-marca="visaje"]    { --relleno: #3d5afe; --sobre-relleno: #fff5e6; --acento-txt: #2337c6; }
-    [data-marca="escarlata"] { --relleno: #e4002b; --sobre-relleno: #fff5e6; --acento-txt: #b0001f; }
-    [data-marca="stayfit"]   { --relleno: #c6f432; --sobre-relleno: #1c130c; --acento-txt: #3f6a00; }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     [hidden] { display: none !important; }
@@ -55,12 +53,12 @@
     .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; font-family: var(--display); font-weight: 700; font-size: 0.86rem; letter-spacing: 0; text-decoration: none; transition: transform 180ms var(--ease), background-color 220ms var(--ease), color 220ms var(--ease), box-shadow 220ms var(--ease); }
     .btn:active { transform: scale(0.97); }
     .btn:disabled { opacity: 0.5; cursor: wait; }
-    .btn-primario { background: var(--cacao); color: var(--crema); }
-    .btn-primario:hover { background: var(--cacao-2); box-shadow: 0 0 0 4px var(--relleno); }
+    .btn-primario { background: var(--esmeralda); color: #fff; }
+    .btn-primario:hover { background: var(--esmeralda-2); box-shadow: 0 0 0 4px var(--menta); }
     .btn-secundario { background: transparent; color: var(--cacao); box-shadow: inset 0 0 0 2px var(--cacao); }
     .btn-secundario:hover { background: var(--cacao); color: var(--crema); }
-    .btn-miel { background: var(--miel); color: var(--cacao); }
-    .btn-miel:hover { background: var(--miel-2); }
+    .btn-miel { background: var(--esmeralda-2); color: #fff; }
+    .btn-miel:hover { background: #198754; }
     .btn-wa { background: #0d5c34; color: #fff; }
     .btn-wa:hover { background: #0a4627; }
     .btn-ancho { width: 100%; }
@@ -71,7 +69,7 @@
     /* ===== Progreso y ticker ===== */
     .progreso { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 70; pointer-events: none; }
     .progreso span { display: block; height: 100%; background: var(--relleno); transform: scaleX(0); transform-origin: left; }
-    .ticker { background: var(--cacao); color: var(--miel); overflow: hidden; }
+    .ticker { background: var(--esmeralda); color: #fff; overflow: hidden; }
     .ticker-pista { display: flex; width: max-content; animation: ticker 50s linear infinite; }
     .ticker:hover .ticker-pista { animation-play-state: paused; }
     .ticker ul { display: flex; list-style: none; }
@@ -80,10 +78,21 @@
     @keyframes ticker { to { transform: translateX(-50%); } }
 
     /* ===== Cabecera ===== */
-    .cabecera { position: sticky; top: 0; z-index: 40; background: rgb(255 245 230 / 0.94); backdrop-filter: saturate(1.3) blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 2px solid var(--cacao); }
+    .cabecera { position: sticky; top: 0; z-index: 40; background: rgb(248 247 244 / 0.94); backdrop-filter: saturate(1.3) blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 2px solid var(--cacao); }
     .cab-fila { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px 20px; min-height: 70px; }
-    .logo { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; text-decoration: none; font-family: var(--display); font-weight: 900; font-size: 1.45rem; letter-spacing: -0.04em; }
-    .logo svg { width: 34px; height: 34px; }
+    .logo { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; text-decoration: none; font-family: var(--display); font-weight: 900; font-size: 1.12rem; letter-spacing: -0.02em; line-height: 0.95; text-transform: uppercase; }
+    .logo-txt span { display: inline; }
+    .tarro { width: 40px; height: 46px; flex: none; overflow: hidden; }
+    .tarro .t-cuchara { animation: cuchara 5s cubic-bezier(0.45, 0, 0.25, 1) infinite; will-change: transform; }
+    .tarro .t-hilo { transform-box: fill-box; transform-origin: 50% 100%; animation: hilo 5s cubic-bezier(0.45, 0, 0.25, 1) infinite; }
+    .tarro .t-onda { transform-box: fill-box; transform-origin: 50% 50%; animation: onda 5s ease-out infinite; }
+    .tarro .t-burbuja { transform-box: fill-box; animation: burbuja 6s ease-in-out infinite; }
+    .tarro .t-burbuja:nth-of-type(2) { animation-delay: -2s; }
+    .tarro .t-burbuja:nth-of-type(3) { animation-delay: -4s; }
+    @keyframes cuchara { 0%, 12% { transform: translateY(26px); } 45%, 62% { transform: translateY(0); } 88%, 100% { transform: translateY(26px); } }
+    @keyframes hilo { 0%, 24% { transform: scaleY(0); opacity: 0; } 26% { opacity: 1; } 45%, 58% { transform: scaleY(0.96); opacity: 1; } 66% { transform: scaleY(0.9); opacity: 0; } 70%, 100% { transform: scaleY(0); opacity: 0; } }
+    @keyframes onda { 0%, 76% { transform: scale(0.5); opacity: 0; } 84% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(2.3); opacity: 0; } }
+    @keyframes burbuja { 0% { transform: translateY(6px); opacity: 0; } 30% { opacity: 0.5; } 100% { transform: translateY(-16px); opacity: 0; } }
     .verticales { display: flex; justify-content: center; gap: 6px; }
     .vert { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; text-decoration: none; font-family: var(--display); font-size: 0.78rem; font-weight: 600; color: var(--cacao-2); transition: background-color 200ms var(--ease), color 200ms var(--ease); white-space: nowrap; }
     .vert:hover { background: var(--crema-2); }
@@ -91,19 +100,19 @@
     .cab-acciones { display: flex; gap: 4px; align-items: center; justify-content: flex-end; }
     .btn-cab { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 14px; border-radius: 999px; font-weight: 700; font-size: 0.86rem; text-decoration: none; }
     .btn-cab:hover { background: var(--crema-2); }
-    .btn-carrito { background: var(--cacao); color: var(--crema); padding: 0 18px; }
-    .btn-carrito:hover { background: var(--cacao-2); }
+    .btn-carrito { background: var(--esmeralda); color: #fff; padding: 0 18px; }
+    .btn-carrito:hover { background: var(--esmeralda-2); }
     .contador { min-width: 24px; height: 24px; padding: 0 6px; border-radius: 999px; background: var(--miel); color: var(--cacao); font-size: 0.74rem; font-weight: 800; display: inline-grid; place-items: center; font-variant-numeric: tabular-nums; }
     .contador.pulso { animation: pulso 420ms var(--ease); }
     .contador-antojos { position: absolute; top: 4px; right: 2px; min-width: 18px; height: 18px; font-size: 0.64rem; }
     @keyframes pulso { 40% { transform: scale(1.3); } }
-    @media (max-width: 1100px) {
+    @media all { /* pestañas siempre en su propia fila, bajo el logo */
       .cab-fila { grid-template-columns: 1fr auto; }
       .verticales { grid-column: 1 / -1; order: 3; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 calc(var(--margen) * -1); padding: 6px var(--margen) 10px; }
       .verticales::-webkit-scrollbar { display: none; }
     }
-    @media (max-width: 640px) { .btn-cab .txt-opc { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .btn-cab { padding: 0 10px; } .logo { font-size: 1.2rem; } .logo svg { width: 28px; height: 28px; } .cab-fila { gap: 8px 10px; } }
-    @media (max-width: 400px) { #btn-buscar { display: none; } }
+    @media (max-width: 640px) { .btn-cab .txt-opc { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .btn-cab { padding: 0 10px; } .logo { font-size: 0.86rem; gap: 6px; } .logo-txt span { display: block; } .tarro { width: 32px; height: 37px; } .cab-fila { gap: 8px 10px; } }
+    @media (max-width: 440px) { #btn-buscar, #btn-ayuda { display: none; } }
 
     /* ===== Revelado ===== */
     .l { display: block; overflow: hidden; padding: 0.04em 0 0.08em; margin: -0.04em 0 -0.08em; }
@@ -118,53 +127,53 @@
     .listo .telon, .telon.visto { clip-path: inset(0 0 0 0 round var(--r)); }
 
     /* ===== Hero ===== */
-    .hero { position: relative; background: var(--relleno); color: var(--sobre-relleno); padding-top: clamp(28px, 5vw, 64px); transition: background-color 400ms var(--ease); }
+    .hero { position: relative; background: var(--menta); color: var(--cacao); padding-top: clamp(28px, 5vw, 64px); transition: background-color 400ms var(--ease); }
     .hero-grid { display: grid; gap: 36px; align-items: center; }
     @media (min-width: 980px) { .hero-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 0 24px; } .hero-texto { grid-column: 1 / 7; padding-bottom: 32px; } .hero-fig { grid-column: 7 / 13; } }
     .hero .etiqueta { display: inline-flex; align-items: center; gap: 10px; }
     .hero .etiqueta::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
     .hero-titulo { font-family: var(--display); font-weight: 900; font-size: clamp(2.7rem, 7vw, 6.6rem); line-height: 0.9; letter-spacing: -0.045em; margin: 22px 0 26px; }
-    .hero-titulo .l + .l > span { background: var(--sobre-relleno); color: var(--relleno); padding: 0.02em 0.16em 0.08em; border-radius: 0.18em; transform-origin: left bottom; }
+    .hero-titulo .l + .l > span { background: var(--esmeralda); color: #fff; padding: 0.02em 0.16em 0.08em; border-radius: 0.18em; transform-origin: left bottom; }
     .listo .hero-titulo .l + .l > span { transform: rotate(-2deg); }
     .hero-sub { font-size: 1.12rem; max-width: 40ch; font-weight: 500; }
     .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
-    .hero .btn-primario { background: var(--sobre-relleno); color: var(--relleno); }
-    .hero .btn-primario:hover { box-shadow: 0 0 0 4px var(--crema); }
-    .hero .btn-secundario { color: var(--sobre-relleno); box-shadow: inset 0 0 0 2px var(--sobre-relleno); }
-    .hero .btn-secundario:hover { background: var(--sobre-relleno); color: var(--relleno); }
+    .hero .btn-primario:hover { box-shadow: 0 0 0 4px var(--blanco); }
     .hero-fig { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: end; padding-bottom: 12px; }
-    .marco { position: relative; aspect-ratio: 4 / 5; background: var(--crema-2); overflow: hidden; border-radius: var(--r); }
+    .marco { position: relative; aspect-ratio: 4 / 5; background: var(--blanco); overflow: hidden; border-radius: var(--r); }
     .marco img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
     img[data-fit="contain"] { object-fit: contain; padding: 6%; }
     .hero-foto { grid-column: 2 / 7; grid-row: 1; transform: rotate(2deg); }
-    .hero-foto-2 { grid-column: 1 / 3; grid-row: 1; align-self: end; margin-bottom: 14%; z-index: 2; transform: rotate(-5deg); outline: 6px solid var(--relleno); will-change: transform; }
+    .hero-foto-2 { grid-column: 1 / 3; grid-row: 1; align-self: end; margin-bottom: 14%; z-index: 2; transform: rotate(-5deg); outline: 6px solid var(--menta); will-change: transform; }
     .hero-fig figcaption { grid-column: 2 / 7; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 18px; font-size: 0.86rem; font-weight: 600; }
     .hero-fig figcaption button { text-align: left; min-height: 44px; }
     .hero-fig figcaption strong { display: block; font-weight: 800; }
-    .sello-casa { flex: none; display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border-radius: 999px; background: var(--sobre-relleno); color: var(--relleno); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+    .sello-casa { flex: none; display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border-radius: 999px; background: var(--esmeralda); color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
     @media (max-width: 979px) { .hero-foto-2 { display: none; } .hero-foto, .hero-fig figcaption { grid-column: 1 / -1; } .hero-foto { transform: rotate(1deg); } }
     .gigante { display: block; white-space: nowrap; font-family: var(--display); font-weight: 900; line-height: 0.82; letter-spacing: -0.06em; overflow: hidden; padding-top: 0.06em; user-select: none; }
     .hero .gigante { margin-top: clamp(20px, 3vw, 40px); }
-    .goteo { display: block; width: 100%; height: clamp(36px, 6vw, 80px); color: var(--relleno); margin-bottom: -1px; transition: color 400ms var(--ease); }
+    .goteo { display: block; width: 100%; height: clamp(36px, 6vw, 80px); color: var(--menta); margin-bottom: -1px; transition: color 400ms var(--ease); }
     .goteo path { fill: currentColor; }
 
-    /* ===== Combos Visaje ===== */
-    .combo { padding: clamp(48px, 7vw, 96px) 0; }
+    /* ===== Packs Brim ===== */
+    .combo { padding-top: clamp(48px, 7vw, 96px); padding-bottom: clamp(48px, 7vw, 96px); }
     .combo-grid { display: grid; gap: 28px; }
     @media (min-width: 980px) { .combo-grid { grid-template-columns: 5fr 7fr; align-items: center; } }
     .combo h2 { font-family: var(--display); font-weight: 900; font-size: clamp(2.1rem, 4.6vw, 4rem); line-height: 0.95; letter-spacing: -0.04em; margin-top: 14px; }
     .combo-nota { margin-top: 16px; color: var(--cacao-2); max-width: 42ch; }
     .combo-ops { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    .combo-op { position: relative; border-radius: var(--r); padding: 22px 18px 20px; background: var(--crema-2); }
-    .combo-op.destacado { background: var(--cacao); color: var(--crema); }
+    .combo-op { position: relative; border-radius: var(--r); padding: 22px 18px 20px; background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); transition: transform 200ms var(--ease); }
+    .combo-op:hover { transform: translateY(-3px); }
+    .pack-btn { position: absolute; inset: 0; z-index: 1; border-radius: var(--r); cursor: pointer; }
+    .combo-op .elige { margin-top: 12px; font-size: 0.82rem; font-weight: 800; text-decoration: underline; text-underline-offset: 4px; }
+    .combo-op.destacado { background: var(--esmeralda); color: #fff; box-shadow: none; }
     .combo-op .n { font-family: var(--display); font-weight: 900; font-size: clamp(3rem, 7vw, 6rem); line-height: 0.85; letter-spacing: -0.05em; }
     .combo-op .u { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 6px; opacity: 0.8; }
     .combo-op .p { font-family: var(--display); font-size: clamp(0.95rem, 1.8vw, 1.25rem); font-weight: 800; font-variant-numeric: tabular-nums; margin-top: 16px; }
     .combo-op .e { font-size: 0.82rem; font-weight: 600; margin-top: 2px; }
-    .combo-op .chapa { position: absolute; top: -10px; right: 12px; transform: rotate(6deg); background: var(--miel); color: var(--cacao); border-radius: 999px; padding: 4px 10px; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+    .combo-op .chapa { position: absolute; top: -10px; right: 12px; z-index: 2; transform: rotate(6deg); background: var(--cacao); color: #fff; border-radius: 999px; padding: 4px 10px; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
 
     /* ===== Escenario de perfumes (Escarlata) ===== */
-    .escenario { --halo: 228 0 43; position: relative; background: #0d0706; color: #fff5e6; padding: clamp(40px, 6vw, 80px) 0 clamp(40px, 5vw, 64px); overflow: hidden; isolation: isolate; }
+    .escenario { --halo: 20 140 90; position: relative; background: #0d0706; color: #fff5e6; padding: clamp(40px, 6vw, 80px) 0 clamp(40px, 5vw, 64px); overflow: hidden; isolation: isolate; }
     .escenario::before { content: ""; position: absolute; left: 50%; top: 52%; width: min(720px, 90vw); aspect-ratio: 1; border-radius: 50%; background: rgb(var(--halo) / 0.5); filter: blur(90px); transform: translate(-50%, -50%); z-index: -1; transition: background-color 600ms var(--ease); pointer-events: none; }
     .esc-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px; }
     .esc-cab h2 { font-family: var(--display); font-weight: 900; font-size: clamp(1.9rem, 4vw, 3.4rem); letter-spacing: -0.04em; line-height: 0.95; }
@@ -177,7 +186,7 @@
     .frasco img.marco-foto { border-radius: var(--r-s); background: #f3ece4; padding: 8%; }
     .frasco::after { content: ""; position: absolute; left: 12%; right: 12%; bottom: -4%; height: 8%; border-radius: 50%; background: rgb(0 0 0 / 0.55); filter: blur(10px); z-index: -1; }
     .esc-info { display: grid; gap: 14px; justify-items: center; text-align: center; margin-top: 18px; min-height: 190px; }
-    .esc-info .casa { color: rgb(var(--halo)); filter: brightness(1.6) saturate(0.8); }
+    .esc-info .casa { color: #9fd8bb; }
     .esc-info h3 { font-family: var(--display); font-weight: 800; font-size: clamp(1.3rem, 2.6vw, 2rem); letter-spacing: -0.03em; line-height: 1.05; max-width: 22ch; }
     .esc-info .notas-olf { color: #d9c7b5; font-size: 0.92rem; max-width: 46ch; }
     .esc-info .precio { font-family: var(--display); font-weight: 800; font-size: 1.2rem; font-variant-numeric: tabular-nums; }
@@ -197,7 +206,7 @@
     .lista-comp li { display: grid; grid-template-columns: 64px 1fr; gap: 6px 20px; padding: 22px 0; border-bottom: 1px solid var(--linea); align-items: start; }
     @media (min-width: 860px) { .lista-comp li { grid-template-columns: 96px 4fr 7fr; align-items: center; } }
     .lista-comp .num { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--crema-2); font-family: var(--display); font-weight: 800; font-size: 0.9rem; }
-    .lista-comp li:nth-child(2) .num { background: var(--miel); }
+    .lista-comp li:nth-child(2) .num { background: var(--esmeralda); color: #fff; }
     .lista-comp h3 { font-family: var(--display); font-size: 1.05rem; font-weight: 800; letter-spacing: -0.02em; }
     .lista-comp p { color: var(--cacao-2); grid-column: 2; }
     @media (min-width: 860px) { .lista-comp p { grid-column: 3; } }
@@ -210,15 +219,28 @@
     .filtros { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 6px; }
     @media (min-width: 760px) { .filtros { grid-template-columns: 2fr 1fr 1fr; } }
     .campo { display: flex; flex-direction: column; gap: 6px; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; }
-    .campo input, .campo select { min-height: 54px; background: #fffaf2; border: 2px solid var(--cacao); border-radius: 999px; padding: 0 20px; font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--cacao); appearance: none; font-weight: 500; }
+    .campo input, .campo select { min-height: 54px; background: #fff; border: 2px solid var(--cacao); border-radius: 999px; padding: 0 20px; font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--cacao); appearance: none; font-weight: 500; }
     .campo select { background-image: linear-gradient(45deg, transparent 50%, var(--cacao) 50%), linear-gradient(135deg, var(--cacao) 50%, transparent 50%); background-position: calc(100% - 24px) 52%, calc(100% - 18px) 52%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 44px; }
-    .campo input:focus, .campo select:focus { outline: none; box-shadow: 0 0 0 4px var(--miel); }
-    .campo input::placeholder { color: #8a7563; }
+    .campo input:focus, .campo select:focus { outline: none; box-shadow: 0 0 0 4px var(--miel), 0 0 0 6px var(--esmeralda); }
+    .campo input::placeholder { color: #6f726f; }
     .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 16px 0 26px; }
     .chips::-webkit-scrollbar { display: none; }
     .chip { flex: none; min-height: 44px; padding: 0 18px; border-radius: 999px; background: var(--crema-2); font-size: 0.86rem; font-weight: 600; transition: background-color 200ms var(--ease), color 200ms var(--ease); }
     .chip:hover { background: var(--crema-3); }
-    .chip[aria-pressed="true"] { background: var(--cacao); color: var(--crema); }
+    .chip[aria-pressed="true"] { background: var(--esmeralda); color: #fff; }
+    .marcas-barra { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 4px 0 18px; }
+    .marcas-barra::-webkit-scrollbar { display: none; }
+    .chip-marca { flex: none; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 16px 0 6px; border-radius: 999px; background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); font-size: 0.86rem; font-weight: 700; white-space: nowrap; }
+    .chip-marca:hover { box-shadow: inset 0 0 0 2px var(--cacao); }
+    .chip-marca[aria-pressed="true"] { background: var(--esmeralda); color: #fff; box-shadow: none; }
+    .chip-marca[aria-pressed="true"] .mono { background: #fff; color: var(--esmeralda); }
+    .chip-marca small { font-weight: 600; opacity: 0.7; font-variant-numeric: tabular-nums; }
+    .mono { width: 40px; height: 40px; border-radius: 50%; display: inline-grid; place-items: center; background: var(--cacao); color: #fff; font-family: var(--display); font-weight: 800; font-size: 0.72rem; letter-spacing: 0; flex: none; }
+    .marca-sec { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; padding: 22px 0 6px; border-top: 2px solid var(--cacao); margin-top: 18px; }
+    .marca-sec:first-child { margin-top: 0; }
+    .marca-sec .mono { width: 56px; height: 56px; font-size: 0.95rem; background: var(--esmeralda); }
+    .marca-sec h3 { font-family: var(--display); font-weight: 900; font-size: clamp(1.3rem, 2.6vw, 2rem); letter-spacing: -0.03em; line-height: 1; }
+    .marca-sec p { font-size: 0.86rem; color: var(--gris); font-weight: 600; margin-top: 4px; }
     .chip span { opacity: 0.6; margin-left: 6px; font-variant-numeric: tabular-nums; }
 
     .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 12px; }
@@ -243,8 +265,8 @@
     .puntos { display: none; position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); gap: 5px; pointer-events: none; }
     .puntos i { width: 7px; height: 7px; border-radius: 50%; background: var(--cacao); opacity: 0.3; }
     .puntos i:first-child { opacity: 0.9; }
-    .sello { position: absolute; left: 10px; top: 10px; z-index: 2; background: var(--miel); color: var(--cacao); border-radius: 999px; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 10px; transform: rotate(-4deg); }
-    .btn-antojo { position: absolute; right: 8px; top: 8px; z-index: 3; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgb(255 245 230 / 0.92); color: var(--cacao); transition: transform 200ms var(--ease), background-color 200ms var(--ease); }
+    .sello { position: absolute; left: 10px; top: 10px; z-index: 2; background: var(--esmeralda); color: #fff; border-radius: 999px; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 10px; transform: rotate(-4deg); }
+    .btn-antojo { position: absolute; right: 8px; top: 8px; z-index: 3; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgb(255 255 255 / 0.94); box-shadow: inset 0 0 0 1px var(--linea); color: var(--cacao); transition: transform 200ms var(--ease), background-color 200ms var(--ease); }
     .btn-antojo:hover { transform: scale(1.08); }
     .btn-antojo .ico { width: 20px; height: 20px; }
     .btn-antojo[aria-pressed="true"] { background: var(--miel); }
@@ -261,23 +283,23 @@
     .mas { display: flex; margin: 56px auto 0; }
 
     /* ===== Pie ===== */
-    .pie { background: var(--cacao); color: #e7d6c2; padding: 0 0 0; font-size: 0.92rem; overflow: hidden; }
+    .pie { background: var(--esmeralda); color: #d7ebe1; padding: 0 0 0; font-size: 0.92rem; overflow: hidden; }
     .pie .goteo { color: var(--crema); margin: -1px 0 0; }
     .pie-grid { display: grid; gap: 36px; grid-template-columns: 1fr; padding-top: clamp(40px, 6vw, 72px); }
     @media (min-width: 760px) { .pie-grid { grid-template-columns: 1fr 1fr; } }
     @media (min-width: 1060px) { .pie-grid { grid-template-columns: 1.5fr 1fr 1fr 1.2fr; } }
-    .pie h3 { color: var(--miel); font-size: 0.74rem; font-stretch: 112%; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 12px; }
+    .pie h3 { color: #fff; font-size: 0.74rem; font-stretch: 112%; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 12px; }
     .pie ul { list-style: none; display: grid; gap: 2px; }
     .pie a, .pie-legal { text-decoration: none; display: inline-flex; min-height: 40px; align-items: center; text-align: left; }
-    .pie a:hover, .pie-legal:hover { color: var(--crema); text-decoration: underline; text-underline-offset: 4px; }
-    .pie-intro p { max-width: 34ch; color: var(--crema); font-size: 1.1rem; font-weight: 600; }
-    .pie-legal-aviso { border-top: 1px solid #3d2d20; margin-top: 44px; padding-top: 20px; font-size: 0.84rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    .pie a:hover, .pie-legal:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+    .pie-intro p { max-width: 34ch; color: #fff; font-size: 1.1rem; font-weight: 600; }
+    .pie-legal-aviso { border-top: 1px solid #2f7a55; margin-top: 44px; padding-top: 20px; font-size: 0.84rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
     .pie-legal-aviso a { text-decoration: underline; text-underline-offset: 3px; display: inline; min-height: 0; }
-    .pie .gigante { color: var(--miel); margin-top: 28px; margin-bottom: -0.12em; }
+    .pie .gigante { color: var(--menta); margin-top: 28px; margin-bottom: -0.12em; }
 
     /* ===== Diálogos ===== */
     dialog { background: none; border: 0; padding: 0; color: inherit; max-width: none; max-height: none; }
-    dialog::backdrop { background: rgb(28 19 12 / 0.6); }
+    dialog::backdrop { background: rgb(17 17 17 / 0.6); }
     .cerrar { position: absolute; top: 12px; right: 12px; z-index: 5; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--crema); box-shadow: inset 0 0 0 2px var(--cacao); }
     .cerrar:hover { background: var(--cacao); color: var(--crema); }
     @keyframes aparecer { from { opacity: 0; transform: translateY(20px); } }
@@ -317,8 +339,8 @@
       .g-item { flex: 0 0 100%; scroll-snap-align: start; }
       .galeria-cuenta { display: block; position: absolute; left: 24px; bottom: 24px; background: var(--crema); border-radius: 999px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; font-variant-numeric: tabular-nums; z-index: 2; }
     }
-    /* Visor de gorras Visaje: girar entre ángulos + zoom y paneo libre */
-    .visor { position: relative; aspect-ratio: 1 / 1; max-height: calc(100dvh - 120px); width: 100%; border-radius: var(--r); overflow: hidden; background: var(--crema-3); touch-action: none; cursor: grab; user-select: none; }
+    /* Visor de gorras Brim: girar entre ángulos + zoom y paneo libre */
+    .visor { position: relative; aspect-ratio: 1 / 1; max-height: calc(100dvh - 120px); width: 100%; border-radius: var(--r); overflow: hidden; background: #F2F1ED; touch-action: none; cursor: grab; user-select: none; }
     .visor:active { cursor: grabbing; }
     .visor img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transform-origin: 0 0; will-change: transform; -webkit-user-drag: none; pointer-events: none; }
     .visor-ctrl { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding: 12px 0 4px; }
@@ -427,9 +449,9 @@
     .carrito-vacio { padding: 56px 0; display: grid; gap: 16px; justify-items: start; }
     .resumen { padding: 20px 24px 24px; border-top: 2px solid var(--cacao); background: var(--crema-2); display: grid; gap: 10px; }
     .fila { display: flex; justify-content: space-between; gap: 12px; font-size: 0.95rem; font-variant-numeric: tabular-nums; font-weight: 600; }
-    .fila.ahorro { color: var(--acento-txt); font-weight: 800; }
+    .fila.ahorro { color: var(--esmeralda); font-weight: 800; }
     .fila.total { font-family: var(--display); font-size: 1.15rem; font-weight: 800; padding-top: 10px; border-top: 2px solid var(--cacao); }
-    .gratis { background: var(--miel); color: var(--cacao); padding: 2px 10px; border-radius: 999px; font-weight: 800; font-size: 0.82rem; letter-spacing: 0.04em; }
+    .gratis { background: var(--esmeralda); color: #fff; padding: 2px 10px; border-radius: 999px; font-weight: 800; font-size: 0.82rem; letter-spacing: 0.04em; }
     .pista { font-size: 0.88rem; border-radius: var(--r-s); padding: 12px 14px; background: var(--miel); }
     .pista button { font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
     .caja-pago { border-radius: var(--r-s); padding: 16px; display: grid; gap: 6px; font-size: 0.9rem; background: var(--crema-2); }
@@ -441,7 +463,7 @@
     .campos { display: grid; gap: 16px; }
     .campo-f { display: grid; gap: 6px; }
     .campo-f label { font-weight: 700; font-size: 0.88rem; }
-    .campo-f input, .campo-f select, .campo-f textarea { width: 100%; min-height: 52px; background: #fffaf2; border: 2px solid var(--linea); border-radius: var(--r-s); padding: 12px 14px; font-size: 1rem; color: var(--cacao); resize: vertical; transition: border-color 160ms var(--ease); }
+    .campo-f input, .campo-f select, .campo-f textarea { width: 100%; min-height: 52px; background: #fff; border: 2px solid var(--linea); border-radius: var(--r-s); padding: 12px 14px; font-size: 1rem; color: var(--cacao); resize: vertical; transition: border-color 160ms var(--ease); }
     .campo-f select { appearance: none; }
     .campo-f input:focus, .campo-f select:focus, .campo-f textarea:focus { border-color: var(--cacao); outline: none; box-shadow: 0 0 0 4px var(--miel); }
     .campo-f [aria-invalid="true"] { border-color: var(--error); }
@@ -452,7 +474,7 @@
     .meta-txt { font-size: 0.88rem; color: var(--cacao-2); font-weight: 600; }
     .meta-envio.logrado .meta-txt { color: var(--cacao); font-weight: 800; }
     .barra { height: 10px; background: var(--crema-3); overflow: hidden; border-radius: 999px; }
-    .barra span { display: block; height: 100%; background: var(--miel); border-radius: 999px; transform: scaleX(0); transform-origin: left; transition: transform 900ms var(--ease); }
+    .barra span { display: block; height: 100%; background: var(--esmeralda); border-radius: 999px; transform: scaleX(0); transform-origin: left; transition: transform 900ms var(--ease); }
     .acepto { display: grid; grid-template-columns: 28px 1fr; gap: 10px 12px; align-items: start; margin-top: 18px; padding: 16px; border-radius: var(--r-s); background: var(--crema-2); }
     .acepto input { width: 24px; height: 24px; margin-top: 2px; accent-color: var(--cacao); cursor: pointer; }
     .acepto label { font-size: 0.9rem; line-height: 1.5; cursor: pointer; }
@@ -480,8 +502,7 @@
   <a class="salto" href="#catalogo">Saltar al catálogo</a>
 
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-logo" viewBox="0 0 64 64"><path d="M32 3 57 17.5v29L32 61 7 46.5v-29Z" fill="#ffb000"/><path d="M32 16c6.5 9.5 11 16 11 22.5a11 11 0 0 1-22 0C21 32 25.5 25.5 32 16Z" fill="#1c130c"/><path d="M27.5 39a5 5 0 0 0 4.5 5" fill="none" stroke="#ffb000" stroke-width="2.6" stroke-linecap="round"/></symbol>
-    <symbol id="i-panal" viewBox="0 0 24 24"><path d="M12 2 21 7v10l-9 5-9-5V7Z"/></symbol>
+        <symbol id="i-panal" viewBox="0 0 24 24"><path d="M12 2 21 7v10l-9 5-9-5V7Z"/></symbol>
     <symbol id="i-buscar" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></symbol>
     <symbol id="i-ayuda" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
     <symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
@@ -506,8 +527,33 @@
 
   <header class="cabecera">
     <div class="envoltura cab-fila">
-      <a href="#jalea" class="logo" aria-label="Jalea, inicio"><svg aria-hidden="true"><use href="#i-logo"/></svg>jalea</a>
-      <nav class="verticales" id="nav-verticales" aria-label="Casas de Jalea"></nav>
+      <a href="#todo" class="logo" aria-label="Samarian Jelly, inicio">
+        <svg class="tarro" viewBox="0 0 64 72" aria-hidden="true">
+          <defs><clipPath id="tarro-dentro"><path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z"/></clipPath></defs>
+          <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="#E8F3EE"/>
+          <g class="t-cuchara">
+            <rect x="34.6" y="-34" width="2.8" height="46" rx="1.4" fill="#8f6136"/>
+            <ellipse cx="36" cy="16" rx="5.2" ry="6.6" fill="#c08b55"/>
+            <path d="M31.4 12.6h9.2M30.9 16h10.2M31.4 19.4h9.2" stroke="#7d5128" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="36" cy="23.2" r="1.6" fill="#c08b55"/>
+          </g>
+          <rect class="t-hilo" x="35.3" y="24.4" width="1.4" height="16" rx="0.7" fill="#198754"/>
+          <g clip-path="url(#tarro-dentro)">
+            <rect x="10" y="40" width="44" height="32" fill="#0F5132" opacity="0.86"/>
+            <rect x="10" y="40" width="44" height="3" fill="#2a8a5e" opacity="0.9"/>
+            <circle class="t-burbuja" cx="22" cy="60" r="1.3" fill="#E8F3EE"/>
+            <circle class="t-burbuja" cx="29" cy="63" r="0.9" fill="#E8F3EE"/>
+            <circle class="t-burbuja" cx="44" cy="61" r="1.1" fill="#E8F3EE"/>
+            <ellipse class="t-onda" cx="36" cy="40.8" rx="5" ry="1.3" fill="none" stroke="#E8F3EE" stroke-width="0.9"/>
+          </g>
+          <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="none" stroke="#111" stroke-width="2.2"/>
+          <rect x="12" y="25.5" width="40" height="6" rx="3" fill="#F8F7F4" stroke="#111" stroke-width="2.2"/>
+          <path d="M19.5 37v18" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+          <path d="M19.5 59v2" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+        </svg>
+        <span class="logo-txt"><span>Samarian</span> <span>Jelly</span></span>
+      </a>
+      <nav class="verticales" id="nav-verticales" aria-label="Secciones de la tienda"></nav>
       <div class="cab-acciones">
         <button class="btn-cab" id="btn-buscar" type="button"><svg class="ico" aria-hidden="true"><use href="#i-buscar"/></svg><span class="txt-opc">Buscar</span></button>
         <button class="btn-cab" id="btn-antojos" type="button" aria-haspopup="dialog"><svg class="ico" aria-hidden="true"><use href="#i-gota"/></svg><span class="txt-opc">Antojos</span><span class="contador contador-antojos" id="contador-antojos" hidden>0</span></button>
@@ -542,7 +588,7 @@
     <section class="escenario" id="escenario" aria-labelledby="esc-titulo" hidden>
       <div class="envoltura">
         <div class="esc-cab">
-          <div><p class="etiqueta" style="color:#ffb000">Escarlata by Jalea · Escenario</p><h2 id="esc-titulo" style="margin-top:12px">Pasa los frascos,<br />encuentra tu firma.</h2></div>
+          <div><p class="etiqueta" style="color:#9fd8bb">Escarlata by Samarian Jelly · Escenario</p><h2 id="esc-titulo" style="margin-top:12px">Pasa los frascos,<br />encuentra tu firma.</h2></div>
           <p>Desliza, usa las flechas o la rueda del ratón. Toca un frasco lateral para traerlo al frente.</p>
         </div>
         <div class="pista-frascos" id="pista-frascos" role="listbox" aria-label="Perfumes Escarlata" tabindex="0"></div>
@@ -579,6 +625,7 @@
 
     <section class="envoltura catalogo" id="catalogo" aria-labelledby="cat-titulo">
       <div class="cat-cab"><h2 id="cat-titulo">Colección</h2><p id="cat-conteo" aria-live="polite"></p></div>
+      <div class="marcas-barra" id="f-marcas" role="group" aria-label="Filtrar por marca"></div>
       <div class="filtros">
         <label class="campo">Buscar<input type="search" id="f-texto" placeholder="Ej.: camiseta negra, gorra, perfume" autocomplete="off" /></label>
         <label class="campo">Marca<select id="f-marca"></select></label>
@@ -594,7 +641,7 @@
   <footer class="pie">
     <svg class="goteo" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v22c-40 0-52 30-80 30s-30-30-70-30-58 46-96 46-44-46-90-46-40 18-74 18-36-18-82-18-54 52-96 52-50-52-100-52-38 24-70 24-34-24-80-24-50 40-92 40-46-40-96-40-40 20-76 20-36-20-82-20-46 34-84 34-44-34-90-34-30 14-60 14S94 22 60 22 30 22 0 22Z"/></svg>
     <div class="envoltura pie-grid">
-      <div class="pie-intro"><h3>Jalea</h3><p>Lo bueno se antoja. Cuatro casas, un solo carrito y envíos a toda Colombia.</p></div>
+      <div class="pie-intro"><h3>Samarian Jelly</h3><p>Hecho con calma en Santa Marta. Cuatro casas, un solo carrito y envíos a toda Colombia.</p></div>
       <div><h3>Casas</h3><ul id="pie-verticales"></ul></div>
       <div><h3>Compra con calma</h3><ul>
         <li>Pago en línea, Nequi o transferencia</li>
@@ -612,7 +659,7 @@
     <div class="envoltura">
       <div class="pie-legal-aviso">
         <p>Cumplimos la Ley 1480 de 2011 (Estatuto del Consumidor) y la Ley 1581 de 2012 (protección de datos personales). Vigila: <a href="https://www.sic.gov.co" target="_blank" rel="noopener noreferrer">Superintendencia de Industria y Comercio (SIC)</a>.</p>
-        <p>© <span id="anio"></span> Jalea</p>
+        <p>© <span id="anio"></span> Samarian Jelly</p>
       </div>
       <p class="gigante" id="pie-gigante" aria-hidden="true"></p>
     </div>
@@ -745,7 +792,7 @@
         <button class="btn btn-secundario btn-ancho" id="pagar-transf" type="button">Pagar por Nequi o transferencia</button>
         <div class="caja-pago" id="caja-pago" hidden>
           <span>Nequi / Llave Bre-B / Bancolombia: <strong>321 620 9406</strong></span>
-          <span>Titular: <strong id="caja-titular">Jalea</strong></span>
+          <span>Titular: <strong id="caja-titular">Samarian Jelly</strong></span>
           <span>Valor: <strong id="caja-total"></strong></span>
           <span>Referencia: <strong id="caja-ref"></strong></span>
           <button class="btn btn-wa btn-ancho" id="enviar-comprobante" type="button">Ya pagué: enviar comprobante</button>
@@ -760,8 +807,8 @@
 
   <script type="module">
     /* ================= Configuración ================= */
-    const NOMBRE_TIENDA = "Jalea";                 // casa matriz
-    const NOMBRE_GORRAS = "Visaje";                // submarca de gorras
+    const NOMBRE_TIENDA = "Samarian Jelly";                 // casa matriz
+    const NOMBRE_GORRAS = "Brim";                // submarca de gorras
     const NOMBRE_PERFUMES = "Escarlata";           // submarca de perfumes
     const NOMBRE_DEPORTIVA = "Stay Fit";           // submarca deportiva
     const WHATSAPP = "573216209406";
@@ -787,21 +834,21 @@
     const MODEL_VIEWER_URL = "https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"; // solo si un producto trae modelo_glb
     const POR_PAGINA = 24;
     const CLAVE_CARRITO = "olaole_carrito_v1";      // se conserva para no vaciar carritos existentes
-    const CLAVE_ANTOJOS = "jalea_antojos_v1";
+    const CLAVE_ANTOJOS = "sj_antojos_v1";
     // Datos del responsable para los documentos legales (Ley 1581 exige identificarlo). Completar antes de vender.
     const LEGAL = { responsable: NOMBRE_TIENDA, documento: "", correo: "", domicilio: "Colombia" };
     const LEGAL_VERSION = "2026-12-16";
 
     // titulo: líneas separadas por "|"; la segunda línea va como etiqueta adhesiva.
     const VERTICALES = {
-      jalea:     { nombre: NOMBRE_TIENDA, gigante: "jalea", kicker: "Jalea · Colección principal", titulo: "Lo bueno|se antoja.", texto: "Camisetas, polos, jeans, buzos y calzado para armar la pinta de la semana.", catalogo: "La colección" },
-      visaje:    { nombre: NOMBRE_GORRAS, gigante: "visaje", kicker: `${NOMBRE_GORRAS} by Jalea · Gorras`, titulo: "Pa' lucirse,|de a dos.", texto: "", catalogo: `${NOMBRE_GORRAS} · Gorras` },
-      escarlata: { nombre: NOMBRE_PERFUMES, gigante: "escarlata", kicker: `${NOMBRE_PERFUMES} by Jalea · Perfumes`, titulo: "Una firma|que se queda.", texto: "Fragancias para el día, para la noche y para lo que venga después.", catalogo: `${NOMBRE_PERFUMES} · Perfumes` },
-      stayfit:   { nombre: NOMBRE_DEPORTIVA, gigante: "stay fit", kicker: `${NOMBRE_DEPORTIVA} by Jalea · Deportiva`, titulo: "Hecha pa'|moverse.", texto: "Sudaderas, conjuntos y licras para entrenar y para la calle.", catalogo: `${NOMBRE_DEPORTIVA} · Deportiva` },
-      todo:      { nombre: "Todo", gigante: "jalea", kicker: "Jalea · Toda la tienda", titulo: "Todo lo bueno,|en un lugar.", texto: "Colección principal, gorras, perfumes y deportiva. Usa los filtros para ir directo.", catalogo: "Toda la tienda" },
+      todo:      { nav: "Todo", nombre: NOMBRE_TIENDA, gigante: "samarian jelly", kicker: "Samarian Jelly · Santa Marta", titulo: "Todo lo bueno,|en un solo frasco.", texto: "Ropa y tenis, gorras, perfumes y deportivo, ordenado marca por marca. Elige una marca arriba del catálogo y ve directo.", catalogo: "Toda la tienda" },
+      samarian:  { nav: "Ropa & Tenis", nombre: NOMBRE_TIENDA, gigante: "ropa & tenis", kicker: "Samarian Jelly · Ropa y tenis", titulo: "La pinta|de la semana.", texto: "Camisetas, polos, jeans, buzos y tenis, con guía de tallas en cada prenda.", catalogo: "Ropa & Tenis" },
+      brim:      { nav: `Gorras ${NOMBRE_GORRAS}`, nombre: NOMBRE_GORRAS, gigante: "brim", kicker: `${NOMBRE_GORRAS} by Samarian Jelly · Gorras`, titulo: "Pa' lucirse,|de a dos.", texto: "", catalogo: `${NOMBRE_GORRAS} · Gorras` },
+      escarlata: { nav: `Perfumes ${NOMBRE_PERFUMES}`, nombre: NOMBRE_PERFUMES, gigante: "escarlata", kicker: `${NOMBRE_PERFUMES} by Samarian Jelly · Perfumes`, titulo: "Una firma|que se queda.", texto: "Fragancias para el día, para la noche y para lo que venga después.", catalogo: `${NOMBRE_PERFUMES} · Perfumes` },
+      stayfit:   { nav: `Deportivo ${NOMBRE_DEPORTIVA}`, nombre: NOMBRE_DEPORTIVA, gigante: "stay fit", kicker: `${NOMBRE_DEPORTIVA} by Samarian Jelly · Deportivo`, titulo: "Hecha pa'|moverse.", texto: "Sudaderas, conjuntos y licras para entrenar y para la calle.", catalogo: `${NOMBRE_DEPORTIVA} · Deportivo` },
     };
     const CATEGORIAS_DEPORTIVAS = new Set(["Sudadera Deportiva", "Conjuntos Deportivos", "Licras", "Ropa Deportiva"]);
-    let COMBO = { 1: 63000, 2: 110000, 3: 150000 };
+    let COMBO = { 1: 62900, 2: 114900, 3: 159900 };
 
     /* ================= Utilidades ================= */
     const $ = (s, r = document) => r.querySelector(s);
@@ -822,8 +869,16 @@
       const limpio = x.split("?")[0].replace(/(_\d+x\d+|_small|_medium|_large|_grande|_master)(\.(jpe?g|png|webp))$/i, "$2");
       return `${limpio}?width=${ancho}`;
     }
-    const verticalDe = (p) => p.vertical || (p.categoria === "Gorras" ? "visaje" : p.categoria === "Perfumes" ? "escarlata" : CATEGORIAS_DEPORTIVAS.has(p.categoria) ? "stayfit" : "jalea");
+    const verticalDe = (p) => p.vertical || (p.categoria === "Gorras" ? "brim" : p.categoria === "Perfumes" ? "escarlata" : CATEGORIAS_DEPORTIVAS.has(p.categoria) ? "stayfit" : "samarian");
     const conPrecio = (p) => p.precio_confirmado === true && Number.isFinite(p.precio_desde);
+    const MARCAS_FINALES = ["Edición Samarian Jelly", "Otras casas"];
+    // Orden de secciones: más piezas primero; edición propia y "Otras casas" al final.
+    // Marcas con productos a la venta primero (en Brim, las gorras con precio no quedan al fondo).
+    let marcasConPrecio = new Set();
+    const rangoMarca = (a, b, na = 0, nb = 0) => { if (a === b) return 0; const pa = marcasConPrecio.has(a), pb = marcasConPrecio.has(b); if (pa !== pb) return pb - pa; const fa = MARCAS_FINALES.indexOf(a), fb = MARCAS_FINALES.indexOf(b); if (fa !== fb) return fa - fb; return (nb - na) || a.localeCompare(b, "es"); };
+    // Insignia tipográfica neutra (iniciales en nuestra tipografía, nunca el logo de la marca).
+    const monograma = (m) => { const w = String(m).replace(/^Edición\s+/i, "").split(/[\s&'-]+/).filter(Boolean); return (w.length > 1 ? w[0][0] + w[1][0] : w[0]?.slice(0, 2) || "?").toUpperCase(); };
+    const neutro = (p) => p.categoria === "Gorras" || p.categoria === "Calzado";
     const esCombo = (p) => p.combo === true && conPrecio(p);
     const fotoPrincipal = (p) => p.imagen_modelo_ia || p.imagen_principal;
     const fotosEstudio = (p) => [...new Set([p.imagen_principal, ...(p.galeria || [])].filter(Boolean))];
@@ -873,6 +928,7 @@
         r.fondo = `rgb(${m.map(Math.round).join(" ")})`;
         const a = w / h;
         r.fit = liso ? "contain" : a >= 0.68 && a <= 0.95 ? "cover" : "contain";
+        r.liso = liso;
       } catch { r.fit = "cover"; }
       return r;
     }
@@ -884,11 +940,19 @@
       im.dataset.fit = r.fit;
       if (r.fondo) im.style.backgroundColor = r.fondo;
       if (r.baja) im.dataset.baja = "1";
+      // Gorras y calzado: nunca recortados; si la foto no trae fondo liso, van completos sobre gris neutro.
+      if (im.closest("[data-neutro]") && !r.liso) { im.dataset.fit = "contain"; im.style.backgroundColor = "#F2F1ED"; }
+      // Miniaturas de menos de 300 px: fuera de la galería y de la foto alterna de la tarjeta.
+      if (Math.max(im.naturalWidth, im.naturalHeight) < 300) {
+        const g = im.closest(".g-item");
+        if (g && g.parentElement.children.length > 1) g.remove();
+        else if (im.classList.contains("alt")) { im.parentElement.classList.remove("doble"); im.remove(); }
+      }
     }
     document.addEventListener("load", (e) => { const t = e.target; if (t.tagName === "IMG" && t.hasAttribute("data-enc")) encuadrar(t); }, true);
 
     /* ================= Estado ================= */
-    const estado = { productos: [], porId: new Map(), vertical: "jalea", categoria: "Todas", marca: "Todas", orden: "rec", texto: "", filtrados: [], mostrados: 0 };
+    const estado = { productos: [], porId: new Map(), vertical: "todo", categoria: "Todas", marca: "Todas", orden: "rec", texto: "", filtrados: [], mostrados: 0 };
 
     async function cargarCatalogo() {
       for (const url of ["catalogo.json", CATALOGO_REMOTO]) {
@@ -939,15 +1003,15 @@
     /* ================= Navegación ================= */
     function pintarNav() {
       $("#nav-verticales").innerHTML = Object.entries(VERTICALES).map(([k, v]) =>
-        `<a class="vert" href="#${k}" ${k === estado.vertical ? 'aria-current="page"' : ""}>${esc(v.nombre)}</a>`).join("");
+        `<a class="vert" href="#${k}" ${k === estado.vertical ? 'aria-current="page"' : ""}>${esc(v.nav)}</a>`).join("");
       $("#pie-verticales").innerHTML = Object.entries(VERTICALES).filter(([k]) => k !== "todo")
-        .map(([k, v]) => `<li><a href="#${k}">${esc(v.nombre)}${k === "jalea" ? "" : " by Jalea"}</a></li>`).join("");
+        .map(([k, v]) => `<li><a href="#${k}">${k === "samarian" ? "Ropa & Tenis" : `${esc(v.nombre)} by Samarian Jelly`}</a></li>`).join("");
     }
     function cambiarVertical(v, conTelon = false) {
       if (!VERTICALES[v]) return;
       const aplicar = () => {
         estado.vertical = v; estado.categoria = "Todas"; estado.marca = "Todas";
-        document.documentElement.dataset.marca = v === "todo" ? "jalea" : v;
+        document.documentElement.dataset.marca = v;
         pintarNav(); pintarHero(); pintarEscenario(); pintarCombo(); pintarFiltros(); aplicarFiltros();
       };
       if (conTelon) telon(VERTICALES[v].gigante, aplicar); else aplicar();
@@ -969,7 +1033,8 @@
     /* ================= Hero ================= */
     let heroToken = 0;
     function candidatosHero(v) {
-      const lista = estado.productos.filter((p) => v === "todo" || verticalDe(p) === v);
+      const casa = v === "todo" ? "samarian" : v; // la portada general muestra ropa con varias fotos
+      const lista = estado.productos.filter((p) => verticalDe(p) === casa);
       const peso = (p) => (p.imagen_modelo_ia ? 8 : 0) + (conPrecio(p) ? 4 : 0) + Math.min(3, (p.galeria || []).length);
       return [...lista].sort((a, b) => peso(b) - peso(a)).slice(0, 24);
     }
@@ -1005,11 +1070,11 @@
       const v = VERTICALES[estado.vertical];
       $("#hero-kicker").textContent = v.kicker;
       $("#hero-titulo").innerHTML = lineasTitulo(v.titulo);
-      $("#hero-sub").textContent = estado.vertical === "visaje"
+      $("#hero-sub").textContent = estado.vertical === "brim"
         ? `1 gorra ${cop(COMBO[1])}. 2 gorras ${cop(COMBO[2])}. 3 gorras ${cop(COMBO[3])}. En combo, el envío es gratis.`
         : v.texto;
       $("#hero-gigante").innerHTML = letras(v.gigante);
-      $("#hero-casa").textContent = estado.vertical === "jalea" || estado.vertical === "todo" ? "Jalea" : `${v.nombre} by Jalea`;
+      $("#hero-casa").textContent = estado.vertical === "samarian" || estado.vertical === "todo" ? NOMBRE_TIENDA : `${v.nombre} by Samarian Jelly`;
       ajustarGigante($("#hero-gigante"));
       const token = ++heroToken, lista = candidatosHero(estado.vertical);
       $("#hero-pieza").hidden = true; $("#hero-caption").textContent = "";
@@ -1018,12 +1083,12 @@
       if (lista.length) heroVisual(token, lista);
     }
     function pintarCombo() {
-      const ver = estado.vertical === "visaje" || estado.vertical === "todo";
+      const ver = estado.vertical === "brim" || estado.vertical === "todo";
       $("#combo").hidden = !ver;
       if (!ver) return;
-      $("#combo-kicker").textContent = `${NOMBRE_GORRAS} by Jalea · Combos`;
+      $("#combo-kicker").textContent = `${NOMBRE_GORRAS} by Samarian Jelly · Packs`;
       $("#combo-ops").innerHTML = [[1, `+ envío ${cop(ENVIO_BASE)}`, false, ""], [2, "Envío gratis", true, "El favorito"], [3, "Envío gratis", true, "Mejor precio"]]
-        .map(([n, e, d, chapa]) => `<li class="combo-op ${d ? "destacado" : ""}">${chapa ? `<span class="chapa">${chapa}</span>` : ""}<p class="n">${n}</p><p class="u">${n > 1 ? "gorras" : "gorra"}</p><p class="p">${cop(COMBO[n])}</p><p class="e">${e}</p></li>`).join("");
+        .map(([n, e, d, chapa]) => `<li class="combo-op ${d ? "destacado" : ""}" data-pack="${n}"><button type="button" class="pack-btn" data-pack="${n}" aria-label="Armar pack de ${n} ${n > 1 ? "gorras" : "gorra"} por ${cop(COMBO[n])}"></button>${chapa ? `<span class="chapa">${chapa}</span>` : ""}<p class="n">${n}</p><p class="u">${n > 1 ? "gorras" : "gorra"}</p><p class="p">${cop(COMBO[n])}</p><p class="e">${e}</p><p class="elige">Elegir ${n > 1 ? `mis ${n} gorras` : "mi gorra"}</p></li>`).join("");
     }
 
     /* ================= Escenario de perfumes (Escarlata) ================= */
@@ -1062,9 +1127,9 @@
         const halo = [r, g, bl].map((v) => Math.round(v / cnt));
         // un halo casi negro o casi blanco no se ve: se lleva hacia el rojo de la casa
         const lum = (halo[0] + halo[1] + halo[2]) / 3;
-        const tono = lum < 40 || lum > 225 ? [228, 0, 43] : halo;
+        const tono = lum < 40 || lum > 225 ? [20, 140, 90] : halo;
         return { src: c.toDataURL("image/png"), halo: tono.join(" ") };
-      })().catch(() => ({ src: img(u, 700), halo: "228 0 43", marco: true })));
+      })().catch(() => ({ src: img(u, 700), halo: "20 140 90", marco: true })));
       return esc3.recortes.get(u);
     }
     function pintarEscenario() {
@@ -1140,6 +1205,10 @@
       $("#f-categorias").innerHTML = [["Todas", base.length], ...cats].map(([c, n]) =>
         `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${c === estado.categoria}">${esc(c)}<span>${n}</span></button>`).join("");
       const marcas = [...cuenta(base, "marca")].sort((a, b) => a[0].localeCompare(b[0], "es"));
+      marcasConPrecio = new Set(base.filter(conPrecio).map((p) => p.marca));
+      const porTamano = [...marcas].sort((a, b) => rangoMarca(a[0], b[0], a[1], b[1]));
+      $("#f-marcas").innerHTML = [["Todas", base.length], ...porTamano].map(([m, n]) =>
+        `<button class="chip-marca" type="button" data-marca-chip="${esc(m)}" aria-pressed="${m === estado.marca}"><span class="mono" aria-hidden="true">${esc(m === "Todas" ? "SJ" : monograma(m))}</span>${esc(m === "Todas" ? "Todas las marcas" : m)} <small>${n}</small></button>`).join("");
       $("#f-marca").innerHTML = `<option value="Todas">Todas las marcas</option>` + marcas.map(([m, n]) => `<option value="${esc(m)}" ${m === estado.marca ? "selected" : ""}>${esc(m)} (${n})</option>`).join("");
       $("#cat-titulo").textContent = VERTICALES[estado.vertical].catalogo;
     }
@@ -1156,9 +1225,12 @@
         const dir = estado.orden === "menor" ? 1 : -1;
         lista = [...lista].sort((a, b) => (conPrecio(b) - conPrecio(a)) || (conPrecio(a) ? dir * (a.precio_desde - b.precio_desde) : 0));
       } else {
-        lista = [...lista].sort((a, b) => (!!b.imagen_modelo_ia - !!a.imagen_modelo_ia) || (conPrecio(b) - conPrecio(a)) || (Math.min(3, (b.galeria || []).length) - Math.min(3, (a.galeria || []).length)));
+        // Marca por marca: las casas con más piezas primero; la edición propia y "Otras casas" al final.
+        const conteo = lista.reduce((m, p) => m.set(p.marca, (m.get(p.marca) || 0) + 1), new Map());
+        lista = [...lista].sort((a, b) => rangoMarca(a.marca, b.marca, conteo.get(a.marca), conteo.get(b.marca)) || (!!b.imagen_modelo_ia - !!a.imagen_modelo_ia) || (conPrecio(b) - conPrecio(a)) || (Math.min(3, (b.galeria || []).length) - Math.min(3, (a.galeria || []).length)));
+        estado.conteoMarcas = conteo;
       }
-      estado.filtrados = lista; estado.mostrados = 0;
+      estado.filtrados = lista; estado.mostrados = 0; estado.ultimaMarca = null;
       $("#grid").innerHTML = "";
       $("#cat-conteo").textContent = `${lista.length} ${lista.length === 1 ? "pieza" : "piezas"}`;
       $("#vacio").hidden = lista.length > 0;
@@ -1231,7 +1303,7 @@
     function tarjeta(p, i, k) {
       const fotos = fotosEstudio(p), a = fotoPrincipal(p), b = p.imagen_modelo_ia ? p.imagen_principal : fotos.find((f) => f !== a);
       const tallas = resumenTallas(p);
-      return `<article class="tarjeta aparece" data-i="${i}" style="--k:${k % 4}">
+      return `<article class="tarjeta aparece" data-i="${i}" style="--k:${k % 4}" ${neutro(p) ? "data-neutro" : ""}>
         <div class="t-media">
           <div class="marco ${b ? "doble" : ""}">
             <img src="${esc(img(a, 700))}" alt="${esc(p.titulo)}" loading="lazy" decoding="async" crossorigin="anonymous" data-enc width="560" height="700" />
@@ -1252,7 +1324,16 @@
     function mostrarMas() {
       const lote = estado.filtrados.slice(estado.mostrados, estado.mostrados + POR_PAGINA);
       const grid = $("#grid"), antes = grid.children.length;
-      grid.insertAdjacentHTML("beforeend", lote.map((p, k) => tarjeta(p, estado.mostrados + k, k)).join(""));
+      const agrupar = estado.orden === "rec";
+      grid.insertAdjacentHTML("beforeend", lote.map((p, k) => {
+        let cab = "";
+        if (agrupar && p.marca !== estado.ultimaMarca) {
+          estado.ultimaMarca = p.marca;
+          const n = estado.conteoMarcas?.get(p.marca) || 0;
+          cab = `<header class="marca-sec"><span class="mono" aria-hidden="true">${esc(monograma(p.marca))}</span><div><h3>${esc(p.marca)}</h3><p>${n} ${n === 1 ? "pieza" : "piezas"}</p></div></header>`;
+        }
+        return cab + tarjeta(p, estado.mostrados + k, k);
+      }).join(""));
       estado.mostrados += lote.length;
       $("#btn-mas").hidden = estado.mostrados >= estado.filtrados.length;
       observar([...grid.children].slice(antes));
@@ -1270,14 +1351,15 @@
     }
     function abrirFicha(p) {
       if (!p) return;
-      actual = p; tipoFoto = "estudio"; eleccion = { color: null, talla: null, vid: null }; cantidadCombo = 2;
-      const v = verticalDe(p), nombreV = v === "jalea" ? NOMBRE_TIENDA : `${VERTICALES[v].nombre} by Jalea`;
+      actual = p; tipoFoto = "estudio"; eleccion = { color: null, talla: null, vid: null }; cantidadCombo = estado.comboPreferido || 2;
+      const v = verticalDe(p), nombreV = v === "samarian" ? NOMBRE_TIENDA : `${VERTICALES[v].nombre} by Samarian Jelly`;
       $("#ficha-marca").innerHTML = `${esc(p.marca)} · <b>${esc(nombreV)}</b>`;
       $("#ficha-titulo").textContent = p.titulo;
       $("#ficha-error").textContent = "";
-      const gorra = v === "visaje";
+      const gorra = v === "brim";
       $("#tipo-foto").hidden = !p.imagen_modelo_ia || gorra;
       $("#galeria").hidden = gorra; $("#galeria-cuenta").hidden = gorra; $("#visor-gorra").hidden = !gorra;
+      $("#galeria").toggleAttribute("data-neutro", neutro(p));
       if (gorra) prepararVisor(p); else pintarGaleria();
       estru = estructura(p);
       if (p.variantes.length === 1) eleccion.vid = p.variantes[0].id;
@@ -1355,7 +1437,7 @@
     }
     function prepararGLB(p) {
       const slot = $("#glb"), v = verticalDe(p);
-      const src = p.modelo_glb && (v === "visaje" || v === "escarlata") ? urlImg(p.modelo_glb) : "";
+      const src = p.modelo_glb && (v === "brim" || v === "escarlata") ? urlImg(p.modelo_glb) : "";
       slot.innerHTML = ""; slot.hidden = !src;
       if (!src) return;
       slot.innerHTML = `<button class="btn btn-secundario btn-ancho" type="button" id="ver-3d">Ver en 3D</button>`;
@@ -1413,7 +1495,7 @@
       return { escalar: (f) => escalarEn(f), reset, fijarMax };
     }
 
-    /* ---- Visor de gorras Visaje: girar entre ángulos + zoom libre ---- */
+    /* ---- Visor de gorras Brim: girar entre ángulos + zoom libre ---- */
     const visor = { fotos: [], i: 0 };
     const visorLienzo = crearLienzo($("#visor"), $("#visor-img"), $("#visor-nivel"), { alGirar: (d) => girarVisor(d) });
     function prepararVisor(p) {
@@ -1540,7 +1622,7 @@
 
     /* ---- Checkout ---- */
     let pasoActual = "carrito";
-    let pedidoActual = (() => { try { return JSON.parse(sessionStorage.getItem("jalea_pedido") || "null"); } catch { return null; } })();
+    let pedidoActual = (() => { try { return JSON.parse(sessionStorage.getItem("sj_pedido") || "null"); } catch { return null; } })();
 
     function pintarCarrito() {
       const t = totales();
@@ -1684,7 +1766,7 @@
           <p>Recibimos tus <strong>peticiones, quejas, reclamos y sugerencias</strong> por estos canales:</p>
           <ul><li>${contacto}.</li><li>Horario: lunes a sábado, 8:00 a. m. a 6:00 p. m.</li></ul>
           <h3>Qué incluir</h3>
-          <ul><li>Nombre completo y cédula.</li><li>Número de pedido (empieza por JAL-).</li><li>Descripción de la solicitud y, si aplica, fotos o soportes.</li></ul>
+          <ul><li>Nombre completo y cédula.</li><li>Número de pedido (empieza por SJ-).</li><li>Descripción de la solicitud y, si aplica, fotos o soportes.</li></ul>
           <h3>Tiempos de respuesta</h3>
           <p>Respondemos en un plazo máximo de <strong>15 días hábiles</strong> (Ley 1480 de 2011 y Ley 1755 de 2015). Las consultas sobre datos personales se responden en máximo 10 días hábiles.</p>
           <h3>Si no quedas satisfecho</h3>
@@ -1768,9 +1850,9 @@
           if (!res.ok) throw new Error(d.error || "No pudimos registrar el pedido.");
           pedido = { id: d.id, subtotal: d.subtotal, ahorro: d.ahorro, envio: d.envio, total: d.total, lineas: textoLineas(t), registrado: true };
         } else {
-          pedido = { id: `JAL-W${Date.now().toString(36).toUpperCase()}`, subtotal: t.subtotal, ahorro: t.ahorro, envio: t.envio, total: t.total, lineas: textoLineas(t), registrado: false };
+          pedido = { id: `SJ-W${Date.now().toString(36).toUpperCase()}`, subtotal: t.subtotal, ahorro: t.ahorro, envio: t.envio, total: t.total, lineas: textoLineas(t), registrado: false };
         }
-        try { sessionStorage.setItem("jalea_pedido", JSON.stringify(pedido)); } catch { /* sin almacenamiento */ }
+        try { sessionStorage.setItem("sj_pedido", JSON.stringify(pedido)); } catch { /* sin almacenamiento */ }
         pedidoActual = { ...pedido, cliente }; // los datos personales solo quedan en memoria
         carrito = []; guardarCarrito(); pintarCarrito();
         $("#paso-datos").reset();
@@ -1795,8 +1877,8 @@
 
     function mensajePedido(yaPago) {
       const p = pedidoActual;
-      if (!p) return "Hola Jalea, necesito ayuda con mi pedido.";
-      const inicio = yaPago ? `Hola Jalea, ya pagué el pedido ${p.id}. Adjunto el comprobante.` : `Hola Jalea, quiero coordinar el pago del pedido ${p.id}.`;
+      if (!p) return "Hola Samarian Jelly, necesito ayuda con mi pedido.";
+      const inicio = yaPago ? `Hola Samarian Jelly, ya pagué el pedido ${p.id}. Adjunto el comprobante.` : `Hola Samarian Jelly, quiero coordinar el pago del pedido ${p.id}.`;
       const c = p.cliente;
       // Si el pedido no quedó en el servidor, los datos de envío van en el mensaje.
       const datos = !p.registrado && c ? `\n\nEnviar a:\n${c.nombre} · CC ${c.cedula}\nCel. ${c.telefono}\n${c.direccion}${c.referencias ? ` (${c.referencias})` : ""}\n${c.ciudad}, ${c.departamento}` : "";
@@ -1805,7 +1887,7 @@
 
     function terminarPedido() {
       pedidoActual = null;
-      try { sessionStorage.removeItem("jalea_pedido"); } catch { /* sin almacenamiento */ }
+      try { sessionStorage.removeItem("sj_pedido"); } catch { /* sin almacenamiento */ }
       irPaso("carrito"); pintarCarrito();
     }
 
@@ -1868,7 +1950,7 @@
       const cerrar = e.target.closest("[data-cerrar]");
       if (cerrar) { cerrar.closest("dialog")?.close(); return; }
       if (e.target.closest("[data-ver-pago]")) { irPaso("pago"); return; }
-      if (e.target.id === "ir-gorras") { $("#carrito").close(); location.hash = "visaje"; return; }
+      if (e.target.id === "ir-gorras") { $("#carrito").close(); location.hash = "brim"; return; }
       if (e.target.id === "buscar-todo") { const t = estado.texto; cambiarVertical("todo"); estado.texto = t; $("#f-texto").value = t; aplicarFiltros(); }
     }, true);
     for (const d of [ficha, $("#carrito"), $("#legal"), $("#guia"), $("#antojos")]) d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
@@ -1876,7 +1958,9 @@
     $("#grid").addEventListener("click", (e) => { if (e.target.closest("[data-antojo]")) return; const t = e.target.closest("[data-i]"); if (t) abrirFicha(estado.filtrados[Number(t.dataset.i)]); });
     $("#grid").addEventListener("scroll", (e) => { const m = e.target.closest?.(".marco.doble"); if (!m) return; const i = Math.round(m.scrollLeft / m.clientWidth); m.parentElement.querySelectorAll(".puntos i").forEach((p, k) => (p.style.opacity = k === i ? "0.9" : "0.3")); }, { capture: true, passive: true });
     $("#f-categorias").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (!b) return; estado.categoria = b.dataset.cat; document.querySelectorAll("#f-categorias .chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b))); aplicarFiltros(); });
-    $("#f-marca").addEventListener("change", (e) => { estado.marca = e.target.value; aplicarFiltros(); });
+    $("#f-marca").addEventListener("change", (e) => { estado.marca = e.target.value; pintarFiltros(); aplicarFiltros(); });
+    $("#f-marcas").addEventListener("click", (e) => { const b = e.target.closest("[data-marca-chip]"); if (!b) return; estado.marca = b.dataset.marcaChip; pintarFiltros(); aplicarFiltros(); $(`[data-marca-chip="${CSS.escape(estado.marca)}"]`)?.focus(); });
+    $("#combo-ops").addEventListener("click", (e) => { const b = e.target.closest(".pack-btn"); if (!b) return; estado.comboPreferido = Number(b.dataset.pack); toast(`Pack de ${b.dataset.pack}: elige tus gorras (puedes mezclar referencias).`); if (estado.vertical !== "brim") location.hash = "brim"; else irCatalogo(); setTimeout(irCatalogo, 1200); });
     $("#f-orden").addEventListener("change", (e) => { estado.orden = e.target.value; aplicarFiltros(); });
     let busquedaTimer;
     $("#f-texto").addEventListener("input", (e) => { clearTimeout(busquedaTimer); busquedaTimer = setTimeout(() => { estado.texto = e.target.value.trim(); aplicarFiltros(); }, 180); });
@@ -1910,7 +1994,7 @@
     $("#pedir-wa").addEventListener("click", () => window.open(waLink(mensajePedido(false)), "_blank", "noopener"));
     $("#pagar-linea").addEventListener("click", pagarEnLinea);
 
-    const ALIAS = { olaole: "jalea", brim: "visaje", gorras: "visaje", luciana: "escarlata", deportiva: "stayfit" }; // enlaces viejos
+    const ALIAS = { olaole: "samarian", jalea: "samarian", visaje: "brim", gorras: "brim", luciana: "escarlata", deportiva: "stayfit" }; // enlaces viejos
     const rutaHash = () => { const h = decodeURIComponent(location.hash.slice(1)); return ALIAS[h] || h; };
     function seguirRuta(conTelon) {
       const h = rutaHash();
@@ -1936,7 +2020,7 @@
     const ayuda = waLink(`Hola ${NOMBRE_TIENDA}, necesito ayuda con una compra.`);
     $("#btn-ayuda").href = ayuda; $("#pie-ayuda").href = ayuda;
     $("#anio").textContent = new Date().getFullYear();
-    $("#pie-gigante").innerHTML = letras("jalea");
+    $("#pie-gigante").innerHTML = letras("samarian jelly");
     $("#caja-titular").textContent = LEGAL.responsable;
     pintarTicker();
     observar([...document.querySelectorAll(".lista-comp .aparece")]);
@@ -1947,13 +2031,13 @@
       const data = await cargarCatalogo();
       const g = data.reglas_combo?.gorras;
       if (g) COMBO = { 1: g.unitario, 2: g.pack_2, 3: g.pack_3 };
-      const V = { olaole: "jalea", brim: "visaje" };
+      const V = { olaole: "samarian", jalea: "samarian", visaje: "brim" };
       estado.productos = data.productos.filter((p) => Array.isArray(p.variantes) && p.variantes.some((v) => v.disponible) && p.imagen_principal)
         .map((p) => ({ ...p, vertical: V[p.vertical] || p.vertical, ref: p.titulo, titulo: tituloLimpio(p.titulo), variantes: p.variantes.filter((v) => v.disponible).map((v) => ({ ...v, talla: limpiarTalla(v.talla) })) }));
       estado.porId = new Map(estado.productos.map((p) => [p.id, p]));
       pintarTicker(); pintarContadorAntojos();
       const inicial = rutaHash();
-      cambiarVertical(VERTICALES[inicial] ? inicial : "jalea");
+      cambiarVertical(VERTICALES[inicial] ? inicial : "todo");
       if (inicial.startsWith("p-")) seguirRuta(false);
       pintarCarrito();
     } catch {
