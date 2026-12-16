@@ -1,0 +1,757 @@
+{
+  "generado": "2026-12-16",
+  "total": 121,
+  "resumen": {
+    "Escudo de club deportivo": 1,
+    "Escudo de club deportivo (Diablos)": 1,
+    "Escudo de la Federación Colombiana de Fútbol": 1,
+    "Escudos de clubes de fútbol colombianos": 16,
+    "Franjas y logo de Tommy Hilfiger": 3,
+    "Gorra importada con logos de terceros": 7,
+    "Logo de Armani Exchange": 1,
+    "Logo de Bass Pro Shops": 7,
+    "Logo de Columbia": 1,
+    "Logo de Dunlop": 1,
+    "Logo de equipo de la NBA": 1,
+    "Logo de La Martina": 2,
+    "Logo de marca de lujo": 1,
+    "Logo de marca de motos": 1,
+    "Logo de Tommy Hilfiger": 1,
+    "Logos de equipos de la MLB": 28,
+    "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)": 14,
+    "Marca registrada de terceros (Amiri)": 13,
+    "Marca registrada de terceros (Dsquared2)": 2,
+    "Marca registrada de terceros (Goorin Bros)": 10,
+    "Marca registrada de terceros (Hugo Boss)": 1,
+    "Marca registrada de terceros (KTM)": 1,
+    "Marca registrada de terceros (Nike)": 7
+  },
+  "gorras": [
+    {
+      "id": "esc-4717",
+      "referencia": "Gorra Llaveros equipos Ref.23",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudo de club deportivo"
+    },
+    {
+      "id": "esc-6181",
+      "referencia": "Gorra Portagorras Ref.64",
+      "coleccion": "Portagorras-Pavas-Carrieles · Portagorras",
+      "motivo": "Escudo de club deportivo (Diablos)"
+    },
+    {
+      "id": "esc-5578",
+      "referencia": "Gorra colombia sandwich Ref.153",
+      "coleccion": "Futbol · Selección Colombia",
+      "motivo": "Escudo de la Federación Colombiana de Fútbol"
+    },
+    {
+      "id": "esc-4988",
+      "referencia": "Gorra Equipos fut Ref.87",
+      "coleccion": "Futbol · Equipos",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-579",
+      "referencia": "Gorra Equipos Ref.72",
+      "coleccion": "Futbol · Equipos",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-580",
+      "referencia": "Gorra Equipos Ref.72",
+      "coleccion": "Futbol · Equipos",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-5873",
+      "referencia": "Gorra Equipos Ref.72",
+      "coleccion": "Futbol · Equipos",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6641",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6642",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6643",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6645",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6646",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6647",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6648",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6649",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6650",
+      "referencia": "Gorra Futbol llavero Ref.133",
+      "coleccion": "Futbol · Equipos +Llavero",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-2543",
+      "referencia": "Gorra Futbol Ref.42",
+      "coleccion": "Futbol · Equipos",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6505",
+      "referencia": "Gorra JN campeón Ref.178",
+      "coleccion": "Futbol · Equipos",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-6923",
+      "referencia": "Gorra JN campeón Ref.178",
+      "coleccion": "Futbol · Equipos",
+      "motivo": "Escudos de clubes de fútbol colombianos"
+    },
+    {
+      "id": "esc-7240",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Franjas y logo de Tommy Hilfiger"
+    },
+    {
+      "id": "esc-7241",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Franjas y logo de Tommy Hilfiger"
+    },
+    {
+      "id": "esc-7242",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Franjas y logo de Tommy Hilfiger"
+    },
+    {
+      "id": "esc-6846",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Gorra importada con logos de terceros"
+    },
+    {
+      "id": "esc-6848",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Gorra importada con logos de terceros"
+    },
+    {
+      "id": "esc-7245",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Gorra importada con logos de terceros"
+    },
+    {
+      "id": "esc-320",
+      "referencia": "Gorra Plana importada paco Ref.36",
+      "coleccion": "Gorras Planas · Planas Importadas",
+      "motivo": "Gorra importada con logos de terceros"
+    },
+    {
+      "id": "esc-4786",
+      "referencia": "Gorra Plana importada paco Ref.36",
+      "coleccion": "Gorras Planas · Planas Importadas",
+      "motivo": "Gorra importada con logos de terceros"
+    },
+    {
+      "id": "esc-3678",
+      "referencia": "Gorra Planas importadas Ref.109",
+      "coleccion": "Gorras Planas · Plana Importada 2",
+      "motivo": "Gorra importada con logos de terceros"
+    },
+    {
+      "id": "esc-4792",
+      "referencia": "Gorra Planas importadas Ref.109",
+      "coleccion": "Gorras Planas · Plana Importada 2",
+      "motivo": "Gorra importada con logos de terceros"
+    },
+    {
+      "id": "esc-4821",
+      "referencia": "Gorra Tendencias Ref.116",
+      "coleccion": "Tendencia · Tendencias",
+      "motivo": "Logo de Armani Exchange"
+    },
+    {
+      "id": "esc-7203",
+      "referencia": "Gorra Bass pro Ref.122",
+      "coleccion": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "motivo": "Logo de Bass Pro Shops"
+    },
+    {
+      "id": "esc-7205",
+      "referencia": "Gorra Bass pro Ref.122",
+      "coleccion": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "motivo": "Logo de Bass Pro Shops"
+    },
+    {
+      "id": "esc-7192",
+      "referencia": "Gorra BASSP-JHDEERE Ref.113",
+      "coleccion": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "motivo": "Logo de Bass Pro Shops"
+    },
+    {
+      "id": "esc-7201",
+      "referencia": "Gorra BASSP-JHDEERE Ref.113",
+      "coleccion": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "motivo": "Logo de Bass Pro Shops"
+    },
+    {
+      "id": "esc-7202",
+      "referencia": "Gorra BASSP-JHDEERE Ref.113",
+      "coleccion": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "motivo": "Logo de Bass Pro Shops"
+    },
+    {
+      "id": "esc-7375",
+      "referencia": "Gorra BASSP-JHDEERE Ref.113",
+      "coleccion": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "motivo": "Logo de Bass Pro Shops"
+    },
+    {
+      "id": "esc-7376",
+      "referencia": "Gorra BASSP-JHDEERE Ref.113",
+      "coleccion": "Gorras En Malla-Camioneras · Bass Pro -Jhon Deere",
+      "motivo": "Logo de Bass Pro Shops"
+    },
+    {
+      "id": "esc-7374",
+      "referencia": "Gorra COLUMBIA Ref.198",
+      "coleccion": "Tendencia · Columbia",
+      "motivo": "Logo de Columbia"
+    },
+    {
+      "id": "esc-1081",
+      "referencia": "Gorra Autos Ref.100",
+      "coleccion": "Autos-Motos · Autos",
+      "motivo": "Logo de Dunlop"
+    },
+    {
+      "id": "esc-281",
+      "referencia": "Gorra Cerrada plana Ref.50",
+      "coleccion": "Gorras Cerradas · Cerradas 7",
+      "motivo": "Logo de equipo de la NBA"
+    },
+    {
+      "id": "esc-7243",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Logo de La Martina"
+    },
+    {
+      "id": "esc-7244",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Logo de La Martina"
+    },
+    {
+      "id": "esc-7246",
+      "referencia": "Gorra Marcas p Ref.115",
+      "coleccion": "Importadas · Marcas",
+      "motivo": "Logo de marca de lujo"
+    },
+    {
+      "id": "esc-498",
+      "referencia": "Gorra Motos planas la 87 Ref.7",
+      "coleccion": "Autos-Motos · Motos Planas",
+      "motivo": "Logo de marca de motos"
+    },
+    {
+      "id": "esc-4990",
+      "referencia": "Gorra Tendencias Ref.116",
+      "coleccion": "Tendencia · Tendencias",
+      "motivo": "Logo de Tommy Hilfiger"
+    },
+    {
+      "id": "esc-6864",
+      "referencia": "Gorra beisbo parche Ref.172",
+      "coleccion": "Beisboleras Curvas · Beisbolera Sanduchera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-6941",
+      "referencia": "Gorra beisbo parche Ref.172",
+      "coleccion": "Beisboleras Curvas · Beisbolera Sanduchera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-6942",
+      "referencia": "Gorra beisbo parche Ref.172",
+      "coleccion": "Beisboleras Curvas · Beisbolera Sanduchera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-7223",
+      "referencia": "Gorra beisbo parche Ref.172",
+      "coleccion": "Beisboleras Curvas · Beisbolera Sanduchera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-7371",
+      "referencia": "Gorra beisbo parche Ref.172",
+      "coleccion": "Beisboleras Curvas · Beisbolera Sanduchera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-7372",
+      "referencia": "Gorra beisbo parche Ref.172",
+      "coleccion": "Beisboleras Curvas · Beisbolera Sanduchera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-6142",
+      "referencia": "Gorra cerradas curvas Ref.173",
+      "coleccion": "Gorras Cerradas · Cerradas Curvas 7 1-4",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-6160",
+      "referencia": "Gorra cerradas curvas Ref.173",
+      "coleccion": "Gorras Cerradas · Cerradas Curvas 7 1-4",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-6162",
+      "referencia": "Gorra cerradas curvas Ref.173",
+      "coleccion": "Gorras Cerradas · Cerradas Curvas 7 1-4",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-6141",
+      "referencia": "Gorra cerradas curvas Ref.173",
+      "coleccion": "Gorras Cerradas · Cerradas Curvas 7 1-8",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-6163",
+      "referencia": "Gorra cerradas curvas Ref.173",
+      "coleccion": "Gorras Cerradas · Cerradas Curvas 7 1-8",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-411",
+      "referencia": "Gorra Curva beis paco Ref.44",
+      "coleccion": "Beisboleras Curvas · Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-111",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-112",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-114",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-116",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-117",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-118",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-119",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-120",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-122",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-1413",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-4832",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-4833",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-4834",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-4835",
+      "referencia": "Gorra Malla la 87 Ref.68",
+      "coleccion": "Gorras En Malla-Camioneras · Malla Beisbolera",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-362",
+      "referencia": "Gorra Plana broche Ref.16",
+      "coleccion": "Gorras Planas · Planas",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-6534",
+      "referencia": "Gorra Planas J. Ref.151",
+      "coleccion": "Gorras Planas · Planas",
+      "motivo": "Logos de equipos de la MLB"
+    },
+    {
+      "id": "esc-5076",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-5841",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6437",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6440",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6441",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6442",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6550",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6551",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6552",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6911",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6912",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6913",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6914",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "esc-6918",
+      "referencia": "Gorra MOTOS LLAVEROS Ref.155",
+      "coleccion": "Autos-Motos · Motos Llaveros",
+      "motivo": "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)"
+    },
+    {
+      "id": "10080180928832",
+      "referencia": "Gorra AMR Crema/Negra Ref. HAT03",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "10080136823104",
+      "referencia": "Gorra AMR Negra/Amarilla Ref. HAT06",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "10080147276096",
+      "referencia": "Gorra AMR Negra/Rojo Ref. HAT13",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "10080160547136",
+      "referencia": "Gorra AMR Roja Ref. HAT15",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "9911311991104",
+      "referencia": "Gorra AR Beige/ Azul - 03",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "9911263527232",
+      "referencia": "Gorra AR Beige/ Naranja - 03",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "8750542946624",
+      "referencia": "Gorra AR Beige/Cafe - 03",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "9774822523200",
+      "referencia": "Gorra AR Blanca - 16",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "9774821376320",
+      "referencia": "Gorra AR Roja- 16",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "9774842184000",
+      "referencia": "Gorra AR Tres Paneles Azul/Amarillo 102-3",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "9774857912640",
+      "referencia": "Gorra AR Tres Paneles Blanco/Negro 102-1",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "9656778096960",
+      "referencia": "Gorra Negra AM Con Maya 101-3",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "9656770920768",
+      "referencia": "Gorra Verde AM Con Maya 101-10",
+      "coleccion": "Gorras",
+      "motivo": "Marca registrada de terceros (Amiri)"
+    },
+    {
+      "id": "esc-460",
+      "referencia": "Gorra Dsquar2 Ref.31",
+      "coleccion": "Importadas · Dsquar2",
+      "motivo": "Marca registrada de terceros (Dsquared2)"
+    },
+    {
+      "id": "esc-4781",
+      "referencia": "Gorra Dsquar2 Ref.31",
+      "coleccion": "Importadas · Dsquar2",
+      "motivo": "Marca registrada de terceros (Dsquared2)"
+    },
+    {
+      "id": "esc-7207",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7208",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7210",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7212",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7213",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7214",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7215",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7216",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7217",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-7369",
+      "referencia": "Gorra Goorin bros Ref.19",
+      "coleccion": "Gorras En Malla-Camioneras · Goorin Bros",
+      "motivo": "Marca registrada de terceros (Goorin Bros)"
+    },
+    {
+      "id": "esc-6428",
+      "referencia": "Gorra Hugo boss Ref.96",
+      "coleccion": "Tendencia · Coach- Boss",
+      "motivo": "Marca registrada de terceros (Hugo Boss)"
+    },
+    {
+      "id": "esc-491",
+      "referencia": "Gorra KTM malla Ref.65",
+      "coleccion": "Autos-Motos · Ktm Malla",
+      "motivo": "Marca registrada de terceros (KTM)"
+    },
+    {
+      "id": "esc-6745",
+      "referencia": "Gorra JORDAN Ref.163",
+      "coleccion": "Tendencia · Jordan",
+      "motivo": "Marca registrada de terceros (Nike)"
+    },
+    {
+      "id": "esc-6750",
+      "referencia": "Gorra JORDAN Ref.163",
+      "coleccion": "Tendencia · Jordan",
+      "motivo": "Marca registrada de terceros (Nike)"
+    },
+    {
+      "id": "esc-7270",
+      "referencia": "Gorra JORDAN Ref.163",
+      "coleccion": "Tendencia · Jordan",
+      "motivo": "Marca registrada de terceros (Nike)"
+    },
+    {
+      "id": "esc-7272",
+      "referencia": "Gorra JORDAN Ref.163",
+      "coleccion": "Tendencia · Jordan",
+      "motivo": "Marca registrada de terceros (Nike)"
+    },
+    {
+      "id": "esc-7273",
+      "referencia": "Gorra JORDAN Ref.163",
+      "coleccion": "Tendencia · Jordan",
+      "motivo": "Marca registrada de terceros (Nike)"
+    },
+    {
+      "id": "esc-4844",
+      "referencia": "Gorra Jordan Ref.58",
+      "coleccion": "Beisboleras Curvas · Beisbolera Sanduchera",
+      "motivo": "Marca registrada de terceros (Nike)"
+    },
+    {
+      "id": "esc-6991",
+      "referencia": "Gorra JORDAN REMIX Ref.191",
+      "coleccion": "Gorras Planas · Nike Remix",
+      "motivo": "Marca registrada de terceros (Nike)"
+    }
+  ]
+}

@@ -200,7 +200,7 @@ function pintarDetalle(p) {
 
     h("section", { class: "bloque" },
       h("h3", {}, "Pago"),
-      h("p", {}, p.metodo === "wompi" ? "Pago en línea (Wompi)" : "Transferencia / Nequi o acordado por WhatsApp. Confirma el comprobante y marca Pagado."),
+      h("p", {}, p.metodo === "wompi" ? "Pago en línea (Wompi)" : p.metodo === "contraentrega" ? "PAGO CONTRA ENTREGA: cobrar en efectivo al entregar. Confirma por WhatsApp antes de despachar." : "Transferencia / Nequi o acordado por WhatsApp. Confirma el comprobante y marca Pagado."),
       p.pagos.length ? h("ul", { class: "historial" }, ...p.pagos.map((x) => h("li", {}, h("time", {}, fecha(x.fecha)), `${x.estado} · ${x.metodo} · ${cop(x.monto)} · ${x.transaccion}${x.montoOk ? "" : " · MONTO NO COINCIDE"}`))) : null),
 
     h("section", { class: "bloque" },

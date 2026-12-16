@@ -119,7 +119,7 @@ const esHttps = (req) => req.socket.encrypted || (CFG.confiarProxy && String(req
 
 // Cabeceras en toda respuesta (las rutas HTML reemplazan la CSP por la suya).
 const CSP_API = "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'";
-const CSP_TIENDA = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co; frame-ancestors 'none'";
+const CSP_TIENDA = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co; frame-ancestors 'none'";
 const SEGURIDAD = {
   "X-Content-Type-Options": "nosniff",
   "X-Frame-Options": "DENY",
@@ -289,7 +289,8 @@ async function crearPedido(req, res) {
   const c = cotizar(items);
   const fecha = ahoraIso();
   const pedido = {
-    id: nuevoId(), creado: fecha, actualizado: fecha, estado: "pendiente", metodo: null,
+    // Único valor aceptado del navegador además de ids y cantidades: el método elegido (lista cerrada).
+    id: nuevoId(), creado: fecha, actualizado: fecha, estado: "pendiente", metodo: d.pago === "contraentrega" ? "contraentrega" : null,
     cliente, consentimiento: { terminos: true, datos: true, version: texto(String(cons.version || ""), 20), fecha },
     items: c.lineas, subtotal: c.subtotal, ahorro: c.ahorro, envio: c.envio, motivoEnvio: c.motivoEnvio, total: c.total,
     pagos: [], intentosPago: 0, guia: null, notas: "",
