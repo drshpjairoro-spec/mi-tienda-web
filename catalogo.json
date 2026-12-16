@@ -47418,9 +47418,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/c18f841ab6ab7719.jpg",
       "galeria": [
         "img/g/c18f841ab6ab7719.jpg"
@@ -47431,7 +47431,7 @@
         {
           "id": "320",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47448,9 +47448,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f9296a4f9527a948.jpg",
       "galeria": [
         "img/g/f9296a4f9527a948.jpg"
@@ -47461,7 +47461,7 @@
         {
           "id": "4786",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47478,9 +47478,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/6729137dfac9547e.jpg",
       "galeria": [
         "img/g/6729137dfac9547e.jpg"
@@ -47491,7 +47491,7 @@
         {
           "id": "3678",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47508,9 +47508,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/33557c417acf2dad.jpg",
       "galeria": [
         "img/g/33557c417acf2dad.jpg"
@@ -47521,7 +47521,7 @@
         {
           "id": "4792",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],

@@ -408,7 +408,8 @@ def leer_gorras(cfg):
                 ref = p.get("referencia")
                 marca = detectar_marca(nombre_raw, nom_seccion, nom_cat_limpio, "Gorras")
                 # Política: sin precio ni combo para gorras con marcas registradas de terceros (no originales).
-                propia = marca == MARCA_PROPIA
+                # Las "importadas" traen logos de equipos y ligas: también quedan fuera de la venta.
+                propia = marca == MARCA_PROPIA and not re.search(r"importad", nombre_raw, re.I)
                 items.append({
                     "id": f"esc-{pid}",
                     "marca": marca,
