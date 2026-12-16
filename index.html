@@ -6,7 +6,7 @@
   <title>Samarian Jelly — Ropa, tenis, gorras y perfumes</title>
   <meta name="description" content="Samarian Jelly, desde Santa Marta: ropa y tenis, gorras Brim, perfumes Escarlata y deportivo Stay Fit. Guía de tallas y envíos a toda Colombia." />
   <meta name="theme-color" content="#0F5132" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='12' y='20' width='40' height='40' rx='8' fill='%230F5132'/%3E%3Crect x='10' y='14' width='44' height='9' rx='4' fill='%23111111'/%3E%3Crect x='30' y='2' width='4' height='26' rx='2' fill='%23b98552'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -189,6 +189,14 @@
     .goteo { display: block; width: 100%; height: clamp(36px, 6vw, 80px); color: var(--menta); margin-bottom: -1px; transition: color 400ms var(--ease); }
     .goteo path { fill: currentColor; }
 
+    .metodo-pago { display: grid; gap: 8px; margin: 18px 0 6px; }
+    .op-pago { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: var(--r-s); box-shadow: inset 0 0 0 1.5px var(--linea); cursor: pointer; }
+    .op-pago:has(input:checked) { box-shadow: inset 0 0 0 2px var(--esmeralda); background: var(--menta); }
+    .op-pago input { margin-top: 4px; width: 20px; height: 20px; accent-color: var(--esmeralda); flex: none; }
+    .op-pago strong { display: block; font-weight: 800; }
+    .op-pago small { display: block; color: var(--gris); font-size: 0.86rem; }
+    .sello-venta { left: auto; right: 12px; top: auto; bottom: 12px; background: var(--cacao); color: #fff; }
+    @media (max-width: 640px) { .cabecera .tarro [filter], .cabecera .tarro .t-burbuja { display: none; } .cabecera .tarro .t-onda { animation: none; } }
     /* ===== Vitrina 3D Brim ===== */
     .brim3d { position: relative; background: #0B2419; color: #F8F7F4; padding: clamp(40px, 6vw, 80px) 0 clamp(36px, 5vw, 60px); overflow: hidden; }
     .brim3d .esc-cab p { color: #cfe6da; }
@@ -670,7 +678,7 @@
             <ellipse class="t-onda" cx="36" cy="40.8" rx="5" ry="1.3" fill="none" stroke="#E8F3EE" stroke-width="0.9"/>
           </g>
           <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="none" stroke="#111" stroke-width="2.2"/>
-          <rect x="12" y="25.5" width="40" height="6" rx="3" fill="#F8F7F4" stroke="#111" stroke-width="2.2"/>
+          <rect x="12" y="25.5" width="40" height="6" rx="3" fill="#F8F7F4" stroke="#111" stroke-width="2.2"/><path d="M15 27.6h34M15 29.4h34" stroke="#111" stroke-width=".55" opacity=".45"/><path class="t-especular" d="M44.5 36.5v7" stroke="#fff" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
           <path d="M19.5 37v18" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
           <path d="M19.5 59v2" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
         </svg>
@@ -746,7 +754,7 @@
             <path class="t-brillo" d="M20 30h5l-9 40h-5Z" fill="#fff" opacity=".35"/>
           </g>
           <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="none" stroke="#111" stroke-width="1.6"/>
-          <rect x="12" y="25.5" width="40" height="6" rx="3" fill="#F8F7F4" stroke="#111" stroke-width="1.6"/>
+          <rect x="12" y="25.5" width="40" height="6" rx="3" fill="#F8F7F4" stroke="#111" stroke-width="1.6"/><path d="M15 27.6h34M15 29.4h34" stroke="#111" stroke-width=".55" opacity=".45"/><path class="t-especular" d="M44.5 36.5v7" stroke="#fff" stroke-width="1.5" stroke-linecap="round" opacity=".55"/>
           <path d="M19.5 37v18" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
           <path d="M19.5 59v2" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
         </svg>
@@ -837,7 +845,7 @@
       <div class="pie-intro"><h3>Samarian Jelly</h3><p>Hecho con calma en Santa Marta. Cuatro casas, un solo carrito y envíos a toda Colombia.</p></div>
       <div><h3>Casas</h3><ul id="pie-verticales"></ul></div>
       <div><h3>Compra con calma</h3><ul>
-        <li>Pago en línea, Nequi o transferencia</li>
+        <li>Pago contra entrega, en línea, Nequi o transferencia</li>
         <li><a href="#" id="pie-ayuda" target="_blank" rel="noopener">Ayuda por WhatsApp</a></li>
         <li><button type="button" class="pie-legal" id="pie-guia">Guía de tallas</button></li>
         <li><button type="button" class="pie-legal" id="pie-antojos">Mis antojos</button></li>
@@ -961,6 +969,10 @@
       <div class="paso-cuerpo">
         <p class="paso-intro">¿A dónde enviamos tu pedido? Usamos estos datos solo para el despacho.</p>
         <div id="campos" class="campos"></div>
+        <fieldset class="selector metodo-pago"><legend><span>¿Cómo quieres pagar?</span></legend>
+          <label class="op-pago"><input type="radio" name="pago" value="contraentrega" checked /><span><strong>Pago contra entrega</strong><small>Pagas en efectivo cuando recibes tu pedido.</small></span></label>
+          <label class="op-pago"><input type="radio" name="pago" value="anticipado" /><span><strong>Pagar ahora</strong><small>Nequi, transferencia o pago en línea.</small></span></label>
+        </fieldset>
         <div class="acepto">
           <input type="checkbox" id="c-acepto" name="acepto" required aria-describedby="e-acepto" />
           <label for="c-acepto">Acepto los <button type="button" class="enlace" data-legal="terminos">Términos y condiciones</button> y autorizo el <button type="button" class="enlace" data-legal="privacidad">tratamiento de mis datos personales</button> para gestionar mi pedido (Ley 1581 de 2012).</label>
@@ -981,7 +993,7 @@
         <div class="fila"><span>Productos</span><span id="p-productos"></span></div>
         <div class="fila"><span>Envío</span><span id="p-envio"></span></div>
         <div class="fila total"><span>Total a pagar</span><span id="p-total"></span></div>
-        <p class="paso-intro">Elige cómo pagar. Despachamos apenas confirmemos el pago.</p>
+        <p class="paso-intro" id="pago-intro">Elige cómo pagar. Despachamos apenas confirmemos el pago.</p>
         <button class="btn btn-primario btn-ancho" id="pagar-linea" type="button" hidden>Pagar en línea (PSE, tarjeta, Nequi)</button>
         <button class="btn btn-secundario btn-ancho" id="pagar-transf" type="button">Pagar por Nequi o transferencia</button>
         <div class="caja-pago" id="caja-pago" hidden>
@@ -1012,6 +1024,16 @@
     const API_PRODUCCION = "";                     // URL pública del servidor de pedidos (carpeta server/). Vacío = pedidos solo por WhatsApp
     const ES_LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname);
     const API_URL = ES_LOCAL ? `http://${location.hostname}:8787` : API_PRODUCCION;
+    // ===== Configuración de venta (editar aquí) =====
+    // Vitrina: true = no se muestra nada sin precio confirmado (el producto sigue en catalogo.json, solo se oculta).
+    const OCULTAR_SIN_PRECIO = true;
+    // Píxeles: vacíos = no se carga nada ni se dispara ningún evento.
+    const PIXEL_META_ID = "";      // ej. "123456789012345"
+    const PIXEL_TIKTOK_ID = "";    // ej. "C1ABCDEF2GHIJK3LMNOP"
+    // Sellos de venta: SOLO con dato real (ventas, stock o curaduría documentada). Ley 1480: nada de escasez inventada.
+    const MAS_VENDIDOS = [];        // ids de producto, ej. ["esc-4226"]
+    const TENDENCIA_TIKTOK = [];    // ids con tendencia comprobada
+    const STOCK_LIMITADO = [];      // ids con pocas unidades reales
     const WOMPI_PUBLIC_KEY = "";                   // pub_prod_... (requiere API_URL para firmar el pago)
     const DEPARTAMENTOS = ["Amazonas", "Antioquia", "Arauca", "Atlántico", "Bogotá D.C.", "Bolívar", "Boyacá", "Caldas", "Caquetá", "Casanare", "Cauca", "Cesar", "Chocó", "Córdoba", "Cundinamarca", "Guainía", "Guaviare", "Huila", "La Guajira", "Magdalena", "Meta", "Nariño", "Norte de Santander", "Putumayo", "Quindío", "Risaralda", "San Andrés y Providencia", "Santander", "Sucre", "Tolima", "Valle del Cauca", "Vaupés", "Vichada"];
     const CAMPOS = [
@@ -1114,6 +1136,47 @@
     // Insignia tipográfica neutra (iniciales en nuestra tipografía, nunca el logo de la marca).
     const monograma = (m) => { const w = String(m).replace(/^Edición\s+/i, "").split(/[\s&'-]+/).filter(Boolean); return (w.length > 1 ? w[0][0] + w[1][0] : w[0]?.slice(0, 2) || "?").toUpperCase(); };
     const neutro = (p) => p.categoria === "Gorras" || p.categoria === "Calzado";
+    // Tipo de prenda para los filtros (Ropa & Tenis por tipo; gorras por colección; el resto por categoría).
+    function tipoDe(p) {
+      const v = verticalDe(p), t = `${p.titulo} ${p.subcategoria || ""}`;
+      if (v === "brim") return (COLECCIONES_GORRA.find((c) => c.re.test(`${p.subcategoria || ""} ${p.titulo}`)) || COLECCIONES_GORRA[3]).nombre;
+      if (v !== "samarian") return p.categoria;
+      if (p.categoria === "Polos" || /\bpolo\b/i.test(t)) return "Camisetas Tipo Polo";
+      if (p.categoria === "Buzos y Chaquetas") return "Chaquetas & Hoodies";
+      if (p.categoria === "Pantalones y Jeans") return "Jeans & Pantalones";
+      if (p.categoria === "Calzado") return "Tenis & Calzado";
+      if (["Bolsos", "Correas"].includes(p.categoria)) return "Accesorios";
+      if (/camisa|bot[oó]n|manga larga|guayabera|lino/i.test(t)) return "Camisas & Botones";
+      return "Camisetas Oversize";
+    }
+    // Píxeles de Meta y TikTok: solo si hay ID configurado. Lleva los UTM de la visita.
+    const UTM = (() => { try { const q = new URLSearchParams(location.search), u = {}; ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach((k) => { if (q.get(k)) u[k] = q.get(k).slice(0, 80); }); if (Object.keys(u).length) sessionStorage.setItem("sj_utm", JSON.stringify(u)); return JSON.parse(sessionStorage.getItem("sj_utm") || "{}"); } catch { return {}; } })();
+    function cargarPixeles() {
+      if (/^\d{6,20}$/.test(PIXEL_META_ID)) {
+        const f = (window.fbq = function () { f.callMethod ? f.callMethod.apply(f, arguments) : f.queue.push(arguments); }); f.push = f; f.loaded = true; f.version = "2.0"; f.queue = []; window._fbq = f;
+        const s = document.createElement("script"); s.async = true; s.src = "https://connect.facebook.net/en_US/fbevents.js"; document.head.append(s);
+        fbq("init", PIXEL_META_ID); fbq("track", "PageView", UTM);
+      }
+      if (/^[A-Z0-9]{10,30}$/.test(PIXEL_TIKTOK_ID)) {
+        const q = []; window.ttq = { _q: q, track: (...a) => q.push(["track", ...a]), page: () => q.push(["page"]) };
+        const s = document.createElement("script"); s.async = true; s.src = `https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=${PIXEL_TIKTOK_ID}&lib=ttq`; document.head.append(s);
+        ttq.page();
+      }
+    }
+    function medir(evento, datos = {}) {
+      const d = { currency: "COP", ...datos, ...UTM };
+      try { if (window.fbq && PIXEL_META_ID) fbq("track", evento, d); } catch { /* sin píxel */ }
+      const tt = { ViewContent: "ViewContent", AddToCart: "AddToCart", InitiateCheckout: "InitiateCheckout", Purchase: "CompletePayment" }[evento];
+      try { if (window.ttq && PIXEL_TIKTOK_ID && tt) ttq.track(tt, d); } catch { /* sin píxel */ }
+    }
+    cargarPixeles();
+    function sellos(p) {
+      const s = [];
+      if (MAS_VENDIDOS.includes(p.id)) s.push("Más vendido");
+      if (TENDENCIA_TIKTOK.includes(p.id)) s.push("Tendencia en TikTok");
+      if (STOCK_LIMITADO.includes(p.id)) s.push("Stock limitado");
+      return s.map((x) => `<span class="sello sello-venta">${x}</span>`).join("");
+    }
     const esCombo = (p) => p.combo === true && conPrecio(p);
     const fotoPrincipal = (p) => p.imagen_modelo_ia || p.imagen_principal;
     const fotosEstudio = (p) => [...new Set([p.imagen_principal, ...(p.galeria || [])].filter(Boolean))];
@@ -1178,7 +1241,7 @@
       // Gorras y calzado: nunca recortados; si la foto no trae fondo liso, van completos sobre gris neutro.
       if (im.closest("[data-neutro]") && !r.liso) { im.dataset.fit = "contain"; im.style.backgroundColor = "#F2F1ED"; }
       // Miniaturas de menos de 300 px: fuera de la galería y de la foto alterna de la tarjeta.
-      if (Math.max(im.naturalWidth, im.naturalHeight) < 300) {
+      if (Math.min(im.naturalWidth, im.naturalHeight) < 400) {
         const g = im.closest(".g-item");
         if (g && g.parentElement.children.length > 1) g.remove();
         else if (im.classList.contains("alt")) { im.parentElement.classList.remove("doble"); im.remove(); }
@@ -1237,13 +1300,16 @@
 
     /* ================= Navegación ================= */
     function pintarNav() {
-      $("#nav-verticales").innerHTML = Object.entries(VERTICALES).map(([k, v]) =>
+      // Casas sin nada a la venta no aparecen (vuelven solas cuando tengan precio).
+      $("#nav-verticales").innerHTML = Object.entries(VERTICALES).filter(([k]) => conVenta(k)).map(([k, v]) =>
         `<a class="vert" href="#${k}" ${k === estado.vertical ? 'aria-current="page"' : ""}>${esc(v.nav)}</a>`).join("");
-      $("#pie-verticales").innerHTML = Object.entries(VERTICALES).filter(([k]) => k !== "todo")
+      $("#pie-verticales").innerHTML = Object.entries(VERTICALES).filter(([k]) => k !== "todo" && conVenta(k))
         .map(([k, v]) => `<li><a href="#${k}">${k === "samarian" ? "Ropa & Tenis" : `${esc(v.nombre)} by Samarian Jelly`}</a></li>`).join("");
     }
+    const conVenta = (k) => k === "todo" || estado.productos.some((p) => verticalDe(p) === k);
     function cambiarVertical(v, conTelon = false) {
       if (!VERTICALES[v]) return;
+      if (!conVenta(v)) v = "todo";
       const aplicar = () => {
         estado.vertical = v; estado.categoria = "Todas"; estado.marca = "Todas";
         document.documentElement.dataset.marca = v;
@@ -1260,7 +1326,7 @@
         `Envíos a toda Colombia · ${cop(ENVIO_BASE)}`,
         `Envío gratis en compras superiores a ${cop(ENVIO_GRATIS_DESDE)}`,
         `${NOMBRE_GORRAS}: 2 gorras ${cop(COMBO[2])} · 3 gorras ${cop(COMBO[3])} con envío gratis`,
-        "Paga en línea, por Nequi o transferencia",
+        "Pago contra entrega en toda Colombia",
         "Cambios y retracto: 5 días hábiles",
         "Guía de tallas en cada prenda",
         "Guarda tus antojos para después",
@@ -1333,13 +1399,21 @@
       if (reduceMov.matches || rot.lista.length < 2) return;
       rot.timer = setInterval(() => { if (rot.visible && !rot.encima && !document.hidden && !$("#ficha").open) pasarRot(1); }, 5500);
     }
+    // La portada solo nombra lo que de verdad está a la venta.
+    function textoPortada() {
+      const nombres = { samarian: "ropa y tenis", brim: "gorras", escarlata: "perfumes", stayfit: "deportivo" };
+      const l = Object.keys(nombres).filter(conVenta).map((k) => nombres[k]);
+      if (!l.length) return VERTICALES.todo.texto;
+      const lista = l.length === 1 ? l[0] : `${l.slice(0, -1).join(", ")} y ${l[l.length - 1]}`;
+      return `${lista.charAt(0).toUpperCase()}${lista.slice(1)} con precio real en pesos, pago contra entrega y envío gratis en combo o en compras superiores a ${cop(ENVIO_GRATIS_DESDE)}.`;
+    }
     function pintarHero() {
       const v = VERTICALES[estado.vertical];
       $("#hero-kicker").textContent = v.kicker;
       $("#hero-titulo").innerHTML = lineasTitulo(v.titulo);
       $("#hero-sub").textContent = estado.vertical === "brim"
         ? `1 gorra ${cop(COMBO[1])}. 2 gorras ${cop(COMBO[2])}. 3 gorras ${cop(COMBO[3])}. En combo, el envío es gratis.`
-        : v.texto;
+        : estado.vertical === "todo" ? textoPortada() : v.texto;
       const portada = estado.vertical === "todo";
       $("#hero-morro").hidden = !portada; $("#hero-gigante").hidden = portada;
       $("#hero-gigante").innerHTML = portada ? "" : letras(v.gigante);
@@ -1697,7 +1771,7 @@
     function pintarFiltros() {
       const base = deVertical();
       const cuenta = (lista, campo) => lista.reduce((m, p) => m.set(p[campo], (m.get(p[campo]) || 0) + 1), new Map());
-      const cats = [...cuenta(base, "categoria")].sort((a, b) => b[1] - a[1]);
+      const cats = [...cuenta(base, "tipo")].sort((a, b) => b[1] - a[1]);
       $("#f-categorias").innerHTML = [["Todas", base.length], ...cats].map(([c, n]) =>
         `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${c === estado.categoria}">${esc(c)}<span>${n}</span></button>`).join("");
       const marcas = [...cuenta(base, "marca")].sort((a, b) => a[0].localeCompare(b[0], "es"));
@@ -1712,7 +1786,7 @@
     function aplicarFiltros() {
       const palabras = normalizar(estado.texto).split(/\s+/).filter(Boolean);
       let lista = deVertical().filter((p) => {
-        if (estado.categoria !== "Todas" && p.categoria !== estado.categoria) return false;
+        if (estado.categoria !== "Todas" && p.tipo !== estado.categoria) return false;
         if (estado.marca !== "Todas" && p.marca !== estado.marca) return false;
         const texto = normalizar(`${p.ref} ${p.marca} ${p.categoria} ${p.subcategoria}`);
         return palabras.every((w) => texto.includes(w));
@@ -1806,7 +1880,7 @@
             ${b ? `<img class="alt" src="${esc(img(b, 700))}" alt="" loading="lazy" decoding="async" crossorigin="anonymous" data-enc width="560" height="700" />` : ""}
           </div>
           ${b ? `<span class="puntos" aria-hidden="true"><i></i><i></i></span>` : ""}
-          ${esCombo(p) ? `<span class="sello">Combo 2x · 3x</span>` : ""}
+          ${esCombo(p) ? `<span class="sello">Combo 2x · 3x</span>` : ""}${sellos(p)}
           <button class="btn-antojo" type="button" data-antojo="${esc(p.id)}" aria-pressed="${esAntojo(p.id)}" aria-label="Guardar ${esc(p.titulo)} en mis antojos">${icono("gota")}</button>
         </div>
         <div class="t-info">
@@ -1846,6 +1920,7 @@
       return "superiores";
     }
     function abrirFicha(p) {
+      medir("ViewContent", { value: p.precio_desde, content_ids: [p.id], content_name: p.titulo, content_type: "product" });
       if (!p) return;
       actual = p; tipoFoto = "estudio"; eleccion = { color: null, talla: null, vid: null }; cantidadCombo = estado.comboPreferido || 2;
       const v = verticalDe(p), nombreV = v === "samarian" ? NOMBRE_TIENDA : `${VERTICALES[v].nombre} by Samarian Jelly`;
@@ -2124,6 +2199,7 @@
     }
 
     function agregar(p, vid) {
+      medir("AddToCart", { value: p.variantes.find((v) => v.id === vid)?.precio_venta || p.precio_desde, content_ids: [p.id], content_name: p.titulo, content_type: "product" });
       const it = carrito.find((x) => x.pid === p.id && x.vid === vid);
       if (it) it.cantidad = Math.min(10, it.cantidad + 1); else carrito.push({ pid: p.id, vid, cantidad: 1 });
       if (pasoActual !== "carrito") irPaso("carrito");
@@ -2192,6 +2268,7 @@
     }
 
     function irPaso(paso) {
+      if (paso === "datos" && pasoActual !== "datos") { const t = totales(); medir("InitiateCheckout", { value: t.total, content_ids: t.ls.map((l) => l.p.id), num_items: t.ls.reduce((s, l) => s + l.cantidad, 0) }); }
       pasoActual = paso;
       for (const p of ["carrito", "datos", "pago"]) $(`#paso-${p}`).hidden = p !== paso;
       $("#pasos").textContent = { carrito: "Paso 1 de 3 · Productos", datos: "Paso 2 de 3 · Datos de envío", pago: "Paso 3 de 3 · Pago" }[paso];
@@ -2343,6 +2420,7 @@
     async function enviarDatos(e) {
       e.preventDefault();
       const cliente = leerCliente(), errores = validarCliente(cliente);
+      const metodoPago = $("#paso-datos").querySelector('input[name="pago"]:checked')?.value === "anticipado" ? "anticipado" : "contraentrega";
       mostrarErrores(errores);
       const acepto = $("#c-acepto");
       $("#e-acepto").textContent = acepto.checked ? "" : "Para continuar, acepta los Términos y autoriza el tratamiento de tus datos.";
@@ -2358,15 +2436,16 @@
         let pedido;
         if (API_URL) {
           // El servidor recalcula precios, combo y envío con el catálogo vigente.
-          const res = await fetch(`${API_URL}/api/pedidos`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ items: carrito.map(({ pid, vid, cantidad }) => ({ pid, vid, cantidad })), cliente, consentimiento: { terminos: true, datos: true, version: LEGAL_VERSION } }) });
+          const res = await fetch(`${API_URL}/api/pedidos`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ items: carrito.map(({ pid, vid, cantidad }) => ({ pid, vid, cantidad })), cliente, consentimiento: { terminos: true, datos: true, version: LEGAL_VERSION }, pago: metodoPago }) });
           const d = await res.json().catch(() => ({}));
           if (!res.ok) throw new Error(d.error || "No pudimos registrar el pedido.");
-          pedido = { id: d.id, subtotal: d.subtotal, ahorro: d.ahorro, envio: d.envio, total: d.total, lineas: textoLineas(t), registrado: true };
+          pedido = { id: d.id, subtotal: d.subtotal, ahorro: d.ahorro, envio: d.envio, total: d.total, lineas: textoLineas(t), registrado: true, pago: metodoPago };
         } else {
-          pedido = { id: `SJ-W${Date.now().toString(36).toUpperCase()}`, subtotal: t.subtotal, ahorro: t.ahorro, envio: t.envio, total: t.total, lineas: textoLineas(t), registrado: false };
+          pedido = { id: `SJ-W${Date.now().toString(36).toUpperCase()}`, subtotal: t.subtotal, ahorro: t.ahorro, envio: t.envio, total: t.total, lineas: textoLineas(t), registrado: false, pago: metodoPago };
         }
         try { sessionStorage.setItem("sj_pedido", JSON.stringify(pedido)); } catch { /* sin almacenamiento */ }
         pedidoActual = { ...pedido, cliente }; // los datos personales solo quedan en memoria
+        medir("Purchase", { value: pedido.total, content_ids: t.ls.map((l) => l.p.id), content_type: "product", num_items: t.ls.reduce((s, l) => s + l.cantidad, 0) });
         carrito = []; guardarCarrito(); pintarCarrito();
         $("#paso-datos").reset();
         irPaso("pago");
@@ -2385,17 +2464,23 @@
       $("#p-total").textContent = cop(p.total);
       $("#caja-total").textContent = cop(p.total);
       $("#caja-ref").textContent = p.id;
-      $("#pagar-linea").hidden = !(WOMPI_PUBLIC_KEY && API_URL && p.registrado);
+      const cod = p.pago === "contraentrega";
+      $("#pago-kicker").textContent = cod ? "Pedido confirmado · Pago contra entrega" : $("#pago-kicker").textContent;
+      $("#pago-intro").textContent = cod ? "Pagas en efectivo cuando recibes. Confírmanos por WhatsApp y despachamos." : "Elige cómo pagar. Despachamos apenas confirmemos el pago.";
+      $("#pagar-transf").hidden = cod; if (cod) $("#caja-pago").hidden = true;
+      $("#pedir-wa").textContent = cod ? "Confirmar mi pedido por WhatsApp" : "Coordinar el pago por WhatsApp";
+      $("#pedir-wa").classList.toggle("btn-primario", cod);
+      $("#pagar-linea").hidden = cod || !(WOMPI_PUBLIC_KEY && API_URL && p.registrado);
     }
 
     function mensajePedido(yaPago) {
       const p = pedidoActual;
       if (!p) return "Hola Samarian Jelly, necesito ayuda con mi pedido.";
-      const inicio = yaPago ? `Hola Samarian Jelly, ya pagué el pedido ${p.id}. Adjunto el comprobante.` : `Hola Samarian Jelly, quiero coordinar el pago del pedido ${p.id}.`;
+      const inicio = yaPago ? `Hola Samarian Jelly, ya pagué el pedido ${p.id}. Adjunto el comprobante.` : p.pago === "contraentrega" ? `Hola Samarian Jelly, confirmo mi pedido ${p.id} con *pago contra entrega*.` : `Hola Samarian Jelly, quiero coordinar el pago del pedido ${p.id}.`;
       const c = p.cliente;
       // Si el pedido no quedó en el servidor, los datos de envío van en el mensaje.
       const datos = !p.registrado && c ? `\n\nEnviar a:\n${c.nombre} · CC ${c.cedula}\nCel. ${c.telefono}\n${c.direccion}${c.referencias ? ` (${c.referencias})` : ""}\n${c.ciudad}, ${c.departamento}` : "";
-      return `${inicio}\n\n${p.lineas}\n• Envío: ${p.envio ? cop(p.envio) : "GRATIS"}\n\n*Total: ${cop(p.total)}*${datos}`;
+      return `${inicio}\n\n${p.lineas}\n• Envío: ${p.envio ? cop(p.envio) : "GRATIS"}\n\n*Total: ${cop(p.total)}*\nPago: ${p.pago === "contraentrega" ? "contra entrega" : "anticipado"}${datos}`;
     }
 
     function terminarPedido() {
@@ -2529,11 +2614,12 @@
     $("#pedir-wa").addEventListener("click", () => window.open(waLink(mensajePedido(false)), "_blank", "noopener"));
     $("#pagar-linea").addEventListener("click", pagarEnLinea);
 
-    const ALIAS = { olaole: "samarian", jalea: "samarian", visaje: "brim", gorras: "brim", luciana: "escarlata", deportiva: "stayfit" }; // enlaces viejos
+    const ALIAS = { ropa: "samarian", olaole: "samarian", jalea: "samarian", visaje: "brim", gorras: "brim", luciana: "escarlata", deportiva: "stayfit" }; // enlaces viejos
     const rutaHash = () => { const h = decodeURIComponent(location.hash.slice(1)); return ALIAS[h] || h; };
     function seguirRuta(conTelon) {
       const h = rutaHash();
       if (h.startsWith("p-")) { const p = estado.porId.get(h.slice(2)); if (p) { if (estado.vertical !== verticalDe(p)) cambiarVertical(verticalDe(p)); abrirFicha(p); } return; }
+      if (h === "combos") { if (!$("#combo").hidden) $("#combo").scrollIntoView(); else { cambiarVertical("brim"); setTimeout(() => $("#combo").scrollIntoView(), 400); } return; }
       if (VERTICALES[h] && h !== estado.vertical) cambiarVertical(h, conTelon);
     }
     window.addEventListener("hashchange", () => seguirRuta(true));
@@ -2567,8 +2653,11 @@
       const g = data.reglas_combo?.gorras;
       if (g) COMBO = { 1: g.unitario, 2: g.pack_2, 3: g.pack_3 };
       const V = { olaole: "samarian", jalea: "samarian", visaje: "brim" };
-      estado.productos = data.productos.filter((p) => Array.isArray(p.variantes) && p.variantes.some((v) => v.disponible) && p.imagen_principal)
+      const vendibles = data.productos.filter((p) => Array.isArray(p.variantes) && p.variantes.some((v) => v.disponible) && p.imagen_principal)
         .map((p) => ({ ...p, vertical: V[p.vertical] || p.vertical, ref: p.titulo, titulo: tituloLimpio(p.titulo), variantes: p.variantes.filter((v) => v.disponible).map((v) => ({ ...v, talla: limpiarTalla(v.talla) })) }));
+      vendibles.forEach((p) => { p.tipo = tipoDe(p); });
+      estado.productos = OCULTAR_SIN_PRECIO ? vendibles.filter((p) => p.precio_confirmado === true && Number.isFinite(p.precio_desde)) : vendibles;
+      estado.ocultos = vendibles.length - estado.productos.length;
       estado.porId = new Map(estado.productos.map((p) => [p.id, p]));
       pintarTicker(); pintarContadorAntojos();
       const inicial = rutaHash();
