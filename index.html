@@ -196,6 +196,42 @@
     .esc-nav { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 14px; }
     .esc-nav button { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; box-shadow: inset 0 0 0 2px #fff5e6; color: #fff5e6; }
     .esc-nav button:hover { background: #fff5e6; color: #0d0706; }
+    /* ===== Hombre | Mujer (Escarlata y Stay Fit) ===== */
+    .genero-switch { display: inline-grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 5px; border-radius: 999px; box-shadow: inset 0 0 0 2px currentColor; }
+    .genero-switch button { min-height: 50px; min-width: 120px; padding: 0 24px; border-radius: 999px; font-family: var(--display); font-weight: 800; font-size: 0.9rem; transition: background-color 300ms var(--ease), color 300ms var(--ease); }
+    .genero-switch button[aria-pressed="true"] { background: var(--esmeralda); color: #fff; }
+    .escenario .genero-switch button[aria-pressed="true"] { background: #fff; color: #0d0706; }
+    .esc-lado { display: grid; gap: 14px; justify-items: start; max-width: 40ch; }
+    .esc-kicker { color: #9fd8bb; transition: color 600ms var(--ease); }
+    .genero-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-bottom: 18px; }
+    .genero-fila .etiqueta { color: var(--gris); }
+    .escenario { transition: background-color 800ms var(--ease), color 800ms var(--ease); }
+    .escenario::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0; transition: opacity 900ms var(--ease);
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cg fill='%237a4a2e'%3E%3Cpath d='M400 0C330 40 300 90 290 160c40-50 70-60 110-60Z'/%3E%3Cpath d='M400 60c-90 10-140 50-170 120 50-40 100-50 170-40Z'/%3E%3Cpath d='M400 130c-70 0-120 30-150 90 45-30 95-35 150-25Z'/%3E%3Cpath d='M380 0c-40 60-50 120-40 190 20-60 40-90 80-120Z'/%3E%3C/g%3E%3C/svg%3E") no-repeat right -40px top -30px / min(520px, 60vw),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'%3E%3Cg fill='%237a4a2e'%3E%3Cpath d='M0 400c60-50 90-110 90-190-30 60-60 80-90 90Z'/%3E%3Cpath d='M0 330c80-20 130-70 150-150-45 50-95 65-150 60Z'/%3E%3Cpath d='M0 260c60-10 100-40 120-100-40 35-80 45-120 40Z'/%3E%3C/g%3E%3C/svg%3E") no-repeat left -30px bottom -20px / min(440px, 50vw);
+      filter: blur(3px); }
+    .escenario[data-modo="mujer"] { background: #FDF6F2; color: #2b1a14; }
+    .escenario[data-modo="mujer"]::after { opacity: 0.13; }
+    .escenario[data-modo="mujer"] .esc-kicker, .escenario[data-modo="mujer"] .esc-info .casa { color: #b4532a; }
+    .escenario[data-modo="mujer"] .esc-cab p:not(.etiqueta), .escenario[data-modo="mujer"] .esc-info .notas-olf { color: #6b4a3c; }
+    .escenario[data-modo="mujer"] .genero-switch button[aria-pressed="true"] { background: #b4532a; color: #fff; }
+    .escenario[data-modo="mujer"] .esc-nav button, .escenario[data-modo="mujer"] .esc-acciones .btn-secundario { color: #2b1a14; box-shadow: inset 0 0 0 2px #2b1a14; }
+    .escenario[data-modo="mujer"] .esc-nav button:hover, .escenario[data-modo="mujer"] .esc-acciones .btn-secundario:hover { background: #2b1a14; color: #FDF6F2; }
+    .escenario[data-modo="mujer"] .btn-miel { background: #b4532a; }
+    .escenario[data-modo="mujer"] .btn-miel:hover { background: #9c4522; }
+    .escenario[data-modo="mujer"] .frasco img { filter: drop-shadow(0 26px 22px rgb(122 74 46 / 0.3)); }
+    .escenario[data-modo="mujer"] .frasco::after { background: rgb(122 74 46 / 0.22); }
+    .escenario[data-modo="mujer"] .frasco img.marco-foto { background: #fff; }
+    /* Stay Fit: atlético sobrio (hombre) o arena perla, salvia y terracota (mujer). Solo en esa casa. */
+    body { transition: background-color 600ms var(--ease); }
+    [data-marca="stayfit"][data-genero="hombre"] { --menta: #E4E3DF; --crema-2: #ECEBE7; }
+    [data-marca="stayfit"][data-genero="mujer"] { --menta: #F3ECE2; --crema: #FAF7F2; --crema-2: #E3E9DF; --linea: #e6dccf; --esmeralda: #B4532A; --esmeralda-2: #9C4522; --relleno: #B4532A; --acento-txt: #9C4522; }
+    /* Ficha: referencia de fit y medidas rápidas */
+    .fit-ref { display: flex; gap: 10px; align-items: center; padding: 12px 14px; border-radius: var(--r-s); background: var(--menta); font-weight: 700; font-size: 0.92rem; }
+    .medidas { margin-top: 14px; }
+    .medidas p { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 6px; }
+    .medidas .tabla { font-size: 0.86rem; }
+    .medidas .tabla th, .medidas .tabla td { padding: 8px 8px; }
     .esc-nav output { min-width: 70px; text-align: center; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.86rem; }
 
     /* ===== Compromisos ===== */
@@ -588,8 +624,11 @@
     <section class="escenario" id="escenario" aria-labelledby="esc-titulo" hidden>
       <div class="envoltura">
         <div class="esc-cab">
-          <div><p class="etiqueta" style="color:#9fd8bb">Escarlata by Samarian Jelly · Escenario</p><h2 id="esc-titulo" style="margin-top:12px">Pasa los frascos,<br />encuentra tu firma.</h2></div>
-          <p>Desliza, usa las flechas o la rueda del ratón. Toca un frasco lateral para traerlo al frente.</p>
+          <div><p class="etiqueta esc-kicker">Escarlata by Samarian Jelly · Escenario</p><h2 id="esc-titulo" style="margin-top:12px">Pasa los frascos,<br />encuentra tu firma.</h2></div>
+          <div class="esc-lado">
+            <div class="genero-switch" role="group" aria-label="Perfumes para"><button type="button" class="sw-genero" data-g="hombre" aria-pressed="true">Hombre</button><button type="button" class="sw-genero" data-g="mujer" aria-pressed="false">Mujer</button></div>
+            <p>Desliza, usa las flechas o la rueda del ratón. Los unisex aparecen en ambos.</p>
+          </div>
         </div>
         <div class="pista-frascos" id="pista-frascos" role="listbox" aria-label="Perfumes Escarlata" tabindex="0"></div>
         <div class="esc-nav">
@@ -625,6 +664,7 @@
 
     <section class="envoltura catalogo" id="catalogo" aria-labelledby="cat-titulo">
       <div class="cat-cab"><h2 id="cat-titulo">Colección</h2><p id="cat-conteo" aria-live="polite"></p></div>
+      <div class="genero-fila" id="genero-cat" hidden><span class="etiqueta">Ver prendas de</span><div class="genero-switch" role="group" aria-label="Prendas para"><button type="button" class="sw-genero" data-g="hombre" aria-pressed="true">Hombre</button><button type="button" class="sw-genero" data-g="mujer" aria-pressed="false">Mujer</button></div></div>
       <div class="marcas-barra" id="f-marcas" role="group" aria-label="Filtrar por marca"></div>
       <div class="filtros">
         <label class="campo">Buscar<input type="search" id="f-texto" placeholder="Ej.: camiseta negra, gorra, perfume" autocomplete="off" /></label>
@@ -702,6 +742,7 @@
         <h2 id="ficha-titulo"></h2>
         <p class="ficha-precio" id="ficha-precio"></p>
         <div id="ficha-selectores"></div>
+        <div id="ficha-fit"></div>
         <button class="btn-guia" id="abrir-guia" type="button"><svg class="ico" aria-hidden="true"><use href="#i-regla"/></svg>Guía de tallas y horma</button>
         <fieldset class="selector combo-sel" id="combo-sel" hidden>
           <legend><span>¿Cuántas gorras?</span><output id="combo-salida"></output></legend>
@@ -871,6 +912,19 @@
     }
     const verticalDe = (p) => p.vertical || (p.categoria === "Gorras" ? "brim" : p.categoria === "Perfumes" ? "escarlata" : CATEGORIAS_DEPORTIVAS.has(p.categoria) ? "stayfit" : "samarian");
     const conPrecio = (p) => p.precio_confirmado === true && Number.isFinite(p.precio_desde);
+    // Hombre | Mujer: solo en Escarlata y Stay Fit; los unisex aparecen en ambos.
+    const generoDe = (p) => p.genero || (/\b(mujer|dama)\b/i.test(p.titulo) ? "mujer" : /\b(hombre|caballero)\b/i.test(p.titulo) ? "hombre" : "unisex");
+    const usaGenero = () => estado.vertical === "escarlata" || estado.vertical === "stayfit";
+    const deGenero = (p) => { const g = generoDe(p); return g === estado.genero || g === "unisex"; };
+    // En modo Mujer el halo mezcla el color del frasco con coral y dorado de atardecer.
+    const haloModo = (h) => estado.genero === "mujer" ? h.split(" ").map(Number).map((v, i) => Math.round(v * 0.4 + [255, 150, 100][i] * 0.6)).join(" ") : h;
+    function cambiarGenero(g) {
+      if (g === estado.genero) return;
+      estado.genero = g; estado.categoria = "Todas"; estado.marca = "Todas"; esc3.activo = 0;
+      document.documentElement.dataset.genero = g;
+      document.querySelectorAll(".sw-genero").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === g)));
+      pintarHero(); pintarEscenario(); pintarFiltros(); aplicarFiltros();
+    }
     const MARCAS_FINALES = ["Edición Samarian Jelly", "Otras casas"];
     // Orden de secciones: más piezas primero; edición propia y "Otras casas" al final.
     // Marcas con productos a la venta primero (en Brim, las gorras con precio no quedan al fondo).
@@ -952,7 +1006,7 @@
     document.addEventListener("load", (e) => { const t = e.target; if (t.tagName === "IMG" && t.hasAttribute("data-enc")) encuadrar(t); }, true);
 
     /* ================= Estado ================= */
-    const estado = { productos: [], porId: new Map(), vertical: "todo", categoria: "Todas", marca: "Todas", orden: "rec", texto: "", filtrados: [], mostrados: 0 };
+    const estado = { productos: [], porId: new Map(), vertical: "todo", genero: "hombre", categoria: "Todas", marca: "Todas", orden: "rec", texto: "", filtrados: [], mostrados: 0 };
 
     async function cargarCatalogo() {
       for (const url of ["catalogo.json", CATALOGO_REMOTO]) {
@@ -1012,6 +1066,8 @@
       const aplicar = () => {
         estado.vertical = v; estado.categoria = "Todas"; estado.marca = "Todas";
         document.documentElement.dataset.marca = v;
+        document.documentElement.dataset.genero = estado.genero;
+        $("#genero-cat").hidden = !usaGenero();
         pintarNav(); pintarHero(); pintarEscenario(); pintarCombo(); pintarFiltros(); aplicarFiltros();
       };
       if (conTelon) telon(VERTICALES[v].gigante, aplicar); else aplicar();
@@ -1034,7 +1090,7 @@
     let heroToken = 0;
     function candidatosHero(v) {
       const casa = v === "todo" ? "samarian" : v; // la portada general muestra ropa con varias fotos
-      const lista = estado.productos.filter((p) => verticalDe(p) === casa);
+      const lista = estado.productos.filter((p) => verticalDe(p) === casa && (!usaGenero() || deGenero(p)));
       const peso = (p) => (p.imagen_modelo_ia ? 8 : 0) + (conPrecio(p) ? 4 : 0) + Math.min(3, (p.galeria || []).length);
       return [...lista].sort((a, b) => peso(b) - peso(a)).slice(0, 24);
     }
@@ -1096,8 +1152,8 @@
     // Quita el fondo liso de estudio rellenando desde los bordes; si el fondo no es liso, se usa la foto con marco.
     function recortarFrasco(u) {
       if (!esc3.recortes.has(u)) esc3.recortes.set(u, (async () => {
-        const im = await cargarImagen(img(u, 700));
-        const s = Math.min(1, 520 / Math.max(im.naturalWidth, im.naturalHeight));
+        const im = await cargarImagen(img(u, 1200));
+        const s = Math.min(1, 900 / Math.max(im.naturalWidth, im.naturalHeight)); // más resolución: frascos nítidos
         const w = Math.round(im.naturalWidth * s), h = Math.round(im.naturalHeight * s);
         const c = document.createElement("canvas"); c.width = w; c.height = h;
         const cx = c.getContext("2d", { willReadFrequently: true }); cx.drawImage(im, 0, 0, w, h);
@@ -1136,7 +1192,8 @@
       const ver = estado.vertical === "escarlata";
       $("#escenario").hidden = !ver;
       if (!ver) return;
-      esc3.lista = estado.productos.filter((p) => verticalDe(p) === "escarlata").slice(0, 40);
+      esc3.lista = deVertical().slice(0, 60);
+      $("#escenario").dataset.modo = estado.genero;
       esc3.activo = Math.min(esc3.activo, Math.max(0, esc3.lista.length - 1));
       $("#pista-frascos").innerHTML = esc3.lista.map((p, i) =>
         `<div class="frasco" data-f="${i}" role="option" aria-selected="false"><button type="button" tabindex="-1" aria-label="${esc(p.titulo)}"><img alt="" draggable="false" /></button></div>`).join("");
@@ -1162,12 +1219,12 @@
           const im = el.querySelector("img");
           if (!im.dataset.cargado) {
             im.dataset.cargado = "1";
-            recortarFrasco(fotoPrincipal(esc3.lista[k])).then((r) => { im.src = r.src; if (r.marco) im.classList.add("marco-foto"); if (k === esc3.activo) $("#escenario").style.setProperty("--halo", r.halo); });
+            recortarFrasco(fotoPrincipal(esc3.lista[k])).then((r) => { im.src = r.src; if (r.marco) im.classList.add("marco-foto"); if (k === esc3.activo) $("#escenario").style.setProperty("--halo", haloModo(r.halo)); });
           }
         }
       });
       const p = esc3.lista[esc3.activo];
-      recortarFrasco(fotoPrincipal(p)).then((r) => { if (esc3.lista[esc3.activo] === p) $("#escenario").style.setProperty("--halo", r.halo); });
+      recortarFrasco(fotoPrincipal(p)).then((r) => { if (esc3.lista[esc3.activo] === p) $("#escenario").style.setProperty("--halo", haloModo(r.halo)); });
       $("#esc-pos").textContent = `${esc3.activo + 1} / ${n}`;
       const notas = Array.isArray(p.notas) ? p.notas.join(" · ") : p.notas;
       $("#esc-info").innerHTML = `<p class="etiqueta casa">${esc(p.marca)}</p><h3>${esc(p.titulo)}</h3>
@@ -1197,7 +1254,7 @@
     })();
 
     /* ================= Filtros y grilla ================= */
-    const deVertical = () => estado.productos.filter((p) => estado.vertical === "todo" || verticalDe(p) === estado.vertical);
+    const deVertical = () => estado.productos.filter((p) => (estado.vertical === "todo" || verticalDe(p) === estado.vertical) && (!usaGenero() || deGenero(p)));
     function pintarFiltros() {
       const base = deVertical();
       const cuenta = (lista, campo) => lista.reduce((m, p) => m.set(p[campo], (m.get(p[campo]) || 0) + 1), new Map());
@@ -1417,6 +1474,23 @@
           `<label class="op"><input type="radio" name="variante" value="${esc(x.id)}" ${unica || x.id === eleccion.vid ? "checked" : ""} /><span>${esc(x.talla)}${sufijo(x)}</span></label>`).join("")}</div></fieldset>`;
       }
       actualizarPrecioFicha();
+      pintarFit();
+    }
+    // Referencia de fit (solo si hay foto real con modelo y sus datos) + medidas rápidas de las tallas de esta prenda.
+    function pintarFit() {
+      const p = actual, cont = $("#ficha-fit"), tipo = tipoGuia(p), r = p.referencia_fit;
+      let html = "";
+      if (r && r.estatura && r.talla) html += `<p class="fit-ref">${icono("regla")}<span>Referencia de fit: ${r.genero === "mujer" ? "la modelo mide" : "el modelo mide"} ${esc(r.estatura)} y usa talla ${esc(r.talla)}.</span></p>`;
+      if (["superiores", "pantalones", "calzado"].includes(tipo)) {
+        const g = GUIAS[tipo], propias = estru.modo === "doble" ? estru.tallas : p.variantes.map((v) => v.talla.toUpperCase());
+        const norm = (t) => String(t).toUpperCase().replace(/^XXL$/, "2XL");
+        const filas = g.filas.filter((f) => propias.some((t) => norm(t) === norm(f[0])));
+        if (filas.length) {
+          const elegida = norm(eleccion.talla || varianteElegida()?.talla || "");
+          html += `<div class="medidas"><p>Medidas de esta prenda (referencia ±2 cm)</p><table class="tabla"><thead><tr>${g.cols.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${filas.map((f) => `<tr class="${norm(f[0]) === elegida ? "marcada" : ""}">${f.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+        }
+      }
+      cont.innerHTML = html;
     }
     function varianteElegida() {
       if (estru.modo === "doble") return (eleccion.color && eleccion.talla ? estru.mapa.get(`${eleccion.color}|${eleccion.talla}`) : null) || null;
@@ -1967,6 +2041,7 @@
     $("#limpiar").addEventListener("click", () => { estado.categoria = "Todas"; estado.marca = "Todas"; estado.texto = ""; $("#f-texto").value = ""; pintarFiltros(); aplicarFiltros(); });
     $("#btn-mas").addEventListener("click", mostrarMas);
 
+    document.addEventListener("click", (e) => { const b = e.target.closest(".sw-genero"); if (b) cambiarGenero(b.dataset.g); });
     $("#tipo-foto").addEventListener("click", (e) => { const b = e.target.closest("[data-tipo]"); if (b && b.dataset.tipo !== tipoFoto) { tipoFoto = b.dataset.tipo; pintarGaleria(); } });
     $("#ficha-selectores").addEventListener("change", (e) => {
       const t = e.target; $("#ficha-error").textContent = "";

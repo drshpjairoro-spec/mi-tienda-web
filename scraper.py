@@ -197,6 +197,32 @@ def clasificar_linea(titulo, categoria, tags=""):
     return "urbano"
 
 
+# Género para los selectores Hombre | Mujer de Escarlata y Stay Fit. Orden: palabra explícita en el nombre,
+# líneas femeninas conocidas, unisex conocidos, líneas masculinas conocidas; lo desconocido queda "unisex".
+_G_HOMBRE_EXPLICITO = re.compile(r"\b(hombre|hombres|caballero|men|man|homme|uomo|him|masculino)\b", re.I)
+_G_MUJER_EXPLICITO = re.compile(r"\b(mujer|mujeres|dama|women|woman|femme|donna|her|femenino)\b", re.I)
+_G_MUJER = re.compile(r"paradoxe|vanilla freak|whipped pleasure|yum boujee|kayali|yara candy|bubble gum|toy 2 pearl|mod vanilla|mallow madness|la bomba|j.?adore|\bfame\b|fakhar rose|cookie crave|coco mademoiselle|bombshell|berry on top|cool girl|miss dior|beach party|kismet|^ralph\b|good girl|la vie est belle|libre\b|\bidole\b|scandal\b|\byara\b(?! negro| zanzibar)", re.I)
+_G_UNISEX = re.compile(r"\btoy 2\b|le labo|santal 33|ombre nomade|ck one|silver mountain|erba pura|amber oud|baccarat|art of universe|untold|fakhar gold", re.I)
+_G_HOMBRE = re.compile(r"most wanted|bleu de chanel|blue de chanel|invictus|million|bad boy|polo blue|\beros\b|club de nuit|\b212\b|stronger with you|phantom|fahrenheit|bottled|blue seduction|black xs|aventus|9pm|baharara|luna rossa|myslf|le male|acqua di gio|sauvage|\basad\b|zanzibar|hawas|odyssey|the one for|ch men|l\.?12\.?12", re.I)
+
+
+def detectar_genero(titulo, subcat="", categoria=""):
+    texto = f"{titulo} {subcat}"
+    h, m = bool(_G_HOMBRE_EXPLICITO.search(texto)), bool(_G_MUJER_EXPLICITO.search(texto))
+    if h != m:
+        return "hombre" if h else "mujer"
+    if h and m:
+        return "unisex"
+    if categoria == "Perfumes":
+        if _G_MUJER.search(titulo):
+            return "mujer"
+        if _G_UNISEX.search(titulo):
+            return "unisex"
+        if _G_HOMBRE.search(titulo):
+            return "hombre"
+    return "unisex"
+
+
 def vertical_de(categoria):
     if categoria == "Gorras":
         return "brim"
@@ -403,7 +429,8 @@ def leer_gorras(cfg):
 
 
 def cargar_medios():
-    """medios_ia.json: {"<id>": {"imagen_modelo_ia": "...", "imagen_recorte_3d": "...", "modelo_glb": "modelos/<slug>.glb"}}"""
+    """medios_ia.json: {"<id>": {"imagen_modelo_ia": "...", "imagen_recorte_3d": "...", "modelo_glb": "modelos/<slug>.glb",
+    "referencia_fit": {"genero": "hombre|mujer", "estatura": "1,82 m", "talla": "L"}}}"""
     ruta = os.path.join(RAIZ, "medios_ia.json")
     if not os.path.exists(ruta):
         return {}
@@ -436,6 +463,7 @@ def separar_privado(productos, medios):
             "subcategoria": p["subcategoria"],
             "linea": p["linea"],
             "vertical": vertical_de(p["categoria"]),
+            "genero": detectar_genero(p["titulo"], p.get("subcategoria", ""), p["categoria"]),
             "combo": p["_combo"],
             "precio_confirmado": confirmado,
             "precio_desde": p["precio_desde"] if confirmado else None,
@@ -443,7 +471,9 @@ def separar_privado(productos, medios):
             "galeria": p["galeria"],
             "imagen_modelo_ia": medio.get("imagen_modelo_ia"),
             "imagen_recorte_3d": medio.get("imagen_recorte_3d"),
-            "modelo_glb": medio.get("modelo_glb"),  # 3D real (.glb) para gorras Brim y perfumes Escarlata
+            "modelo_glb": medio.get("modelo_glb"),
+            # Referencia de fit real de la foto con modelo: {"genero": "hombre", "estatura": "1,82 m", "talla": "L"}
+            "referencia_fit": medio.get("referencia_fit") if medio.get("imagen_modelo_ia") else None,  # 3D real (.glb) para gorras Brim y perfumes Escarlata
             "variantes": [
                 {
                     "id": v["id"],
