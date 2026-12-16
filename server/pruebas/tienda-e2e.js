@@ -170,7 +170,8 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
     ok('17 Foco visible definido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /focus-visible/.test(r.selectorText || '')); } catch { return false; } }));
     ok('18 Respeta movimiento reducido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /prefers-reduced-motion/.test(r.conditionText || r.media?.mediaText || '')); } catch { return false; } }));
     ok('19 Imágenes de producto con texto alternativo', [...document.querySelectorAll('.tarjeta img:not(.alt)')].every(i => i.alt.length > 3));
-    ok('20 Sin 3D falso (no WebGL sobre fotos, sin Three.js)', !document.querySelector('canvas') && ![...document.scripts].some(s => /three/.test(s.src)));
+    // Regla del dueño: WebGL solo en la vitrina Brim (Three.js local, tarjetas planas, foto sin deformar).
+    ok('20 Sin 3D falso (WebGL solo en la vitrina Brim, Three.js local)', [...document.querySelectorAll('canvas')].every(c => c.closest('#brim3d')) && [...document.scripts].filter(s => /three/.test(s.src)).every(s => new URL(s.src).pathname.endsWith('/assets/js/three.min.js')));
     const anchos = todos.filter(e => vis(e) && e.getBoundingClientRect().right > innerWidth + 1 && !e.closest('.ticker, .verticales, .marcas-barra, .chips, .marco.doble, dialog, .cortina, .toast'));
     ok('21 Sin desbordamiento horizontal', document.documentElement.scrollWidth <= innerWidth, anchos.slice(0, 4).map(e => e.tagName + '.' + (e.getAttribute('class') || '') + ' ' + Math.round(e.getBoundingClientRect().right)).join(' | '));
     ok('22 Un solo acento por casa', new Set([...document.querySelectorAll('.kicker b, .vert[aria-current] ')].map(e => getComputedStyle(e).color)).size <= 2);

@@ -43578,9 +43578,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/3a90176cf6d362d0.jpg",
       "galeria": [
         "img/g/3a90176cf6d362d0.jpg"
@@ -43591,7 +43591,7 @@
         {
           "id": "4821",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -43608,9 +43608,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/8a3cdbf7d9298da9.jpg",
       "galeria": [
         "img/g/8a3cdbf7d9298da9.jpg"
@@ -43621,7 +43621,7 @@
         {
           "id": "4990",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -43638,9 +43638,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/9de466fa8ed2bf99.jpg",
       "galeria": [
         "img/g/9de466fa8ed2bf99.jpg"
@@ -43651,7 +43651,7 @@
         {
           "id": "7374",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -43758,9 +43758,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/b5ea988823201b24.jpg",
       "galeria": [
         "img/g/b5ea988823201b24.jpg"
@@ -43771,7 +43771,7 @@
         {
           "id": "6181",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46308,9 +46308,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/139ec689a83b9cd8.jpg",
       "galeria": [
         "img/g/139ec689a83b9cd8.jpg"
@@ -46321,7 +46321,7 @@
         {
           "id": "111",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46338,9 +46338,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/6394ff8cebff8e2c.jpg",
       "galeria": [
         "img/g/6394ff8cebff8e2c.jpg"
@@ -46351,7 +46351,7 @@
         {
           "id": "112",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46368,9 +46368,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/04d2e223c602ac96.jpg",
       "galeria": [
         "img/g/04d2e223c602ac96.jpg"
@@ -46381,7 +46381,7 @@
         {
           "id": "114",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46398,9 +46398,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/bcff1ca1b7c0f0c8.jpg",
       "galeria": [
         "img/g/bcff1ca1b7c0f0c8.jpg"
@@ -46411,7 +46411,7 @@
         {
           "id": "116",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46428,9 +46428,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/88a61b66ad20796e.jpg",
       "galeria": [
         "img/g/88a61b66ad20796e.jpg"
@@ -46441,7 +46441,7 @@
         {
           "id": "117",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46458,9 +46458,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/e3fb2523770f4fcd.jpg",
       "galeria": [
         "img/g/e3fb2523770f4fcd.jpg"
@@ -46471,7 +46471,7 @@
         {
           "id": "118",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46488,9 +46488,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/953db9a294ebba83.jpg",
       "galeria": [
         "img/g/953db9a294ebba83.jpg"
@@ -46501,7 +46501,7 @@
         {
           "id": "119",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46518,9 +46518,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f33f0878a6f88c51.jpg",
       "galeria": [
         "img/g/f33f0878a6f88c51.jpg"
@@ -46531,7 +46531,7 @@
         {
           "id": "120",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46548,9 +46548,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/0bdac00b8e892977.jpg",
       "galeria": [
         "img/g/0bdac00b8e892977.jpg"
@@ -46561,7 +46561,7 @@
         {
           "id": "122",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46578,9 +46578,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/14ac433434eb715a.jpg",
       "galeria": [
         "img/g/14ac433434eb715a.jpg"
@@ -46591,7 +46591,7 @@
         {
           "id": "1413",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46608,9 +46608,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/6d6bd2a2c270bfbb.jpg",
       "galeria": [
         "img/g/6d6bd2a2c270bfbb.jpg"
@@ -46621,7 +46621,7 @@
         {
           "id": "4832",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46638,9 +46638,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/cb2f314bd246dfdf.jpg",
       "galeria": [
         "img/g/cb2f314bd246dfdf.jpg"
@@ -46651,7 +46651,7 @@
         {
           "id": "4833",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46668,9 +46668,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/1fed36d10257c119.jpg",
       "galeria": [
         "img/g/1fed36d10257c119.jpg"
@@ -46681,7 +46681,7 @@
         {
           "id": "4834",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46698,9 +46698,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/7d0a87a4718bad2c.jpg",
       "galeria": [
         "img/g/7d0a87a4718bad2c.jpg"
@@ -46711,7 +46711,7 @@
         {
           "id": "4835",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46728,9 +46728,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/52e0f3d916a7e169.jpg",
       "galeria": [
         "img/g/52e0f3d916a7e169.jpg"
@@ -46741,7 +46741,7 @@
         {
           "id": "7192",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46758,9 +46758,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/2dc45dbaa3924978.jpg",
       "galeria": [
         "img/g/2dc45dbaa3924978.jpg"
@@ -46771,7 +46771,7 @@
         {
           "id": "7201",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46788,9 +46788,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/9ba319789fd6f842.jpg",
       "galeria": [
         "img/g/9ba319789fd6f842.jpg"
@@ -46801,7 +46801,7 @@
         {
           "id": "7202",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46818,9 +46818,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/0a0b449d049dadda.jpg",
       "galeria": [
         "img/g/0a0b449d049dadda.jpg"
@@ -46831,7 +46831,7 @@
         {
           "id": "7203",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46848,9 +46848,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/ba9c95ea8830f146.jpg",
       "galeria": [
         "img/g/ba9c95ea8830f146.jpg"
@@ -46861,7 +46861,7 @@
         {
           "id": "7205",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46878,9 +46878,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/ab74aa8cbf4a24ef.jpg",
       "galeria": [
         "img/g/ab74aa8cbf4a24ef.jpg"
@@ -46891,7 +46891,7 @@
         {
           "id": "7375",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -46908,9 +46908,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/5b4b15655782a674.jpg",
       "galeria": [
         "img/g/5b4b15655782a674.jpg"
@@ -46921,7 +46921,7 @@
         {
           "id": "7376",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47238,9 +47238,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/39f8244308ca3e3a.jpg",
       "galeria": [
         "img/g/39f8244308ca3e3a.jpg"
@@ -47251,7 +47251,7 @@
         {
           "id": "281",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47268,9 +47268,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/dd73494369df72b8.jpg",
       "galeria": [
         "img/g/dd73494369df72b8.jpg"
@@ -47281,7 +47281,7 @@
         {
           "id": "6142",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47298,9 +47298,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/651dbd958c356ccd.jpg",
       "galeria": [
         "img/g/651dbd958c356ccd.jpg"
@@ -47311,7 +47311,7 @@
         {
           "id": "6160",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47328,9 +47328,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/e3e61708fea43969.jpg",
       "galeria": [
         "img/g/e3e61708fea43969.jpg"
@@ -47341,7 +47341,7 @@
         {
           "id": "6162",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47358,9 +47358,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/17269b0c34addb1d.jpg",
       "galeria": [
         "img/g/17269b0c34addb1d.jpg"
@@ -47371,7 +47371,7 @@
         {
           "id": "6141",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47388,9 +47388,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/7240244bc94ea0a6.jpg",
       "galeria": [
         "img/g/7240244bc94ea0a6.jpg"
@@ -47401,7 +47401,7 @@
         {
           "id": "6163",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47538,9 +47538,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/e7908273bfa18689.jpg",
       "galeria": [
         "img/g/e7908273bfa18689.jpg"
@@ -47551,7 +47551,7 @@
         {
           "id": "362",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -47568,9 +47568,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/0d011e045e74485f.jpg",
       "galeria": [
         "img/g/0d011e045e74485f.jpg"
@@ -47581,7 +47581,7 @@
         {
           "id": "6534",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49368,9 +49368,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/6991fc11c689d96b.jpg",
       "galeria": [
         "img/g/6991fc11c689d96b.jpg"
@@ -49381,7 +49381,7 @@
         {
           "id": "411",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49428,9 +49428,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/3823ab00cddfd971.jpg",
       "galeria": [
         "img/g/3823ab00cddfd971.jpg"
@@ -49441,7 +49441,7 @@
         {
           "id": "6864",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49458,9 +49458,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/a08db5d4525d3536.jpg",
       "galeria": [
         "img/g/a08db5d4525d3536.jpg"
@@ -49471,7 +49471,7 @@
         {
           "id": "6941",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49488,9 +49488,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/2924109c2a95a06e.jpg",
       "galeria": [
         "img/g/2924109c2a95a06e.jpg"
@@ -49501,7 +49501,7 @@
         {
           "id": "6942",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49518,9 +49518,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/9670a35363e6498a.jpg",
       "galeria": [
         "img/g/9670a35363e6498a.jpg"
@@ -49531,7 +49531,7 @@
         {
           "id": "7223",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49548,9 +49548,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/d7e580636f693e03.jpg",
       "galeria": [
         "img/g/d7e580636f693e03.jpg"
@@ -49561,7 +49561,7 @@
         {
           "id": "7371",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49578,9 +49578,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/889b72c76a4187d4.jpg",
       "galeria": [
         "img/g/889b72c76a4187d4.jpg"
@@ -49591,7 +49591,7 @@
         {
           "id": "7372",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49668,9 +49668,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/bcf4419281338a68.jpg",
       "galeria": [
         "img/g/bcf4419281338a68.jpg"
@@ -49681,7 +49681,7 @@
         {
           "id": "6846",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49698,9 +49698,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/c826465845a8e79e.jpg",
       "galeria": [
         "img/g/c826465845a8e79e.jpg"
@@ -49711,7 +49711,7 @@
         {
           "id": "6848",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49728,9 +49728,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/01366a0a6a113ceb.jpg",
       "galeria": [
         "img/g/01366a0a6a113ceb.jpg"
@@ -49741,7 +49741,7 @@
         {
           "id": "7240",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49758,9 +49758,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/ae581a9c6d0d04d9.jpg",
       "galeria": [
         "img/g/ae581a9c6d0d04d9.jpg"
@@ -49771,7 +49771,7 @@
         {
           "id": "7241",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49788,9 +49788,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f3abf31ee994d355.jpg",
       "galeria": [
         "img/g/f3abf31ee994d355.jpg"
@@ -49801,7 +49801,7 @@
         {
           "id": "7242",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49818,9 +49818,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f4dd6a7419f8799f.jpg",
       "galeria": [
         "img/g/f4dd6a7419f8799f.jpg"
@@ -49831,7 +49831,7 @@
         {
           "id": "7243",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49848,9 +49848,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/9e374144c5cd48c7.jpg",
       "galeria": [
         "img/g/9e374144c5cd48c7.jpg"
@@ -49861,7 +49861,7 @@
         {
           "id": "7244",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49878,9 +49878,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/de47e564149bcb3b.jpg",
       "galeria": [
         "img/g/de47e564149bcb3b.jpg"
@@ -49891,7 +49891,7 @@
         {
           "id": "7245",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49908,9 +49908,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/576fa8e3f7965c0c.jpg",
       "galeria": [
         "img/g/576fa8e3f7965c0c.jpg"
@@ -49921,7 +49921,7 @@
         {
           "id": "7246",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49938,9 +49938,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/1b41b1226584f2b7.jpg",
       "galeria": [
         "img/g/1b41b1226584f2b7.jpg"
@@ -49951,7 +49951,7 @@
         {
           "id": "5076",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49968,9 +49968,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/502e9cbe8c5109f8.jpg",
       "galeria": [
         "img/g/502e9cbe8c5109f8.jpg"
@@ -49981,7 +49981,7 @@
         {
           "id": "5841",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -49998,9 +49998,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f9691e29e6825c09.jpg",
       "galeria": [
         "img/g/f9691e29e6825c09.jpg"
@@ -50011,7 +50011,7 @@
         {
           "id": "6437",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50028,9 +50028,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/5fd990f48e88b0b6.jpg",
       "galeria": [
         "img/g/5fd990f48e88b0b6.jpg"
@@ -50041,7 +50041,7 @@
         {
           "id": "6440",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50058,9 +50058,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/bcf9c9144210dcd0.jpg",
       "galeria": [
         "img/g/bcf9c9144210dcd0.jpg"
@@ -50071,7 +50071,7 @@
         {
           "id": "6441",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50088,9 +50088,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/084e0540023b713e.jpg",
       "galeria": [
         "img/g/084e0540023b713e.jpg"
@@ -50101,7 +50101,7 @@
         {
           "id": "6442",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50118,9 +50118,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/a8cf02d673413fce.jpg",
       "galeria": [
         "img/g/a8cf02d673413fce.jpg"
@@ -50131,7 +50131,7 @@
         {
           "id": "6550",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50148,9 +50148,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/74c658f58f26fc05.jpg",
       "galeria": [
         "img/g/74c658f58f26fc05.jpg"
@@ -50161,7 +50161,7 @@
         {
           "id": "6551",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50178,9 +50178,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/fe1872d7dcfd1065.jpg",
       "galeria": [
         "img/g/fe1872d7dcfd1065.jpg"
@@ -50191,7 +50191,7 @@
         {
           "id": "6552",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50208,9 +50208,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f0317c61325694cf.jpg",
       "galeria": [
         "img/g/f0317c61325694cf.jpg"
@@ -50221,7 +50221,7 @@
         {
           "id": "6911",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50238,9 +50238,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f542945abf17d4b8.jpg",
       "galeria": [
         "img/g/f542945abf17d4b8.jpg"
@@ -50251,7 +50251,7 @@
         {
           "id": "6912",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50268,9 +50268,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/d049aed138bbeae4.jpg",
       "galeria": [
         "img/g/d049aed138bbeae4.jpg"
@@ -50281,7 +50281,7 @@
         {
           "id": "6913",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50298,9 +50298,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/a030b5ee3a9f464c.jpg",
       "galeria": [
         "img/g/a030b5ee3a9f464c.jpg"
@@ -50311,7 +50311,7 @@
         {
           "id": "6914",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50328,9 +50328,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/3522e7d640b4565c.jpg",
       "galeria": [
         "img/g/3522e7d640b4565c.jpg"
@@ -50341,7 +50341,7 @@
         {
           "id": "6918",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50358,9 +50358,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/85df0a7f05dd48a6.jpg",
       "galeria": [
         "img/g/85df0a7f05dd48a6.jpg"
@@ -50371,7 +50371,7 @@
         {
           "id": "1081",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50388,9 +50388,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/c16aa64700190e33.jpg",
       "galeria": [
         "img/g/c16aa64700190e33.jpg"
@@ -50401,7 +50401,7 @@
         {
           "id": "498",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50448,9 +50448,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f1199f9fc7ffdeac.jpg",
       "galeria": [
         "img/g/f1199f9fc7ffdeac.jpg"
@@ -50461,7 +50461,7 @@
         {
           "id": "5578",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50478,9 +50478,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/e66de17ca554f6c6.jpg",
       "galeria": [
         "img/g/e66de17ca554f6c6.jpg"
@@ -50491,7 +50491,7 @@
         {
           "id": "4717",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50508,9 +50508,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/a15ed12513adee2a.jpg",
       "galeria": [
         "img/g/a15ed12513adee2a.jpg"
@@ -50521,7 +50521,7 @@
         {
           "id": "6641",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50538,9 +50538,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/9e7d7e8f129c7907.jpg",
       "galeria": [
         "img/g/9e7d7e8f129c7907.jpg"
@@ -50551,7 +50551,7 @@
         {
           "id": "6642",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50568,9 +50568,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/d7e591dfbaad9a21.jpg",
       "galeria": [
         "img/g/d7e591dfbaad9a21.jpg"
@@ -50581,7 +50581,7 @@
         {
           "id": "6643",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50598,9 +50598,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/5ab4f811b3942c29.jpg",
       "galeria": [
         "img/g/5ab4f811b3942c29.jpg"
@@ -50611,7 +50611,7 @@
         {
           "id": "6645",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50628,9 +50628,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/77c768bdb71a19aa.jpg",
       "galeria": [
         "img/g/77c768bdb71a19aa.jpg"
@@ -50641,7 +50641,7 @@
         {
           "id": "6646",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50658,9 +50658,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/c08d0ae7c42724f1.jpg",
       "galeria": [
         "img/g/c08d0ae7c42724f1.jpg"
@@ -50671,7 +50671,7 @@
         {
           "id": "6647",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50688,9 +50688,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/2c694c4bd0ad54f5.jpg",
       "galeria": [
         "img/g/2c694c4bd0ad54f5.jpg"
@@ -50701,7 +50701,7 @@
         {
           "id": "6648",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50718,9 +50718,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/bc4057544cf58fc9.jpg",
       "galeria": [
         "img/g/bc4057544cf58fc9.jpg"
@@ -50731,7 +50731,7 @@
         {
           "id": "6649",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50748,9 +50748,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/66f96fb97f26c9d3.jpg",
       "galeria": [
         "img/g/66f96fb97f26c9d3.jpg"
@@ -50761,7 +50761,7 @@
         {
           "id": "6650",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50778,9 +50778,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/0b61b2cb76736b98.jpg",
       "galeria": [
         "img/g/0b61b2cb76736b98.jpg"
@@ -50791,7 +50791,7 @@
         {
           "id": "579",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50808,9 +50808,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/6673b0d10926aa94.jpg",
       "galeria": [
         "img/g/6673b0d10926aa94.jpg"
@@ -50821,7 +50821,7 @@
         {
           "id": "580",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50838,9 +50838,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/83abf96d41c0b994.jpg",
       "galeria": [
         "img/g/83abf96d41c0b994.jpg"
@@ -50851,7 +50851,7 @@
         {
           "id": "2543",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50868,9 +50868,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/f7812a4b22510707.jpg",
       "galeria": [
         "img/g/f7812a4b22510707.jpg"
@@ -50881,7 +50881,7 @@
         {
           "id": "4988",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50898,9 +50898,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/24237ee777e78440.jpg",
       "galeria": [
         "img/g/24237ee777e78440.jpg"
@@ -50911,7 +50911,7 @@
         {
           "id": "5873",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50928,9 +50928,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/6286a5442fcd2416.jpg",
       "galeria": [
         "img/g/6286a5442fcd2416.jpg"
@@ -50941,7 +50941,7 @@
         {
           "id": "6505",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],
@@ -50958,9 +50958,9 @@
       "linea": "urbano",
       "vertical": "brim",
       "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
+      "combo": false,
+      "precio_confirmado": false,
+      "precio_desde": null,
       "imagen_principal": "img/g/c11f7e24b7d3bf9c.jpg",
       "galeria": [
         "img/g/c11f7e24b7d3bf9c.jpg"
@@ -50971,7 +50971,7 @@
         {
           "id": "6923",
           "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
+          "precio_venta": null,
           "disponible": true
         }
       ],

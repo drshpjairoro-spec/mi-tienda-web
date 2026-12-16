@@ -109,6 +109,17 @@ MARCAS_SOLO_GORRAS = [
 MARCA_PROPIA = "Edición Samarian Jelly"
 
 
+def _cargar_exclusiones():
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "exclusiones.json"), encoding="utf-8") as f:
+            return set(json.load(f).get("gorras_marca_terceros", []))
+    except (OSError, ValueError):
+        return set()
+
+
+GORRAS_EXCLUIDAS = _cargar_exclusiones()
+
+
 def _patron_marca(clave):
     partes = [re.escape(p) for p in clave.lower().split()]
     return re.compile(r"(?<![\w&'])" + r"[\s\-]*".join(partes) + r"(?![\w&'])", re.I)
@@ -409,7 +420,9 @@ def leer_gorras(cfg):
                 marca = detectar_marca(nombre_raw, nom_seccion, nom_cat_limpio, "Gorras")
                 # Política: sin precio ni combo para gorras con marcas registradas de terceros (no originales).
                 # Las "importadas" traen logos de equipos y ligas: también quedan fuera de la venta.
-                propia = marca == MARCA_PROPIA and not re.search(r"importad", nombre_raw, re.I)
+                # exclusiones.json: gorras revisadas a ojo con logos o escudos de ligas, clubes o marcas.
+                propia = (marca == MARCA_PROPIA and not re.search(r"importad", f"{nombre_raw} {nom_seccion} {nom_cat_limpio}", re.I)
+                          and f"esc-{pid}" not in GORRAS_EXCLUIDAS)
                 items.append({
                     "id": f"esc-{pid}",
                     "marca": marca,

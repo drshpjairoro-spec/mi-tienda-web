@@ -459,6 +459,7 @@ function archivoTienda(p) {
   if (p === "/" || p === "/index.html") return ["index.html", "text/html; charset=utf-8"];
   if (p === "/catalogo.json") return ["catalogo.json", "application/json; charset=utf-8"];
   if (/^\/img\/g\/[a-f0-9]{16}\.jpg$/.test(p)) return [p.slice(1), "image/jpeg"];
+  if (p === "/assets/js/three.min.js") return ["assets/js/three.min.js", "text/javascript; charset=utf-8"]; // Three.js r149 (MIT), vitrina 3D de gorras
   return null;
 }
 async function servirTienda(res, [archivo, tipo]) {

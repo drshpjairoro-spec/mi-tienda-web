@@ -152,9 +152,9 @@
     .sello-casa { flex: none; display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border-radius: 999px; background: var(--esmeralda); color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
     @media (max-width: 979px) { .hero-foto-2 { display: none; } .hero-foto, .hero-fig figcaption { grid-column: 1 / -1; } .hero-foto { transform: rotate(1deg); } }
     /* ===== Portada: El Morro de Santa Marta + tarro grande ===== */
-    .morro { position: relative; margin-top: clamp(18px, 3vw, 36px); height: clamp(170px, 24vw, 300px); }
+    .morro { position: relative; width: 100%; margin-top: clamp(18px, 3vw, 36px); height: clamp(170px, 24vw, 300px); }
     .morro[hidden] { display: none; }
-    .morro-escena { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: var(--r) var(--r) 0 0; }
+    .morro-escena { position: absolute; inset: 0; width: 100%; height: 100%; }
     .morro .ola { animation: ola 9s linear infinite; will-change: transform; }
     .morro .ola-2 { animation-duration: 13s; animation-direction: reverse; }
     @keyframes ola { from { transform: translateX(0); } to { transform: translateX(-120px); } }
@@ -162,6 +162,12 @@
     @keyframes faro { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
     .tarro.tarro-grande { position: absolute; right: clamp(8px, 5vw, 72px); bottom: 6%; width: auto; height: 118%; overflow: visible; filter: none; }
     .tarro-grande .t-remover { transform-box: view-box; transform-origin: 36px 26px; animation: remover 7s ease-in-out infinite; }
+    /* Iconos genéricos (corona, laurel, frasco, gorra) flotando en espiral dentro de la jalea */
+    .tarro .t-ico { transform-box: fill-box; transform-origin: 50% 50%; animation: espiral 9s linear infinite; }
+    .tarro .t-ico:nth-of-type(2) { animation-delay: -2.2s; animation-duration: 11s; }
+    .tarro .t-ico:nth-of-type(3) { animation-delay: -4.5s; animation-duration: 10s; }
+    .tarro .t-ico:nth-of-type(4) { animation-delay: -6.7s; animation-duration: 12s; }
+    @keyframes espiral { 0% { transform: translate(-3px, 5px) rotate(0deg); } 25% { transform: translate(3px, 1px) rotate(90deg); } 50% { transform: translate(-2px, -3px) rotate(180deg); } 75% { transform: translate(3px, -1px) rotate(270deg); } 100% { transform: translate(-3px, 5px) rotate(360deg); } }
     @keyframes remover { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
     .tarro-grande .t-brillo { animation: brillo 6s ease-in-out infinite; }
     @keyframes brillo { 0%, 60% { transform: translateX(-40px); } 85%, 100% { transform: translateX(46px); } }
@@ -182,6 +188,35 @@
     .hero .gigante { margin-top: clamp(20px, 3vw, 40px); }
     .goteo { display: block; width: 100%; height: clamp(36px, 6vw, 80px); color: var(--menta); margin-bottom: -1px; transition: color 400ms var(--ease); }
     .goteo path { fill: currentColor; }
+
+    /* ===== Vitrina 3D Brim ===== */
+    .brim3d { position: relative; background: #0B2419; color: #F8F7F4; padding: clamp(40px, 6vw, 80px) 0 clamp(36px, 5vw, 60px); overflow: hidden; }
+    .brim3d .esc-cab p { color: #cfe6da; }
+    .brim3d .etiqueta { color: #9fd8bb; }
+    .b3-lienzo { position: relative; height: clamp(360px, 46vw, 560px); margin-top: 16px; touch-action: pan-y; cursor: grab; user-select: none; }
+    .b3-lienzo:active { cursor: grabbing; }
+    .b3-lienzo:focus-visible { outline: 3px solid #9fd8bb; outline-offset: 4px; border-radius: var(--r); }
+    #b3-canvas { display: block; width: 100%; height: 100%; }
+    .b3-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .chip-b3 { min-height: 44px; padding: 0 16px; border-radius: 999px; font-weight: 800; font-size: 0.86rem; color: #F8F7F4; box-shadow: inset 0 0 0 1.5px #9fd8bb; }
+    .chip-b3 span { opacity: 0.75; font-variant-numeric: tabular-nums; }
+    .chip-b3[aria-pressed="true"], .chip-b3:hover { background: #F8F7F4; color: #0B2419; }
+    .b3-nav { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 6px; }
+    .b3-nav button { min-width: 52px; height: 52px; border-radius: 999px; display: inline-grid; place-items: center; padding: 0 16px; color: #F8F7F4; box-shadow: inset 0 0 0 2px #F8F7F4; font-weight: 800; }
+    .b3-nav button:hover { background: #F8F7F4; color: #0B2419; }
+    .b3-nav output { min-width: 70px; text-align: center; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.86rem; }
+    .b3-info { display: grid; gap: 12px; justify-items: center; text-align: center; margin-top: 16px; min-height: 200px; }
+    .b3-info h3 { font-family: var(--display); font-weight: 800; font-size: clamp(1.3rem, 2.6vw, 2rem); letter-spacing: -0.03em; line-height: 1.05; max-width: 24ch; }
+    .b3-precio { font-family: var(--display); font-weight: 900; font-size: 1.4rem; font-variant-numeric: tabular-nums; }
+    .b3-sub { color: #cfe6da; font-size: 0.92rem; }
+    .b3-combo { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+    .b3-combo button { min-height: 46px; padding: 0 18px; border-radius: 999px; font-weight: 800; font-size: 0.88rem; color: #F8F7F4; box-shadow: inset 0 0 0 2px #9fd8bb; }
+    .b3-combo button[aria-pressed="true"] { background: #9fd8bb; color: #0B2419; }
+    .b3-acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .brim3d .btn-primario { background: #F8F7F4; color: #0B2419; }
+    .brim3d .btn-primario:hover { box-shadow: 0 0 0 4px #9fd8bb; }
+    .brim3d .btn-secundario { color: #F8F7F4; box-shadow: inset 0 0 0 2px #F8F7F4; }
+    .brim3d .btn-secundario:hover { background: #F8F7F4; color: #0B2419; }
 
     /* ===== Packs Brim ===== */
     .combo { padding-top: clamp(48px, 7vw, 96px); padding-bottom: clamp(48px, 7vw, 96px); }
@@ -616,7 +651,7 @@
     <div class="envoltura cab-fila">
       <a href="#todo" class="logo" aria-label="Samarian Jelly, inicio">
         <svg class="tarro" viewBox="0 0 64 72" aria-hidden="true">
-          <defs><clipPath id="tarro-dentro"><path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z"/></clipPath></defs>
+          <defs><filter id="jb-h"><feGaussianBlur stdDeviation="0.5"/></filter><clipPath id="tarro-dentro"><path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z"/></clipPath></defs>
           <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="#E8F3EE"/>
           <g class="t-cuchara">
             <rect x="34.6" y="-34" width="2.8" height="46" rx="1.4" fill="#8f6136"/>
@@ -628,6 +663,7 @@
           <g clip-path="url(#tarro-dentro)">
             <rect x="10" y="40" width="44" height="32" fill="#0F5132" opacity="0.86"/>
             <rect x="10" y="40" width="44" height="3" fill="#2a8a5e" opacity="0.9"/>
+            <g filter="url(#jb-h)" fill="#A7F3D0" opacity="0.38"><path class="t-ico" d="M19 52l1-4 1.6 2.4 1.6-2.6 1.6 2.6 1.6-2.4 1 4Z"/><path class="t-ico" d="M40 47c-2 1.6-2.6 4-1.6 6.4M40 47c2 1.6 2.6 4 1.6 6.4M38.8 49.4l-1.2-.6m1 2.6-1.3-.2m4.5-1.8 1.2-.6m-1 2.6 1.3-.2" stroke="#A7F3D0" stroke-width=".8" fill="none"/><path class="t-ico" d="M29 57h1.6v1.2h1.2v4.4h-4v-4.4h1.2Z"/><path class="t-ico" d="M42 61.5c0-2.6 1.8-4 3.8-4s3.6 1.4 3.6 4Zm7.4 0h2.4v.9h-2.4Z"/></g>
             <circle class="t-burbuja" cx="22" cy="60" r="1.3" fill="#E8F3EE"/>
             <circle class="t-burbuja" cx="29" cy="63" r="0.9" fill="#E8F3EE"/>
             <circle class="t-burbuja" cx="44" cy="61" r="1.1" fill="#E8F3EE"/>
@@ -671,49 +707,51 @@
         </figure>
       </div>
       <div class="envoltura"><p class="gigante" id="hero-gigante" aria-hidden="true"></p>
-        <div class="morro" id="hero-morro" hidden>
-          <svg class="morro-escena" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" role="img" aria-label="El Morro de Santa Marta con su faro sobre el mar Caribe">
-            <path d="M0 170 70 140l60 14 70-44 60 26 90-58 80 46 70-22 80 40 90-30 70 24 80-48 90 52 80-20 70 26 60-30 80 34 50-14v84H0Z" fill="#C9E3D4"/>
-            <circle cx="250" cy="74" r="38" fill="#F8F7F4"/>
-            <rect y="176" width="1200" height="84" fill="#146C43"/>
-            <path d="M560 182c30-10 52-42 78-66 12-11 18-30 36-36 20-7 34 4 44 16 30 34 74 58 120 84 14 2 20 2 30 2Z" fill="#0F5132"/>
-            <path d="M612 158c18-6 30-22 44-34m50-28c16 12 30 30 52 44" stroke="#0b3d26" stroke-width="4" fill="none" stroke-linecap="round"/>
-            <rect x="676" y="40" width="12" height="42" fill="#F8F7F4"/>
-            <rect x="676" y="54" width="12" height="6" fill="#111"/>
-            <rect x="672" y="30" width="20" height="11" rx="2" fill="#111"/>
-            <path d="M670 30h24l-12-10Z" fill="#111"/>
-            <circle class="faro-luz" cx="682" cy="35" r="9" fill="#E8F3EE"/>
-            <path d="M600 196h160M640 212h90" stroke="#0F5132" stroke-width="5" stroke-linecap="round" opacity=".6"/>
-            <g class="ola"><path d="M-20 206q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#E8F3EE" stroke-width="3" fill="none" opacity=".7"/></g>
-            <g class="ola ola-2"><path d="M-140 236q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#F8F7F4" stroke-width="3" fill="none" opacity=".5"/></g>
-          </svg>
-          <svg class="tarro tarro-grande" viewBox="0 -34 64 106" aria-hidden="true">
-            <defs><clipPath id="tarro-dentro-g"><path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z"/></clipPath></defs>
-            <ellipse cx="32" cy="69" rx="24" ry="2.6" fill="#0b3d26" opacity=".35"/>
-            <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="#E8F3EE"/>
-            <g class="t-remover"><g class="t-cuchara">
-              <rect x="34.6" y="-34" width="2.8" height="46" rx="1.4" fill="#8f6136"/>
-              <ellipse cx="36" cy="16" rx="5.2" ry="6.6" fill="#c08b55"/>
-              <path d="M31.4 12.6h9.2M30.9 16h10.2M31.4 19.4h9.2" stroke="#7d5128" stroke-width="1.2" stroke-linecap="round"/>
-              <circle cx="36" cy="23.2" r="1.6" fill="#c08b55"/>
-            </g></g>
-            <rect class="t-hilo" x="35.3" y="24.4" width="1.4" height="16" rx="0.7" fill="#198754"/>
-            <g clip-path="url(#tarro-dentro-g)">
-              <rect x="10" y="40" width="44" height="32" fill="#0F5132" opacity="0.86"/>
-              <rect x="10" y="40" width="44" height="3" fill="#2a8a5e" opacity="0.9"/>
-              <circle class="t-burbuja" cx="22" cy="60" r="1.3" fill="#E8F3EE"/>
-              <circle class="t-burbuja" cx="29" cy="63" r="0.9" fill="#E8F3EE"/>
-              <circle class="t-burbuja" cx="44" cy="61" r="1.1" fill="#E8F3EE"/>
-              <ellipse class="t-onda" cx="36" cy="40.8" rx="5" ry="1.3" fill="none" stroke="#E8F3EE" stroke-width="0.9"/>
-              <path class="t-brillo" d="M20 30h5l-9 40h-5Z" fill="#fff" opacity=".35"/>
-            </g>
-            <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="none" stroke="#111" stroke-width="1.6"/>
-            <rect x="12" y="25.5" width="40" height="6" rx="3" fill="#F8F7F4" stroke="#111" stroke-width="1.6"/>
-            <path d="M19.5 37v18" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
-            <path d="M19.5 59v2" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
-          </svg>
-        </div>
       </div>
+      <div class="morro" id="hero-morro" hidden>
+        <svg class="morro-escena" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMax slice" role="img" aria-label="El Morro de Santa Marta con su faro sobre el mar Caribe">
+          <path d="M0 170 70 140l60 14 70-44 60 26 90-58 80 46 70-22 80 40 90-30 70 24 80-48 90 52 80-20 70 26 60-30 80 34 50-14v84H0Z" fill="#C9E3D4"/>
+          <circle cx="250" cy="74" r="38" fill="#F8F7F4"/>
+          <rect y="176" width="1200" height="84" fill="#146C43"/>
+          <path d="M560 182c30-10 52-42 78-66 12-11 18-30 36-36 20-7 34 4 44 16 30 34 74 58 120 84 14 2 20 2 30 2Z" fill="#0F5132"/>
+          <path d="M612 158c18-6 30-22 44-34m50-28c16 12 30 30 52 44" stroke="#0b3d26" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <rect x="676" y="40" width="12" height="42" fill="#F8F7F4"/>
+          <rect x="676" y="54" width="12" height="6" fill="#111"/>
+          <rect x="672" y="30" width="20" height="11" rx="2" fill="#111"/>
+          <path d="M670 30h24l-12-10Z" fill="#111"/>
+          <circle class="faro-luz" cx="682" cy="35" r="9" fill="#E8F3EE"/>
+          <path d="M600 196h160M640 212h90" stroke="#0F5132" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+          <g class="ola"><path d="M-20 206q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#E8F3EE" stroke-width="3" fill="none" opacity=".7"/></g>
+          <g class="ola ola-2"><path d="M-140 236q30-12 60 0t60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0 60 0" stroke="#F8F7F4" stroke-width="3" fill="none" opacity=".5"/></g>
+        </svg>
+        <svg class="tarro tarro-grande" viewBox="0 -34 64 106" aria-hidden="true">
+          <defs><filter id="jb-g"><feGaussianBlur stdDeviation="0.5"/></filter><clipPath id="tarro-dentro-g"><path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z"/></clipPath></defs>
+          <ellipse cx="32" cy="69" rx="24" ry="2.6" fill="#0b3d26" opacity=".35"/>
+          <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="#E8F3EE"/>
+          <g class="t-remover"><g class="t-cuchara">
+            <rect x="34.6" y="-34" width="2.8" height="46" rx="1.4" fill="#8f6136"/>
+            <ellipse cx="36" cy="16" rx="5.2" ry="6.6" fill="#c08b55"/>
+            <path d="M31.4 12.6h9.2M30.9 16h10.2M31.4 19.4h9.2" stroke="#7d5128" stroke-width="1.2" stroke-linecap="round"/>
+            <circle cx="36" cy="23.2" r="1.6" fill="#c08b55"/>
+          </g></g>
+          <rect class="t-hilo" x="35.3" y="24.4" width="1.4" height="16" rx="0.7" fill="#198754"/>
+          <g clip-path="url(#tarro-dentro-g)">
+            <rect x="10" y="40" width="44" height="32" fill="#0F5132" opacity="0.86"/>
+            <rect x="10" y="40" width="44" height="3" fill="#2a8a5e" opacity="0.9"/>
+            <g filter="url(#jb-g)" fill="#A7F3D0" opacity="0.38"><path class="t-ico" d="M19 52l1-4 1.6 2.4 1.6-2.6 1.6 2.6 1.6-2.4 1 4Z"/><path class="t-ico" d="M40 47c-2 1.6-2.6 4-1.6 6.4M40 47c2 1.6 2.6 4 1.6 6.4M38.8 49.4l-1.2-.6m1 2.6-1.3-.2m4.5-1.8 1.2-.6m-1 2.6 1.3-.2" stroke="#A7F3D0" stroke-width=".8" fill="none"/><path class="t-ico" d="M29 57h1.6v1.2h1.2v4.4h-4v-4.4h1.2Z"/><path class="t-ico" d="M42 61.5c0-2.6 1.8-4 3.8-4s3.6 1.4 3.6 4Zm7.4 0h2.4v.9h-2.4Z"/></g>
+            <circle class="t-burbuja" cx="22" cy="60" r="1.3" fill="#E8F3EE"/>
+            <circle class="t-burbuja" cx="29" cy="63" r="0.9" fill="#E8F3EE"/>
+            <circle class="t-burbuja" cx="44" cy="61" r="1.1" fill="#E8F3EE"/>
+            <ellipse class="t-onda" cx="36" cy="40.8" rx="5" ry="1.3" fill="none" stroke="#E8F3EE" stroke-width="0.9"/>
+            <path class="t-brillo" d="M20 30h5l-9 40h-5Z" fill="#fff" opacity=".35"/>
+          </g>
+          <path d="M17 31h30a3 3 0 0 1 3 3v28a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6V34a3 3 0 0 1 3-3Z" fill="none" stroke="#111" stroke-width="1.6"/>
+          <rect x="12" y="25.5" width="40" height="6" rx="3" fill="#F8F7F4" stroke="#111" stroke-width="1.6"/>
+          <path d="M19.5 37v18" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+          <path d="M19.5 59v2" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+        </svg>
+      </div>
+
       <svg class="goteo" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0h1440v22c-40 0-52 30-80 30s-30-30-70-30-58 46-96 46-44-46-90-46-40 18-74 18-36-18-82-18-54 52-96 52-50-52-100-52-38 24-70 24-34-24-80-24-50 40-92 40-46-40-96-40-40 20-76 20-36-20-82-20-46 34-84 34-44-34-90-34-30 14-60 14S94 22 60 22 30 22 0 22Z"/></svg>
     </section>
 
@@ -734,6 +772,24 @@
           <button type="button" id="esc-sig" aria-label="Perfume siguiente"><svg class="ico" aria-hidden="true"><use href="#i-der"/></svg></button>
         </div>
         <div class="esc-info" id="esc-info" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="brim3d" id="brim3d" aria-labelledby="b3-titulo" hidden>
+      <div class="envoltura">
+        <div class="esc-cab">
+          <div><p class="etiqueta">Brim by Samarian Jelly · Vitrina 3D</p><h2 id="b3-titulo" style="margin-top:12px">Elige tu colección.</h2></div>
+          <p>Arrastra a los lados, toca una gorra lateral o usa las flechas. La página baja normal con la rueda.</p>
+        </div>
+        <div class="b3-chips" id="b3-chips" role="group" aria-label="Colecciones de gorras"></div>
+        <div class="b3-lienzo" id="b3-lienzo" tabindex="0" role="application" aria-label="Vitrina 3D de gorras: usa las flechas izquierda y derecha, Enter para entrar"><canvas id="b3-canvas"></canvas></div>
+        <div class="b3-nav">
+          <button type="button" id="b3-volver" hidden>Colecciones</button>
+          <button type="button" id="b3-ant" aria-label="Anterior"><svg class="ico" aria-hidden="true"><use href="#i-izq"/></svg></button>
+          <output id="b3-pos" aria-live="polite"></output>
+          <button type="button" id="b3-sig" aria-label="Siguiente"><svg class="ico" aria-hidden="true"><use href="#i-der"/></svg></button>
+        </div>
+        <div class="b3-info" id="b3-info" aria-live="polite"></div>
       </div>
     </section>
 
@@ -1195,7 +1251,7 @@
         $("#genero-cat").hidden = !usaGenero();
         $("#catalogo").hidden = v === "escarlata"; // un solo escenario: sin lista repetida de perfumes
         pintarSelva();
-        pintarNav(); pintarHero(); pintarEscenario(); pintarCombo(); pintarFiltros(); aplicarFiltros();
+        pintarNav(); pintarHero(); pintarEscenario(); pintarCombo(); pintarB3(); pintarFiltros(); aplicarFiltros();
       };
       if (conTelon) telon(VERTICALES[v].gigante, aplicar); else aplicar();
     }
@@ -1324,6 +1380,194 @@
       [2, 3].forEach((n) => { if (packs[n].length !== n) armarPack(n); });
       $("#combo-ops").innerHTML = tarjetaPack(2) + tarjetaPack(3) + `<li class="pack-card"><p class="etiqueta">Arma el tuyo</p><h3>Elige tus gorras</h3><p class="pack-precio"><strong>${cop(COMBO[1])}</strong><span>por gorra</span></p><p class="pack-nombres">Mezcla las referencias que quieras: con 2 o más el precio baja solo y el envío es gratis.</p><div class="pack-acciones"><button type="button" class="btn btn-secundario pack-btn-ver" data-pack="2">Ver gorras</button></div></li>`;
     }
+
+    /* ================= Vitrina 3D de gorras Brim (Three.js local, sin secuestrar el scroll) ================= */
+    // Colecciones reales del proveedor (línea de cada gorra). Ninguna gorra queda sin colección.
+    const COLECCIONES_GORRA = [
+      { id: "placas", nombre: "Placas & Regiones", re: /beliconas|placas|regiones/i },
+      { id: "agro", nombre: "Agro & Caballistas", re: /agropecuar|caball|equina|pura casta/i },
+      { id: "california", nombre: "California & Humans", re: /california|humans/i },
+      { id: "tendencia", nombre: "Tendencia urbana", re: /tendencia|cumbre|clemont|westcol|bless/i },
+      { id: "pavas", nombre: "Pavas & Portagorras", re: /pavas|portagorras|carriel/i },
+    ];
+    const coleccionDe = (p) => (COLECCIONES_GORRA.find((c) => c.re.test(`${p.subcategoria || ""} ${p.titulo}`)) || COLECCIONES_GORRA[3]).id;
+    const b3 = { THREE: null, renderer: null, scene: null, camera: null, items: [], pos: 0, meta: 0, nivel: 1, coleccion: null, lista: [], visible: false, raf: 0, texturas: new Map(), tilt: { x: 0, y: 0 }, angulo: new Map(), listo: false, fallo: false };
+    function cargarThree() {
+      if (window.THREE) return Promise.resolve(window.THREE);
+      return new Promise((ok, mal) => { const s = document.createElement("script"); s.src = "assets/js/three.min.js"; s.onload = () => ok(window.THREE); s.onerror = mal; document.head.append(s); });
+    }
+    function coleccionesB3() {
+      const piezas = estado.productos.filter((p) => esCombo(p));
+      return COLECCIONES_GORRA.map((c) => ({ ...c, piezas: piezas.filter((p) => coleccionDe(p) === c.id) })).filter((c) => c.piezas.length);
+    }
+    // Tarjeta plana: la foto completa (contain) sobre fondo neutro; nunca se deforma la foto.
+    async function texturaTarjeta(url, rotulo) {
+      const clave = url + "|" + (rotulo || "");
+      if (b3.texturas.has(clave)) return b3.texturas.get(clave);
+      const T = b3.THREE, W = 512, H = rotulo ? 640 : 600, c = document.createElement("canvas"); c.width = W; c.height = H;
+      const x = c.getContext("2d");
+      const redondo = (r) => { x.beginPath(); x.moveTo(r, 0); x.arcTo(W, 0, W, H, r); x.arcTo(W, H, 0, H, r); x.arcTo(0, H, 0, 0, r); x.arcTo(0, 0, W, 0, r); x.closePath(); };
+      redondo(44); x.fillStyle = "#F2F1ED"; x.fill(); x.save(); redondo(44); x.clip();
+      try {
+        const im = await cargarImagen(img(url, 700)), area = rotulo ? H - 130 : H, pad = 34;
+        const s = Math.min((W - pad * 2) / im.naturalWidth, (area - pad * 2) / im.naturalHeight);
+        const w = im.naturalWidth * s, h = im.naturalHeight * s;
+        x.drawImage(im, (W - w) / 2, (area - h) / 2, w, h);
+      } catch { /* sin foto: queda la tarjeta neutra */ }
+      x.restore();
+      if (rotulo) { x.fillStyle = "#0F5132"; x.fillRect(0, H - 130, W, 130); x.fillStyle = "#fff"; x.font = "800 40px Unbounded, Archivo, sans-serif"; x.textAlign = "center"; x.fillText(rotulo.nombre, W / 2, H - 70, W - 40); x.font = "700 26px Archivo, sans-serif"; x.fillStyle = "#E8F3EE"; x.fillText(rotulo.sub, W / 2, H - 30, W - 40); }
+      const t = new T.CanvasTexture(c); t.encoding = T.sRGBEncoding; t.anisotropy = 4;
+      b3.texturas.set(clave, t);
+      return t;
+    }
+    function iniciarB3() {
+      if (b3.listo || b3.fallo) return Promise.resolve();
+      return cargarThree().then((T) => {
+        b3.THREE = T;
+        const lienzo = $("#b3-canvas");
+        b3.renderer = new T.WebGLRenderer({ canvas: lienzo, antialias: true, alpha: true });
+        b3.renderer.outputEncoding = T.sRGBEncoding;
+        b3.renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+        b3.scene = new T.Scene();
+        b3.camera = new T.PerspectiveCamera(36, 1, 0.1, 100); b3.camera.position.set(0, 0.9, 7.2); b3.camera.lookAt(0, 0.05, -0.6);
+        // Piso con luz ambiental esmeralda (disco plano) y sombras de contacto por tarjeta.
+        const piso = new T.Mesh(new T.CircleGeometry(2.6, 64), new T.MeshBasicMaterial({ color: 0x0f5132, transparent: true, opacity: 0.6 }));
+        piso.rotation.x = -Math.PI / 2; piso.scale.set(1.6, 0.8, 1); piso.position.set(0, -1.25, -0.6); b3.scene.add(piso);
+        const halo = new T.Mesh(new T.CircleGeometry(1.5, 64), new T.MeshBasicMaterial({ color: 0x2a8a5e, transparent: true, opacity: 0.4 }));
+        halo.rotation.x = -Math.PI / 2; halo.scale.set(1.5, 0.75, 1); halo.position.set(0, -1.24, -0.2); b3.scene.add(halo);
+        b3.listo = true;
+        medirB3();
+      }).catch(() => { b3.fallo = true; $("#b3-lienzo").hidden = true; });
+    }
+    function medirB3() {
+      if (!b3.listo) return;
+      const r = $("#b3-lienzo").getBoundingClientRect();
+      b3.renderer.setSize(r.width, r.height, false);
+      b3.camera.aspect = r.width / Math.max(1, r.height); b3.camera.fov = r.width < 600 ? 46 : 36; b3.camera.updateProjectionMatrix();
+    }
+    function limpiarItemsB3() { b3.items.forEach((it) => { b3.scene.remove(it.grupo); it.grupo.traverse((o) => { if (o.geometry) o.geometry.dispose(); if (o.material) o.material.dispose(); }); }); b3.items = []; }
+    function crearItemB3(i, alto) {
+      const T = b3.THREE, grupo = new T.Group();
+      const carta = new T.Mesh(new T.PlaneGeometry(2.0, alto), new T.MeshBasicMaterial({ color: 0xffffff, transparent: true }));
+      const sombra = new T.Mesh(new T.CircleGeometry(0.9, 32), new T.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.32 }));
+      sombra.rotation.x = -Math.PI / 2; sombra.scale.set(1, 0.32, 1); sombra.position.y = -1.22;
+      carta.position.y = -1.18 + alto / 2 + 0.12; carta.userData.i = i;
+      grupo.add(sombra, carta); b3.scene.add(grupo);
+      return { grupo, carta, sombra };
+    }
+    async function pintarB3() {
+      const ver = estado.vertical === "brim" && coleccionesB3().length > 0;
+      $("#brim3d").hidden = !ver;
+      if (!ver) { pararB3(); return; }
+      await iniciarB3();
+      const cols = coleccionesB3();
+      if (b3.nivel === 2 && !cols.find((c) => c.id === b3.coleccion)) b3.nivel = 1;
+      b3.lista = b3.nivel === 1 ? cols : cols.find((c) => c.id === b3.coleccion).piezas;
+      $("#b3-titulo").textContent = b3.nivel === 1 ? "Elige tu colección." : cols.find((c) => c.id === b3.coleccion).nombre;
+      $("#b3-volver").hidden = b3.nivel === 1;
+      $("#b3-chips").innerHTML = cols.map((c) => `<button type="button" class="chip-b3" data-col="${c.id}" aria-pressed="${b3.nivel === 2 && c.id === b3.coleccion}">${esc(c.nombre)} <span>${c.piezas.length}</span></button>`).join("") + `<button type="button" class="chip-b3" data-col="packs">Packs 2x / 3x</button>`;
+      b3.pos = b3.meta = b3.nivel === 1 ? Math.floor((b3.lista.length - 1) / 2) : 0;
+      if (!b3.listo) { infoB3(); return; }
+      limpiarItemsB3();
+      b3.lista.forEach((x, i) => {
+        const it = crearItemB3(i, b3.nivel === 1 ? 2.5 : 2.35); b3.items.push(it);
+        const url = b3.nivel === 1 ? fotoPrincipal(x.piezas[0]) : fotoPrincipal(x);
+        const rot = b3.nivel === 1 ? { nombre: x.nombre, sub: `${x.piezas.length} gorras` } : null;
+        it.cargar = () => { if (it.cargado) return; it.cargado = true; texturaTarjeta(url, rot).then((t) => { it.carta.material.map = t; it.carta.material.needsUpdate = true; }); };
+      });
+      infoB3(); arrancarB3();
+    }
+    function infoB3() {
+      const i = Math.round(b3.meta), x = b3.lista[i]; if (!x) return;
+      $("#b3-pos").textContent = `${i + 1} / ${b3.lista.length}`;
+      if (b3.nivel === 1) {
+        $("#b3-info").innerHTML = `<p class="etiqueta">Colección</p><h3>${esc(x.nombre)}</h3><p class="b3-sub">${x.piezas.length} gorras · desde ${cop(COMBO[1])} · 2 x ${cop(COMBO[2])} · 3 x ${cop(COMBO[3])}</p><div class="b3-acciones"><button type="button" class="btn btn-primario" data-b3-entrar="${x.id}">Entrar a la colección</button></div>`;
+        return;
+      }
+      const n = estado.comboPreferido || 2, llevas = totales().gorras;
+      const angs = [x.imagen_principal, ...(x.galeria || [])].filter((u, k, a) => u && a.indexOf(u) === k);
+      $("#b3-info").innerHTML = `<p class="etiqueta">${esc(NOMBRE_GORRAS)} · Talla única ajustable</p><h3>${esc(x.titulo)}</h3><p class="b3-precio">${cop(COMBO[1])}</p>
+        <div class="b3-combo" role="group" aria-label="Elige tu combo">${[2, 3].map((k) => `<button type="button" data-b3-combo="${k}" aria-pressed="${n === k}">Combo ${k}x · ${cop(COMBO[k])}</button>`).join("")}</div>
+        <p class="b3-sub">${llevas >= n ? `Tu combo de ${n} está completo: envío gratis.` : `Llevas ${llevas} de ${n} gorras en tu combo. Mezcla las que quieras.`}</p>
+        <div class="b3-acciones"><button type="button" class="btn btn-primario" data-b3-agregar>Agregar al carrito</button><button type="button" class="btn btn-secundario" data-b3-cerca>Ver el bordado de cerca</button>${angs.length > 1 ? `<button type="button" class="btn btn-secundario" data-b3-angulo>Otro ángulo (${angs.length})</button>` : ""}</div>`;
+    }
+    function arrancarB3() { if (!b3.raf && b3.listo && b3.visible && !$("#brim3d").hidden) b3.raf = requestAnimationFrame(cuadroB3); }
+    function pararB3() { cancelAnimationFrame(b3.raf); b3.raf = 0; }
+    function cuadroB3(t) {
+      b3.raf = 0;
+      const lento = reduceMov.matches;
+      b3.pos += (b3.meta - b3.pos) * (lento ? 1 : 0.12);
+      const paso = b3.nivel === 1 ? 0.6 : 0.5, R = 5;
+      b3.items.forEach((it, i) => {
+        const o = i - b3.pos, a = Math.abs(o), vis = a < 4.6;
+        it.grupo.visible = vis; if (!vis) return;
+        if (a < 3.5) it.cargar();
+        const ang = o * paso;
+        it.grupo.position.set(Math.sin(ang) * R, 0, Math.cos(ang) * R - R);
+        it.grupo.rotation.y = ang;
+        const s = a < 0.5 ? 1.12 - a * 0.24 : 1 - Math.min(a, 3) * 0.06;
+        it.carta.scale.setScalar(s); it.sombra.scale.set(s, 0.32 * s, 1);
+        it.carta.material.opacity = Math.max(0, 1 - Math.max(0, a - 2.4) * 0.7);
+        const frente = a < 0.5;
+        it.carta.rotation.x = frente ? b3.tilt.y * 0.35 : 0; it.carta.rotation.y = frente ? b3.tilt.x * 0.5 : 0;
+        it.carta.position.y = -1.18 + it.carta.geometry.parameters.height * s / 2 + 0.12 + (frente && !lento ? Math.sin(t / 700) * 0.04 : 0);
+      });
+      b3.renderer.render(b3.scene, b3.camera);
+      if (b3.visible) b3.raf = requestAnimationFrame(cuadroB3);
+    }
+    function irB3(i) { const n = b3.lista.length; if (!n) return; b3.meta = Math.max(0, Math.min(n - 1, i)); infoB3(); arrancarB3(); }
+    function entrarColeccion(id) {
+      if (id === "packs") { $("#combo").scrollIntoView({ behavior: reduceMov.matches ? "auto" : "smooth" }); return; }
+      b3.nivel = 2; b3.coleccion = id; pintarB3();
+    }
+    (() => {
+      const lienzo = $("#b3-lienzo"); let x0 = null, y0 = 0, movido = false, base = 0;
+      lienzo.addEventListener("pointerdown", (e) => { x0 = e.clientX; y0 = e.clientY; movido = false; base = b3.meta; });
+      lienzo.addEventListener("pointermove", (e) => {
+        const r = lienzo.getBoundingClientRect();
+        b3.tilt.x = ((e.clientX - r.left) / r.width - 0.5) * 2; b3.tilt.y = ((e.clientY - r.top) / r.height - 0.5) * 2; arrancarB3();
+        if (x0 === null) return;
+        const dx = e.clientX - x0;
+        if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(e.clientY - y0)) { movido = true; b3.meta = Math.max(0, Math.min(b3.lista.length - 1, base - dx / 140)); }
+      });
+      const soltar = (e) => {
+        if (x0 === null) return; x0 = null;
+        if (movido) { irB3(Math.round(b3.meta)); return; }
+        if (!b3.listo) return;
+        const T = b3.THREE, r = lienzo.getBoundingClientRect(), rc = new T.Raycaster();
+        rc.setFromCamera(new T.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1), b3.camera);
+        const hit = rc.intersectObjects(b3.items.filter((it) => it.grupo.visible).map((it) => it.carta))[0];
+        if (!hit) return;
+        const i = hit.object.userData.i;
+        if (i !== Math.round(b3.meta)) irB3(i);
+        else if (b3.nivel === 1) entrarColeccion(b3.lista[i].id);
+        else abrirFicha(b3.lista[i]);
+      };
+      lienzo.addEventListener("pointerup", soltar);
+      lienzo.addEventListener("pointercancel", () => { x0 = null; });
+      lienzo.addEventListener("pointerleave", () => { b3.tilt.x = b3.tilt.y = 0; arrancarB3(); });
+      lienzo.addEventListener("keydown", (e) => { if (e.key === "ArrowRight") { irB3(Math.round(b3.meta) + 1); e.preventDefault(); } if (e.key === "ArrowLeft") { irB3(Math.round(b3.meta) - 1); e.preventDefault(); } if (e.key === "Enter") { const x = b3.lista[Math.round(b3.meta)]; if (b3.nivel === 1) entrarColeccion(x.id); else abrirFicha(x); } });
+      $("#b3-ant").addEventListener("click", () => irB3(Math.round(b3.meta) - 1));
+      $("#b3-sig").addEventListener("click", () => irB3(Math.round(b3.meta) + 1));
+      $("#b3-volver").addEventListener("click", () => { b3.nivel = 1; pintarB3(); });
+      $("#b3-chips").addEventListener("click", (e) => { const b = e.target.closest("[data-col]"); if (b) entrarColeccion(b.dataset.col); });
+      $("#b3-info").addEventListener("click", (e) => {
+        const x = b3.lista[Math.round(b3.meta)];
+        const entrar = e.target.closest("[data-b3-entrar]"); if (entrar) return entrarColeccion(entrar.dataset.b3Entrar);
+        if (b3.nivel !== 2 || !x) return;
+        const k = e.target.closest("[data-b3-combo]"); if (k) { estado.comboPreferido = Number(k.dataset.b3Combo); infoB3(); return; }
+        if (e.target.closest("[data-b3-agregar]")) { const v = x.variantes.find((y) => y.disponible !== false) || x.variantes[0]; agregar(x, v.id); infoB3(); return; }
+        if (e.target.closest("[data-b3-cerca]")) { abrirFicha(x); return; }
+        if (e.target.closest("[data-b3-angulo]")) {
+          const angs = [x.imagen_principal, ...(x.galeria || [])].filter((u, k2, a) => u && a.indexOf(u) === k2);
+          const sig = ((b3.angulo.get(x.id) || 0) + 1) % angs.length; b3.angulo.set(x.id, sig);
+          const it = b3.items[Math.round(b3.meta)];
+          texturaTarjeta(angs[sig], null).then((t) => { it.carta.material.map = t; it.carta.material.needsUpdate = true; arrancarB3(); });
+        }
+      });
+      new IntersectionObserver((es) => { b3.visible = es[0].isIntersecting; if (b3.visible) arrancarB3(); else pararB3(); }).observe($("#brim3d"));
+      addEventListener("resize", () => { medirB3(); arrancarB3(); });
+    })();
 
     /* ================= Escenario de perfumes (Escarlata) ================= */
     const esc3 = { lista: [], activo: 0, recortes: new Map() };
