@@ -89,8 +89,8 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   console.log("escarlata mujer:", await ev(`JSON.stringify({hombre: ${hombres}, mujer: document.querySelectorAll('.frasco').length, modo: document.querySelector('#escenario').dataset.modo, fondo: getComputedStyle(document.querySelector('#escenario')).backgroundColor, primero: document.querySelector('#esc-info h3').textContent, catalogo: document.querySelectorAll('.tarjeta').length})`));
   await foto("d8c-escarlata-mujer.jpg");
   await ev(`document.querySelector('.escenario .sw-genero[data-g=hombre]').click()`); await espera(600);
-  // Transición a Brim con telón
-  await ev(`location.hash = 'brim'`); await espera(400);
+  // Transición a Visaje (gorras) con telón
+  await ev(`location.hash = 'visaje'`); await espera(400);
   await foto("d8b-telon.jpg");
   await espera(2600);
   await foto("d9-hero-brim.jpg");
@@ -170,8 +170,8 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
     ok('17 Foco visible definido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /focus-visible/.test(r.selectorText || '')); } catch { return false; } }));
     ok('18 Respeta movimiento reducido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /prefers-reduced-motion/.test(r.conditionText || r.media?.mediaText || '')); } catch { return false; } }));
     ok('19 Imágenes de producto con texto alternativo', [...document.querySelectorAll('.tarjeta img:not(.alt)')].every(i => i.alt.length > 3));
-    // Regla del dueño: WebGL solo en la vitrina Brim (Three.js local, tarjetas planas, foto sin deformar).
-    ok('20 Sin 3D falso (WebGL solo en la vitrina Brim, Three.js local)', [...document.querySelectorAll('canvas')].every(c => c.closest('#brim3d')) && [...document.scripts].filter(s => /three/.test(s.src)).every(s => new URL(s.src).pathname.endsWith('/assets/js/three.min.js')));
+    // Regla del dueño: WebGL solo en la vitrina Visaje (Three.js local, tarjetas planas, foto sin deformar).
+    ok('20 Sin 3D falso (WebGL solo en la vitrina Visaje, Three.js local)', [...document.querySelectorAll('canvas')].every(c => c.closest('#visaje3d')) && [...document.scripts].filter(s => /three/.test(s.src)).every(s => new URL(s.src).pathname.endsWith('/assets/js/three.min.js')));
     const anchos = todos.filter(e => vis(e) && e.getBoundingClientRect().right > innerWidth + 1 && !e.closest('.ticker, .verticales, .marcas-barra, .chips, .marco.doble, dialog, .cortina, .toast'));
     ok('21 Sin desbordamiento horizontal', document.documentElement.scrollWidth <= innerWidth, anchos.slice(0, 4).map(e => e.tagName + '.' + (e.getAttribute('class') || '') + ' ' + Math.round(e.getBoundingClientRect().right)).join(' | '));
     ok('22 Un solo acento por casa', new Set([...document.querySelectorAll('.kicker b, .vert[aria-current] ')].map(e => getComputedStyle(e).color)).size <= 2);

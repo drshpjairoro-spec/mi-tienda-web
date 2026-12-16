@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Samarian Jelly — Ropa, tenis, gorras y perfumes</title>
-  <meta name="description" content="Samarian Jelly, desde Santa Marta: ropa y tenis, gorras Brim, perfumes Escarlata y deportivo Stay Fit. Guía de tallas y envíos a toda Colombia." />
+  <meta name="description" content="Samarian Jelly, desde Santa Marta: ropa lisa, gorras Visaje y deportivo Stay Fit con identidad propia. Guía de tallas y envíos a toda Colombia." />
   <meta name="theme-color" content="#0F5132" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -167,6 +167,7 @@
     .tarro .t-ico:nth-of-type(2) { animation-delay: -2.2s; animation-duration: 11s; }
     .tarro .t-ico:nth-of-type(3) { animation-delay: -4.5s; animation-duration: 10s; }
     .tarro .t-ico:nth-of-type(4) { animation-delay: -6.7s; animation-duration: 12s; }
+    .tarro .t-ico:nth-of-type(5) { animation-delay: -8.1s; animation-duration: 13s; }
     @keyframes espiral { 0% { transform: translate(-3px, 5px) rotate(0deg); } 25% { transform: translate(3px, 1px) rotate(90deg); } 50% { transform: translate(-2px, -3px) rotate(180deg); } 75% { transform: translate(3px, -1px) rotate(270deg); } 100% { transform: translate(-3px, 5px) rotate(360deg); } }
     @keyframes remover { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(7deg); } }
     .tarro-grande .t-brillo { animation: brillo 6s ease-in-out infinite; }
@@ -197,10 +198,10 @@
     .op-pago small { display: block; color: var(--gris); font-size: 0.86rem; }
     .sello-venta { left: auto; right: 12px; top: auto; bottom: 12px; background: var(--cacao); color: #fff; }
     @media (max-width: 640px) { .cabecera .tarro [filter], .cabecera .tarro .t-burbuja { display: none; } .cabecera .tarro .t-onda { animation: none; } }
-    /* ===== Vitrina 3D Brim ===== */
-    .brim3d { position: relative; background: #0B2419; color: #F8F7F4; padding: clamp(40px, 6vw, 80px) 0 clamp(36px, 5vw, 60px); overflow: hidden; }
-    .brim3d .esc-cab p { color: #cfe6da; }
-    .brim3d .etiqueta { color: #9fd8bb; }
+    /* ===== Vitrina 3D Visaje ===== */
+    .visaje3d { position: relative; background: #0B2419; color: #F8F7F4; padding: clamp(40px, 6vw, 80px) 0 clamp(36px, 5vw, 60px); overflow: hidden; }
+    .visaje3d .esc-cab p { color: #cfe6da; }
+    .visaje3d .etiqueta { color: #9fd8bb; }
     .b3-lienzo { position: relative; height: clamp(360px, 46vw, 560px); margin-top: 16px; touch-action: pan-y; cursor: grab; user-select: none; }
     .b3-lienzo:active { cursor: grabbing; }
     .b3-lienzo:focus-visible { outline: 3px solid #9fd8bb; outline-offset: 4px; border-radius: var(--r); }
@@ -221,12 +222,12 @@
     .b3-combo button { min-height: 46px; padding: 0 18px; border-radius: 999px; font-weight: 800; font-size: 0.88rem; color: #F8F7F4; box-shadow: inset 0 0 0 2px #9fd8bb; }
     .b3-combo button[aria-pressed="true"] { background: #9fd8bb; color: #0B2419; }
     .b3-acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-    .brim3d .btn-primario { background: #F8F7F4; color: #0B2419; }
-    .brim3d .btn-primario:hover { box-shadow: 0 0 0 4px #9fd8bb; }
-    .brim3d .btn-secundario { color: #F8F7F4; box-shadow: inset 0 0 0 2px #F8F7F4; }
-    .brim3d .btn-secundario:hover { background: #F8F7F4; color: #0B2419; }
+    .visaje3d .btn-primario { background: #F8F7F4; color: #0B2419; }
+    .visaje3d .btn-primario:hover { box-shadow: 0 0 0 4px #9fd8bb; }
+    .visaje3d .btn-secundario { color: #F8F7F4; box-shadow: inset 0 0 0 2px #F8F7F4; }
+    .visaje3d .btn-secundario:hover { background: #F8F7F4; color: #0B2419; }
 
-    /* ===== Packs Brim ===== */
+    /* ===== Packs Visaje ===== */
     .combo { padding-top: clamp(48px, 7vw, 96px); padding-bottom: clamp(48px, 7vw, 96px); }
     .combo-grid { display: grid; gap: 28px; }
     @media (min-width: 980px) { .combo-grid { grid-template-columns: 4fr 8fr; align-items: center; } }
@@ -248,6 +249,8 @@
     .pack-precio strong { font-family: var(--display); font-size: 1.4rem; font-weight: 900; }
     .pack-ahorro { display: inline-flex; flex-wrap: wrap; gap: 6px; }
     .pack-ahorro span { min-height: 30px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 999px; background: var(--menta); color: var(--acento-txt); font-size: 0.74rem; font-weight: 800; }
+    .pack-talla { display: flex; align-items: center; gap: 10px; font-size: 0.86rem; font-weight: 700; }
+    .pack-talla select { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 2px solid var(--carbon, #111); background: #fff; font: inherit; }
     .pack-ahorro span.envio { background: var(--esmeralda); color: #fff; letter-spacing: 0.06em; text-transform: uppercase; }
     .pack-nombres { font-size: 0.82rem; color: var(--gris); }
     .pack-acciones { display: grid; gap: 8px; margin-top: 4px; }
@@ -469,7 +472,7 @@
       .g-item { flex: 0 0 100%; scroll-snap-align: start; }
       .galeria-cuenta { display: block; position: absolute; left: 24px; bottom: 24px; background: var(--crema); border-radius: 999px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; font-variant-numeric: tabular-nums; z-index: 2; }
     }
-    /* Visor de gorras Brim: girar entre ángulos + zoom y paneo libre */
+    /* Visor de gorras Visaje: girar entre ángulos + zoom y paneo libre */
     .visor { position: relative; aspect-ratio: 1 / 1; max-height: calc(100dvh - 120px); width: 100%; border-radius: var(--r); overflow: hidden; background: #F2F1ED; touch-action: none; cursor: grab; user-select: none; }
     .visor:active { cursor: grabbing; }
     .visor img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transform-origin: 0 0; will-change: transform; -webkit-user-drag: none; pointer-events: none; }
@@ -671,7 +674,7 @@
           <g clip-path="url(#tarro-dentro)">
             <rect x="10" y="40" width="44" height="32" fill="#0F5132" opacity="0.86"/>
             <rect x="10" y="40" width="44" height="3" fill="#2a8a5e" opacity="0.9"/>
-            <g filter="url(#jb-h)" fill="#A7F3D0" opacity="0.38"><path class="t-ico" d="M19 52l1-4 1.6 2.4 1.6-2.6 1.6 2.6 1.6-2.4 1 4Z"/><path class="t-ico" d="M40 47c-2 1.6-2.6 4-1.6 6.4M40 47c2 1.6 2.6 4 1.6 6.4M38.8 49.4l-1.2-.6m1 2.6-1.3-.2m4.5-1.8 1.2-.6m-1 2.6 1.3-.2" stroke="#A7F3D0" stroke-width=".8" fill="none"/><path class="t-ico" d="M29 57h1.6v1.2h1.2v4.4h-4v-4.4h1.2Z"/><path class="t-ico" d="M42 61.5c0-2.6 1.8-4 3.8-4s3.6 1.4 3.6 4Zm7.4 0h2.4v.9h-2.4Z"/></g>
+            <g filter="url(#jb-h)" fill="#A7F3D0" opacity="0.38"><path class="t-ico" d="M19.5 47l2.3-1.2h1.2c.3.8 1.7.8 2 0h1.2l2.3 1.2-1 1.8-1.1-.5V53h-4.8v-4.7l-1.1.5Z"/><path class="t-ico" d="M37 50.5c0-3 1.8-4.6 4-4.6s4 1.6 4 4.6Zm7.6 0h3.2c0 .9-1 1.2-3.2 1.2Z"/><path class="t-ico" d="M29 57h1.6v1.2h1.2v4.4h-4v-4.4h1.2Z"/><path class="t-ico" d="M39.5 60.5c1.4 0 2.6-.6 3.2-1.6l1 .2c.4 1 1.8 1.6 3.3 1.8v1.8h-7.5Z"/><path class="t-ico" d="M20.5 64.5c0-3 1.6-5.2 4.8-5.7-.2 3.1-1.9 5.2-4.8 5.7Zm.6-.6 3.4-4.4" stroke="#A7F3D0" stroke-width=".5"/></g>
             <circle class="t-burbuja" cx="22" cy="60" r="1.3" fill="#E8F3EE"/>
             <circle class="t-burbuja" cx="29" cy="63" r="0.9" fill="#E8F3EE"/>
             <circle class="t-burbuja" cx="44" cy="61" r="1.1" fill="#E8F3EE"/>
@@ -746,7 +749,7 @@
           <g clip-path="url(#tarro-dentro-g)">
             <rect x="10" y="40" width="44" height="32" fill="#0F5132" opacity="0.86"/>
             <rect x="10" y="40" width="44" height="3" fill="#2a8a5e" opacity="0.9"/>
-            <g filter="url(#jb-g)" fill="#A7F3D0" opacity="0.38"><path class="t-ico" d="M19 52l1-4 1.6 2.4 1.6-2.6 1.6 2.6 1.6-2.4 1 4Z"/><path class="t-ico" d="M40 47c-2 1.6-2.6 4-1.6 6.4M40 47c2 1.6 2.6 4 1.6 6.4M38.8 49.4l-1.2-.6m1 2.6-1.3-.2m4.5-1.8 1.2-.6m-1 2.6 1.3-.2" stroke="#A7F3D0" stroke-width=".8" fill="none"/><path class="t-ico" d="M29 57h1.6v1.2h1.2v4.4h-4v-4.4h1.2Z"/><path class="t-ico" d="M42 61.5c0-2.6 1.8-4 3.8-4s3.6 1.4 3.6 4Zm7.4 0h2.4v.9h-2.4Z"/></g>
+            <g filter="url(#jb-g)" fill="#A7F3D0" opacity="0.38"><path class="t-ico" d="M19.5 47l2.3-1.2h1.2c.3.8 1.7.8 2 0h1.2l2.3 1.2-1 1.8-1.1-.5V53h-4.8v-4.7l-1.1.5Z"/><path class="t-ico" d="M37 50.5c0-3 1.8-4.6 4-4.6s4 1.6 4 4.6Zm7.6 0h3.2c0 .9-1 1.2-3.2 1.2Z"/><path class="t-ico" d="M29 57h1.6v1.2h1.2v4.4h-4v-4.4h1.2Z"/><path class="t-ico" d="M39.5 60.5c1.4 0 2.6-.6 3.2-1.6l1 .2c.4 1 1.8 1.6 3.3 1.8v1.8h-7.5Z"/><path class="t-ico" d="M20.5 64.5c0-3 1.6-5.2 4.8-5.7-.2 3.1-1.9 5.2-4.8 5.7Zm.6-.6 3.4-4.4" stroke="#A7F3D0" stroke-width=".5"/></g>
             <circle class="t-burbuja" cx="22" cy="60" r="1.3" fill="#E8F3EE"/>
             <circle class="t-burbuja" cx="29" cy="63" r="0.9" fill="#E8F3EE"/>
             <circle class="t-burbuja" cx="44" cy="61" r="1.1" fill="#E8F3EE"/>
@@ -783,10 +786,10 @@
       </div>
     </section>
 
-    <section class="brim3d" id="brim3d" aria-labelledby="b3-titulo" hidden>
+    <section class="visaje3d" id="visaje3d" aria-labelledby="b3-titulo" hidden>
       <div class="envoltura">
         <div class="esc-cab">
-          <div><p class="etiqueta">Brim by Samarian Jelly · Vitrina 3D</p><h2 id="b3-titulo" style="margin-top:12px">Elige tu colección.</h2></div>
+          <div><p class="etiqueta">Visaje by Samarian Jelly · Vitrina 3D</p><h2 id="b3-titulo" style="margin-top:12px">Elige tu colección.</h2></div>
           <p>Arrastra a los lados, toca una gorra lateral o usa las flechas. La página baja normal con la rueda.</p>
         </div>
         <div class="b3-chips" id="b3-chips" role="group" aria-label="Colecciones de gorras"></div>
@@ -806,7 +809,7 @@
         <div>
           <p class="etiqueta" id="combo-kicker"></p>
           <h2 id="combo-titulo">Combos listos para llevar.</h2>
-          <p class="combo-nota">Ya vienen armados con gorras reales. Cambia la que no te guste y agrégalo con un toque: el descuento y el envío gratis se aplican solos.</p>
+          <p class="combo-nota">Ya vienen armados con productos reales. Cambia la pieza que no te guste y agrégalo con un toque: el descuento y el envío gratis se aplican solos.</p>
         </div>
         <ol class="combo-ops" id="combo-ops"></ol>
       </div>
@@ -958,7 +961,7 @@
           <div class="barra" id="barra" role="progressbar" aria-labelledby="meta-txt" aria-valuemin="0" aria-valuemax="100"><span id="barra-relleno"></span></div>
         </div>
         <div class="fila"><span>Subtotal</span><span id="r-subtotal"></span></div>
-        <div class="fila ahorro" id="r-ahorro-fila" hidden><span>Combo gorras</span><span id="r-ahorro"></span></div>
+        <div class="fila ahorro" id="r-ahorro-fila" hidden><span>Ahorro por combo</span><span id="r-ahorro"></span></div>
         <div class="fila"><span>Envío</span><span id="r-envio"></span></div>
         <div class="fila total"><span>Total</span><span id="r-total"></span></div>
         <p class="pista" id="r-pista" hidden></p>
@@ -1011,10 +1014,11 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"><span id="toast-txt"></span><button type="button" id="toast-btn">Ver carrito</button></div>
 
+  <script src="assets/js/combos.js"></script>
   <script type="module">
     /* ================= Configuración ================= */
     const NOMBRE_TIENDA = "Samarian Jelly";                 // casa matriz
-    const NOMBRE_GORRAS = "Brim";                // submarca de gorras
+    const NOMBRE_GORRAS = "Visaje";                // submarca de gorras
     const NOMBRE_PERFUMES = "Escarlata";           // submarca de perfumes
     const NOMBRE_DEPORTIVA = "Stay Fit";           // submarca deportiva
     const WHATSAPP = "573216209406";
@@ -1057,14 +1061,15 @@
 
     // titulo: líneas separadas por "|"; la segunda línea va como etiqueta adhesiva.
     const VERTICALES = {
-      todo:      { nav: "Todo", nombre: NOMBRE_TIENDA, gigante: "samarian jelly", kicker: "Samarian Jelly · Santa Marta", titulo: "Todo lo bueno,|en un solo frasco.", texto: "Ropa y tenis, gorras, perfumes y deportivo, ordenado marca por marca. Elige una marca arriba del catálogo y ve directo.", catalogo: "Toda la tienda" },
-      samarian:  { nav: "Ropa & Tenis", nombre: NOMBRE_TIENDA, gigante: "ropa & tenis", kicker: "Samarian Jelly · Ropa y tenis", titulo: "La pinta|de la semana.", texto: "Camisetas, polos, jeans, buzos y tenis, con guía de tallas en cada prenda.", catalogo: "Ropa & Tenis" },
-      brim:      { nav: `Gorras ${NOMBRE_GORRAS}`, nombre: NOMBRE_GORRAS, gigante: "brim", kicker: `${NOMBRE_GORRAS} by Samarian Jelly · Gorras`, titulo: "Pa' lucirse,|de a dos.", texto: "", catalogo: `${NOMBRE_GORRAS} · Gorras` },
+      todo:      { nav: "Todo", nombre: NOMBRE_TIENDA, gigante: "samarian jelly", kicker: "Samarian Jelly · Santa Marta", titulo: "Todo lo bueno,|en un solo frasco.", texto: "Ropa lisa, gorras Visaje y deportivo con identidad propia.", catalogo: "Toda la tienda" },
+      samarian:  { nav: "Ropa & Tenis", nombre: NOMBRE_TIENDA, gigante: "ropa & tenis", kicker: "Samarian Jelly · Ropa y tenis", titulo: "La pinta|de la semana.", texto: "Camisetas lisas de corte oversize y básico, sin logos de nadie, con guía de tallas en cada prenda.", catalogo: "Ropa & Tenis" },
+      visaje:      { nav: `Gorras ${NOMBRE_GORRAS}`, nombre: NOMBRE_GORRAS, gigante: "visaje", kicker: `${NOMBRE_GORRAS} by Samarian Jelly · Gorras`, titulo: "Pa' lucirse,|de a dos.", texto: "", catalogo: `${NOMBRE_GORRAS} · Gorras` },
       escarlata: { nav: `Perfumes ${NOMBRE_PERFUMES}`, nombre: NOMBRE_PERFUMES, gigante: "escarlata", kicker: `${NOMBRE_PERFUMES} by Samarian Jelly · Perfumes`, titulo: "Una firma|que se queda.", texto: "Fragancias para el día, para la noche y para lo que venga después.", catalogo: `${NOMBRE_PERFUMES} · Perfumes` },
-      stayfit:   { nav: `Deportivo ${NOMBRE_DEPORTIVA}`, nombre: NOMBRE_DEPORTIVA, gigante: "stay fit", kicker: `${NOMBRE_DEPORTIVA} by Samarian Jelly · Deportivo`, titulo: "Hecha pa'|moverse.", texto: "Sudaderas, conjuntos y licras para entrenar y para la calle.", catalogo: `${NOMBRE_DEPORTIVA} · Deportivo` },
+      stayfit:   { nav: `Deportivo ${NOMBRE_DEPORTIVA}`, nombre: NOMBRE_DEPORTIVA, gigante: "stay fit", kicker: `${NOMBRE_DEPORTIVA} by Samarian Jelly · Deportivo`, titulo: "Hecha pa'|moverse.", texto: "Camisetas y pantalonetas lisas para entrenar. Arma el set y ahorras con envío gratis.", catalogo: `${NOMBRE_DEPORTIVA} · Deportivo` },
     };
     const CATEGORIAS_DEPORTIVAS = new Set(["Sudadera Deportiva", "Conjuntos Deportivos", "Licras", "Ropa Deportiva"]);
     let COMBO = { 1: 62900, 2: 114900, 3: 159900 };
+    let REGLAS_COMBO = {};
 
     /* ================= Utilidades ================= */
     const $ = (s, r = document) => r.querySelector(s);
@@ -1085,11 +1090,13 @@
       const limpio = x.split("?")[0].replace(/(_\d+x\d+|_small|_medium|_large|_grande|_master)(\.(jpe?g|png|webp))$/i, "$2");
       return `${limpio}?width=${ancho}`;
     }
-    const verticalDe = (p) => p.vertical || (p.categoria === "Gorras" ? "brim" : p.categoria === "Perfumes" ? "escarlata" : CATEGORIAS_DEPORTIVAS.has(p.categoria) ? "stayfit" : "samarian");
+    const verticalDe = (p) => p.vertical || (p.categoria === "Gorras" ? "visaje" : p.categoria === "Perfumes" ? "escarlata" : CATEGORIAS_DEPORTIVAS.has(p.categoria) ? "stayfit" : "samarian");
     const conPrecio = (p) => p.precio_confirmado === true && Number.isFinite(p.precio_desde);
     // Hombre | Mujer: solo en Escarlata y Stay Fit; los unisex aparecen en ambos.
     const generoDe = (p) => p.genero || (/\b(mujer|dama)\b/i.test(p.titulo) ? "mujer" : /\b(hombre|caballero)\b/i.test(p.titulo) ? "hombre" : "unisex");
-    const usaGenero = () => estado.vertical === "escarlata" || estado.vertical === "stayfit";
+    // El selector Hombre/Mujer solo aparece si la casa tiene piezas a la venta de los dos.
+    const usaGenero = () => (estado.vertical === "escarlata" || estado.vertical === "stayfit")
+      && ["hombre", "mujer"].every((g) => estado.productos.some((p) => verticalDe(p) === estado.vertical && (p.genero === g || p.genero === "unisex")));
     const deGenero = (p) => { const g = generoDe(p); return g === estado.genero || g === "unisex"; };
     // En modo Mujer el halo mezcla el color del frasco con coral y dorado de atardecer.
     const haloModo = (h) => h;
@@ -1130,7 +1137,7 @@
     }
     const MARCAS_FINALES = ["Edición Samarian Jelly", "Otras casas"];
     // Orden de secciones: más piezas primero; edición propia y "Otras casas" al final.
-    // Marcas con productos a la venta primero (en Brim, las gorras con precio no quedan al fondo).
+    // Marcas con productos a la venta primero (en Visaje, las gorras con precio no quedan al fondo).
     let marcasConPrecio = new Set();
     const rangoMarca = (a, b, na = 0, nb = 0) => { if (a === b) return 0; const pa = marcasConPrecio.has(a), pb = marcasConPrecio.has(b); if (pa !== pb) return pb - pa; const fa = MARCAS_FINALES.indexOf(a), fb = MARCAS_FINALES.indexOf(b); if (fa !== fb) return fa - fb; return (nb - na) || a.localeCompare(b, "es"); };
     // Insignia tipográfica neutra (iniciales en nuestra tipografía, nunca el logo de la marca).
@@ -1139,7 +1146,7 @@
     // Tipo de prenda para los filtros (Ropa & Tenis por tipo; gorras por colección; el resto por categoría).
     function tipoDe(p) {
       const v = verticalDe(p), t = `${p.titulo} ${p.subcategoria || ""}`;
-      if (v === "brim") return (COLECCIONES_GORRA.find((c) => c.re.test(`${p.subcategoria || ""} ${p.titulo}`)) || COLECCIONES_GORRA[3]).nombre;
+      if (v === "visaje") return (COLECCIONES_GORRA.find((c) => c.re.test(`${p.subcategoria || ""} ${p.titulo}`)) || COLECCIONES_GORRA[3]).nombre;
       if (v !== "samarian") return p.categoria;
       if (p.categoria === "Polos" || /\bpolo\b/i.test(t)) return "Camisetas Tipo Polo";
       if (p.categoria === "Buzos y Chaquetas") return "Chaquetas & Hoodies";
@@ -1401,7 +1408,7 @@
     }
     // La portada solo nombra lo que de verdad está a la venta.
     function textoPortada() {
-      const nombres = { samarian: "ropa y tenis", brim: "gorras", escarlata: "perfumes", stayfit: "deportivo" };
+      const nombres = { samarian: "ropa lisa", visaje: "gorras Visaje", escarlata: "perfumes", stayfit: "deportivo" };
       const l = Object.keys(nombres).filter(conVenta).map((k) => nombres[k]);
       if (!l.length) return VERTICALES.todo.texto;
       const lista = l.length === 1 ? l[0] : `${l.slice(0, -1).join(", ")} y ${l[l.length - 1]}`;
@@ -1411,7 +1418,7 @@
       const v = VERTICALES[estado.vertical];
       $("#hero-kicker").textContent = v.kicker;
       $("#hero-titulo").innerHTML = lineasTitulo(v.titulo);
-      $("#hero-sub").textContent = estado.vertical === "brim"
+      $("#hero-sub").textContent = estado.vertical === "visaje"
         ? `1 gorra ${cop(COMBO[1])}. 2 gorras ${cop(COMBO[2])}. 3 gorras ${cop(COMBO[3])}. En combo, el envío es gratis.`
         : estado.vertical === "todo" ? textoPortada() : v.texto;
       const portada = estado.vertical === "todo";
@@ -1426,7 +1433,7 @@
       reproducir($("#hero"));
       if (lista.length) heroVisual(token, lista);
     }
-    // Combos ya armados con productos reales con precio (hoy: gorras Brim propias). Cambiar una pieza o agregar en 1 toque.
+    // Combos ya armados con productos reales con precio (hoy: gorras Visaje propias). Cambiar una pieza o agregar en 1 toque.
     const packs = { 2: [], 3: [] };
     const piezasCombo = () => estado.productos.filter((p) => esCombo(p) && p.variantes.some((v) => v.disponible !== false));
     function armarPack(n, fijas = []) {
@@ -1446,16 +1453,48 @@
         <div class="pack-acciones"><button type="button" class="btn btn-primario" data-agregar-pack="${n}">Agregar al carrito</button><button type="button" class="pack-otra" data-otro-pack="${n}">Ver otra combinación</button></div>
       </li>`;
     }
+    // Combos mixtos (Outfit Completo Calle y Set Total Stay Fit): reglas en catalogo.json → reglas_combo; el servidor recalcula con assets/js/combos.js.
+    const SETS = {
+      outfit: { roles: ["camiseta", "pantaloneta", "gorra"], etiqueta: "Samarian Jelly + Visaje", casas: ["todo", "samarian", "visaje"] },
+      stayfit: { roles: ["top-deportivo", "pantaloneta"], etiqueta: "Stay Fit by Samarian Jelly", casas: ["todo", "stayfit"] },
+    };
+    const sets = { outfit: [], stayfit: [] }, tallaSet = { outfit: "M", stayfit: "M" };
+    const rolDe = (p) => (esCombo(p) ? "gorra" : p.combo_rol || null);
+    const tallaDe = (v) => (String(v.talla).split("/").map((x) => x.trim()).find((x) => /^(X{0,2}S|M|X{0,3}L|\dXL)$/i.test(x)) || "").toUpperCase();
+    const conRol = (r) => estado.productos.filter((p) => rolDe(p) === r && fotoPrincipal(p) && p.variantes.some((v) => v.disponible !== false));
+    const tallasSet = (k) => { const ropa = sets[k].filter((p) => rolDe(p) !== "gorra"); const ts = ropa.map((p) => new Set(p.variantes.filter((v) => v.disponible !== false).map(tallaDe).filter(Boolean))); return ["XS", "S", "M", "L", "XL", "XXL", "3XL"].filter((t) => ts.every((s) => s.has(t))); };
+    const setActivo = (k) => REGLAS_COMBO[k]?.activo === true && REGLAS_COMBO[k].descuento > 0 && SETS[k].roles.every((r) => conRol(r).length);
+    function armarSet(k) {
+      for (let t = 0; t < 40; t++) { sets[k] = SETS[k].roles.map((r) => { const l = conRol(r); return l[Math.floor(Math.random() * l.length)]; }); if (tallasSet(k).length) break; }
+      const ts = tallasSet(k); if (!ts.includes(tallaSet[k])) tallaSet[k] = ts.includes("M") ? "M" : ts[0] || "";
+    }
+    const varianteSet = (p, k) => rolDe(p) === "gorra" ? p.variantes.find((v) => v.disponible !== false) : p.variantes.find((v) => v.disponible !== false && tallaDe(v) === tallaSet[k]);
+    function tarjetaSet(k) {
+      const l = sets[k], normal = l.reduce((s, p) => s + (varianteSet(p, k)?.precio_venta || p.precio_desde), 0), d = REGLAS_COMBO[k].descuento;
+      return `<li class="pack-card" data-set="${k}">
+        <div class="pack-fotos">${l.map((p, i) => `<button type="button" class="pack-foto" data-cambiar-set="${i}" aria-label="Cambiar ${esc(p.titulo)} por otra pieza"><img src="${img(fotoPrincipal(p), 400)}" alt="" loading="lazy" /><span class="cambiar">Cambiar</span></button>`).join("")}</div>
+        <p class="etiqueta">${esc(SETS[k].etiqueta)}</p>
+        <h3>${esc(REGLAS_COMBO[k].nombre || k)}</h3>
+        <p class="pack-precio"><s aria-label="Antes">${cop(normal)}</s><strong>${cop(normal - d)}</strong></p>
+        <p class="pack-ahorro"><span>Ahorras ${cop(d)}</span><span class="envio">Envío gratis</span></p>
+        <p class="pack-nombres">${l.map((p) => esc(p.titulo)).join(" · ")}</p>
+        <label class="pack-talla">Talla de la ropa <select data-talla-set="${k}">${tallasSet(k).map((t) => `<option ${t === tallaSet[k] ? "selected" : ""}>${t}</option>`).join("")}</select></label>
+        <div class="pack-acciones"><button type="button" class="btn btn-primario" data-agregar-set="${k}">Agregar al carrito</button><button type="button" class="pack-otra" data-otro-set="${k}">Ver otra combinación</button></div>
+      </li>`;
+    }
     function pintarCombo() {
-      const ver = (estado.vertical === "brim" || estado.vertical === "todo") && piezasCombo().length >= 3;
+      const mixtos = Object.keys(SETS).filter((k) => setActivo(k) && SETS[k].casas.includes(estado.vertical));
+      const gorrasOk = (estado.vertical === "visaje" || estado.vertical === "todo") && piezasCombo().length >= 3;
+      const ver = gorrasOk || mixtos.length > 0;
       $("#combo").hidden = !ver;
       if (!ver) return;
-      $("#combo-kicker").textContent = `${NOMBRE_GORRAS} by Samarian Jelly · Combos`;
-      [2, 3].forEach((n) => { if (packs[n].length !== n) armarPack(n); });
-      $("#combo-ops").innerHTML = tarjetaPack(2) + tarjetaPack(3) + `<li class="pack-card"><p class="etiqueta">Arma el tuyo</p><h3>Elige tus gorras</h3><p class="pack-precio"><strong>${cop(COMBO[1])}</strong><span>por gorra</span></p><p class="pack-nombres">Mezcla las referencias que quieras: con 2 o más el precio baja solo y el envío es gratis.</p><div class="pack-acciones"><button type="button" class="btn btn-secundario pack-btn-ver" data-pack="2">Ver gorras</button></div></li>`;
+      $("#combo-kicker").textContent = "Samarian Jelly · Combos";
+      mixtos.forEach((k) => { if (sets[k].length !== SETS[k].roles.length) armarSet(k); });
+      if (gorrasOk) [2, 3].forEach((n) => { if (packs[n].length !== n) armarPack(n); });
+      $("#combo-ops").innerHTML = mixtos.map(tarjetaSet).join("") + (!gorrasOk ? "" : tarjetaPack(2) + tarjetaPack(3) + `<li class="pack-card"><p class="etiqueta">Arma el tuyo</p><h3>Elige tus gorras</h3><p class="pack-precio"><strong>${cop(COMBO[1])}</strong><span>por gorra</span></p><p class="pack-nombres">Mezcla las referencias que quieras: con 2 o más el precio baja solo y el envío es gratis.</p><div class="pack-acciones"><button type="button" class="btn btn-secundario pack-btn-ver" data-pack="2">Ver gorras</button></div></li>`);
     }
 
-    /* ================= Vitrina 3D de gorras Brim (Three.js local, sin secuestrar el scroll) ================= */
+    /* ================= Vitrina 3D de gorras Visaje (Three.js local, sin secuestrar el scroll) ================= */
     // Colecciones reales del proveedor (línea de cada gorra). Ninguna gorra queda sin colección.
     const COLECCIONES_GORRA = [
       { id: "placas", nombre: "Placas & Regiones", re: /beliconas|placas|regiones/i },
@@ -1530,8 +1569,8 @@
       return { grupo, carta, sombra };
     }
     async function pintarB3() {
-      const ver = estado.vertical === "brim" && coleccionesB3().length > 0;
-      $("#brim3d").hidden = !ver;
+      const ver = estado.vertical === "visaje" && coleccionesB3().length > 0;
+      $("#visaje3d").hidden = !ver;
       if (!ver) { pararB3(); return; }
       await iniciarB3();
       const cols = coleccionesB3();
@@ -1565,7 +1604,7 @@
         <p class="b3-sub">${llevas >= n ? `Tu combo de ${n} está completo: envío gratis.` : `Llevas ${llevas} de ${n} gorras en tu combo. Mezcla las que quieras.`}</p>
         <div class="b3-acciones"><button type="button" class="btn btn-primario" data-b3-agregar>Agregar al carrito</button><button type="button" class="btn btn-secundario" data-b3-cerca>Ver el bordado de cerca</button>${angs.length > 1 ? `<button type="button" class="btn btn-secundario" data-b3-angulo>Otro ángulo (${angs.length})</button>` : ""}</div>`;
     }
-    function arrancarB3() { if (!b3.raf && b3.listo && b3.visible && !$("#brim3d").hidden) b3.raf = requestAnimationFrame(cuadroB3); }
+    function arrancarB3() { if (!b3.raf && b3.listo && b3.visible && !$("#visaje3d").hidden) b3.raf = requestAnimationFrame(cuadroB3); }
     function pararB3() { cancelAnimationFrame(b3.raf); b3.raf = 0; }
     function cuadroB3(t) {
       b3.raf = 0;
@@ -1639,7 +1678,7 @@
           texturaTarjeta(angs[sig], null).then((t) => { it.carta.material.map = t; it.carta.material.needsUpdate = true; arrancarB3(); });
         }
       });
-      new IntersectionObserver((es) => { b3.visible = es[0].isIntersecting; if (b3.visible) arrancarB3(); else pararB3(); }).observe($("#brim3d"));
+      new IntersectionObserver((es) => { b3.visible = es[0].isIntersecting; if (b3.visible) arrancarB3(); else pararB3(); }).observe($("#visaje3d"));
       addEventListener("resize", () => { medirB3(); arrancarB3(); });
     })();
 
@@ -1927,7 +1966,7 @@
       $("#ficha-marca").innerHTML = `${esc(p.marca)} · <b>${esc(nombreV)}</b>`;
       $("#ficha-titulo").textContent = p.titulo;
       $("#ficha-error").textContent = "";
-      const gorra = v === "brim";
+      const gorra = v === "visaje";
       $("#tipo-foto").hidden = !p.imagen_modelo_ia || gorra;
       $("#galeria").hidden = gorra; $("#galeria-cuenta").hidden = gorra; $("#visor-gorra").hidden = !gorra;
       $("#galeria").toggleAttribute("data-neutro", neutro(p));
@@ -2025,7 +2064,7 @@
     }
     function prepararGLB(p) {
       const slot = $("#glb"), v = verticalDe(p);
-      const src = p.modelo_glb && (v === "brim" || v === "escarlata") ? urlImg(p.modelo_glb) : "";
+      const src = p.modelo_glb && (v === "visaje" || v === "escarlata") ? urlImg(p.modelo_glb) : "";
       slot.innerHTML = ""; slot.hidden = !src;
       if (!src) return;
       slot.innerHTML = `<button class="btn btn-secundario btn-ancho" type="button" id="ver-3d">Ver en 3D</button>`;
@@ -2083,7 +2122,7 @@
       return { escalar: (f) => escalarEn(f), reset, fijarMax };
     }
 
-    /* ---- Visor de gorras Brim: girar entre ángulos + zoom libre ---- */
+    /* ---- Visor de gorras Visaje: girar entre ángulos + zoom libre ---- */
     const visor = { fotos: [], i: 0 };
     const visorLienzo = crearLienzo($("#visor"), $("#visor-img"), $("#visor-nivel"), { alGirar: (d) => girarVisor(d) });
     function prepararVisor(p) {
@@ -2182,17 +2221,11 @@
     function totales() {
       const ls = lineas();
       const subtotal = ls.reduce((s, l) => s + l.v.precio_venta * l.cantidad, 0);
-      const gorras = ls.filter((l) => esCombo(l.p));
-      const n = gorras.reduce((s, l) => s + l.cantidad, 0);
-      const sumaGorras = gorras.reduce((s, l) => s + l.v.precio_venta * l.cantidad, 0);
-      let ahorro = 0;
-      if (n >= 2) {
-        const packs3 = Math.floor(n / 3), resto = n % 3;
-        const totalCombo = packs3 * COMBO[3] + (resto === 2 ? COMBO[2] : 0) + (resto === 1 ? COMBO[1] : 0);
-        ahorro = Math.max(0, sumaGorras - totalCombo);
-      }
+      // Misma regla que el servidor (assets/js/combos.js): gorras 2x/3x, Outfit Calle y Set Stay Fit; gana la que más ahorra.
+      const c = window.SJCombos ? SJCombos.calcular(ls.map((l) => ({ rol: rolDe(l.p), cantidad: l.cantidad })), { ...REGLAS_COMBO, gorras: { unitario: COMBO[1], pack_2: COMBO[2], pack_3: COMBO[3] } }) : { ahorro: 0, porCombo: false, gorras: 0 };
+      const n = c.gorras, ahorro = Math.min(subtotal, c.ahorro);
       const neto = subtotal - ahorro;
-      const porCombo = n >= 2, porMonto = neto > ENVIO_GRATIS_DESDE;
+      const porCombo = c.porCombo, porMonto = neto > ENVIO_GRATIS_DESDE;
       const envioGratis = porCombo || porMonto || PROMO_ENVIO_GRATIS;
       const envio = ls.length && !envioGratis ? ENVIO_BASE : 0;
       return { ls, subtotal, ahorro, neto, envio, envioGratis, porCombo, porMonto, gorras: n, total: neto + envio };
@@ -2257,7 +2290,7 @@
       const pct = Math.min(1, t.neto / ENVIO_GRATIS_DESDE);
       let txt;
       if (t.porMonto) txt = "Desbloqueaste Envío Gratis";
-      else if (t.porCombo) txt = "Envío gratis por tu combo de gorras";
+      else if (t.porCombo) txt = "Envío gratis por tu combo";
       else if (PROMO_ENVIO_GRATIS) txt = "Envío gratis por promoción";
       else if (t.neto < ENVIO_GRATIS_DESDE) txt = `Te faltan ${cop(ENVIO_GRATIS_DESDE - t.neto)} para llegar a ${cop(ENVIO_GRATIS_DESDE)}. Superando ese valor, el envío es gratis.`;
       else txt = `Estás en ${cop(ENVIO_GRATIS_DESDE)}: suma cualquier producto y el envío es gratis.`;
@@ -2415,7 +2448,7 @@
         $(`#c-${c.id}`).setAttribute("aria-invalid", e[c.id] ? "true" : "false");
       }
     }
-    const textoLineas = (t) => t.ls.map((l) => `• ${l.cantidad} x ${l.p.titulo} (${l.v.talla}) - ${cop(l.v.precio_venta * l.cantidad)}`).join("\n") + (t.ahorro ? `\n• Combo gorras: -${cop(t.ahorro)}` : "");
+    const textoLineas = (t) => t.ls.map((l) => `• ${l.cantidad} x ${l.p.titulo} (${l.v.talla}) - ${cop(l.v.precio_venta * l.cantidad)}`).join("\n") + (t.ahorro ? `\n• Ahorro por combo: -${cop(t.ahorro)}` : "");
 
     async function enviarDatos(e) {
       e.preventDefault();
@@ -2559,7 +2592,7 @@
       const cerrar = e.target.closest("[data-cerrar]");
       if (cerrar) { cerrar.closest("dialog")?.close(); return; }
       if (e.target.closest("[data-ver-pago]")) { irPaso("pago"); return; }
-      if (e.target.id === "ir-gorras") { $("#carrito").close(); location.hash = "brim"; return; }
+      if (e.target.id === "ir-gorras") { $("#carrito").close(); location.hash = "visaje"; return; }
       if (e.target.id === "buscar-todo") { const t = estado.texto; cambiarVertical("todo"); estado.texto = t; $("#f-texto").value = t; aplicarFiltros(); }
     }, true);
     for (const d of [ficha, $("#carrito"), $("#legal"), $("#guia"), $("#antojos")]) d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
@@ -2570,7 +2603,20 @@
     $("#f-marca").addEventListener("change", (e) => { estado.marca = e.target.value; pintarFiltros(); aplicarFiltros(); });
     $("#f-marcas").addEventListener("click", (e) => { const b = e.target.closest("[data-marca-chip]"); if (!b) return; estado.marca = b.dataset.marcaChip; pintarFiltros(); aplicarFiltros(); $(`[data-marca-chip="${CSS.escape(estado.marca)}"]`)?.focus(); });
     $("#combo-ops").addEventListener("click", (e) => {
-      const card = e.target.closest(".pack-card"), n = Number(card?.dataset.n);
+      const card = e.target.closest(".pack-card"), n = Number(card?.dataset.n), k = card?.dataset.set;
+      if (k) {
+        const cs = e.target.closest("[data-cambiar-set]");
+        if (cs) { const i = Number(cs.dataset.cambiarSet), l = conRol(SETS[k].roles[i]); for (let t = 0; t < 30; t++) { const o = l[Math.floor(Math.random() * l.length)]; const prev = sets[k][i]; sets[k][i] = o; if (o !== prev && tallasSet(k).length) break; sets[k][i] = prev; } const ts = tallasSet(k); if (!ts.includes(tallaSet[k])) tallaSet[k] = ts.includes("M") ? "M" : ts[0]; pintarCombo(); return; }
+        if (e.target.closest("[data-otro-set]")) { armarSet(k); pintarCombo(); return; }
+        if (e.target.closest("[data-agregar-set]")) {
+          const vs = sets[k].map((p) => [p, varianteSet(p, k)]); if (vs.some(([, v]) => !v)) { toast("Esa talla no está en todas las piezas. Elige otra."); return; }
+          vs.forEach(([p, v]) => { const it = carrito.find((x) => x.pid === p.id && x.vid === v.id); if (it) it.cantidad = Math.min(10, it.cantidad + 1); else carrito.push({ pid: p.id, vid: v.id, cantidad: 1 }); });
+          medir("AddToCart", { value: vs.reduce((s, [, v]) => s + v.precio_venta, 0) - REGLAS_COMBO[k].descuento, content_ids: vs.map(([p]) => p.id), content_type: "product_group" });
+          if (pasoActual !== "carrito") irPaso("carrito");
+          guardarCarrito(); pintarCarrito(); abrirCarrito(); return;
+        }
+        return;
+      }
       const cambiar = e.target.closest("[data-cambiar]");
       if (cambiar && n) { const k = Number(cambiar.dataset.cambiar), base = piezasCombo(); let otra; for (let t = 0; t < 50; t++) { otra = base[Math.floor(Math.random() * base.length)]; if (!packs[n].includes(otra)) break; } packs[n][k] = otra; pintarCombo(); return; }
       if (e.target.closest("[data-otro-pack]") && n) { armarPack(n); pintarCombo(); return; }
@@ -2579,7 +2625,8 @@
         if (pasoActual !== "carrito") irPaso("carrito");
         guardarCarrito(); pintarCarrito(); abrirCarrito(); return;
       }
-      const b = e.target.closest(".pack-btn-ver"); if (!b) return; estado.comboPreferido = Number(b.dataset.pack); toast(`Pack de ${b.dataset.pack}: elige tus gorras (puedes mezclar referencias).`); if (estado.vertical !== "brim") location.hash = "brim"; else irCatalogo(); setTimeout(irCatalogo, 1200); });
+      const b = e.target.closest(".pack-btn-ver"); if (!b) return; estado.comboPreferido = Number(b.dataset.pack); toast(`Pack de ${b.dataset.pack}: elige tus gorras (puedes mezclar referencias).`); if (estado.vertical !== "visaje") location.hash = "visaje"; else irCatalogo(); setTimeout(irCatalogo, 1200); });
+    $("#combo-ops").addEventListener("change", (e) => { const s = e.target.closest("[data-talla-set]"); if (!s) return; tallaSet[s.dataset.tallaSet] = s.value; pintarCombo(); $(`[data-talla-set="${s.dataset.tallaSet}"]`)?.focus(); });
     $("#f-orden").addEventListener("change", (e) => { estado.orden = e.target.value; aplicarFiltros(); });
     let busquedaTimer;
     $("#f-texto").addEventListener("input", (e) => { clearTimeout(busquedaTimer); busquedaTimer = setTimeout(() => { estado.texto = e.target.value.trim(); aplicarFiltros(); }, 180); });
@@ -2614,12 +2661,12 @@
     $("#pedir-wa").addEventListener("click", () => window.open(waLink(mensajePedido(false)), "_blank", "noopener"));
     $("#pagar-linea").addEventListener("click", pagarEnLinea);
 
-    const ALIAS = { ropa: "samarian", olaole: "samarian", jalea: "samarian", visaje: "brim", gorras: "brim", luciana: "escarlata", deportiva: "stayfit" }; // enlaces viejos
+    const ALIAS = { ropa: "samarian", olaole: "samarian", jalea: "samarian", brim: "visaje", gorras: "visaje", luciana: "escarlata", deportiva: "stayfit" }; // enlaces viejos
     const rutaHash = () => { const h = decodeURIComponent(location.hash.slice(1)); return ALIAS[h] || h; };
     function seguirRuta(conTelon) {
       const h = rutaHash();
       if (h.startsWith("p-")) { const p = estado.porId.get(h.slice(2)); if (p) { if (estado.vertical !== verticalDe(p)) cambiarVertical(verticalDe(p)); abrirFicha(p); } return; }
-      if (h === "combos") { if (!$("#combo").hidden) $("#combo").scrollIntoView(); else { cambiarVertical("brim"); setTimeout(() => $("#combo").scrollIntoView(), 400); } return; }
+      if (h === "combos") { if (!$("#combo").hidden) $("#combo").scrollIntoView(); else { cambiarVertical("visaje"); setTimeout(() => $("#combo").scrollIntoView(), 400); } return; }
       if (VERTICALES[h] && h !== estado.vertical) cambiarVertical(h, conTelon);
     }
     window.addEventListener("hashchange", () => seguirRuta(true));
@@ -2652,7 +2699,8 @@
       const data = await cargarCatalogo();
       const g = data.reglas_combo?.gorras;
       if (g) COMBO = { 1: g.unitario, 2: g.pack_2, 3: g.pack_3 };
-      const V = { olaole: "samarian", jalea: "samarian", visaje: "brim" };
+      REGLAS_COMBO = data.reglas_combo || {};
+      const V = { olaole: "samarian", jalea: "samarian", brim: "visaje" };
       const vendibles = data.productos.filter((p) => Array.isArray(p.variantes) && p.variantes.some((v) => v.disponible) && p.imagen_principal)
         .map((p) => ({ ...p, vertical: V[p.vertical] || p.vertical, ref: p.titulo, titulo: tituloLimpio(p.titulo), variantes: p.variantes.filter((v) => v.disponible).map((v) => ({ ...v, talla: limpiarTalla(v.talla) })) }));
       vendibles.forEach((p) => { p.tipo = tipoDe(p); });

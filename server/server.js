@@ -173,7 +173,8 @@ async function leerJson(req) {
 }
 
 /* ===================== Catálogo (fuente de precios) ===================== */
-let catalogo = { porId: new Map(), combo: { 1: 62900, 2: 114900, 3: 159900 } };
+const { calcular: calcularCombos } = require(path.join(__dirname, "..", "assets", "js", "combos.js"));
+let catalogo = { porId: new Map(), reglas: {}, combo: { 1: 62900, 2: 114900, 3: 159900 } };
 let privado = {};
 
 async function cargarCatalogo() {
@@ -184,6 +185,7 @@ async function cargarCatalogo() {
     const d = JSON.parse(txt);
     const g = d.reglas_combo?.gorras;
     catalogo = {
+      reglas: d.reglas_combo || {},
       porId: new Map((d.productos || []).map((p) => [p.id, p])),
       combo: g ? { 1: g.unitario, 2: g.pack_2, 3: g.pack_3 } : catalogo.combo,
     };
@@ -201,21 +203,16 @@ function cotizar(items) {
     const pv = privado[p.id] || {};
     return {
       pid: p.id, vid: v.id, titulo: p.titulo, talla: v.talla, categoria: p.categoria, vertical: p.vertical || "samarian",
-      combo: p.combo === true, cantidad: it.cantidad, precio: v.precio_venta,
+      combo: p.combo === true, rol: p.combo === true ? "gorra" : p.combo_rol || null, cantidad: it.cantidad, precio: v.precio_venta,
       proveedor: pv.proveedor || null, costo: pv.costos?.[v.id] ?? null,
     };
   });
   const subtotal = lineas.reduce((s, l) => s + l.precio * l.cantidad, 0);
-  const gorras = lineas.filter((l) => l.combo);
-  const n = gorras.reduce((s, l) => s + l.cantidad, 0);
-  const sumaGorras = gorras.reduce((s, l) => s + l.precio * l.cantidad, 0);
-  let ahorro = 0;
-  if (n >= 2) {
-    const c = catalogo.combo, packs3 = Math.floor(n / 3), resto = n % 3;
-    ahorro = Math.max(0, sumaGorras - (packs3 * c[3] + (resto === 2 ? c[2] : 0) + (resto === 1 ? c[1] : 0)));
-  }
+  // Gorras 2x/3x, Outfit Calle y Set Stay Fit: misma función que la tienda (assets/js/combos.js).
+  const c = catalogo.combo, combos = calcularCombos(lineas.map((l) => ({ rol: l.rol, cantidad: l.cantidad })), { ...(catalogo.reglas || {}), gorras: { unitario: c[1], pack_2: c[2], pack_3: c[3] } });
+  const ahorro = Math.min(subtotal, Math.max(0, combos.ahorro));
   const neto = subtotal - ahorro;
-  const motivoEnvio = n >= 2 ? "combo de gorras" : neto > CFG.envioGratisDesde ? `compra superior a $${CFG.envioGratisDesde.toLocaleString("es-CO")}` : CFG.promoEnvioGratis ? "promoción" : null;
+  const motivoEnvio = combos.porCombo ? "combo" : neto > CFG.envioGratisDesde ? `compra superior a $${CFG.envioGratisDesde.toLocaleString("es-CO")}` : CFG.promoEnvioGratis ? "promoción" : null;
   const envio = motivoEnvio ? 0 : CFG.envioBase;
   return { lineas, subtotal, ahorro, envio, motivoEnvio, total: neto + envio };
 }
@@ -460,6 +457,7 @@ function archivoTienda(p) {
   if (p === "/" || p === "/index.html") return ["index.html", "text/html; charset=utf-8"];
   if (p === "/catalogo.json") return ["catalogo.json", "application/json; charset=utf-8"];
   if (/^\/img\/g\/[a-f0-9]{16}\.jpg$/.test(p)) return [p.slice(1), "image/jpeg"];
+  if (p === "/assets/js/combos.js") return ["assets/js/combos.js", "text/javascript; charset=utf-8"];
   if (p === "/assets/js/three.min.js") return ["assets/js/three.min.js", "text/javascript; charset=utf-8"]; // Three.js r149 (MIT), vitrina 3D de gorras
   return null;
 }

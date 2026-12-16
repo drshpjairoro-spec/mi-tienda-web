@@ -2,8 +2,8 @@
 /* Panel Admin de Samarian Jelly: cola cronológica de pedidos, filtros, detalle, guías y estados. */
 const $ = (s) => document.querySelector(s);
 const cop = (v) => new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 }).format(v || 0);
-const VERTICALES = { samarian: "Samarian Jelly (ropa y tenis)", brim: "Brim (gorras)", escarlata: "Escarlata (perfumes)", stayfit: "Stay Fit (deportiva)" };
-const VERTICALES_VIEJAS = { olaole: "Samarian Jelly (ropa y tenis)", jalea: "Samarian Jelly (ropa y tenis)", visaje: "Brim (gorras)" }; // pedidos anteriores al cambio de nombre
+const VERTICALES = { samarian: "Samarian Jelly (ropa y tenis)", brim: "Visaje (gorras)", escarlata: "Escarlata (perfumes)", stayfit: "Stay Fit (deportiva)" };
+const VERTICALES_VIEJAS = { olaole: "Samarian Jelly (ropa y tenis)", jalea: "Samarian Jelly (ropa y tenis)", visaje: "Visaje (gorras)" }; // pedidos anteriores al cambio de nombre
 const TRANSPORTADORAS = ["Servientrega", "Interrapidísimo", "Coordinadora", "Envía", "TCC", "Deprisa", "99 Minutos"];
 const FLETE_REAL = 16000;
 

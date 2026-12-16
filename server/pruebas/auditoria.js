@@ -20,7 +20,8 @@ const crudo = (texto) => new Promise((r) => { const s = net.connect(PUERTO, "127
   for (let i = 0; i < 40; i++) { try { await fetch(`${B}/salud`); break; } catch { await new Promise((r) => setTimeout(r, 150)); } }
   const cat = JSON.parse(fs.readFileSync(path.join(raiz, "catalogo.json"), "utf8"));
   const gorra = cat.productos.find((p) => p.combo && p.precio_confirmado), vg = gorra.variantes[0];
-  const sinPrecio = cat.productos.find((p) => !p.precio_confirmado);
+  // Producto sin precio: del catálogo o, si ya solo hay publicados, uno pausado (data/catalogo-pausado.json): el servidor debe rechazarlo.
+const sinPrecio = cat.productos.find((p) => !p.precio_confirmado) || (() => { try { return JSON.parse(fs.readFileSync(path.join(raiz, "data", "catalogo-pausado.json"), "utf8")).productos.map((x) => x.producto).find((p) => p && p.variantes?.length); } catch { return undefined; } })();
 
   console.log("— Cabeceras —");
   for (const [ruta, tipo] of [["/salud", "API"], ["/admin", "Panel"], ["/", "Tienda"], ["/no-existe", "404"]]) {

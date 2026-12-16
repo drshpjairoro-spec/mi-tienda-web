@@ -13,7 +13,9 @@ const motivo = (p) => {
   if (!String(p.id).startsWith("esc-")) return "Sin precio confirmado (gorra fuera de combo)";
   return "Sin precio confirmado";
 };
-const archivadas = cat.productos.filter((p) => p.vertical === "brim" && !(p.precio_confirmado === true && Number.isFinite(p.precio_desde)))
+const pausado = leer("data/catalogo-pausado.json", { productos: [] });
+const todos = [...cat.productos, ...(pausado.productos || []).map((x) => x.producto).filter(Boolean)];
+const archivadas = todos.filter((p) => p.vertical === "brim" && !(p.precio_confirmado === true && Number.isFinite(p.precio_desde)))
   .map((p) => ({ id: p.id, referencia: p.titulo, coleccion: p.subcategoria || "", motivo: motivo(p) }))
   .sort((a, b) => a.motivo.localeCompare(b.motivo) || a.referencia.localeCompare(b.referencia));
 const resumen = archivadas.reduce((m, x) => ((m[x.motivo] = (m[x.motivo] || 0) + 1), m), {});

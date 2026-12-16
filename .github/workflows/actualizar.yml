@@ -37,10 +37,15 @@ jobs:
           TERMINOS_OCULTOS: ${{ secrets.TERMINOS_OCULTOS }}
         run: python scraper.py
 
+      - name: Publicar solo identidad propia (precios guardados, sin costos)
+        run: |
+          node server/jarvis/precios-propios.js . --aplicar
+          node server/jarvis/archivar-gorras.js .
+
       - name: Guardar catalogo actualizado
         run: |
           git config --local user.email "bot@tienda.com"
           git config --local user.name "Catalogo Bot"
-          git add catalogo.json img/
+          git add catalogo.json img/ data/
           git diff --staged --quiet || git commit -m "Actualización automática de catálogo"
           git push
