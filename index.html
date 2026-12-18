@@ -239,6 +239,7 @@
     .estilo-tile { position: relative; display: block; aspect-ratio: 3 / 4; border-radius: var(--r); overflow: hidden; isolation: isolate; background: #EAE5D9; text-decoration: none; transition: transform 420ms var(--ease); }
     li:nth-child(4) > .estilo-tile { background: #DCEAE2; }
     .estilo-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .estilo-tile img[data-fondo="foto"] { object-fit: cover; padding: 0; }
     .estilo-tile img[data-fondo="marfil"] { object-fit: contain; padding: 4% 6% 20%; mix-blend-mode: multiply; }
     @media (max-width: 899px) { .estilo-tile img[data-fondo="marfil"] { padding-bottom: 34%; } .estilo-tile.sin-foto svg { top: 34%; width: 34%; } }
     .estilo-tile .nombre { position: absolute; left: 10px; bottom: 10px; z-index: 1; display: grid; gap: 1px; max-width: calc(100% - 20px); padding: 9px 14px 10px; border-radius: 12px; background: var(--crema); color: var(--cacao); }
@@ -258,7 +259,7 @@
     .op-pago input { margin-top: 4px; width: 20px; height: 20px; accent-color: var(--esmeralda); flex: none; }
     .op-pago strong { display: block; font-weight: 800; }
     .op-pago small { display: block; color: var(--gris); font-size: 0.86rem; }
-    .sello-venta { left: auto; right: 12px; top: auto; bottom: 12px; background: var(--cacao); color: #fff; }
+    .sello-venta { top: auto; bottom: 10px; }
     @media (max-width: 640px) { .cabecera .tarro [filter], .cabecera .tarro .t-burbuja { display: none; } .cabecera .tarro .t-onda { animation: none; } }
     /* ===== Vitrina 3D Visaje ===== */
     .visaje3d { position: relative; background: #0B2419; color: #F8F7F4; padding: clamp(40px, 6vw, 80px) 0 clamp(36px, 5vw, 60px); overflow: hidden; }
@@ -413,6 +414,7 @@
     .cat-cab p { font-weight: 700; font-variant-numeric: tabular-nums; }
     .filtros { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 6px; }
     @media (min-width: 760px) { .filtros { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); } }
+    @media (min-width: 760px) { .filtros.una-marca { grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); } }
     .campo { display: flex; flex-direction: column; gap: 6px; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; }
     .campo input, .campo select { width: 100%; min-width: 0; min-height: 54px; background: #fff; border: 2px solid var(--cacao); border-radius: 999px; padding: 0 20px; font-size: 1rem; letter-spacing: 0; text-transform: none; color: var(--cacao); appearance: none; font-weight: 500; }
     .campo select { background-image: linear-gradient(45deg, transparent 50%, var(--cacao) 50%), linear-gradient(135deg, var(--cacao) 50%, transparent 50%); background-position: calc(100% - 24px) 52%, calc(100% - 18px) 52%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 44px; }
@@ -440,14 +442,18 @@
 
     .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 12px; }
     @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 18px; } }
-    @media (min-width: 1180px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-    .tarjeta { position: relative; display: flex; flex-direction: column; cursor: pointer; }
+    @media (min-width: 1024px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .tarjeta { position: relative; display: grid; grid-template-rows: auto 1fr auto; align-content: start; cursor: pointer; }
     .tarjeta.aparece { transition-delay: calc(var(--k, 0) * 60ms); }
-    .t-media { position: relative; }
-    .t-media .marco img { position: absolute; inset: 0; transition: transform 900ms var(--ease), opacity 500ms var(--ease); }
+    .t-media { position: relative; grid-area: 1 / 1; }
+    /* Fondo marfil parejo: la foto de estudio se funde (multiply) y la de ambiente llena el marco o va completa sobre el marfil. */
+    .tarjeta .marco { background: #F1EDE3; }
+    .tarjeta .marco img { background: none; }
+    .tarjeta .marco img[data-fondo="marfil"] { mix-blend-mode: multiply; padding: 0; }
+    .tarjeta .marco img[data-fondo="foto"] { padding: 0; object-position: 50% 50%; }
+    .t-media .marco img { position: absolute; inset: 0; transition: opacity 400ms var(--ease); }
     .t-media .marco img.alt { opacity: 0; }
     @media (hover: hover) {
-      .tarjeta:hover .marco img:first-child { transform: scale(1.035); }
       .tarjeta:hover .marco.doble img.alt { opacity: 1; }
       .tarjeta:hover .marco.doble img:first-child { opacity: 0; }
     }
@@ -460,17 +466,17 @@
     .puntos { display: none; position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); gap: 5px; pointer-events: none; }
     .puntos i { width: 7px; height: 7px; border-radius: 50%; background: var(--cacao); opacity: 0.3; }
     .puntos i:first-child { opacity: 0.9; }
-    .sello { position: absolute; left: 10px; top: 10px; z-index: 2; background: var(--esmeralda); color: #fff; border-radius: 999px; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 10px; transform: rotate(-4deg); }
+    .sello { position: absolute; left: 10px; top: 10px; z-index: 2; background: var(--coral); color: var(--sobre-coral); border-radius: 999px; font-size: 0.64rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 11px; line-height: 1.3; }
     .btn-antojo { position: absolute; right: 8px; top: 8px; z-index: 3; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgb(255 255 255 / 0.94); box-shadow: inset 0 0 0 1px var(--linea); color: var(--cacao); transition: transform 200ms var(--ease), background-color 200ms var(--ease); }
     .btn-antojo:hover { transform: scale(1.08); }
     .btn-antojo .ico { width: 20px; height: 20px; }
-    .btn-antojo[aria-pressed="true"] { background: var(--miel); }
-    .btn-antojo[aria-pressed="true"] .ico { fill: var(--cacao); }
-    .t-info { display: grid; gap: 3px; padding-top: 12px; }
-    .t-marca { font-size: 0.7rem; font-stretch: 112%; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gris); font-weight: 700; }
-    .t-titulo { font-size: 0.95rem; font-weight: 600; line-height: 1.3; }
-    .t-titulo button { min-height: 44px; text-align: left; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .t-precio { font-family: var(--ui); font-size: 1rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .btn-antojo[aria-pressed="true"] { color: var(--esmeralda); }
+    .btn-antojo[aria-pressed="true"] .ico { fill: currentColor; }
+    .t-info { grid-area: 2 / 1; display: grid; align-content: start; gap: 2px; padding: 14px 2px 0; }
+    .t-marca { font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gris); font-weight: 600; }
+    .t-titulo { font-size: 0.98rem; font-weight: 500; line-height: 1.3; }
+    .t-titulo button { min-height: 44px; width: 100%; text-align: left; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .t-precio { font-size: 1.12rem; font-weight: 700; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; }
     .por-confirmar { font-family: var(--texto); font-size: 0.88rem; font-weight: 700; color: var(--cacao-2); }
     .t-tallas { font-size: 0.78rem; color: var(--gris); font-weight: 600; }
     .vacio { padding: 60px 0; }
@@ -685,28 +691,21 @@
     .cortina span { font-family: var(--display); font-weight: 400; font-size: clamp(3rem, 14vw, 13rem); line-height: 0.85; letter-spacing: -0.015em; }
 
     /* ===== Acabado editorial: tarjetas, botones y sellos (solo transform/opacity: 60 fps, sin blur) ===== */
-    .t-media { border-radius: var(--r); isolation: isolate; transform: translate3d(0, 0, 0); transition: transform 420ms var(--ease); }
-    .t-media::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; box-shadow: inset 0 0 0 1.5px var(--esmeralda), 0 0 0 4px var(--menta); opacity: 0; transition: opacity 420ms var(--ease); pointer-events: none; }
-    .t-media .marco { box-shadow: inset 0 0 0 1px rgb(17 17 17 / 0.06); }
-    .t-rapido { position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 3; min-height: 46px; border-radius: 999px; background: var(--cacao); color: #fff; font-family: var(--ui); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.01em; display: flex; align-items: center; justify-content: center; gap: 8px; opacity: 0; transform: translate3d(0, 10px, 0); transition: opacity 260ms var(--ease), transform 360ms var(--ease), background-color 200ms var(--ease); }
-    .t-rapido:hover { background: var(--esmeralda); }
-    .t-rapido:active { transform: translate3d(0, 0, 0) scale(0.97); }
+    .t-media { border-radius: var(--r); transition: transform 420ms var(--ease); }
+    .t-media .marco { isolation: isolate; }
+    .t-rapido { grid-area: 1 / 1; align-self: end; z-index: 3; margin: 10px; min-height: 46px; border-radius: 999px; background: var(--esmeralda); color: #fff; font-weight: 600; font-size: 0.82rem; letter-spacing: 0.06em; line-height: 1.15; display: flex; align-items: center; justify-content: center; transition: opacity 260ms var(--ease), transform 360ms var(--ease), background-color 200ms var(--ease); }
+    .t-rapido:hover { background: var(--esmeralda-2); }
     @media (hover: hover) {
-      .tarjeta:hover .t-media, .tarjeta:focus-within .t-media { transform: translate3d(0, -4px, 0); }
-      .tarjeta:hover .t-media::after, .tarjeta:focus-within .t-media::after { opacity: 1; }
+      .t-rapido { opacity: 0; transform: translate3d(0, 10px, 0); }
+      .tarjeta:hover .t-media, .tarjeta:focus-within .t-media { transform: translate3d(0, -2px, 0) scale(1.02); }
       .tarjeta:hover .t-rapido, .tarjeta:focus-within .t-rapido { opacity: 1; transform: translate3d(0, 0, 0); }
       .tarjeta:hover .sello-venta, .tarjeta:focus-within .sello-venta { opacity: 0; }
     }
-    @media (hover: none) { .t-rapido { display: none; } }
-    .t-info { gap: 4px; padding: 14px 2px 0; }
-    .t-marca { font-size: 0.68rem; letter-spacing: 0.16em; color: var(--gris); }
-    .t-titulo { font-size: 0.97rem; font-weight: 500; line-height: 1.32; letter-spacing: -0.005em; color: var(--cacao); }
-    .t-titulo button { min-height: 44px; padding: 0; }
-    .t-precio { font-size: 1.08rem; font-weight: 800; letter-spacing: -0.02em; margin-top: 4px; color: var(--cacao); }
-    .t-tallas { font-size: 0.76rem; letter-spacing: 0.02em; }
-    @media (max-width: 640px) { .t-marca { font-size: 0.62rem; letter-spacing: 0.08em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .t-precio { font-size: 1.02rem; } .t-info { padding-top: 10px; } }
-    .sello { transform: none; top: 12px; left: 12px; padding: 7px 11px 6px; font-size: 0.64rem; letter-spacing: 0.1em; background: rgb(255 255 255 / 0.96); color: var(--esmeralda); box-shadow: inset 0 0 0 1.5px var(--esmeralda); }
-    .sello-venta { background: var(--cacao); color: #fff; box-shadow: none; transition: opacity 200ms var(--ease); }
+    /* En celular el botón va siempre a la vista, bajo el precio, sin tapar la prenda. */
+    @media (hover: none) { .t-rapido { grid-area: 3 / 1; margin: 10px 0 0; } }
+    .t-rapido:active { transform: translate3d(0, 0, 0) scale(0.97); }
+    .sello-venta { transition: opacity 200ms var(--ease); }
+    @media (max-width: 640px) { .sello { top: auto; bottom: 10px; font-size: 0.6rem; } .sello-venta { top: 10px; bottom: auto; max-width: calc(100% - 68px); } .t-marca { font-size: 0.62rem; letter-spacing: 0.06em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .t-titulo { font-size: 0.92rem; } .t-info { padding-top: 10px; } .t-rapido { font-size: 0.78rem; letter-spacing: 0.02em; padding: 0 8px; } }
     .btn { position: relative; transition: transform 180ms var(--ease), background-color 200ms var(--ease), box-shadow 200ms var(--ease), color 200ms var(--ease); -webkit-tap-highlight-color: transparent; }
     .btn-primario { box-shadow: none; }
     .btn-primario:hover { box-shadow: 0 0 0 4px var(--menta); }
@@ -1302,7 +1301,7 @@
     function sellos(p) {
       const s = [];
       if (MAS_VENDIDOS.includes(p.id)) s.push("Más vendido");
-      if (TENDENCIA_TIKTOK.includes(p.id)) s.push("Tendencia en TikTok");
+      if (TENDENCIA_TIKTOK.includes(p.id)) s.push("Tendencia TikTok");
       if (STOCK_LIMITADO.includes(p.id)) s.push("Stock limitado");
       return s.map((x) => `<span class="sello sello-venta">${x}</span>`).join("");
     }
@@ -1372,9 +1371,10 @@
       if (r.baja) im.dataset.baja = "1";
       // Gorras y calzado: nunca recortados; si la foto no trae fondo liso, van completos sobre gris neutro.
       if (im.closest("[data-neutro]") && !r.liso) { im.dataset.fit = "contain"; im.style.backgroundColor = "#F2F1ED"; }
-      if (im.closest(".estilo-tile")) {
+      if (im.closest(".estilo-tile, .tarjeta")) {
         im.style.backgroundColor = "";
-        if (r.aclarar) { im.dataset.fondo = "marfil"; im.style.filter = `brightness(${r.aclarar})`; }
+        if (r.aclarar) { im.dataset.fondo = "marfil"; im.dataset.fit = "contain"; im.style.filter = `brightness(${r.aclarar})`; }
+        else { im.dataset.fondo = "foto"; im.dataset.fit = im.naturalWidth / im.naturalHeight < 0.96 ? "cover" : "contain"; }
       }
       // Miniaturas de menos de 300 px: fuera de la galería y de la foto alterna de la tarjeta.
       if (Math.min(im.naturalWidth, im.naturalHeight) < 400) {
@@ -1973,6 +1973,9 @@
       $("#f-marcas").innerHTML = [["Todas", base.length], ...porTamano].map(([m, n]) =>
         `<button class="chip-marca" type="button" data-marca-chip="${esc(m)}" aria-pressed="${m === estado.marca}"><span class="mono" aria-hidden="true">${esc(m === "Todas" ? "SJ" : monograma(m))}</span>${esc(m === "Todas" ? "Todas las marcas" : m)} <small>${n}</small></button>`).join("");
       $("#f-marca").innerHTML = `<option value="Todas">Todas las marcas</option>` + marcas.map(([m, n]) => `<option value="${esc(m)}" ${m === estado.marca ? "selected" : ""}>${esc(m)} (${n})</option>`).join("");
+      const unaMarca = marcas.length < 2;
+      $("#f-marcas").hidden = $("#f-marca").parentElement.hidden = unaMarca;
+      $(".filtros").classList.toggle("una-marca", unaMarca);
       $("#cat-titulo").textContent = VERTICALES[estado.vertical].catalogo;
     }
     const normalizar = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -2074,7 +2077,6 @@
           </div>
           ${b ? `<span class="puntos" aria-hidden="true"><i></i><i></i></span>` : ""}
           ${esCombo(p) ? `<span class="sello">Combo 2x · 3x</span>` : ""}${sellos(p)}
-          <button class="t-rapido" type="button" data-i="${i}" tabindex="-1" aria-hidden="true">${esCombo(p) ? "Agregar · elegir combo" : "Elegir talla y comprar"}</button>
           <button class="btn-antojo" type="button" data-antojo="${esc(p.id)}" aria-pressed="${esAntojo(p.id)}" aria-label="Guardar ${esc(p.titulo)} en mis antojos">${icono("corazon")}</button>
         </div>
         <div class="t-info">
@@ -2083,6 +2085,7 @@
           ${conPrecio(p) ? `<p class="t-precio">${esc(textoPrecio(p))}</p>` : `<p class="t-precio por-confirmar">Precio por confirmar</p>`}
           ${tallas ? `<p class="t-tallas">${esc(tallas)}</p>` : ""}
         </div>
+        <button class="t-rapido" type="button" data-i="${i}" data-rapido aria-label="Agregar ${esc(p.titulo)} al carrito">Agregar al carrito</button>
       </article>`;
     }
     function mostrarMas() {
@@ -2091,7 +2094,7 @@
       const agrupar = estado.orden === "rec";
       grid.insertAdjacentHTML("beforeend", lote.map((p, k) => {
         let cab = "";
-        if (agrupar && p.marca !== estado.ultimaMarca) {
+        if (agrupar && estado.conteoMarcas?.size > 1 && p.marca !== estado.ultimaMarca) {
           estado.ultimaMarca = p.marca;
           const n = estado.conteoMarcas?.get(p.marca) || 0;
           cab = `<header class="marca-sec"><span class="mono" aria-hidden="true">${esc(monograma(p.marca))}</span><div><h3>${esc(p.marca)}</h3><p>${n} ${n === 1 ? "pieza" : "piezas"}</p></div></header>`;
@@ -2752,7 +2755,9 @@
     }, true);
     for (const d of [ficha, $("#carrito"), $("#legal"), $("#guia"), $("#antojos")]) d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
 
-    $("#grid").addEventListener("click", (e) => { if (e.target.closest("[data-antojo]")) return; const t = e.target.closest("[data-i]"); if (t) abrirFicha(estado.filtrados[Number(t.dataset.i)]); });
+    $("#grid").addEventListener("click", (e) => { if (e.target.closest("[data-antojo]")) return; const t = e.target.closest("[data-i]"); if (!t) return; const p = estado.filtrados[Number(t.dataset.i)];
+      // Talla única con precio: directo al carrito. Si hay talla que mirar o elegir, la ficha.
+      if (t.matches("[data-rapido]") && p.variantes.length === 1 && /única/i.test(p.variantes[0].talla) && conPrecio(p)) agregar(p, p.variantes[0].id); else abrirFicha(p); });
     $("#grid").addEventListener("scroll", (e) => { const m = e.target.closest?.(".marco.doble"); if (!m) return; const i = Math.round(m.scrollLeft / m.clientWidth); m.parentElement.querySelectorAll(".puntos i").forEach((p, k) => (p.style.opacity = k === i ? "0.9" : "0.3")); }, { capture: true, passive: true });
     $("#f-categorias").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (!b) return; estado.categoria = b.dataset.cat; document.querySelectorAll("#f-categorias .chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b))); aplicarFiltros(); });
     $("#f-marca").addEventListener("change", (e) => { estado.marca = e.target.value; pintarFiltros(); aplicarFiltros(); });
