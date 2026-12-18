@@ -336,20 +336,34 @@
     .esc-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 24px; }
     .esc-cab h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.9rem, 4vw, 3.4rem); letter-spacing: -0.015em; line-height: 1.02; }
     .esc-cab p { color: #d9c7b5; max-width: 40ch; font-size: 0.95rem; }
+    .esc-cab .etiqueta { max-width: none; font-size: 0.74rem; }
     .pista-frascos { position: relative; height: clamp(300px, 46vw, 500px); margin-top: 24px; perspective: 1100px; touch-action: pan-y; cursor: grab; user-select: none; contain: layout paint; }
     .pista-frascos:active { cursor: grabbing; }
     .frasco { position: absolute; left: 50%; bottom: 8%; width: clamp(150px, 24vw, 280px); aspect-ratio: 3 / 4; margin-left: calc(clamp(150px, 24vw, 280px) / -2); transform-style: preserve-3d; will-change: transform, opacity; transition: transform 520ms var(--ease), opacity 420ms var(--ease); }
     .frasco button { width: 100%; height: 100%; display: grid; place-items: end center; }
     .frasco img { max-width: 100%; max-height: 100%; object-fit: contain; pointer-events: none; -webkit-user-drag: none; }
-    /* Foto completa sobre tarjeta blanca cuando el recorte no es seguro: nunca un frasco mordido. */
-    .frasco img.marco-foto { width: 100%; height: 100%; border-radius: var(--r); background: #fff; padding: 6%; }
+    /* Foto completa fundida sobre tarjeta marfil cuando el recorte no es seguro: nunca un frasco mordido. */
+    .frasco img.marco-foto { width: 100%; height: 100%; padding: 6%; mix-blend-mode: multiply; }
+    .frasco button:has(.marco-foto) { isolation: isolate; border-radius: var(--r); background: #F1EDE3; }
+    .frasco .n { position: absolute; left: 0; right: 0; top: 100%; padding-top: 22px; text-align: center; font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.08em; color: #9fd8bb; opacity: 0.75; pointer-events: none; }
+    .frasco[aria-selected="true"] .n { opacity: 0; }
     .frasco::after { content: ""; position: absolute; left: 16%; right: 16%; bottom: -3%; height: 5%; border-radius: 50%; background: rgb(0 0 0 / 0.4); z-index: -1; }
     [data-modo="hombre"] .frasco::after, .escenario:not([data-modo]) .frasco::after { background: rgb(0 0 0 / 0.55); }
-    .esc-info { display: grid; gap: 14px; justify-items: center; text-align: center; margin-top: 18px; min-height: 190px; }
-    .esc-info .casa { color: #9fd8bb; }
-    .esc-info h3 { font-family: var(--display); font-weight: 400; font-size: clamp(1.3rem, 2.6vw, 2rem); letter-spacing: -0.015em; line-height: 1.05; max-width: 22ch; }
-    .esc-info .notas-olf { color: #d9c7b5; font-size: 0.92rem; max-width: 46ch; }
-    .esc-info .precio { font-family: var(--ui); font-weight: 800; font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+    /* Ficha de índice técnico: número, nombre y datos en filas */
+    .esc-info { display: grid; gap: 20px 48px; max-width: 980px; margin: 26px auto 0; padding-top: 22px; border-top: 1px solid rgb(159 216 187 / 0.45); min-height: 230px; align-content: start; }
+    @media (min-width: 860px) { .esc-info { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+    .esc-idx { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 18px; align-items: baseline; align-content: start; }
+    .esc-num { font-family: var(--mono); font-size: 1rem; letter-spacing: 0.04em; color: #9fd8bb; }
+    .esc-info h3 { font-family: var(--display); font-weight: 400; font-size: clamp(1.6rem, 3vw, 2.5rem); line-height: 1.08; letter-spacing: -0.01em; text-wrap: balance; }
+    .esc-info .precio { grid-column: 2; font-weight: 700; font-size: 1.3rem; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; }
+    .esc-datos { align-self: start; }
+    .esc-datos div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 9px 0; border-bottom: 1px solid rgb(159 216 187 / 0.22); }
+    .esc-datos div:first-child { padding-top: 2px; }
+    .esc-datos dt { font-family: var(--mono); font-size: 0.78rem; line-height: 1.9; color: #9fd8bb; }
+    .esc-datos dd { font-size: 0.98rem; }
+    .esc-info .esc-acciones { grid-column: 1 / -1; justify-content: flex-start; }
+    .esc-info.vacia { display: block; max-width: none; min-height: 0; }
+    .esc-info.vacia p { max-width: 52ch; margin: 14px 0 22px; color: #d9c7b5; }
     .esc-acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
     .esc-acciones .btn-secundario { color: #fff5e6; box-shadow: inset 0 0 0 2px #fff5e6; }
     .esc-acciones .btn-secundario:hover { background: #fff5e6; color: #0d0706; }
@@ -397,7 +411,7 @@
     /* ===== Compromisos ===== */
     .compromisos { padding-top: clamp(56px, 8vw, 112px); padding-bottom: clamp(24px, 4vw, 48px); }
     .compromisos h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.9rem, 4.4vw, 3.8rem); line-height: 1.02; letter-spacing: -0.015em; max-width: 18ch; margin-top: 14px; }
-    .compromisos h2 mark { background: var(--miel); color: var(--cacao); padding: 0 0.14em; border-radius: 12px; }
+    .compromisos h2 mark { background: none; color: var(--esmeralda); }
     .lista-comp { list-style: none; margin-top: clamp(28px, 4vw, 52px); display: grid; gap: 0; border-top: 2px solid var(--cacao); }
     .lista-comp li { display: grid; grid-template-columns: 64px 1fr; gap: 6px 20px; padding: 22px 0; border-bottom: 1px solid var(--linea); align-items: start; }
     @media (min-width: 860px) { .lista-comp li { grid-template-columns: 96px 4fr 7fr; align-items: center; } }
@@ -892,13 +906,13 @@
       <div class="envoltura">
         <div class="esc-cab">
           <div><p class="etiqueta esc-kicker">Escarlata by Samarian Jelly · Escenario</p><h2 id="esc-titulo" style="margin-top:12px">Pasa los frascos,<br />encuentra tu firma.</h2></div>
-          <div class="esc-lado">
+          <div class="esc-lado" id="esc-lado">
             <div class="genero-switch" role="group" aria-label="Perfumes para"><button type="button" class="sw-genero" data-g="hombre" aria-pressed="true">Hombre</button><button type="button" class="sw-genero" data-g="mujer" aria-pressed="false">Mujer</button></div>
             <p>Arrastra los frascos a un lado, toca uno lateral o usa las flechas. Los unisex aparecen en ambos.</p>
           </div>
         </div>
         <div class="pista-frascos" id="pista-frascos" role="listbox" aria-label="Perfumes Escarlata" tabindex="0"></div>
-        <div class="esc-nav">
+        <div class="esc-nav" id="esc-nav">
           <button type="button" id="esc-ant" aria-label="Perfume anterior"><svg class="ico" aria-hidden="true"><use href="#i-izq"/></svg></button>
           <output id="esc-pos" aria-live="polite"></output>
           <button type="button" id="esc-sig" aria-label="Perfume siguiente"><svg class="ico" aria-hidden="true"><use href="#i-der"/></svg></button>
@@ -1440,6 +1454,8 @@
         `<a class="vert" href="#${k === "samarian" ? "ropa" : k}" ${k === estado.vertical ? 'aria-current="page"' : ""}>${esc(v.nav)}</a>`).join("")
         + `<a class="vert" href="#combos">Combos</a><button class="vert-movil" type="button" id="menu-antojos">Mis antojos</button>`;
       document.querySelectorAll(".pastilla").forEach((a) => a.dataset.casa === estado.vertical ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+      const activa = $(".pastilla[aria-current]"), fila = $("#pastillas .envoltura");
+      if (activa) fila.scrollLeft = activa.offsetLeft - (fila.clientWidth - activa.offsetWidth) / 2;
       $("#pie-verticales").innerHTML = Object.entries(VERTICALES).filter(([k]) => k !== "todo" && conVenta(k))
         .map(([k, v]) => `<li><a href="#${k}">${k === "samarian" ? "Ropa & Tenis" : `${esc(v.nombre)} by Samarian Jelly`}</a></li>`).join("");
     }
@@ -1899,11 +1915,19 @@
       $("#escenario").hidden = !ver;
       if (!ver) return;
       esc3.lista = deVertical();
+      const vacio = !esc3.lista.length;
+      $("#esc-lado").hidden = $("#pista-frascos").hidden = $("#esc-nav").hidden = vacio;
+      $("#esc-info").classList.toggle("vacia", vacio);
+      $("#esc-titulo").innerHTML = vacio ? "La primera firma<br />está en camino." : "Pasa los frascos,<br />encuentra tu firma.";
+      if (vacio) $("#esc-info").innerHTML = `<h3>Escarlata abre con perfumes de nombre propio.</h3><p>Cuando haya frascos a la venta, los verás aquí numerados, con sus notas y su precio. ¿Quieres saber primero? Escríbenos.</p>
+        <a class="btn btn-wa" href="${waLink(`Hola ${NOMBRE_TIENDA}, avísenme cuando salgan los perfumes ${NOMBRE_PERFUMES}.`)}" target="_blank" rel="noopener">${icono("wa")}Avísame por WhatsApp</a>`;
+      // Número fijo por perfume: no cambia al filtrar Hombre / Mujer.
+      esc3.numero = new Map(estado.productos.filter((p) => verticalDe(p) === "escarlata").map((p, i) => [p.id, String(i + 1).padStart(3, "0")]));
       $("#escenario").dataset.modo = estado.genero;
       pintarSelva();
       esc3.activo = Math.min(esc3.activo, Math.max(0, esc3.lista.length - 1));
       $("#pista-frascos").innerHTML = esc3.lista.map((p, i) =>
-        `<div class="frasco" data-f="${i}" role="option" aria-selected="false"><button type="button" tabindex="-1" aria-label="${esc(p.titulo)}"><img alt="" draggable="false" /></button></div>`).join("");
+        `<div class="frasco" data-f="${i}" role="option" aria-selected="false"><button type="button" tabindex="-1" aria-label="${esc(p.titulo)}"><img alt="" draggable="false" /></button><span class="n" aria-hidden="true">${esc3.numero.get(p.id)}</span></div>`).join("");
       moverEscenario(esc3.activo, true);
     }
     function moverEscenario(i, inicial = false) {
@@ -1934,9 +1958,10 @@
       recortarFrasco(fotoPrincipal(p)).then((r) => { if (esc3.lista[esc3.activo] === p) $("#escenario").style.setProperty("--halo", haloModo(r.halo)); });
       $("#esc-pos").textContent = `${esc3.activo + 1} / ${n}`;
       const notas = Array.isArray(p.notas) ? p.notas.join(" · ") : p.notas;
-      $("#esc-info").innerHTML = `<p class="etiqueta casa">${esc(p.marca)}</p><h3>${esc(p.titulo)}</h3>
-        <p class="notas-olf">${notas ? `Notas: ${esc(notas)}` : "¿Quieres saber cómo huele? Pregúntanos por sus notas y te las contamos."}</p>
-        <p class="precio">${conPrecio(p) ? esc(textoPrecio(p)) : "Precio por confirmar"}</p>
+      const datos = [["Casa", p.marca], ["Notas", notas || "Pregúntanos y te las contamos."], ["Para", { hombre: "Hombre", mujer: "Mujer", unisex: "Unisex" }[generoDe(p)]], ["Tamaño", [...new Set(p.variantes.map((v) => v.talla))].join(" · ")]];
+      $("#esc-info").innerHTML = `<div class="esc-idx"><span class="esc-num">${esc3.numero.get(p.id)}</span><h3>${esc(p.titulo)}</h3>
+        <p class="precio">${conPrecio(p) ? esc(textoPrecio(p)) : "Precio por confirmar"}</p></div>
+        <dl class="esc-datos">${datos.filter(([, v]) => v).map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
         <div class="esc-acciones"><button class="btn btn-miel" type="button" data-esc-ver>Ver el perfume</button>
         ${conPrecio(p) ? `<button class="btn btn-secundario" type="button" data-esc-agregar>Agregar al carrito</button>` : `<a class="btn btn-secundario" href="${waLink(`Hola ${NOMBRE_TIENDA}, quiero el precio y las notas de: ${p.ref}`)}" target="_blank" rel="noopener">Preguntar por WhatsApp</a>`}</div>`;
     }
