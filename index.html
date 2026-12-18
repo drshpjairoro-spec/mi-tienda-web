@@ -299,6 +299,7 @@
     .combo-ops { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
     .pack-card { position: relative; display: grid; gap: 10px; align-content: start; padding: 18px; border-radius: var(--r); background: var(--blanco); box-shadow: inset 0 0 0 1px var(--linea); transition: transform 240ms var(--ease), box-shadow 240ms var(--ease); }
     .pack-card:hover { transform: translateY(-4px); box-shadow: inset 0 0 0 2px var(--esmeralda); }
+    .pack-card .etiqueta { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.13em; color: var(--gris); }
     .pack-fotos { position: relative; display: flex; justify-content: center; height: 170px; margin-bottom: 6px; }
     .pack-foto { position: relative; width: 46%; height: 100%; margin: 0 -9%; border-radius: var(--r-s); overflow: hidden; background: #F2F1ED; box-shadow: 0 0 0 4px var(--blanco); transition: transform 320ms var(--ease), margin 320ms var(--ease); }
     .pack-foto img { width: 100%; height: 100%; object-fit: contain; padding: 8%; }
@@ -314,7 +315,7 @@
     .pack-ahorro span { min-height: 30px; display: inline-flex; align-items: center; padding: 0 12px; border-radius: 999px; background: var(--menta); color: var(--acento-txt); font-size: 0.74rem; font-weight: 800; }
     .pack-talla { display: flex; align-items: center; gap: 10px; font-size: 0.86rem; font-weight: 700; }
     .pack-talla select { min-height: 44px; padding: 0 14px; border-radius: 999px; border: 2px solid var(--carbon, #111); background: #fff; font: inherit; }
-    .pack-ahorro span.envio { background: var(--esmeralda); color: #fff; letter-spacing: 0.06em; text-transform: uppercase; }
+    .pack-ahorro span.envio { background: var(--coral); color: var(--sobre-coral); letter-spacing: 0.06em; text-transform: uppercase; }
     .pack-nombres { font-size: 0.82rem; color: var(--gris); }
     .pack-acciones { display: grid; gap: 8px; margin-top: 4px; }
     .pack-acciones .btn { width: 100%; justify-content: center; }
@@ -328,7 +329,7 @@
     .combo-op .u { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 6px; opacity: 0.8; }
     .combo-op .p { font-family: var(--ui); font-size: clamp(0.95rem, 1.8vw, 1.25rem); font-weight: 800; font-variant-numeric: tabular-nums; margin-top: 16px; }
     .combo-op .e { font-size: 0.82rem; font-weight: 600; margin-top: 2px; }
-    .combo-op .chapa { position: absolute; top: -10px; right: 12px; z-index: 2; transform: rotate(6deg); background: var(--cacao); color: #fff; border-radius: 999px; padding: 4px 10px; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+    .combo-op .chapa { position: absolute; top: -10px; right: 12px; z-index: 2; transform: rotate(6deg); background: var(--coral); color: var(--sobre-coral); border-radius: 999px; padding: 4px 10px; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
 
     /* ===== Escenario de perfumes (Escarlata) ===== */
     .escenario { --halo: 20 140 90; position: relative; background: #0d0706; color: #fff5e6; padding: clamp(40px, 6vw, 80px) 0 clamp(40px, 5vw, 64px); overflow: hidden; isolation: isolate; }
@@ -2170,7 +2171,7 @@
       if (!conPrecio(p)) notas.push(["ayuda", "Estamos confirmando el precio de este producto. Escríbenos y te lo damos por WhatsApp."]);
       else if (combo) notas.push(["camion", `<strong>Combo ${esc(NOMBRE_GORRAS)}:</strong> 2 gorras por ${cop(COMBO[2])} o 3 por ${cop(COMBO[3])}, con <strong>envío gratis</strong>. Puedes mezclar referencias.`]);
       else notas.push(["camion", `Envío a toda Colombia: <strong>${cop(ENVIO_BASE)}</strong>. <strong>Gratis</strong> en compras superiores a ${cop(ENVIO_GRATIS_DESDE)}.`]);
-      notas.push(["gota", "¿No es el momento? Guárdalo en tus antojos con la gota y lo encuentras después en este mismo dispositivo."]);
+      notas.push(["corazon", "¿No es el momento? Guárdalo en tus antojos con el corazón y lo encuentras después en este mismo dispositivo."]);
       notas.push(["cambio", `Cambios y retracto dentro de 5 días hábiles. <button type="button" class="enlace" data-legal="cambios">Ver política</button>`]);
       notas.push(["escudo", `¿Dudas con la talla o el producto? <a class="enlace" href="${waLink(`Hola ${NOMBRE_TIENDA}, tengo una pregunta sobre: ${p.ref}`)}" target="_blank" rel="noopener">Pregúntanos por WhatsApp</a>`]);
       $("#ficha-notas").innerHTML = notas.map(([i, n]) => `<li>${icono(i)}<span>${n}</span></li>`).join("");
