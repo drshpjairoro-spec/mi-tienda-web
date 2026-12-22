@@ -38,7 +38,7 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await vista(1440, 900, false);
   await cdp("Page.navigate", { url: `http://localhost:${P}/#todo` }); await espera(6000);
   await foto("d1-hero-todo.jpg");
-  console.log("logo:", await ev(`JSON.stringify({texto: document.querySelector('.logo').innerText.replace(/\\s+/g,' '), letrasEnTarro: document.querySelectorAll('.tarro text').length, animaciones: document.querySelector('.tarro').getAnimations({subtree: true}).map(a => a.animationName).filter((v,i,a)=>a.indexOf(v)===i), cuchara: getComputedStyle(document.querySelector('.t-cuchara')).transform})`));
+  console.log("logo:", await ev(`JSON.stringify({texto: document.querySelector('.logo').innerText.replace(/\\s+/g,' '), aguamalas: document.querySelectorAll('svg.aguamala').length, animaciones: document.querySelector('.logo .aguamala').getAnimations({subtree: true}).map(a => a.animationName).filter((v,i,a)=>a.indexOf(v)===i)})`));
   console.log("marcas:", await ev(`JSON.stringify({chips: document.querySelectorAll('.chip-marca').length, secciones: [...document.querySelectorAll('.marca-sec h3')].map(h => h.textContent).slice(0, 6), nav: [...document.querySelectorAll('.vert')].map(a => a.textContent)})`));
   await ev(`location.hash = 'samarian'`); await espera(3500);
   console.log("carga:", await ev(`JSON.stringify({tarjetas: document.querySelectorAll('.tarjeta').length, fuentes: [...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family).filter((v,i,a)=>a.indexOf(v)===i), heroImg: !!document.querySelector('#hero-img').currentSrc, titulo: document.querySelector('#hero-titulo').innerText.replace(/\\n/g,' / '), gigante: document.querySelector('#hero-gigante').style.fontSize})`));
