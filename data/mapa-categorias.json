@@ -1,0 +1,426 @@
+{
+  "_nota": "Árbol de la tienda y a qué colecciones del catálogo de origen pertenece cada producto. scraper.py actualiza \"leido\" y \"productos\"; el resto se edita a mano. Lo que el dueño cambia en el panel queda en categorias-manual.json y manda sobre esto.",
+  "leido": null,
+  "arbol": [
+    {
+      "id": "ropa",
+      "nombre": "Ropa",
+      "sub": [
+        {
+          "id": "camisetas-oversize",
+          "nombre": "Camisetas oversize",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "camisetas-estampadas",
+          "nombre": "Camisetas estampadas",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "camisas",
+          "nombre": "Camisas",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "polos",
+          "nombre": "Polos",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "buzos",
+          "nombre": "Buzos",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "chaquetas",
+          "nombre": "Chaquetas",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "jeans",
+          "nombre": "Jeans",
+          "grupo": "Inferiores"
+        },
+        {
+          "id": "pantalones",
+          "nombre": "Pantalones",
+          "grupo": "Inferiores"
+        },
+        {
+          "id": "bermudas",
+          "nombre": "Bermudas y pantalonetas",
+          "grupo": "Inferiores"
+        }
+      ]
+    },
+    {
+      "id": "deportivo",
+      "nombre": "Deportivo",
+      "marca": "stayfit",
+      "sub": [
+        {
+          "id": "camisetas",
+          "nombre": "Camisetas",
+          "grupo": "Hombre"
+        },
+        {
+          "id": "pantalonetas",
+          "nombre": "Pantalonetas",
+          "grupo": "Hombre"
+        },
+        {
+          "id": "sudaderas",
+          "nombre": "Sudaderas",
+          "grupo": "Hombre"
+        },
+        {
+          "id": "conjuntos",
+          "nombre": "Conjuntos",
+          "grupo": "Hombre"
+        },
+        {
+          "id": "mujer",
+          "nombre": "Mujer",
+          "grupo": "Mujer"
+        }
+      ]
+    },
+    {
+      "id": "zapatos",
+      "nombre": "Zapatos",
+      "sub": []
+    },
+    {
+      "id": "gorras",
+      "nombre": "Gorras",
+      "marca": "visaje",
+      "sub": [
+        {
+          "id": "agropecuarias",
+          "nombre": "Agropecuarias"
+        },
+        {
+          "id": "beliconas-y-placas",
+          "nombre": "Beliconas y placas"
+        },
+        {
+          "id": "humans-y-california",
+          "nombre": "Humans y California"
+        },
+        {
+          "id": "tendencia",
+          "nombre": "Tendencia"
+        },
+        {
+          "id": "pavas-y-portagorras",
+          "nombre": "Pavas y portagorras"
+        }
+      ]
+    },
+    {
+      "id": "accesorios",
+      "nombre": "Accesorios",
+      "sub": [
+        {
+          "id": "correas",
+          "nombre": "Correas"
+        },
+        {
+          "id": "morrales",
+          "nombre": "Morrales"
+        }
+      ]
+    },
+    {
+      "id": "perfumes",
+      "nombre": "Perfumes",
+      "marca": "escarlata",
+      "sub": []
+    }
+  ],
+  "colecciones": [
+    {
+      "handle": "ropa-deportiva-mujer",
+      "cat": "deportivo",
+      "subcat": "mujer"
+    },
+    {
+      "handle": "deportivo",
+      "cat": "deportivo",
+      "subcat": null
+    },
+    {
+      "handle": "camisetas-oversize",
+      "cat": "ropa",
+      "subcat": "camisetas-oversize"
+    },
+    {
+      "handle": "camisetas-estampadas",
+      "cat": "ropa",
+      "subcat": "camisetas-estampadas"
+    },
+    {
+      "handle": "camisas",
+      "cat": "ropa",
+      "subcat": "camisas"
+    },
+    {
+      "handle": "polos",
+      "cat": "ropa",
+      "subcat": "polos"
+    },
+    {
+      "handle": "hombre-buzos",
+      "cat": "ropa",
+      "subcat": "buzos"
+    },
+    {
+      "handle": "chaquetas",
+      "cat": "ropa",
+      "subcat": "chaquetas"
+    },
+    {
+      "handle": "jeans",
+      "cat": "ropa",
+      "subcat": "jeans"
+    },
+    {
+      "handle": "pantalones",
+      "cat": "ropa",
+      "subcat": "pantalones"
+    },
+    {
+      "handle": "cargos",
+      "cat": "ropa",
+      "subcat": "pantalones"
+    },
+    {
+      "handle": "bermudas",
+      "cat": "ropa",
+      "subcat": "bermudas"
+    },
+    {
+      "handle": "zapatos",
+      "cat": "zapatos",
+      "subcat": null
+    },
+    {
+      "handle": "correas",
+      "cat": "accesorios",
+      "subcat": "correas"
+    },
+    {
+      "handle": "morrales",
+      "cat": "accesorios",
+      "subcat": "morrales"
+    },
+    {
+      "handle": "perfumes",
+      "cat": "perfumes",
+      "subcat": null
+    },
+    {
+      "handle": "blanks-celeccion",
+      "cat": null,
+      "subcat": null
+    },
+    {
+      "handle": "camisetas-basicas",
+      "cat": null,
+      "subcat": null
+    },
+    {
+      "handle": "basicas-planas",
+      "cat": null,
+      "subcat": null
+    }
+  ],
+  "secciones_gorras": {
+    "agropecuarias": "agropecuarias",
+    "beliconas-y-placas": "beliconas-y-placas",
+    "humans-california": "humans-y-california",
+    "tendencia": "tendencia",
+    "portagorras-pavas-carrieles": "pavas-y-portagorras"
+  },
+  "tipos": {
+    "camisetas-oversize": {
+      "cat": "ropa",
+      "subcat": "camisetas-oversize"
+    },
+    "camiseta-oversize": {
+      "cat": "ropa",
+      "subcat": "camisetas-oversize"
+    },
+    "camisetas": {
+      "cat": null,
+      "subcat": null,
+      "titulo": [
+        {
+          "re": "oversize",
+          "cat": "ropa",
+          "subcat": "camisetas-oversize"
+        },
+        {
+          "re": "tipo polo|\\bpolo\\b",
+          "cat": "ropa",
+          "subcat": "polos"
+        },
+        {
+          "re": "estampad",
+          "cat": "ropa",
+          "subcat": "camisetas-estampadas"
+        },
+        {
+          "re": "^camisa\\b",
+          "cat": "ropa",
+          "subcat": "camisas"
+        }
+      ]
+    },
+    "camisas": {
+      "cat": "ropa",
+      "subcat": "camisas"
+    },
+    "polos": {
+      "cat": "ropa",
+      "subcat": "polos"
+    },
+    "chaquetas": {
+      "cat": "ropa",
+      "subcat": "chaquetas",
+      "titulo": [
+        {
+          "re": "^(buzo|hoodie|saco)\\b",
+          "cat": "ropa",
+          "subcat": "buzos"
+        }
+      ]
+    },
+    "buzos": {
+      "cat": "ropa",
+      "subcat": "buzos"
+    },
+    "jeans": {
+      "cat": "ropa",
+      "subcat": "jeans"
+    },
+    "pantalones": {
+      "cat": "ropa",
+      "subcat": "pantalones"
+    },
+    "cargos": {
+      "cat": "ropa",
+      "subcat": "pantalones"
+    },
+    "bermudas": {
+      "cat": "ropa",
+      "subcat": "bermudas"
+    },
+    "pantalonetas": {
+      "cat": "ropa",
+      "subcat": "bermudas"
+    },
+    "camisetas-deportivas": {
+      "cat": "deportivo",
+      "subcat": null
+    },
+    "pantalonetas-deportivas": {
+      "cat": "deportivo",
+      "subcat": null
+    },
+    "pantaloneta-deportiva": {
+      "cat": "deportivo",
+      "subcat": null
+    },
+    "sudadera-deportiva": {
+      "cat": "deportivo",
+      "subcat": null
+    },
+    "conjuntos-deportivos": {
+      "cat": "deportivo",
+      "subcat": null
+    },
+    "licras": {
+      "cat": "deportivo",
+      "subcat": null
+    },
+    "ropa-deportiva": {
+      "cat": "deportivo",
+      "subcat": null
+    },
+    "zapatos": {
+      "cat": "zapatos",
+      "subcat": null
+    },
+    "calzado": {
+      "cat": "zapatos",
+      "subcat": null
+    },
+    "correas": {
+      "cat": "accesorios",
+      "subcat": "correas"
+    },
+    "bolsos": {
+      "cat": "accesorios",
+      "subcat": "morrales"
+    },
+    "morrales": {
+      "cat": "accesorios",
+      "subcat": "morrales"
+    },
+    "perfume": {
+      "cat": "perfumes",
+      "subcat": null
+    },
+    "perfumes": {
+      "cat": "perfumes",
+      "subcat": null
+    }
+  },
+  "nombres": {
+    "25D654-1": "Pantalón con prenses",
+    "25D654-2": "Pantalón chino",
+    "62343": "Pantalón con bolsillo lateral",
+    "62360": "Pantalón recto",
+    "61219": "Buzo de medio cierre",
+    "26D014": "Sudadera recta",
+    "25D668": "Pantaloneta con broches"
+  },
+  "nombres_gorras": {
+    "152": "Paisley",
+    "150": "La Cumbre",
+    "182": "Homenaje",
+    "120": "W",
+    "124": "Pava",
+    "64": "Portagorras",
+    "101": "Regiones",
+    "137": "Regiones Caballista",
+    "102": "La Fe Bordada",
+    "175": "La Fe",
+    "139": "Cristo",
+    "5": "Mexicana",
+    "83": "Alto Mando",
+    "82": "Tumbados",
+    "10": "Bélica 701",
+    "197": "Bélica Brillos",
+    "107": "Placas",
+    "2": "Humans",
+    "62": "California",
+    "134": "Gallo",
+    "135": "Placa Lateral",
+    "66": "Caballos + Llavero",
+    "143": "Pura Casta",
+    "176": "Pasión Equina",
+    "171": "Agro",
+    "92": "Agro Original"
+  },
+  "repetidos": {
+    "esc-7166": "esc-7153",
+    "esc-7167": "esc-7155",
+    "esc-7168": "esc-7156",
+    "esc-7170": "esc-7160",
+    "esc-7399": "esc-7395",
+    "esc-7400": "esc-7395"
+  },
+  "productos": {}
+}

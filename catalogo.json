@@ -1,6 +1,6 @@
 {
   "actualizado": "2026-12-12T01:09:00.872578Z",
-  "total_productos": 180,
+  "total_productos": 126,
   "reglas_combo": {
     "gorras": {
       "unitario": 62900,
@@ -18,13 +18,14 @@
       ]
     },
     "stayfit": {
-      "activo": true,
+      "activo": false,
       "descuento": 10000,
       "nombre": "Set Total Stay Fit",
       "piezas": [
         "top-deportivo",
         "pantaloneta"
-      ]
+      ],
+      "motivo": "Sin prendas a la venta para alguna de sus piezas"
     },
     "escarlata": {
       "activo": false,
@@ -34,678 +35,6 @@
     }
   },
   "productos": [
-    {
-      "id": "9300334346560",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528001 Oversize Pickling Cafe Para Hombre",
-      "slug": "camiseta-528001-oversize-pickling-gris-cafe-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camiseta Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001cafegris.jpg?v=1715872256",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001cafegris.jpg?v=1715872256",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001cafegris2.jpg?v=1715872256",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0856.webp?v=1715872277",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0857.webp?v=1715872256",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0858.webp?v=1715872256",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0861.webp?v=1715872256"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51369306456384",
-          "talla": "Café / S",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9300299678016",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528001 Oversize Pickling Roja Para Hombre",
-      "slug": "camiseta-528001-oversize-pickling-vino-para-hombre-1",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camiseta Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 89900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001roja.jpg?v=1715870940",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001roja.jpg?v=1715870940",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001roja2.jpg?v=1715870940",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0865.webp?v=1715870904",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0867.webp?v=1715870904",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0870.webp?v=1715870903",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0864.webp?v=1715870924"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51369312158016",
-          "talla": "Rojo / M",
-          "precio_venta": 89900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "15455915508032",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Pantaloneta Deportiva 26D018-1 Gris Para Hombre",
-      "slug": "pantaloneta-deportiva-26d018-1-gris-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Pantalonetas Deportivas",
-      "linea": "urbano",
-      "vertical": "stayfit",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Gris_01.jpg?v=1793974468",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Gris_01.jpg?v=1793974468",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Gris_02.jpg?v=1793974468"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "67898744373568",
-          "talla": "S / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898744340800",
-          "talla": "M / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898744275264",
-          "talla": "L / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "pantaloneta"
-    },
-    {
-      "id": "15455915475264",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Pantaloneta Deportiva 26D018-1 Azul Oscuro Para Hombre",
-      "slug": "pantaloneta-deportiva-26d018-1-azul-oscuro-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Pantalonetas Deportivas",
-      "linea": "urbano",
-      "vertical": "stayfit",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Azul_Oscuro_01.jpg?v=1793974462",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Azul_Oscuro_01.jpg?v=1793974462",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Azul_Oscuro_02.jpg?v=1793974462"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "67898744111424",
-          "talla": "S / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898744078656",
-          "talla": "M / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898744013120",
-          "talla": "L / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898744045888",
-          "talla": "XL / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "pantaloneta"
-    },
-    {
-      "id": "15455915409728",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Pantaloneta Deportiva 26D018-1 Negra Para Hombre",
-      "slug": "pantaloneta-deportiva-26d018-1-negra-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Pantalonetas Deportivas",
-      "linea": "urbano",
-      "vertical": "stayfit",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Negra_01.jpg?v=1793974456",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Negra_01.jpg?v=1793974456",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Negra_02.jpg?v=1793974456"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "67898743783744",
-          "talla": "S / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898743750976",
-          "talla": "M / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898743685440",
-          "talla": "L / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898743718208",
-          "talla": "XL / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "pantaloneta"
-    },
-    {
-      "id": "15455915376960",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Pantaloneta Deportiva 26D018-1 Verde Oliva Para Hombre",
-      "slug": "pantaloneta-deportiva-26d018-1-verde-oliva-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Pantalonetas Deportivas",
-      "linea": "urbano",
-      "vertical": "stayfit",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Verde_Oliva_01.jpg?v=1793974450",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Verde_Oliva_01.jpg?v=1793974450",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Verde_Oliva_02.jpg?v=1793974450"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "67898743521600",
-          "talla": "S / Verde Oliva",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898743488832",
-          "talla": "M / Verde Oliva",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898743423296",
-          "talla": "L / Verde Oliva",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898743456064",
-          "talla": "XL / Verde Oliva",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "pantaloneta"
-    },
-    {
-      "id": "15455915278656",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Pantaloneta Deportiva 26D018-1 Crema Para Hombre",
-      "slug": "pantalon-26d018-1-apricot-para-hombre",
-      "categoria": "Pantalones y Jeans",
-      "subcategoria": "Pantalonetas Deportivas",
-      "linea": "urbano",
-      "vertical": "stayfit",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Crema_01.jpg?v=1793974444",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Crema_01.jpg?v=1793974444",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/26D018-1_Crema_02.jpg?v=1793974444"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "67898742178112",
-          "talla": "S / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898742145344",
-          "talla": "M / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898742079808",
-          "talla": "L / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "67898742112576",
-          "talla": "XL / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "pantaloneta"
-    },
-    {
-      "id": "9509574443328",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528002 Oversize Sand Para Hombre",
-      "slug": "camiseta-528002-oversize-sand-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002sandy.jpg?v=1721936404",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002sandy.jpg?v=1721936404",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002sandy2.jpg?v=1721936406",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_4928_3d047159-9a58-4fa6-9489-d77a92031fe9.jpg?v=1721936420",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_4929_ee4ac6a3-390e-432d-9a27-080ef28f8d8d.jpg?v=1721936420"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "49448970289472",
-          "talla": "Sand / L",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "52551390265664",
-          "talla": "Sand / XL",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9509576835392",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528002 Oversize Azul Para Hombre",
-      "slug": "camiseta-528002-oversize-azul-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002azul.jpg?v=1721936530",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002azul.jpg?v=1721936530",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/P0007003azul.jpg?v=1721936531",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_1761.jpg?v=1721936531",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_1762.jpg?v=1721936531"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "49448975597888",
-          "talla": "Azul / XS",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "49448975630656",
-          "talla": "Azul / S",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "52128303448384",
-          "talla": "Azul / XL",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9509571887424",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528002 Oversize Verde Para Hombre",
-      "slug": "camiseta-528002-oversize-verde-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002verde.jpg?v=1721936306",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002verde.jpg?v=1721936306",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002verde2.jpg?v=1721936307",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_1504.jpg?v=1721936316",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_1505.jpg?v=1721936322"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "49448966750528",
-          "talla": "Verde / XS",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "49448966848832",
-          "talla": "Verde / L",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "52551390069056",
-          "talla": "Verde / XL",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9331106578752",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528002 Oversize Blanca Para Hombre",
-      "slug": "camiseta-528002-oversize-blanca-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002blanca_dc5097d1-6ade-4797-aaf8-e47dfb897186.jpg?v=1716926325",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002blanca_dc5097d1-6ade-4797-aaf8-e47dfb897186.jpg?v=1716926325",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002blanca2.jpg?v=1716926325",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_0907_96186cd5-afdd-4f85-b519-a8800d1bb204.jpg?v=1716926325",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_0908_ee6e2cab-3fe3-4ae0-858d-1e561113afe1.jpg?v=1716926325",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_0905_f3298c2b-d477-4e14-bce6-0dca22f76255.jpg?v=1716926325"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "50905881379136",
-          "talla": "Blanco / S",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50905881411904",
-          "talla": "Blanco / L",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50339900457280",
-          "talla": "Blanco / XL",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "52551388823872",
-          "talla": "Blanco / 2XL",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9300390216000",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528002 Oversize Negra Para Hombre",
-      "slug": "camiseta-528002-oversize-negra-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002negro_b193a318-44e9-4c0e-ab6c-65ba7afb439f.jpg?v=1716926336",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002negro_b193a318-44e9-4c0e-ab6c-65ba7afb439f.jpg?v=1716926336",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002negro2.jpg?v=1716926336",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0984_08eaeeda-13b1-415b-ac60-93a94efa256f.webp?v=1716926336",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0985_24169d64-e1ec-493f-af11-f6532651abc9.webp?v=1716926336",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0990.webp?v=1716926336",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/xj0-0986_a33ec13a-02d5-4a9a-a541-7a878af0d85c.webp?v=1716926336"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51308606325056",
-          "talla": "S",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51308606357824",
-          "talla": "M",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51308606390592",
-          "talla": "L",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51308606456128",
-          "talla": "2XL",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9509568938304",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528002 Oversize Crema Para Hombre",
-      "slug": "camiseta-528002-oversize-crema-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002crema.jpg?v=1721936104",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002crema.jpg?v=1721936104",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002crema2.jpg?v=1721936104",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_1081_f94d03ad-5aef-4c37-9903-0d44d8aff997.jpg?v=1721936104",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_1082_71705533-084e-41dc-be6f-b60dd3bc1b69.jpg?v=1721936104",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/XJ0_1083.jpg?v=1721936104"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "49448961114432",
-          "talla": "Crema / L",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51072658342208",
-          "talla": "Crema / XL",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "10020006297920",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta Deportiva CAM12 Básica Gris Para Hombre",
-      "slug": "camiseta-deportiva-gris-para-hombre-ref-cam12",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Deportivas",
-      "linea": "clasico",
-      "vertical": "stayfit",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM12gris.jpg?v=1768861891",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM12gris.jpg?v=1768861891",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM12grisespalda.jpg?v=1768861891"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51449006981440",
-          "talla": "Gris / S",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51449007014208",
-          "talla": "Gris / M",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51449007046976",
-          "talla": "Gris / L",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "top-deportivo"
-    },
-    {
-      "id": "10020018553152",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta Deportiva CAM12 Básica Azul Oscuro Para Hombre",
-      "slug": "camiseta-deportiva-azul-oscura-para-hombre-ref-cam12",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas Deportivas",
-      "linea": "clasico",
-      "vertical": "stayfit",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM12azul.jpg?v=1768861879",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM12azul.jpg?v=1768861879",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/CAM12azulespalda.jpg?v=1768861879"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51449022742848",
-          "talla": "Azul Oscuro / L",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "top-deportivo"
-    },
     {
       "id": "10020148576576",
       "marca": "Edición Samarian Jelly",
@@ -743,7 +72,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "pantaloneta"
+      "combo_rol": "pantaloneta",
+      "cat": "deportivo",
+      "subcat": "pantalonetas",
+      "grupo": "pantaloneta-pan08",
+      "color": "Verde",
+      "nombre": "Pantaloneta deportiva"
     },
     {
       "id": "10020148871488",
@@ -776,7 +110,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "pantaloneta"
+      "combo_rol": "pantaloneta",
+      "cat": "deportivo",
+      "subcat": "pantalonetas",
+      "grupo": "pantaloneta-pan08",
+      "color": "Crema",
+      "nombre": "Pantaloneta deportiva"
     },
     {
       "id": "10020148281664",
@@ -815,7 +154,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "pantaloneta"
+      "combo_rol": "pantaloneta",
+      "cat": "deportivo",
+      "subcat": "pantalonetas",
+      "grupo": "pantaloneta-pan08",
+      "color": "Gris",
+      "nombre": "Pantaloneta deportiva"
     },
     {
       "id": "10024307327296",
@@ -848,896 +192,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "pantaloneta"
-    },
-    {
-      "id": "9331132236096",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 528001 Oversize Pickling Negra Para Hombre",
-      "slug": "camiseta-528001-oversize-pickling-negra-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camiseta Oversize",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001negra.jpg?v=1716387439",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001negra.jpg?v=1716387439",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528001negra2.jpg?v=1716387439"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "48678954926400",
-          "talla": "Negro / S",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51369325232448",
-          "talla": "Negro / M",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51369325265216",
-          "talla": "Negro / L",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50339867132224",
-          "talla": "Negro / XL",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51369325297984",
-          "talla": "Negro / XXL",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9681718018368",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 826001 Básica Sandy Para Hombre",
-      "slug": "camiseta-826001-basica-sandy-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-sandy-espalda.webp?v=1734631593",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-sandy-espalda.webp?v=1734631593",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001sandymodelo_2.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-sandy.webp?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001sandymodelo_4.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001sandymodelo_1.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001sandymodelo_3.png?v=1765289535"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51525783355712",
-          "talla": "S / Sandy",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50948032823616",
-          "talla": "M / Sandy",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50948032856384",
-          "talla": "L / Sandy",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070548840768",
-          "talla": "XL / Sandy",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525783388480",
-          "talla": "XXL / Sandy",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525783421248",
-          "talla": "3XL / Sandy",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9681715757376",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 826001 Básica Azul Oscuro Para Hombre",
-      "slug": "camiseta-826001-basica-azul-oscuro-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-azul.webp?v=1734631446",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-azul.webp?v=1734631446",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001azulmodelo_1.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-azul-espalda.webp?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001azulmodelo_2.png?v=1765289736",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001azulmodelo_3.png?v=1765289736"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51525838045504",
-          "talla": "S / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070536421696",
-          "talla": "M / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51072692322624",
-          "talla": "L / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070536487232",
-          "talla": "XL / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525838078272",
-          "talla": "XXL / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525838111040",
-          "talla": "3XL / Azul Oscuro",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9702311428416",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 826001 Básica Verde Para Hombre",
-      "slug": "camiseta-826001-basica-verde-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001verde.jpg?v=1736949720",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001verde.jpg?v=1736949720",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001verdemodelo_3_dcef5650-94e5-47bb-8a78-f89e3441ee55.png?v=1764870948",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001verdemodelo_2.png?v=1764953507",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001verdemodelo_4.png?v=1764953507",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001verdemodelo_1.png?v=1764870948",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001verdeespalda.jpg?v=1764870948"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51525782339904",
-          "talla": "S / Verde",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50161919394112",
-          "talla": "M / Verde",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50161919426880",
-          "talla": "L / Verde",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50161919459648",
-          "talla": "XL / Verde",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50161919492416",
-          "talla": "XXL / Verde",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525782372672",
-          "talla": "3XL / Verde",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9681716838720",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 826001 Básica Crema Para Hombre",
-      "slug": "camiseta-826001-basica-crema-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-crema.webp?v=1734631502",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-crema.webp?v=1734631502",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001cremamodelo_3.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-crema-espalda.webp?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001cremamodelo_4.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001cremamodelo_1.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001cremamodelo_2.png?v=1765289769"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51525836243264",
-          "talla": "S / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070541205824",
-          "talla": "M / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50948035051840",
-          "talla": "L / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070541271360",
-          "talla": "XL / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070541304128",
-          "talla": "XXL / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525836276032",
-          "talla": "3XL / Crema",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9681716609344",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 826001 Básica Blanca Para Hombre",
-      "slug": "camiseta-826001-basica-blanca-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-blanco.webp?v=1734631471",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-blanco.webp?v=1734631471",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001blancomodelo_1.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-blanco-espalda.webp?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001blancomodelo_4.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001blancomodelo_2.png?v=1765289675",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001blancomodelo_3.png?v=1765289675"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51488329761088",
-          "talla": "Blanco / S",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070539043136",
-          "talla": "Blanco / M",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070539075904",
-          "talla": "Blanco / L",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51488329793856",
-          "talla": "Blanco / XL",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51488329826624",
-          "talla": "Blanco / XXL",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51488332284224",
-          "talla": "Blanco / 3XL",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9681717821760",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 826001 Básica Negra Para Hombre",
-      "slug": "camiseta-826001-basica-negro-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-negro.webp?v=1734631565",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-negro.webp?v=1734631565",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001negromodelo_2.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-negro-espalda.webp?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001negromodelo_4.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001negromodelo_1.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001negromodelo_3.png?v=1765289585"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51525829722432",
-          "talla": "S / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070545793344",
-          "talla": "M / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070545826112",
-          "talla": "L / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525829755200",
-          "talla": "XL / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525829787968",
-          "talla": "XXL / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525829820736",
-          "talla": "3XL / Negro",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "9681717461312",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Camiseta 826001 Básica Gris Para Hombre",
-      "slug": "camiseta-826001-basica-gris-para-hombre",
-      "categoria": "Camisetas y Camisas",
-      "subcategoria": "Camisetas",
-      "linea": "clasico",
-      "vertical": "samarian",
-      "genero": "hombre",
-      "combo": false,
-      "precio_confirmado": true,
-      "precio_desde": 59900,
-      "imagen_principal": "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-gris.webp?v=1734631530",
-      "galeria": [
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-gris.webp?v=1734631530",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001grismodelo_4.png?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/528002-gris-espalda.webp?v=1765289769",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001grismodelo_1.png?v=1765289618",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001grismodelo_2.png?v=1765289619",
-        "https://cdn.shopify.com/s/files/1/0553/5983/2111/files/826001grismodelo_3.png?v=1765289618"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "51525835129152",
-          "talla": "S / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51072687669568",
-          "talla": "M / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070543434048",
-          "talla": "L / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "50070543466816",
-          "talla": "XL / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525835161920",
-          "talla": "XXL / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        },
-        {
-          "id": "51525835194688",
-          "talla": "3XL / Gris",
-          "precio_venta": 59900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "camiseta"
-    },
-    {
-      "id": "esc-5058",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Clemon placa Ref.152",
-      "slug": "gorra-5058",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · Clemont",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/d062121ddcb1d293.jpg",
-      "galeria": [
-        "img/g/d062121ddcb1d293.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "5058",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6172",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra La cumbre Jeison Ref.150",
-      "slug": "gorra-6172",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · La Cumbre",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/7d39eb66163aea0a.jpg",
-      "galeria": [
-        "img/g/7d39eb66163aea0a.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6172",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6173",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra La cumbre Jeison Ref.150",
-      "slug": "gorra-6173",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · La Cumbre",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/116cc7992d83fe4e.jpg",
-      "galeria": [
-        "img/g/116cc7992d83fe4e.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6173",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6844",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra La cumbre Jeison Ref.150",
-      "slug": "gorra-6844",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · La Cumbre",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/15bc94b4a67c5a0b.jpg",
-      "galeria": [
-        "img/g/15bc94b4a67c5a0b.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6844",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6906",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra La cumbre Jeison Ref.150",
-      "slug": "gorra-6906",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · La Cumbre",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/27057682d0af4a4d.jpg",
-      "galeria": [
-        "img/g/27057682d0af4a4d.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6906",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6908",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra La cumbre Jeison Ref.150",
-      "slug": "gorra-6908",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · La Cumbre",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/f2792fed46d4948c.jpg",
-      "galeria": [
-        "img/g/f2792fed46d4948c.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6908",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6909",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra La cumbre Jeison Ref.150",
-      "slug": "gorra-6909",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · La Cumbre",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/d81e61c8e452b9e5.jpg",
-      "galeria": [
-        "img/g/d81e61c8e452b9e5.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6909",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-7280",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra HOMENAJE YEISON Ref.182",
-      "slug": "gorra-7280",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · La Cumbre",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/f1ca3497ad45d148.jpg",
-      "galeria": [
-        "img/g/f1ca3497ad45d148.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "7280",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6062",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra WESCOL 420 N Ref.120",
-      "slug": "gorra-6062",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · Bless - Westcol",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/42e740e3ad7e2593.jpg",
-      "galeria": [
-        "img/g/42e740e3ad7e2593.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6062",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6063",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra WESCOL 420 N Ref.120",
-      "slug": "gorra-6063",
-      "categoria": "Gorras",
-      "subcategoria": "Tendencia · Bless - Westcol",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/fa1c6a0cd5db445d.jpg",
-      "galeria": [
-        "img/g/fa1c6a0cd5db445d.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6063",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-4824",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Pavas Ref.124",
-      "slug": "gorra-4824",
-      "categoria": "Gorras",
-      "subcategoria": "Portagorras-Pavas-Carrieles · Pavas",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/4d88eff8a2631687.jpg",
-      "galeria": [
-        "img/g/4d88eff8a2631687.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "4824",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6187",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Portagorras Ref.64",
-      "slug": "gorra-6187",
-      "categoria": "Gorras",
-      "subcategoria": "Portagorras-Pavas-Carrieles · Portagorras",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/adb7e953d57ecc7a.jpg",
-      "galeria": [
-        "img/g/adb7e953d57ecc7a.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6187",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "pantaloneta",
+      "cat": "deportivo",
+      "subcat": "pantalonetas",
+      "grupo": "pantaloneta-pan08",
+      "color": "Negro",
+      "nombre": "Pantaloneta deportiva"
     },
     {
       "id": "esc-6188",
@@ -1768,7 +228,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "pavas-y-portagorras",
+      "grupo": "esc-6188",
+      "color": null,
+      "nombre": "Portagorras · Ref. 64"
     },
     {
       "id": "esc-1977",
@@ -1799,7 +264,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-1977",
+      "color": null,
+      "nombre": "Regiones · Ref. 101"
     },
     {
       "id": "esc-2034",
@@ -1830,7 +300,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-2034",
+      "color": null,
+      "nombre": "Regiones · Ref. 101"
     },
     {
       "id": "esc-2035",
@@ -1861,7 +336,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-2035",
+      "color": null,
+      "nombre": "Regiones · Ref. 101"
     },
     {
       "id": "esc-2065",
@@ -1892,7 +372,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-2065",
+      "color": null,
+      "nombre": "Regiones · Ref. 101"
     },
     {
       "id": "esc-2072",
@@ -1923,7 +408,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-2072",
+      "color": null,
+      "nombre": "Regiones · Ref. 101"
     },
     {
       "id": "esc-2568",
@@ -1954,7 +444,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-2568",
+      "color": null,
+      "nombre": "Regiones · Ref. 101"
     },
     {
       "id": "esc-3901",
@@ -1985,7 +480,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-3901",
+      "color": null,
+      "nombre": "Regiones Caballista · Ref. 137"
     },
     {
       "id": "esc-4086",
@@ -2016,7 +516,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-4086",
+      "color": null,
+      "nombre": "Regiones · Ref. 101"
     },
     {
       "id": "esc-4114",
@@ -2047,7 +552,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-4114",
+      "color": null,
+      "nombre": "Regiones Caballista · Ref. 137"
     },
     {
       "id": "esc-4115",
@@ -2078,7 +588,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-4115",
+      "color": null,
+      "nombre": "Regiones Caballista · Ref. 137"
     },
     {
       "id": "esc-5611",
@@ -2109,7 +624,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-5611",
+      "color": null,
+      "nombre": "Regiones Caballista · Ref. 137"
     },
     {
       "id": "esc-6593",
@@ -2140,7 +660,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6593",
+      "color": null,
+      "nombre": "Regiones Caballista · Ref. 137"
     },
     {
       "id": "esc-4841",
@@ -2171,7 +696,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-4841",
+      "color": null,
+      "nombre": "La Fe Bordada · Ref. 102"
     },
     {
       "id": "esc-6219",
@@ -2202,7 +732,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6219",
+      "color": null,
+      "nombre": "La Fe · Ref. 175"
     },
     {
       "id": "esc-6220",
@@ -2233,7 +768,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6220",
+      "color": null,
+      "nombre": "La Fe · Ref. 175"
     },
     {
       "id": "esc-6223",
@@ -2264,7 +804,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6223",
+      "color": null,
+      "nombre": "La Fe · Ref. 175"
     },
     {
       "id": "esc-6224",
@@ -2295,7 +840,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6224",
+      "color": null,
+      "nombre": "La Fe · Ref. 175"
     },
     {
       "id": "esc-6225",
@@ -2326,7 +876,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6225",
+      "color": null,
+      "nombre": "La Fe · Ref. 175"
     },
     {
       "id": "esc-6573",
@@ -2357,7 +912,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6573",
+      "color": null,
+      "nombre": "La Fe · Ref. 175"
     },
     {
       "id": "esc-7321",
@@ -2388,7 +948,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-7321",
+      "color": null,
+      "nombre": "La Fe Bordada · Ref. 102"
     },
     {
       "id": "esc-7324",
@@ -2419,7 +984,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-7324",
+      "color": null,
+      "nombre": "La Fe Bordada · Ref. 102"
     },
     {
       "id": "esc-4128",
@@ -2450,7 +1020,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-4128",
+      "color": null,
+      "nombre": "Cristo · Ref. 139"
     },
     {
       "id": "esc-4130",
@@ -2481,7 +1056,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-4130",
+      "color": null,
+      "nombre": "Cristo · Ref. 139"
     },
     {
       "id": "esc-4131",
@@ -2512,7 +1092,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-4131",
+      "color": null,
+      "nombre": "Cristo · Ref. 139"
     },
     {
       "id": "esc-5576",
@@ -2543,7 +1128,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-5576",
+      "color": null,
+      "nombre": "Cristo · Ref. 139"
     },
     {
       "id": "esc-73",
@@ -2574,7 +1164,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-73",
+      "color": null,
+      "nombre": "Mexicana · Ref. 5"
     },
     {
       "id": "esc-4982",
@@ -2605,131 +1200,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-4983",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Tumbados Ref.82",
-      "slug": "gorra-4983",
-      "categoria": "Gorras",
-      "subcategoria": "Beliconas Y Placas · Belicas",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/73e80a76a70eea60.jpg",
-      "galeria": [
-        "img/g/73e80a76a70eea60.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "4983",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-7056",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra BELICAS MAYA Ref.10",
-      "slug": "gorra-7056",
-      "categoria": "Gorras",
-      "subcategoria": "Beliconas Y Placas · Belicas",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/dbb16c29c233781b.jpg",
-      "galeria": [
-        "img/g/dbb16c29c233781b.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "7056",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-7137",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra BELICAS TOP Ref.197",
-      "slug": "gorra-7137",
-      "categoria": "Gorras",
-      "subcategoria": "Beliconas Y Placas · Belicas",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/d6b5807208fca51e.jpg",
-      "galeria": [
-        "img/g/d6b5807208fca51e.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "7137",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-7139",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra BELICAS TOP Ref.197",
-      "slug": "gorra-7139",
-      "categoria": "Gorras",
-      "subcategoria": "Beliconas Y Placas · Belicas",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/2ef34049b7809ded.jpg",
-      "galeria": [
-        "img/g/2ef34049b7809ded.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "7139",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-4982",
+      "color": null,
+      "nombre": "Alto Mando · Ref. 83"
     },
     {
       "id": "esc-5394",
@@ -2760,7 +1236,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-5394",
+      "color": null,
+      "nombre": "Placas · Ref. 107"
     },
     {
       "id": "esc-6046",
@@ -2791,7 +1272,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6046",
+      "color": null,
+      "nombre": "Placas · Ref. 107"
     },
     {
       "id": "esc-6444",
@@ -2822,7 +1308,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6444",
+      "color": null,
+      "nombre": "Placas · Ref. 107"
     },
     {
       "id": "esc-6706",
@@ -2853,286 +1344,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-7064",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra placas Ref.107",
-      "slug": "gorra-7064",
-      "categoria": "Gorras",
-      "subcategoria": "Beliconas Y Placas · Placas",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/be198d9690504890.jpg",
-      "galeria": [
-        "img/g/be198d9690504890.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "7064",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-226",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Humans Ref.2",
-      "slug": "gorra-226",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · Humans",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/db34ade0251862c9.jpg",
-      "galeria": [
-        "img/g/db34ade0251862c9.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "226",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-227",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Humans Ref.2",
-      "slug": "gorra-227",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · Humans",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/2297492529cd2be0.jpg",
-      "galeria": [
-        "img/g/2297492529cd2be0.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "227",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-229",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Humans Ref.2",
-      "slug": "gorra-229",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · Humans",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/0c307f301a0b885a.jpg",
-      "galeria": [
-        "img/g/0c307f301a0b885a.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "229",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-230",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Humans Ref.2",
-      "slug": "gorra-230",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · Humans",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/7583510adcd3b09d.jpg",
-      "galeria": [
-        "img/g/7583510adcd3b09d.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "230",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-231",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Humans Ref.2",
-      "slug": "gorra-231",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · Humans",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/0d345c0cec3dbe57.jpg",
-      "galeria": [
-        "img/g/0d345c0cec3dbe57.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "231",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-235",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Humans Ref.2",
-      "slug": "gorra-235",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · Humans",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/8fd45b79b0553ab9.jpg",
-      "galeria": [
-        "img/g/8fd45b79b0553ab9.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "235",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-5407",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra California Ref.62",
-      "slug": "gorra-5407",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · California",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/dc9525cd4d6b8738.jpg",
-      "galeria": [
-        "img/g/dc9525cd4d6b8738.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "5407",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-5772",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra California Ref.62",
-      "slug": "gorra-5772",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · California",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/151a792f7b30f8a1.jpg",
-      "galeria": [
-        "img/g/151a792f7b30f8a1.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "5772",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "beliconas-y-placas",
+      "grupo": "esc-6706",
+      "color": null,
+      "nombre": "Placas · Ref. 107"
     },
     {
       "id": "esc-5779",
@@ -3163,7 +1380,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-5779",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-5959",
@@ -3194,7 +1416,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-5959",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6206",
@@ -3225,7 +1452,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6206",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6633",
@@ -3256,7 +1488,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6633",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6635",
@@ -3287,7 +1524,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6635",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6752",
@@ -3318,38 +1560,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6753",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra California Ref.62",
-      "slug": "gorra-6753",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · California",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/36f4241659c7a37d.jpg",
-      "galeria": [
-        "img/g/36f4241659c7a37d.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6753",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6752",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6756",
@@ -3380,7 +1596,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6756",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6757",
@@ -3411,7 +1632,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6757",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6759",
@@ -3442,7 +1668,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6759",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6789",
@@ -3473,7 +1704,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6789",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6793",
@@ -3504,7 +1740,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6793",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6808",
@@ -3535,38 +1776,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6809",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra California Ref.62",
-      "slug": "gorra-6809",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · California",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/80911ac6e16344a1.jpg",
-      "galeria": [
-        "img/g/80911ac6e16344a1.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6809",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6808",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6810",
@@ -3597,7 +1812,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6810",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6811",
@@ -3628,7 +1848,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6811",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6812",
@@ -3659,7 +1884,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6812",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6813",
@@ -3690,7 +1920,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6813",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6851",
@@ -3721,38 +1956,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6854",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra California Ref.62",
-      "slug": "gorra-6854",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · California",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/395bf10c50cb64a3.jpg",
-      "galeria": [
-        "img/g/395bf10c50cb64a3.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6854",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6851",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6855",
@@ -3783,7 +1992,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6855",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6856",
@@ -3814,7 +2028,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6856",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6857",
@@ -3845,7 +2064,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6857",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6919",
@@ -3876,7 +2100,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6919",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6920",
@@ -3907,7 +2136,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6920",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-6921",
@@ -3938,38 +2172,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-6983",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra California Ref.62",
-      "slug": "gorra-6983",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · California",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/587804a89c81db38.jpg",
-      "galeria": [
-        "img/g/587804a89c81db38.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "6983",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-6921",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7060",
@@ -4000,7 +2208,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7060",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7062",
@@ -4031,7 +2244,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7062",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7151",
@@ -4062,7 +2280,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7151",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7153",
@@ -4093,7 +2316,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7153",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7154",
@@ -4124,7 +2352,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7154",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7155",
@@ -4155,7 +2388,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7155",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7156",
@@ -4186,7 +2424,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7156",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7157",
@@ -4217,7 +2460,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7157",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7158",
@@ -4248,38 +2496,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-7160",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra California Ref.62",
-      "slug": "gorra-7160",
-      "categoria": "Gorras",
-      "subcategoria": "Humans-California · California",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/2c8e727b204a80b6.jpg",
-      "galeria": [
-        "img/g/2c8e727b204a80b6.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "7160",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7158",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7163",
@@ -4310,7 +2532,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7163",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-5357",
@@ -4341,7 +2568,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-5357",
+      "color": null,
+      "nombre": "Gallo · Ref. 134"
     },
     {
       "id": "esc-6091",
@@ -4372,7 +2604,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6091",
+      "color": null,
+      "nombre": "Placa Lateral · Ref. 135"
     },
     {
       "id": "esc-6594",
@@ -4403,7 +2640,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6594",
+      "color": null,
+      "nombre": "Placa Lateral · Ref. 135"
     },
     {
       "id": "esc-6595",
@@ -4434,7 +2676,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6595",
+      "color": null,
+      "nombre": "Placa Lateral · Ref. 135"
     },
     {
       "id": "esc-6596",
@@ -4465,7 +2712,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6596",
+      "color": null,
+      "nombre": "Placa Lateral · Ref. 135"
     },
     {
       "id": "esc-4113",
@@ -4496,7 +2748,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-4113",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6651",
@@ -4527,7 +2784,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6651",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6652",
@@ -4558,7 +2820,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6652",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6653",
@@ -4589,7 +2856,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6653",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6654",
@@ -4620,7 +2892,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6654",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6655",
@@ -4651,7 +2928,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6655",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6656",
@@ -4682,7 +2964,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6656",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6657",
@@ -4713,7 +3000,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6657",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6658",
@@ -4744,7 +3036,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6658",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6659",
@@ -4775,7 +3072,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6659",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6660",
@@ -4806,7 +3108,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6660",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6667",
@@ -4837,7 +3144,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6667",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6668",
@@ -4868,7 +3180,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6668",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6669",
@@ -4899,7 +3216,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6669",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6670",
@@ -4930,7 +3252,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6670",
+      "color": null,
+      "nombre": "Caballos + Llavero · Ref. 66"
     },
     {
       "id": "esc-6345",
@@ -4961,7 +3288,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6345",
+      "color": null,
+      "nombre": "Pura Casta · Ref. 143"
     },
     {
       "id": "esc-6346",
@@ -4992,7 +3324,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6346",
+      "color": null,
+      "nombre": "Pura Casta · Ref. 143"
     },
     {
       "id": "esc-6347",
@@ -5023,7 +3360,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6347",
+      "color": null,
+      "nombre": "Pura Casta · Ref. 143"
     },
     {
       "id": "esc-6348",
@@ -5054,7 +3396,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6348",
+      "color": null,
+      "nombre": "Pura Casta · Ref. 143"
     },
     {
       "id": "esc-7166",
@@ -5085,7 +3432,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7153",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7167",
@@ -5116,7 +3468,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7155",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7168",
@@ -5147,38 +3504,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
-    },
-    {
-      "id": "esc-7170",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra California Ref.62",
-      "slug": "gorra-7170",
-      "categoria": "Gorras",
-      "subcategoria": "Agropecuarias · Caballistas California",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/c10c3b698ca3bd08.jpg",
-      "galeria": [
-        "img/g/c10c3b698ca3bd08.jpg"
-      ],
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "7170",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "humans-y-california",
+      "grupo": "esc-7156",
+      "color": null,
+      "nombre": "California · Ref. 62"
     },
     {
       "id": "esc-7313",
@@ -5209,7 +3540,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7313",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7316",
@@ -5240,7 +3576,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7316",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7317",
@@ -5271,7 +3612,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7317",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7319",
@@ -5302,7 +3648,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7319",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7320",
@@ -5333,7 +3684,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7320",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7381",
@@ -5364,7 +3720,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7381",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7382",
@@ -5395,7 +3756,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7382",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7383",
@@ -5426,7 +3792,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7383",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7385",
@@ -5457,7 +3828,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7385",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7386",
@@ -5488,7 +3864,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7386",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7387",
@@ -5519,7 +3900,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7387",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7388",
@@ -5550,7 +3936,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7388",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7389",
@@ -5581,7 +3972,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7389",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7390",
@@ -5612,7 +4008,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7390",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7391",
@@ -5643,7 +4044,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7391",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7392",
@@ -5674,7 +4080,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7392",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7393",
@@ -5705,7 +4116,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7393",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7394",
@@ -5736,7 +4152,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7394",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7395",
@@ -5767,7 +4188,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7395",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7396",
@@ -5798,7 +4224,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7396",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7397",
@@ -5829,7 +4260,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7397",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7398",
@@ -5860,7 +4296,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7398",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7399",
@@ -5891,7 +4332,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7395",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7400",
@@ -5922,7 +4368,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7395",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7401",
@@ -5953,7 +4404,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7401",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-7402",
@@ -5984,7 +4440,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-7402",
+      "color": null,
+      "nombre": "Pasión Equina · Ref. 176"
     },
     {
       "id": "esc-5391",
@@ -6015,7 +4476,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-5391",
+      "color": null,
+      "nombre": "Agro · Ref. 171"
     },
     {
       "id": "esc-5392",
@@ -6046,7 +4512,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-5392",
+      "color": null,
+      "nombre": "Agro · Ref. 171"
     },
     {
       "id": "esc-6420",
@@ -6077,7 +4548,12 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6420",
+      "color": null,
+      "nombre": "Agro · Ref. 171"
     },
     {
       "id": "esc-6597",
@@ -6108,7 +4584,149 @@
       ],
       "modelo_glb": null,
       "referencia_fit": null,
-      "combo_rol": "gorra"
+      "combo_rol": "gorra",
+      "cat": "gorras",
+      "subcat": "agropecuarias",
+      "grupo": "esc-6597",
+      "color": null,
+      "nombre": "Agro Original · Ref. 92"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "ropa",
+      "nombre": "Ropa",
+      "sub": [
+        {
+          "id": "camisetas-oversize",
+          "nombre": "Camisetas oversize",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "camisetas-estampadas",
+          "nombre": "Camisetas estampadas",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "camisas",
+          "nombre": "Camisas",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "polos",
+          "nombre": "Polos",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "buzos",
+          "nombre": "Buzos",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "chaquetas",
+          "nombre": "Chaquetas",
+          "grupo": "Superiores"
+        },
+        {
+          "id": "jeans",
+          "nombre": "Jeans",
+          "grupo": "Inferiores"
+        },
+        {
+          "id": "pantalones",
+          "nombre": "Pantalones",
+          "grupo": "Inferiores"
+        },
+        {
+          "id": "bermudas",
+          "nombre": "Bermudas y pantalonetas",
+          "grupo": "Inferiores"
+        }
+      ]
+    },
+    {
+      "id": "deportivo",
+      "nombre": "Deportivo",
+      "marca": "stayfit",
+      "sub": [
+        {
+          "id": "camisetas",
+          "nombre": "Camisetas",
+          "grupo": "Hombre"
+        },
+        {
+          "id": "pantalonetas",
+          "nombre": "Pantalonetas",
+          "grupo": "Hombre"
+        },
+        {
+          "id": "sudaderas",
+          "nombre": "Sudaderas",
+          "grupo": "Hombre"
+        },
+        {
+          "id": "conjuntos",
+          "nombre": "Conjuntos",
+          "grupo": "Hombre"
+        },
+        {
+          "id": "mujer",
+          "nombre": "Mujer",
+          "grupo": "Mujer"
+        }
+      ]
+    },
+    {
+      "id": "zapatos",
+      "nombre": "Zapatos",
+      "sub": []
+    },
+    {
+      "id": "gorras",
+      "nombre": "Gorras",
+      "marca": "visaje",
+      "sub": [
+        {
+          "id": "agropecuarias",
+          "nombre": "Agropecuarias"
+        },
+        {
+          "id": "beliconas-y-placas",
+          "nombre": "Beliconas y placas"
+        },
+        {
+          "id": "humans-y-california",
+          "nombre": "Humans y California"
+        },
+        {
+          "id": "tendencia",
+          "nombre": "Tendencia"
+        },
+        {
+          "id": "pavas-y-portagorras",
+          "nombre": "Pavas y portagorras"
+        }
+      ]
+    },
+    {
+      "id": "accesorios",
+      "nombre": "Accesorios",
+      "sub": [
+        {
+          "id": "correas",
+          "nombre": "Correas"
+        },
+        {
+          "id": "morrales",
+          "nombre": "Morrales"
+        }
+      ]
+    },
+    {
+      "id": "perfumes",
+      "nombre": "Perfumes",
+      "marca": "escarlata",
+      "sub": []
     }
   ]
 }

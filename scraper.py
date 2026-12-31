@@ -1,5 +1,8 @@
 """Genera catalogo.json (público) y catalogo.privado.json (costos y proveedores).
 
+La categoría no se adivina aquí: se guarda a qué colecciones pertenece cada producto en
+data/mapa-categorias.json, y server/jarvis/categorias.js lo ubica en el árbol de la tienda.
+
 Los datos de proveedores (nombres, URLs, márgenes) llegan por variables de
 entorno: secretos de GitHub Actions o un archivo .env local. Nunca se escriben
 en este archivo, porque el repositorio y el sitio son públicos.
@@ -8,6 +11,8 @@ import hashlib
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from urllib.parse import quote
@@ -154,7 +159,13 @@ def env(clave, defecto=None):
     return valor
 
 
+CLAVES_OBLIGATORIAS = ["PROV_ROPA_NOMBRE", "PROV_ROPA_URL", "PROV_ROPA_MARGEN", "PROV_GORRAS_NOMBRE", "PROV_GORRAS_API", "PROV_GORRAS_WEB"]
+
+
 def config():
+    faltan = [k for k in CLAVES_OBLIGATORIAS if not os.environ.get(k)]
+    if faltan:  # todas de una vez, para no descubrirlas corrida por corrida (solo nombres, nunca valores)
+        raise SystemExit("No se puede actualizar el catálogo. Faltan estas claves (en GitHub: Settings > Secrets and variables > Actions; en local: archivo .env): " + ", ".join(faltan))
     return {
         "ropa": {
             "nombre": env("PROV_ROPA_NOMBRE"),
@@ -336,59 +347,124 @@ def limpiar(texto, patrones):
     return re.sub(r"\s{2,}", " ", texto).strip()
 
 
+def leer_paginas(cfg, ruta, intentos=3):
+    """Lee todas las páginas de una lista de Shopify. Si una página no responde tras varios intentos
+    lanza el error: un catálogo cortado a la mitad es peor que no actualizar."""
+    pagina, salida = 1, []
+    while pagina <= 200:
+        for intento in range(intentos):
+            try:
+                lote = fetch_json(f"{cfg['url']}{ruta}?limit=250&page={pagina}", cfg["url"]).get("products", [])
+                break
+            except urllib.error.HTTPError as e:
+                if e.code == 404 or intento == intentos - 1:
+                    raise
+            except (OSError, ValueError):
+                if intento == intentos - 1:
+                    raise
+            time.sleep(PAUSA_REINTENTO * (intento + 1))
+        if not lote:
+            break
+        salida += lote
+        pagina += 1
+    return salida
+
+
+PAUSA_REINTENTO = float(os.environ.get("PAUSA_REINTENTO", "2"))
+RUTA_MAPA = os.path.join("data", "mapa-categorias.json")
+
+
+def leer_mapa():
+    with open(os.path.join(RAIZ, RUTA_MAPA), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def leer_colecciones(cfg, mapa):
+    """Pregunta, colección por colección, qué productos tiene. Solo se piden las de la tabla del mapa:
+    las que llevan precio en el nombre (camisetas41, oversize47900) son internas del proveedor y no se leen.
+    Si una colección falla se conserva lo que ya se sabía de ella: nada cambia de categoría por un error de red."""
+    previos = mapa.get("productos", {})
+    pertenece, fallidas = {}, []
+    for c in mapa["colecciones"]:
+        handle = c["handle"]
+        try:
+            ids = [str(p["id"]) for p in leer_paginas(cfg, f"/collections/{quote(handle)}/products.json")]
+        except (OSError, ValueError, KeyError) as e:
+            fallidas.append(handle)
+            print(f"::warning::No se pudo leer la colección {handle} ({type(e).__name__}); se conserva lo anterior.")
+            ids = [pid for pid, suyas in previos.items() if handle in suyas]
+        for pid in ids:
+            suyas = pertenece.setdefault(pid, [])
+            if handle not in suyas:
+                suyas.append(handle)
+    if len(fallidas) == len(mapa["colecciones"]):
+        raise SystemExit("Ninguna colección del proveedor de ropa respondió. No se actualiza el catálogo.")
+    return dict(sorted(pertenece.items()))
+
+
 def leer_ropa(cfg):
     items = []
-    pagina = 1
-    while True:
-        endpoint = f"{cfg['url']}/products.json?limit=250&page={pagina}"
-        try:
-            productos = fetch_json(endpoint, cfg["url"]).get("products", [])
-        except Exception:
-            break
-        if not productos:
-            break
+    vistos = set()
+    for prod in leer_paginas(cfg, "/products.json"):
+        if prod["id"] in vistos:  # la lista puede repetir un producto si cambia mientras se lee
+            continue
+        vistos.add(prod["id"])
+        variantes = [
+            {
+                "id": str(v["id"]),
+                "talla": v["title"] if v["title"] != "Default Title" else (prod.get("product_type") or "Única"),
+                "precio_costo": float(v["price"]),
+                "precio_venta": calcular_precio(v["price"], cfg["margen"], cfg["redondeo"]),
+                "disponible": v["available"]
+            }
+            for v in prod.get("variants", []) if v.get("available")
+        ]
+        imagenes = [img["src"] for img in prod.get("images", [])]
+        if not variantes or not imagenes:
+            continue
 
-        for prod in productos:
-            variantes = [
-                {
-                    "id": str(v["id"]),
-                    "talla": v["title"] if v["title"] != "Default Title" else (prod.get("product_type") or "Única"),
-                    "precio_costo": float(v["price"]),
-                    "precio_venta": calcular_precio(v["price"], cfg["margen"], cfg["redondeo"]),
-                    "disponible": v["available"]
-                }
-                for v in prod.get("variants", []) if v.get("available")
-            ]
-            imagenes = [img["src"] for img in prod.get("images", [])]
-            if not variantes or not imagenes:
-                continue
-
-            tags_str = " ".join(prod.get("tags", []))
-            cat = normalizar_categoria(prod.get("product_type", ""), prod["title"])
-            subcat = prod.get("product_type", "").strip().title() or cat
-            items.append({
-                "id": str(prod["id"]),
-                "marca": detectar_marca(prod["title"], tags_str, subcat, cat),
-                "titulo": prod["title"],
-                "slug": prod["handle"],
-                "categoria": cat,
-                "subcategoria": subcat,
-                "linea": "urbano" if cat == "Gorras" else clasificar_linea(prod["title"], cat, tags_str),
-                "precio_desde": min(v["precio_venta"] for v in variantes),
-                "imagen_principal": imagenes[0],
-                "galeria": imagenes,
-                "variantes": variantes,
-                "_proveedor": cfg["nombre"],
-                "_combo": False,
-                "_precio_confirmado": cfg["precio_confirmado"],
-            })
-        pagina += 1
+        tags_str = " ".join(prod.get("tags", []))
+        cat = normalizar_categoria(prod.get("product_type", ""), prod["title"])
+        subcat = prod.get("product_type", "").strip().title() or cat
+        items.append({
+            "id": str(prod["id"]),
+            "marca": detectar_marca(prod["title"], tags_str, subcat, cat),
+            "titulo": prod["title"],
+            "slug": prod["handle"],
+            "alta": str(prod.get("published_at") or "")[:10],
+            "categoria": cat,
+            "subcategoria": subcat,
+            "linea": "urbano" if cat == "Gorras" else clasificar_linea(prod["title"], cat, tags_str),
+            "precio_desde": min(v["precio_venta"] for v in variantes),
+            "imagen_principal": imagenes[0],
+            "galeria": imagenes,
+            "variantes": variantes,
+            "_proveedor": cfg["nombre"],
+            "_combo": False,
+            "_precio_confirmado": cfg["precio_confirmado"],
+        })
     return items
+
+
+def altas_conocidas():
+    """Fecha en que se vio por primera vez cada producto: el proveedor de gorras no la entrega."""
+    altas = {}
+    for ruta, saca in (("catalogo.json", lambda p: p), (os.path.join("data", "catalogo-pausado.json"), lambda x: x.get("producto") or {})):
+        try:
+            with open(os.path.join(RAIZ, ruta), encoding="utf-8") as f:
+                for x in json.load(f).get("productos", []):
+                    p = saca(x)
+                    altas.setdefault(p.get("id"), p.get("alta") or "")
+        except (OSError, ValueError):
+            pass
+    return altas
 
 
 def leer_gorras(cfg):
     items = []
     ids_vistos = set()
+    altas = altas_conocidas()
+    hoy = datetime.now(timezone.utc).date().isoformat() if altas else ""
 
     secciones = fetch_json(f"{cfg['api']}/mostrarCategorias/categorias", cfg["web"])
     for sec in secciones:
@@ -435,6 +511,7 @@ def leer_gorras(cfg):
                     "marca": marca,
                     "titulo": f"Gorra {nombre_raw} Ref.{ref}" if ref else f"Gorra {nombre_raw}",
                     "slug": f"gorra-{pid}",
+                    "alta": altas.get(f"esc-{pid}", hoy),
                     "categoria": "Gorras",
                     "subcategoria": f"{nom_seccion} · {nom_cat_limpio}",
                     "linea": "urbano",
@@ -486,6 +563,7 @@ def separar_privado(productos, medios):
             "marca": p["marca"],
             "titulo": p["titulo"],
             "slug": p["slug"],
+            "alta": p.get("alta", ""),
             "categoria": p["categoria"],
             "subcategoria": p["subcategoria"],
             "linea": p["linea"],
@@ -517,13 +595,22 @@ def separar_privado(productos, medios):
 def guardar_json(ruta, datos):
     with open(os.path.join(RAIZ, ruta), "w", encoding="utf-8", newline="\n") as f:
         json.dump(datos, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
 
 def extraer_catalogo():
     cargar_env()
     cfg = config()
-    ropa = leer_ropa(cfg["ropa"])
-    gorras = leer_gorras(cfg["gorras"])
+    mapa = leer_mapa()
+    try:
+        ropa = leer_ropa(cfg["ropa"])
+    except (OSError, ValueError) as e:  # sin detalles: el registro de GitHub Actions es público
+        raise SystemExit(f"El proveedor de ropa no respondió bien ({type(e).__name__} {getattr(e, 'code', '')}). No se actualiza el catálogo.".replace(" )", ")"))
+    colecciones = leer_colecciones(cfg["ropa"], mapa)
+    try:
+        gorras = leer_gorras(cfg["gorras"])
+    except (OSError, ValueError) as e:
+        raise SystemExit(f"El proveedor de gorras no respondió bien ({type(e).__name__} {getattr(e, 'code', '')}). No se actualiza el catálogo.".replace(" )", ")"))
     for nombre, lote in (("ropa", ropa), ("gorras", gorras)):
         if len(lote) < MIN_POR_PROVEEDOR:
             raise SystemExit(f"Proveedor de {nombre}: solo {len(lote)} productos. No se actualiza el catálogo.")
@@ -537,6 +624,8 @@ def extraer_catalogo():
         "productos": publicos,
     })
     guardar_json("catalogo.privado.json", {"actualizado": actualizado, "productos": privados})
+    mapa["leido"], mapa["productos"] = actualizado, colecciones
+    guardar_json(RUTA_MAPA, mapa)
 
 
 if __name__ == "__main__":
