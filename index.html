@@ -21,11 +21,11 @@
   <meta property="og:image:alt" content="Portada de la tienda Samarian Jelly" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#1A0B2E" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-B7Ewp+nSyxCimtr9hMl/+xz17VybbkeRp1XZKcyfDxE=' https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-8P7NgeWs6SbW1SQR4Asm5d/Ft/eq0+DM71MaAxSXIkI=' https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='4 2 96 92'%3E%3Cg fill='none' stroke='%23FF4D6D' stroke-width='9' stroke-linecap='round'%3E%3Cpath d='M25 58c-5 7 4 12-1 21'/%3E%3Cpath d='M39 60c-5 9 5 16 0 29'/%3E%3Cpath d='M53 60c-5 9 5 14 0 24'/%3E%3Cpath d='M67 58c-4 6 4 10 0 17'/%3E%3C/g%3E%3Cpath d='M12 54C12 28 27 13 46 13s34 15 34 41c0 7-9 9-11 3-2 7-11 7-13 0-2 7-12 7-14 0-2 7-11 7-13 0-2 6-17 6-17-3Z' fill='%23FF4D6D'/%3E%3Cpath d='M53 44.500c13-6 33-4 42 7.500 3 4.500-1 9-6 7.300-11-4.800-24-5-35.500-2.300-7.500 1.600-7.500-9.500-.5-12.500Z' fill='%231A0B2E'/%3E%3Ccircle cx='46' cy='11' r='5' fill='%231A0B2E'/%3E%3C/svg%3E" />
-  <!-- Si el enlace abre una categoría, la portada no se alcanza a ver. (Su huella está en la política de seguridad de arriba y en server/server.js) -->
-  <script>if(location.hash.length>1&&!/^#(todo|p-.*)?$/.test(location.hash))document.documentElement.dataset.vista="pagina"</script>
+  <!-- Portada: pide de una vez la foto del banner. Otro enlace: la portada no se alcanza a ver. (Su huella está en la política de seguridad de arriba y en server/server.js) -->
+  <script>if(/^#?(todo)?$/.test(location.hash)){const l=document.createElement("link");l.rel="preload";l.as="image";l.fetchPriority="high";l.imageSrcset="assets/img/banner-320.webp 320w, assets/img/banner-480.webp 480w, assets/img/banner-800.webp 800w";l.imageSizes="(min-width: 760px) 440px, 54vw";document.head.append(l)}else document.documentElement.dataset.vista="pagina"</script>
   <link rel="preload" href="assets/fuentes/anybody.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fuentes/onest.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="catalogo.json" as="fetch" crossorigin />
@@ -43,14 +43,12 @@
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
     <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20.2 5.2 16A8.4 8.4 0 1 1 8.300 19Z"/><path d="M9 8.600c0 3.600 2.800 6.400 6.400 6.400l.9-1.700-2.100-1.200-.9.800a4.600 4.600 0 0 1-2.200-2.200l.8-.9-1.200-2.100Z"/></symbol>
     <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M4 12h15M14 7l5 5-5 5"/></symbol>
     <symbol id="i-izq" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></symbol>
     <symbol id="i-der" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
     <symbol id="i-regla" viewBox="0 0 24 24"><path d="M3 15.5 15.5 3 21 8.5 8.5 21 3 15.5Z"/><path d="m7 11.5 2 2M10 8.5l2 2M13 5.5l2 2"/></symbol>
     <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6"/></symbol>
     <symbol id="i-camion" viewBox="0 0 24 24"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></symbol>
     <symbol id="i-cambio" viewBox="0 0 24 24"><path d="M4 9h14l-4-4M20 15H6l4 4"/></symbol>
-    <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.5 7 9 4-1.5 7-4.5 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
     <symbol id="i-mas" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
     <symbol id="i-menos" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
     <symbol id="i-compartir" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"/></symbol>
@@ -90,7 +88,7 @@
         </div>
         <figure>
           <svg class="tentaculos" viewBox="0 0 400 170" aria-hidden="true"><path d="M34 0c-22 40 22 62 0 112"/><path d="M112 0c-26 54 26 92 0 168"/><path d="M200 0c-24 48 24 74 0 136"/><path d="M288 0c-26 56 26 88 0 160"/><path d="M366 0c-20 34 20 54 0 98"/></svg>
-          <div class="cuerpo"><img id="banner-img" src="assets/img/banner-480.webp" srcset="assets/img/banner-480.webp 480w, assets/img/banner-800.webp 800w" sizes="(min-width: 760px) 440px, 54vw" width="480" height="576" alt="Gorra Visaje color arena con visera azul oscura y escudo de caballo bordado" fetchpriority="high" data-pid="esc-7385" /></div>
+          <div class="cuerpo"><img id="banner-img" src="assets/img/banner-480.webp" srcset="assets/img/banner-320.webp 320w, assets/img/banner-480.webp 480w, assets/img/banner-800.webp 800w" sizes="(min-width: 760px) 440px, 54vw" width="480" height="576" alt="Gorra Visaje color arena con visera azul oscura y escudo de caballo bordado" loading="lazy" fetchpriority="high" data-pid="esc-7385" /></div>
         </figure>
       </section>
       <section data-bloque="categorias" id="b-categorias" aria-labelledby="t-categorias" hidden>
@@ -103,7 +101,7 @@
       </section>
       <!-- Aquí entra una fila por categoría (data-bloque="fila"), siempre en el orden del menú -->
       <section data-bloque="combos" id="b-combos" aria-labelledby="t-combos" hidden>
-        <div class="cab-bloque"><h2 class="tit" id="t-combos">Combos</h2><a class="ver-todo" href="#combos" aria-label="Ver todos los combos">Ver todo</a></div>
+        <div class="cab-bloque"><h2 class="tit" id="t-combos">Combos</h2><a class="ver-todo" href="#combos" aria-label="Ver todo en Combos">Ver todo</a></div>
         <ul class="combos-fila" id="combos-fila"></ul>
       </section>
       <section class="confianza" data-bloque="confianza" aria-label="Compra con confianza">

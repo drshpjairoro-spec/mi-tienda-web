@@ -326,10 +326,21 @@ def guardar_imagen(url, web):
     return "img/g/" + nombre
 
 
+def proporcion(ruta):
+    """Ancho / alto de una foto propia: la ficha reserva su espacio antes de que cargue."""
+    from PIL import Image
+
+    try:
+        with Image.open(os.path.join(os.path.dirname(DIR_IMG), "..", ruta)) as x:
+            return round(x.width / x.height, 3)
+    except OSError:
+        return None
+
+
 def copia_liviana(origen):
     """Foto de tarjeta en 4:5 (ver encuadre.py)."""
     destino = os.path.join(os.path.dirname(DIR_IMG), "m", os.path.basename(origen)[:-4] + ".webp")
-    if os.path.exists(destino):
+    if encuadre.completa(destino):
         return
     os.makedirs(os.path.dirname(destino), exist_ok=True)
     encuadre.crear(origen, destino)
@@ -523,6 +534,7 @@ def leer_gorras(cfg):
                     "precio_desde": cfg["precio"],
                     "imagen_principal": img_propia,
                     "galeria": [img_propia],
+                    "proporcion": proporcion(img_propia),
                     "variantes": [{
                         "id": pid,
                         "talla": "Talla única · Ajustable",  # el stock del proveedor no se publica
@@ -579,6 +591,7 @@ def separar_privado(productos, medios):
             "precio_desde": p["precio_desde"] if confirmado else None,
             "imagen_principal": p["imagen_principal"],
             "galeria": p["galeria"],
+            **({"proporcion": p["proporcion"]} if p.get("proporcion") else {}),
             "imagen_modelo_ia": medio.get("imagen_modelo_ia"),
             "imagen_recorte_3d": medio.get("imagen_recorte_3d"),
             "modelo_glb": medio.get("modelo_glb"),

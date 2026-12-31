@@ -9,6 +9,7 @@ const fs = require("fs");
 const fsp = require("fs/promises");
 const path = require("path");
 const crypto = require("crypto");
+const zlib = require("zlib");
 
 function cargarEnv(ruta) {
   if (!fs.existsSync(ruta)) return;
@@ -121,7 +122,7 @@ const esHttps = (req) => req.socket.encrypted || (CFG.confiarProxy && String(req
 // Cabeceras en toda respuesta (las rutas HTML reemplazan la CSP por la suya).
 const CSP_API = "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'";
 // La misma política va en la etiqueta <meta> de index.html (Pages no manda cabeceras). La huella sha256 es la de su único script en línea.
-const CSP_TIENDA = "default-src 'self'; script-src 'self' 'sha256-B7Ewp+nSyxCimtr9hMl/+xz17VybbkeRp1XZKcyfDxE=' https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co; frame-ancestors 'none'";
+const CSP_TIENDA = "default-src 'self'; script-src 'self' 'sha256-8P7NgeWs6SbW1SQR4Asm5d/Ft/eq0+DM71MaAxSXIkI=' https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co; frame-ancestors 'none'";
 const SEGURIDAD = {
   "X-Content-Type-Options": "nosniff",
   "X-Frame-Options": "DENY",
@@ -462,17 +463,19 @@ const RAIZ_TIENDA = path.join(__dirname, "..");
 // Lista cerrada: solo salen los archivos que la tienda usa. Nunca data/, server/ ni nada que no esté aquí.
 const TIPOS_TIENDA = { css: "text/css; charset=utf-8", js: "text/javascript; charset=utf-8", woff2: "font/woff2", webp: "image/webp", jpg: "image/jpeg" };
 const ASSETS_TIENDA = new Set(["css/tienda.css", "css/extras.css", "js/tienda.js", "js/legales.js", "js/visor-gorras.js", "js/escenario.js", "js/combos.js", "js/three.min.js",
-  "fuentes/anybody.woff2", "fuentes/onest.woff2", "img/banner-480.webp", "img/banner-800.webp", "compartir.jpg"]);
+  "fuentes/anybody.woff2", "fuentes/onest.woff2", "img/banner-320.webp", "img/banner-480.webp", "img/banner-800.webp", "compartir.jpg"]);
 function archivoTienda(p) {
   if (p === "/" || p === "/index.html") return ["index.html", "text/html; charset=utf-8"];
   if (p === "/catalogo.json") return ["catalogo.json", "application/json; charset=utf-8"];
-  if (/^\/img\/(g\/[a-f0-9]{16}\.jpg|m\/[a-f0-9]{16}\.webp)$/.test(p) || (p.startsWith("/assets/") && ASSETS_TIENDA.has(p.slice(8)))) return [p.slice(1), TIPOS_TIENDA[p.split(".").pop()]];
+  if (/^\/img\/(g\/[a-f0-9]{16}\.jpg|[fms]\/[a-f0-9]{16}\.webp)$/.test(p) || (p.startsWith("/assets/") && ASSETS_TIENDA.has(p.slice(8)))) return [p.slice(1), TIPOS_TIENDA[p.split(".").pop()]];
   return null;
 }
-async function servirTienda(res, [archivo, tipo]) {
+async function servirTienda(req, res, [archivo, tipo]) {
   let datos;
   try { datos = await fsp.readFile(path.join(RAIZ_TIENDA, archivo)); } catch { return enviar(res, 404, { error: "No encontrado" }); }
-  res.writeHead(200, { "Content-Type": tipo, "Cache-Control": "no-store", ...(tipo.startsWith("text/html") ? { "Content-Security-Policy": CSP_TIENDA } : {}) });
+  const cab = { "Content-Type": tipo, "Cache-Control": "no-store", ...(tipo.startsWith("text/html") ? { "Content-Security-Policy": CSP_TIENDA } : {}) };
+  if (/utf-8/.test(tipo) && /\bgzip\b/.test(req.headers["accept-encoding"] || "")) { datos = zlib.gzipSync(datos); cab["Content-Encoding"] = "gzip"; cab.Vary = "Accept-Encoding"; } // igual que GitHub Pages
+  res.writeHead(200, cab);
   res.end(datos);
 }
 
@@ -494,7 +497,7 @@ const servidor = http.createServer(async (req, res) => {
     if (url.pathname === "/api/wompi/webhook" && req.method === "POST") return await webhookWompi(req, res);
     if (url.pathname.startsWith("/api/admin/")) return await rutasAdmin(req, res, url);
     if (ESTATICOS[url.pathname] && req.method === "GET") return await servirEstatico(res, ESTATICOS[url.pathname]);
-    if (deTienda) return await servirTienda(res, deTienda);
+    if (deTienda) return await servirTienda(req, res, deTienda);
     if (url.pathname === "/salud") return enviar(res, 200, { ok: catalogo.porId.size > 0 });
     if (url.pathname === "/robots.txt") { res.writeHead(200, { "Content-Type": "text/plain" }); return res.end("User-agent: *\nDisallow: /\n"); }
     enviar(res, 404, { error: "No encontrado" });

@@ -7,6 +7,12 @@ on:
 
 permissions:
   contents: write
+  pages: write
+
+# Una corrida a la vez: dos juntas chocarían al guardar.
+concurrency:
+  group: catalogo
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -35,7 +41,13 @@ jobs:
           PROV_GORRAS_WEB: ${{ secrets.PROV_GORRAS_WEB }}
           PRECIO_GORRA: ${{ secrets.PRECIO_GORRA }}
           TERMINOS_OCULTOS: ${{ secrets.TERMINOS_OCULTOS }}
-        run: python scraper.py
+        run: |
+          set -o pipefail
+          python scraper.py 2>&1 | tee /tmp/salida.txt || {
+            echo "::error title=El catálogo no se actualizó::$(tail -n 1 /tmp/salida.txt)"
+            tail -n 1 /tmp/salida.txt >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          }
 
       - name: Publicar solo identidad propia (precios guardados, sin costos)
         run: |
@@ -43,9 +55,20 @@ jobs:
           node server/jarvis/archivar-gorras.js .
 
       - name: Guardar catalogo actualizado
+        id: guardar
         run: |
           git config --local user.email "bot@tienda.com"
           git config --local user.name "Catalogo Bot"
           git add catalogo.json img/ data/
-          git diff --staged --quiet || git commit -m "Actualización automática de catálogo"
+          if git diff --staged --quiet; then echo "Sin cambios en el catálogo"; exit 0; fi
+          git commit -m "Actualización automática de catálogo"
+          git pull --rebase origin "$GITHUB_REF_NAME"
           git push
+          echo "publicar=si" >> "$GITHUB_OUTPUT"
+
+      # Lo que sube el robot de GitHub no dispara la publicación de Pages: hay que pedirla.
+      - name: Publicar la tienda
+        if: steps.guardar.outputs.publicar == 'si'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::El catálogo se guardó, pero GitHub no aceptó el pedido de publicar. En Settings > Pages se puede volver a publicar."

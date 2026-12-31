@@ -5,8 +5,8 @@ let vista = "pedidos", arbol = [], disenos = [], porRevisar = [], tope = POR_TAN
 const elegidos = new Set();
 const sinTilde = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
-// Las fotos de la tienda viven en /img/g y /img/m; las demás aceptan ?width=
-const foto = (u, ancho) => { const m = /^img\/g\/([a-f0-9]{16})\.jpg$/.exec(u); return m ? (ancho > 600 ? `/${u}` : `/img/m/${m[1]}.webp`) : /^https:/.test(u) ? `${u}${u.includes("?") ? "&" : "?"}width=${ancho}` : `/${u}`; };
+// Las fotos de la tienda viven en /img/g y /img/s; las demás aceptan ?width=
+const foto = (u, ancho) => { const m = /^img\/g\/([a-f0-9]{16})\.jpg$/.exec(u); return m ? (ancho > 600 ? `/${u}` : `/img/s/${m[1]}.webp`) : /^https:/.test(u) ? `${u}${u.includes("?") ? "&" : "?"}width=${ancho}` : `/${u}`; };
 const nombreCat = (cat, subcat) => { const c = arbol.find((x) => x.id === cat); if (!c) return "Sin clasificar"; const s = (c.sub || []).find((x) => x.id === subcat); return s ? `${c.nombre} · ${s.nombre}` : c.nombre; };
 // Todas las categorías donde puede quedar una prenda, en el orden de la tienda.
 function opciones(primera) {

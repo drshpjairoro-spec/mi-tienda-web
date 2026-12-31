@@ -68,12 +68,14 @@ function img(u, ancho = 800) {
   const limpio = x.split("?")[0].replace(/(_\d+x\d+|_small|_medium|_large|_grande|_master)(\.(jpe?g|png|webp))$/i, "$2");
   return `${limpio}?width=${ancho}`;
 }
-// Foto de tarjeta: las propias ya vienen en 4:5 desde img/m (encuadre.py); las demás se piden del ancho justo.
+// Foto de tarjeta: las propias ya vienen en 4:5 desde img/m e img/s (encuadre.py); las demás se piden del ancho justo.
 const liviana = (u) => (/^\/?img\/g\//.test(u || "") ? urlImg(u.replace("img/g/", "img/m/").replace(/\.jpg$/, ".webp")) : "");
-const fotoChica = (u) => liviana(u) || img(u, 400);
+const chica = (m) => m.replace("img/m/", "img/s/"), juego = (m) => `${chica(m)} 400w, ${m} 600w`;
+const completa = (u) => liviana(u).replace("img/m/", "img/f/") || img(u, 1000); // la foto entera, para la ficha
+const fotoChica = (u) => chica(liviana(u)) || img(u, 400);
 function fuentes(u, sizes) {
   const m = liviana(u);
-  return m ? `src="${esc(m)}" data-fit="cover"` : `src="${esc(img(u, 480))}" srcset="${[320, 480, 720, 1000].map((w) => `${esc(img(u, w))} ${w}w`).join(", ")}" sizes="${sizes}" crossorigin="anonymous" data-enc`;
+  return m ? `src="${esc(chica(m))}" srcset="${esc(juego(m))}" sizes="${sizes}" data-fit="cover"` : `src="${esc(img(u, 480))}" srcset="${[320, 480, 720, 1000].map((w) => `${esc(img(u, w))} ${w}w`).join(", ")}" sizes="${sizes}" crossorigin="anonymous" data-enc`;
 }
 const conPrecio = (p) => p.precio_confirmado === true && Number.isFinite(p.precio_desde);
 const esCombo = (p) => p.combo === true && conPrecio(p);
@@ -319,8 +321,8 @@ function pintarPortada() {
   const tam = `(min-width: 760px) ${Math.round(94 / Math.min(4, Math.max(1, n)))}vw, 48vw`;
   $("#cuadros").innerHTML = cats.slice(0, 8).map((c) => {
     const l = enCat(c.id), d = l.find((x) => x.ids.includes(FOTO_CATEGORIA[c.id])) || [...l].sort(masNuevo)[0], p = estado.porId.get(FOTO_CATEGORIA[c.id]) || d.colores[0].p;
-    const u = fotoPrincipal(p), m = liviana(u); // en computador el cuadro es ancho: usa la foto completa
-    return `<li><a class="cuadro" href="${RUTA_CAT(c)}">${m ? `<picture><source media="(max-width: 759px)" srcset="${esc(m)}" /><img src="${esc(img(u))}" alt="" loading="lazy" decoding="async" width="640" height="640" /></picture>` : `<img ${fuentes(u, tam)} alt="" loading="lazy" decoding="async" width="640" height="640" />`}<strong>${esc(c.nombre)}</strong></a></li>`;
+    const u = fotoPrincipal(p), m = liviana(u); // con menos de 4 cuadros son anchos en computador: ahí va la foto completa
+    return `<li><a class="cuadro" href="${RUTA_CAT(c)}">${m && n < 4 ? `<picture><source media="(max-width: 759px)" srcset="${esc(juego(m))}" sizes="48vw" /><img src="${esc(img(u))}" alt="" loading="lazy" decoding="async" width="640" height="640" /></picture>` : `<img ${fuentes(u, tam)} alt="" loading="lazy" decoding="async" width="640" height="640" />`}<strong>${esc(c.nombre)}</strong></a></li>`;
   }).join("");
   const nuevos = variados(estado.disenos).slice(0, POR_FILA), vistos = new Set(nuevos.map((d) => d.grupo));
   $("#b-nuevo").hidden = !nuevos.length;
@@ -402,7 +404,7 @@ function aplicarFiltros(mostrados = POR_PAGINA) {
 }
 function mostrarMas(n = POR_PAGINA) {
   const desde = estado.mostrados, lote = estado.lista.slice(desde, desde + n), nivel = 2;
-  $("#grid").insertAdjacentHTML("beforeend", lote.map((x, i) => tarjeta(x.d, { o: x.o, pronto: desde + i < (enCelular.matches ? 2 : 4), nivel })).join(""));
+  $("#grid").insertAdjacentHTML("beforeend", lote.map((x, i) => tarjeta(x.d, { o: x.o, pronto: !("espera" in document.documentElement.dataset) && desde + i < (enCelular.matches ? 2 : 4), nivel })).join(""));
   estado.mostrados += lote.length;
   $("#btn-mas").hidden = estado.mostrados >= estado.lista.length;
   $("#btn-mas").textContent = `Ver más (faltan ${estado.lista.length - estado.mostrados})`;
@@ -465,8 +467,9 @@ function pintarColor() {
   const { d, o } = actual, c = d.colores[o], fotos = fotosDe(c.p), varios = d.colores.length > 1;
   if (!c.tallas.some((t) => t.talla === actual.talla)) actual.talla = c.tallas.length === 1 ? c.tallas[0].talla : null;
   $("#galeria").dataset.n = fotos.length;
+  if (c.p.proporcion) $("#galeria").closest(".ficha-media").style.setProperty("--a", Math.min(1.8, Math.max(0.7, c.p.proporcion))); else $("#galeria").closest(".ficha-media").style.removeProperty("--a");
   $("#galeria").innerHTML = fotos.map((f, i) => `<button type="button" class="g-item" data-zoom="${esc(f)}" aria-label="Ampliar foto ${i + 1} de ${fotos.length}">
-    <img src="${esc(img(f, 1000))}" data-hi="${esc(img(f, 2000))}" alt="${i === 0 ? esc(altDe(d, c)) : ""}" ${i ? 'loading="lazy"' : ""} decoding="async" crossorigin="anonymous" data-enc draggable="false" width="800" height="1000" /><span class="pista-zoom">${icono("lupa")}Ampliar</span></button>`).join("");
+    <img src="${esc(completa(f))}" data-hi="${esc(img(f, 2000))}" alt="${i === 0 ? esc(altDe(d, c)) : ""}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async" crossorigin="anonymous" data-enc draggable="false" width="800" height="1000" /><span class="pista-zoom">${icono("lupa")}Ampliar</span></button>`).join("");
   $("#galeria-cuenta").textContent = fotos.length > 1 ? `1 / ${fotos.length}` : "";
   $("#ficha-colores").hidden = !c.color;
   $("#ficha-colores").innerHTML = !c.color ? "" : `<legend>Color<output>${esc(c.color)}</output></legend>${varios ? `<div class="ops colores">${d.colores.map((x, i) => `<label class="color"><input type="radio" name="color" value="${i}" ${i === o ? "checked" : ""} aria-label="${esc(x.color)}" />${muestra(x.color)}</label>`).join("")}</div>` : ""}`;
@@ -1128,6 +1131,11 @@ try {
   const d = directa && estado.porGrupo.get(estado.porId.get(pedida.id).grupo);
   const { ruta, aviso } = d ? resolver(st?.base ? leerRuta(st.base) : { tipo: "cat", cat: catDe(d.cat), sub: null }) : pedida.tipo === "ficha" ? { ruta: { tipo: "portada" }, aviso: "Ese producto ya no está a la venta." } : resolver(pedida);
   clave = st?.k || nuevaClave();
+  if (directa) { // enlace a un producto: primero su foto; las de la página de atrás esperan
+    const raizHtml = document.documentElement, listo = () => { delete raizHtml.dataset.espera; };
+    raizHtml.dataset.espera = ""; setTimeout(listo, 4000);
+    for (const ev of ["load", "error"]) $("#galeria").addEventListener(ev, listo, { capture: true, once: true });
+  }
   mostrarRuta(ruta, { vista: st?.k ? memoria[clave] : null });
   history.replaceState(directa ? { k: clave, base: dirRuta(ruta), ficha: st?.ficha || 0 } : { k: clave }, "", directa ? location.hash : ruta.tipo === "portada" && !location.hash ? location.pathname + location.search : dirRuta(ruta));
   if (directa) abrirFicha(pedida.id);

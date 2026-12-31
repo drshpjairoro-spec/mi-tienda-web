@@ -11,16 +11,16 @@
   --mono: ui-monospace, "Cascadia Mono", Consolas, Menlo, monospace;
   --alto-aviso: 36px; --alto-cab: 68px; --aire-cab: 10px; --alto-tope: calc(var(--alto-aviso) + var(--alto-cab) + 2 * var(--aire-cab));
   --bloque: clamp(44px, 5.4vw, 80px); /* el mismo espacio entre todos los bloques */
-  --ease: cubic-bezier(0.23, 1, 0.32, 1); --ease-io: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease: cubic-bezier(0.23, 1, 0.32, 1);
   --rebote: cubic-bezier(0.34, 1.7, 0.5, 1);
   --max: 1640px; --margen: clamp(16px, 3.4vw, 48px);
   --r: 24px; --r-s: 12px;
 }
-:root, [data-marca="todo"] { --casa: var(--guayaba); --casa-honda: #DB2A52; --casa-clara: #FFE1E7; --sobre-casa: var(--uva); --acento-txt: #C2184A; }
+:root, [data-marca="todo"] { --casa: var(--guayaba); --casa-clara: #FFE1E7; --sobre-casa: var(--uva); --acento-txt: #C2184A; }
 /* Color propio de cada marca: solo dentro de su página y de sus fichas */
-[data-marca="visaje"] { --casa: var(--azul); --casa-honda: #2430C9; --casa-clara: #E0E3FF; --sobre-casa: #FFFFFF; --acento-txt: #2C39E0; }
-[data-marca="escarlata"] { --casa: var(--escarlata); --casa-honda: #A1002E; --casa-clara: #FFDCE6; --sobre-casa: #FFFFFF; --acento-txt: #B80034; }
-[data-marca="stayfit"] { --casa: var(--menta); --casa-honda: #0AA870; --casa-clara: #D3F8E9; --sobre-casa: var(--uva); --acento-txt: #00704B; }
+[data-marca="visaje"] { --casa: var(--azul); --casa-clara: #E0E3FF; --sobre-casa: #FFFFFF; --acento-txt: #2C39E0; }
+[data-marca="escarlata"] { --casa: var(--escarlata); --casa-clara: #FFDCE6; --sobre-casa: #FFFFFF; --acento-txt: #B80034; }
+[data-marca="stayfit"] { --casa: var(--menta); --casa-clara: #D3F8E9; --sobre-casa: var(--uva); --acento-txt: #00704B; }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 [hidden] { display: none !important; }
@@ -33,7 +33,6 @@ button { cursor: pointer; background: none; border: 0; }
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
 ::selection { background: var(--uva); color: #fff; }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .salto { position: absolute; left: 12px; top: -80px; z-index: 100; background: var(--uva); color: #fff; padding: 12px 18px; font-weight: 700; border-radius: 999px; }
 .salto:focus { top: 12px; }
 .envoltura { max-width: var(--max); margin: 0 auto; padding: 0 var(--margen); }
@@ -50,12 +49,10 @@ h1, .tit { font-family: var(--display); font-weight: 900; font-stretch: 100%; te
 .btn-secundario { color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
 .btn-wa { background: var(--wa); color: var(--uva); }
 .btn-ancho { width: 100%; }
-.btn .flecha { width: 20px; height: 20px; transition: transform 420ms var(--rebote); }
 @media (hover: hover) {
   .btn:hover { transform: scale(1.05, 0.95); }
   .btn-primario:hover { background: var(--uva-2); color: #fff; }
   .btn-secundario:hover { background: var(--uva); color: #fff; box-shadow: none; }
-  .btn:hover .flecha { transform: translateX(5px); }
 }
 .btn:active { transform: scale(0.95, 1.04); }
 .enlace { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; font-weight: 700; color: inherit; }
@@ -130,6 +127,8 @@ h1, .tit { font-family: var(--display); font-weight: 900; font-stretch: 100%; te
 /* ===== Portada ===== */
 #contenido { min-height: 70vh; }
 [data-cargando] #contenido { min-height: 260vh; } /* reserva el alto: nada salta cuando llegan los productos */
+[data-cargando] .confianza { visibility: hidden; }
+[data-espera] #contenido img { display: none; } /* ficha abierta por enlace: su foto va primero */
 #portada { display: grid; gap: var(--bloque); padding-bottom: var(--bloque); }
 #portada > * { min-width: 0; }
 html[data-vista="pagina"] #portada, html[data-vista="portada"] #pagina { display: none; }

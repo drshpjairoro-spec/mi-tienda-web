@@ -1,11 +1,11 @@
-"""Foto de tarjeta: toda foto propia queda en 4:5 (600 x 750), sin deformarla y sin cortar la prenda.
+"""Foto de tarjeta: toda foto propia queda en 4:5 (600 x 750 en img/m y 400 x 500 en img/s), sin deformarla y sin cortar la prenda.
 
 - Foto de estudio (fondo claro y liso): se recorta lo que sobra a los lados y se prolonga el mismo fondo.
 - Foto de ambiente: se recorta donde está lo enfocado. Si el automático no acierta con una foto,
   se escribe el punto central en data/encuadre-fotos.json.
 
-La foto completa sigue en img/g y es la que se ve en la ficha.
-Uso: python encuadre.py   (vuelve a crear todas las de img/m)
+La foto completa, sin recorte y liviana, va en img/f (ficha). El original sigue en img/g (zoom).
+Uso: python encuadre.py   (vuelve a crear todas las de img/m, img/s e img/f)
 """
 import json
 import os
@@ -13,6 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 ANCHO, ALTO = 600, 750
+CHICA = (400, 500)  # celulares y pantallas normales: la mitad del peso
 PROPORCION = ANCHO / ALTO
 GRIS_TARJETA = (243, 241, 248)  # --hielo en assets/css/tienda.css
 
@@ -123,12 +124,28 @@ def _emparejar(foto):
     return ImageChops.multiply(foto, Image.new("RGB", foto.size, GRIS_TARJETA)) if min(fondo) > 238 and variacion < 18 else foto
 
 
+def hermana(destino, carpeta):
+    return os.path.join(os.path.dirname(os.path.dirname(destino)), carpeta, os.path.basename(destino))
+
+
+def completa(destino):
+    """True si ya existen los tres tamaños."""
+    return all(os.path.exists(x) for x in (destino, hermana(destino, "s"), hermana(destino, "f")))
+
+
 def crear(origen, destino, puntos=None):
     from PIL import Image
 
     clave = os.path.splitext(os.path.basename(origen))[0]
     puntos = centros() if puntos is None else puntos
-    _emparejar(encuadrar(Image.open(origen).convert("RGB"), puntos.get(clave))).save(destino, "WEBP", quality=72, method=6)
+    foto = Image.open(origen).convert("RGB")
+    lista = _emparejar(encuadrar(foto, puntos.get(clave)))
+    lista.save(destino, "WEBP", quality=72, method=6)
+    foto.thumbnail((1000, 1600), Image.LANCZOS)
+    for x, carpeta in ((lista.resize(CHICA, Image.LANCZOS), "s"), (foto, "f")):
+        ruta = hermana(destino, carpeta)
+        os.makedirs(os.path.dirname(ruta), exist_ok=True)
+        x.save(ruta, "WEBP", quality=74, method=6)
 
 
 if __name__ == "__main__":
