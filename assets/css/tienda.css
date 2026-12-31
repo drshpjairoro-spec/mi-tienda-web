@@ -158,6 +158,7 @@ html[data-vista="pagina"] #portada, html[data-vista="portada"] #pagina { display
 .cuadros { list-style: none; display: grid; grid-template-columns: repeat(min(var(--n, 4), 4), minmax(0, 1fr)); gap: 14px; }
 .cuadro { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: var(--r); overflow: hidden; background: var(--hielo); text-decoration: none; }
 .cuadros[data-n="2"] .cuadro { aspect-ratio: 16 / 9; } .cuadros[data-n="3"] .cuadro, .cuadros[data-n="1"] .cuadro { aspect-ratio: 4 / 3; }
+:is(.cuadros[data-n="5"], .cuadros[data-n="6"], .cuadros[data-n="7"], .cuadros[data-n="8"]) .cuadro { aspect-ratio: 1; } /* dos filas: más bajas, para llegar pronto a los productos */
 .cuadro picture { display: contents; }
 .cuadro img { width: 100%; height: 100%; object-fit: cover; transition: transform 420ms var(--ease); }
 .cuadro img[data-fit="contain"] { object-fit: contain; }
