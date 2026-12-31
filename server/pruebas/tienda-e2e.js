@@ -76,7 +76,19 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   console.log("antojos:", await ev(`JSON.stringify({abierto: document.querySelector('#antojos').open, items: document.querySelectorAll('#lista-antojos li').length, contador: document.querySelector('#contador-antojos').textContent})`));
   await foto("d7b-antojos.jpg");
   await ev(`document.querySelector('#antojos').close()`);
-  // Escenario de perfumes Escarlata
+  // Tres casas: menú, estantes sin mezclar piezas, una tarjeta por modelo de gorra y ninguna página vacía
+  await ev(`location.hash = 'todo'`); await espera(3000);
+  console.log("casas:", await ev(`JSON.stringify({menu: [...document.querySelectorAll('.vert:not(.vert-movil)')].map(a => a.textContent), portada: [...document.querySelectorAll('.estante h3')].map(h => h.textContent), tarjetas: document.querySelectorAll('.tarjeta').length})`));
+  for (const [ruta, casa] of [["urbana", "samarian"], ["deportiva", "stayfit"], ["elegante", "elegante"], ["gorras", "visaje"]]) {
+    await ev(`location.hash = '${ruta}'`); await espera(2600);
+    console.log(`casa ${ruta}:`, await ev(`(() => { let y0 = null, mezcla = 0; for (const e of document.querySelectorAll('#grid.estantes > *')) { const y = e.getBoundingClientRect().top; if (e.matches('.estante')) y0 = y; else if (e.offsetParent && y < y0) mezcla++; }
+      const t = [...document.querySelectorAll('.tarjeta')], nombres = t.map(x => x.querySelector('.t-titulo').textContent.trim());
+      return JSON.stringify({ok: document.documentElement.dataset.marca === '${casa}' && t.length > 0 && mezcla === 0 && new Set(nombres).size === nombres.length, tarjetas: t.length, mezcladas: mezcla, repetidas: nombres.length - new Set(nombres).size}); })()`));
+  }
+  const hayPerfumes = await ev(`[...document.querySelectorAll('#pie-verticales a')].some(a => a.hash === '#perfumes')`);
+  if (!hayPerfumes) { await ev(`location.hash = 'escarlata'`); await espera(2600); console.log("escarlata sin frascos lleva a:", await ev(`document.documentElement.dataset.marca + ' · ' + document.querySelectorAll('.tarjeta').length + ' piezas'`)); }
+  // Escenario de perfumes Escarlata (solo si hay frascos a la venta)
+  if (hayPerfumes) {
   await ev(`location.hash = 'escarlata'`); await espera(3800);
   await ev(`document.querySelector('#escenario').scrollIntoView()`); await espera(1500);
   const p0 = await ev(`document.querySelector('#esc-info h3').textContent`);
@@ -89,6 +101,7 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   console.log("escarlata mujer:", await ev(`JSON.stringify({hombre: ${hombres}, mujer: document.querySelectorAll('.frasco').length, modo: document.querySelector('#escenario').dataset.modo, fondo: getComputedStyle(document.querySelector('#escenario')).backgroundColor, primero: document.querySelector('#esc-info h3').textContent, catalogo: document.querySelectorAll('.tarjeta').length})`));
   await foto("d8c-escarlata-mujer.jpg");
   await ev(`document.querySelector('.escenario .sw-genero[data-g=hombre]').click()`); await espera(600);
+  }
   // Transición a Visaje (gorras) con telón
   await ev(`location.hash = 'visaje'`); await espera(400);
   await foto("d8b-telon.jpg");

@@ -3,8 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Samarian Jelly — Ropa, tenis, gorras y perfumes</title>
-  <meta name="description" content="Samarian Jelly, desde Santa Marta: ropa lisa, gorras Visaje y deportivo Stay Fit con identidad propia. Guía de tallas y envíos a toda Colombia." />
+  <title>Samarian Jelly — Camisetas, gorras Visaje y ropa deportiva</title>
+  <meta name="description" content="Samarian Jelly, desde Santa Marta. Casa Urbana, Casa Deportiva y Casa Elegante: camisetas lisas, gorras Visaje y ropa deportiva Stay Fit. Pago contra entrega y envíos a toda Colombia." />
+  <link rel="canonical" href="https://drshpjairoro-spec.github.io/mi-tienda-web/" />
+  <!-- Vista previa al compartir por WhatsApp, Instagram y Facebook. Si cambia el dominio, actualizar estas direcciones. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Samarian Jelly" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:title" content="Samarian Jelly — Camisetas, gorras Visaje y ropa deportiva" />
+  <meta property="og:description" content="Tres casas, un solo carrito. Pago contra entrega y envíos a toda Colombia." />
+  <meta property="og:url" content="https://drshpjairoro-spec.github.io/mi-tienda-web/" />
+  <meta property="og:image" content="https://drshpjairoro-spec.github.io/mi-tienda-web/assets/compartir.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Portada de la tienda Samarian Jelly" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#FF4D6D" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -12,7 +25,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,700..900&family=Onest:wght@400..800&display=swap" rel="stylesheet" />
-  <script src="https://checkout.wompi.co/widget.js" defer></script>
   <style>
     /* ===== Tokens: gelatina. Blanco, uva y un sabor por casa ===== */
     :root {
@@ -32,7 +44,7 @@
       --hoja-1: #12A874; --hoja-2: #0C8F62; --hoja-3: #0A7551; --hoja-4: #3FE0A8; --hoja-5: #086144; --hoja-t: #05402D;
     }
     [data-marca="visaje"] { --casa: var(--azul); --casa-honda: #2430C9; --casa-clara: #E0E3FF; --sobre-casa: #FFFFFF; --acento-txt: #2C39E0; }
-    [data-marca="escarlata"] { --casa: var(--escarlata); --casa-honda: #A1002E; --casa-clara: #FFDCE6; --sobre-casa: #FFFFFF; --acento-txt: #B80034; --hoja-1: #8A0D38; --hoja-2: #6B092B; --hoja-3: #A81246; --hoja-4: #D4003C; --hoja-5: #55061F; --hoja-t: #2A0516; }
+    [data-marca="escarlata"], [data-marca="elegante"] { --casa: var(--escarlata); --casa-honda: #A1002E; --casa-clara: #FFDCE6; --sobre-casa: #FFFFFF; --acento-txt: #B80034; --hoja-1: #8A0D38; --hoja-2: #6B092B; --hoja-3: #A81246; --hoja-4: #D4003C; --hoja-5: #55061F; --hoja-t: #2A0516; }
     [data-marca="stayfit"] { --casa: var(--menta); --casa-honda: #0AA870; --casa-clara: #D3F8E9; --sobre-casa: var(--uva); --acento-txt: #00704B; }
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -123,7 +135,7 @@
       .menu-abierto .verticales { display: flex; }
       .vert { display: flex; align-items: center; min-height: 76px; padding: 0 20px; border-radius: 20px; font-family: var(--display); font-size: clamp(1.7rem, 8vw, 2.4rem); font-weight: 900; font-stretch: 100%; letter-spacing: -0.02em; text-transform: uppercase; background: var(--b, var(--uva-2)); color: var(--t, #fff); }
       .vert[aria-current="page"] { background: var(--b); color: var(--t); box-shadow: inset 0 0 0 4px #fff; }
-      .vert[data-casa="samarian"] { --b: var(--guayaba); --t: var(--uva); } .vert[data-casa="visaje"] { --b: var(--azul); } .vert[data-casa="escarlata"] { --b: var(--escarlata); } .vert[data-casa="stayfit"] { --b: var(--menta); --t: var(--uva); } .vert[data-casa="combos"] { --b: var(--mandarina); --t: var(--uva); }
+      .vert[data-casa="samarian"] { --b: var(--guayaba); --t: var(--uva); } .vert[data-casa="visaje"] { --b: var(--azul); } .vert[data-casa="elegante"] { --b: var(--escarlata); } .vert[data-casa="stayfit"] { --b: var(--menta); --t: var(--uva); } .vert[data-casa="combos"] { --b: var(--mandarina); --t: var(--uva); }
       .vert-movil { display: flex; align-items: center; min-height: 52px; padding: 0 20px; font-family: var(--ui); font-size: 1rem; font-weight: 700; font-stretch: 100%; letter-spacing: 0; text-transform: none; background: none; color: #fff; text-align: left; }
     }
     @media (max-width: 640px) {
@@ -228,7 +240,7 @@
     .estilo-grid { list-style: none; display: flex; gap: 12px; height: clamp(440px, 42vw, 600px); margin-top: clamp(22px, 3vw, 40px); }
     .estilo-grid li { flex: 1 1 0; min-width: 0; transition: flex-grow 620ms var(--ease); }
     .estilo-tile { --b: var(--guayaba); --t: var(--uva); --c: #FFE1E7; position: relative; display: block; height: 100%; border-radius: var(--r); overflow: hidden; background: var(--b); color: var(--t); text-decoration: none; }
-    .estilo-tile[data-casa="visaje"] { --b: var(--azul); --t: #fff; --c: #E0E3FF; } .estilo-tile[data-casa="escarlata"] { --b: #2A0516; --t: #fff; --c: var(--escarlata); } .estilo-tile[data-casa="stayfit"] { --b: var(--menta); --c: #D3F8E9; }
+    .estilo-tile[data-casa="visaje"] { --b: var(--azul); --t: #fff; --c: #E0E3FF; } .estilo-tile[data-casa="elegante"] { --b: #2A0516; --t: #fff; --c: var(--escarlata); } .estilo-tile[data-casa="stayfit"] { --b: var(--menta); --c: #D3F8E9; }
     .estilo-tile .mini { position: absolute; left: 50%; bottom: 34px; width: min(86%, 340px); aspect-ratio: 5 / 6; transform: translateX(-50%); transition: transform 620ms var(--rebote); }
     .estilo-tile .mini .foto { position: absolute; inset: 0; clip-path: url(#campana); background: #fff; }
     .estilo-tile .mini img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
@@ -240,10 +252,17 @@
     .estilo-tile strong { font-family: var(--display); font-weight: 900; font-size: clamp(1.7rem, 2.75vw, 2.7rem); line-height: 0.88; letter-spacing: -0.02em; text-transform: uppercase; }
     .estilo-tile small { font-size: 0.92rem; font-weight: 600; line-height: 1.25; }
     @media (hover: hover) and (min-width: 900px) { .estilo-grid li:hover, .estilo-grid li:focus-within { flex-grow: 1.55; } .estilo-tile:hover .mini { transform: translateX(-50%) scale(1.06, 1.02); } }
+    @media (min-width: 900px) and (max-width: 1100px) { .estilo-tile strong { font-size: 1.5rem; } }
     @media (max-width: 899px) {
       .estilo-grid { display: grid; grid-template-columns: 1fr 1fr; height: auto; gap: 8px; }
       .estilo-tile { height: auto; aspect-ratio: 3 / 4.7; border-radius: 20px; } .estilo-tile .nombre { left: 16px; top: 16px; right: 8px; } .estilo-tile strong { font-size: clamp(1.2rem, 7.2vw, 2.6rem); font-stretch: 82%; } .estilo-tile small { font-size: 0.84rem; }
       .estilo-tile .mini { width: 74%; bottom: 26px; }
+      @media (max-width: 350px) { .estilo-tile { aspect-ratio: 3 / 5.4; } }
+      /* Tres casas: la primera ocupa el ancho completo */
+      .estilo-grid li:first-child { grid-column: 1 / -1; }
+      .estilo-grid li:first-child .estilo-tile { aspect-ratio: 3 / 2.2; }
+      .estilo-grid li:first-child .mini { left: auto; right: 14px; width: 46%; transform: none; }
+      .estilo-grid li:first-child .nombre { right: 52%; }
     }
 
     /* ===== Vitrina 3D Visaje y Escarlata: bloques oscuros ===== */
@@ -365,7 +384,7 @@
     @media (max-width: 700px) { .selva .s-oculta-movil { display: none; } }
 
     /* ===== Compromisos: cuatro bloques de sabor ===== */
-    .compromisos { padding-top: clamp(64px, 9vw, 128px); }
+    .compromisos { padding-top: clamp(64px, 9vw, 128px); padding-bottom: clamp(64px, 9vw, 112px); }
     .compromisos h2 { max-width: 15ch; }
     .lista-comp { list-style: none; margin-top: clamp(26px, 3.4vw, 48px); display: grid; gap: 12px; }
     @media (min-width: 640px) { .lista-comp { grid-template-columns: 1fr 1fr; } }
@@ -380,7 +399,7 @@
     .lista-comp p { font-size: 0.98rem; font-weight: 500; }
 
     /* ===== Catálogo ===== */
-    .catalogo { padding-top: clamp(64px, 9vw, 128px); padding-bottom: 96px; }
+    .catalogo { padding-top: clamp(64px, 9vw, 128px); }
     .cat-cab { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 8px 24px; margin-bottom: 24px; }
     .cat-cab p { font-weight: 700; font-variant-numeric: tabular-nums; }
     .filtros { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 6px; }
@@ -390,6 +409,8 @@
     .campo select { background-image: linear-gradient(45deg, transparent 50%, var(--uva) 50%), linear-gradient(135deg, var(--uva) 50%, transparent 50%); background-position: calc(100% - 26px) 52%, calc(100% - 19px) 52%; background-size: 7px 7px; background-repeat: no-repeat; padding-right: 46px; }
     .campo input:focus, .campo select:focus { outline: none; border-color: var(--uva); background-color: #fff; }
     .campo input::placeholder { color: var(--gris); }
+    .filtros.solo-buscar { grid-template-columns: minmax(0, 1fr); max-width: 680px; margin-bottom: 26px; }
+    .filtros [hidden], .chips[hidden] { display: none; }
     .chips, .marcas-barra { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding: 16px 0 28px; }
     .marcas-barra { padding: 4px 0 18px; }
     .chips::-webkit-scrollbar, .marcas-barra::-webkit-scrollbar { display: none; }
@@ -405,6 +426,23 @@
     .marca-sec .mono { width: 56px; height: 56px; font-size: 0.95rem; }
     .marca-sec h3 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(1.4rem, 2.8vw, 2.2rem); line-height: 1; }
     .marca-sec p { font-size: 0.88rem; color: var(--gris); font-weight: 600; margin-top: 4px; }
+    /* Estantes: pocas piezas por casa o sala, todas del mismo tamaño */
+    .estante { justify-content: space-between; padding: 30px 0 4px; }
+    .estante:first-child { padding-top: 6px; }
+    .estante .btn { flex: none; }
+    @media (max-width: 350px) { .estante { flex-wrap: wrap; } }
+    .grid.estantes { grid-auto-flow: row; } /* sin relleno de huecos: cada pieza se queda en su estante */
+    .grid.estantes .tarjeta.tarjeta { grid-column: auto; grid-row: auto; }
+    .grid.estantes .tarjeta.tarjeta .t-titulo { font-size: 1rem; } .grid.estantes .tarjeta.tarjeta .t-precio { font-size: 1.35rem; }
+    @media (max-width: 640px) { .grid.estantes .tarjeta.tarjeta .t-titulo { font-size: 0.92rem; } .grid.estantes .tarjeta.tarjeta .t-precio { font-size: 1.2rem; } }
+    @media (min-width: 760px) and (max-width: 1023px) { .grid.estantes.cortos .tarjeta[data-pos="3"] { display: none; } }
+    a.chip { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+    .disenos { display: grid; grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); gap: 8px; grid-auto-rows: max-content; align-content: start; max-height: 240px; overflow-y: auto; overscroll-behavior: contain; padding: 4px; margin: -4px; }
+    .disenos button { width: 100%; aspect-ratio: 1; border-radius: 12px; overflow: hidden; background: var(--hielo); }
+    .disenos img { width: 100%; height: 100%; object-fit: cover; }
+    .disenos button[aria-pressed="true"] { outline: 3px solid var(--uva); outline-offset: 1px; }
+    .disenos-cab { display: flex; justify-content: space-between; gap: 12px; font-size: 0.95rem; } .disenos-cab span { color: var(--gris); font-weight: 600; }
+    #combo-mas { margin-top: 20px; }
 
     .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; gap: 30px 10px; }
     @media (min-width: 760px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 14px; } }
@@ -687,7 +725,7 @@
     /* Cambio de casa: una burbuja sube y llena la pantalla */
     .cortina { position: fixed; inset: 0; z-index: 85; background: var(--b, var(--guayaba)); color: var(--t, var(--uva)); display: grid; place-items: center; clip-path: circle(0 at 50% 100%); pointer-events: none; }
     .cortina[data-casa="visaje"] { --b: var(--azul); --t: #fff; }
-    .cortina[data-casa="escarlata"] { --b: var(--escarlata); --t: #fff; }
+    .cortina[data-casa="escarlata"], .cortina[data-casa="elegante"] { --b: var(--escarlata); --t: #fff; }
     .cortina[data-casa="stayfit"] { --b: var(--menta); }
     .cortina span { font-family: var(--display); font-weight: 900; font-stretch: 130%; text-transform: uppercase; font-size: clamp(2.6rem, 11vw, 11rem); line-height: 0.85; letter-spacing: -0.03em; }
 
@@ -740,7 +778,7 @@
         <svg class="aguamala" viewBox="4 2 96 92" aria-hidden="true"><g class="tent" fill="none" stroke="var(--copa)" stroke-width="8.400" stroke-linecap="round"><path d="M25 58c-5 7 4 12-1 21"/><path d="M39 60c-5 9 5 16 0 29"/><path d="M53 60c-5 9 5 14 0 24"/><path d="M67 58c-4 6 4 10 0 17"/></g><path d="M12 54C12 28 27 13 46 13s34 15 34 41c0 7-9 9-11 3-2 7-11 7-13 0-2 7-12 7-14 0-2 7-11 7-13 0-2 6-17 6-17-3Z" fill="var(--copa)"/><path d="M53 44.500c13-6 33-4 42 7.500 3 4.500-1 9-6 7.300-11-4.800-24-5-35.500-2.300-7.500 1.600-7.500-9.500-.5-12.500Z" fill="var(--visera)"/><circle cx="46" cy="11" r="4.600" fill="var(--visera)"/><path d="M22 43c1-9 6-16 13-19" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
         <span class="logo-txt"><span>Samarian</span><span>Jelly</span></span>
       </a>
-      <nav class="verticales" id="nav-verticales" aria-label="Secciones de la tienda"></nav>
+      <nav class="verticales" id="nav-verticales" aria-label="Casas de la tienda"></nav>
       <div class="cab-acciones">
         <a class="btn-cab btn-cab-wa" id="btn-ayuda" href="#" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg><span class="txt-opc">WhatsApp</span></a>
         <button class="btn-cab" id="btn-buscar" type="button"><svg class="ico" aria-hidden="true"><use href="#i-buscar"/></svg><span class="txt-opc txt-sec">Buscar</span></button>
@@ -786,7 +824,7 @@
     <div class="ticker" role="region" aria-label="Condiciones de compra"><div class="ticker-pista" id="ticker"></div></div>
 
     <section class="envoltura estilo" id="estilo" aria-labelledby="estilo-titulo" hidden>
-      <h2 id="estilo-titulo">Escoge <b>tu sabor</b></h2>
+      <h2 id="estilo-titulo">Escoge <b>tu casa</b></h2>
       <ul class="estilo-grid" id="estilo-grid"></ul>
     </section>
 
@@ -828,6 +866,20 @@
       </div>
     </section>
 
+    <section class="envoltura catalogo" id="catalogo" aria-labelledby="cat-titulo">
+      <div class="cat-cab"><h2 id="cat-titulo">Colección</h2><p id="cat-conteo" aria-live="polite"></p></div>
+      <div class="genero-fila" id="genero-cat" hidden><span class="etiqueta">Ver prendas de</span><div class="genero-switch" role="group" aria-label="Prendas para"><button type="button" class="sw-genero" data-g="hombre" aria-pressed="true">Hombre</button><button type="button" class="sw-genero" data-g="mujer" aria-pressed="false">Mujer</button></div></div>
+      <div class="marcas-barra" id="f-marcas" role="group" aria-label="Filtrar por marca"></div>
+      <div class="filtros">
+        <label class="campo">Buscar<input type="search" id="f-texto" placeholder="Ej.: camiseta negra, gorra California" autocomplete="off" /></label>
+        <label class="campo">Marca<select id="f-marca"></select></label>
+        <label class="campo">Ordenar por<select id="f-orden"><option value="rec">Recomendados</option><option value="menor">Precio: menor a mayor</option><option value="mayor">Precio: mayor a menor</option></select></label>
+      </div>
+      <div class="chips" id="f-categorias" role="group" aria-label="Categorías"></div>
+      <div class="grid" id="grid"></div>
+      <div class="vacio" id="vacio" hidden><p id="vacio-txt">No encontramos productos con esos filtros.</p><button class="btn btn-secundario" id="limpiar" type="button">Quitar filtros</button></div>
+      <button class="btn btn-secundario mas" id="btn-mas" type="button" hidden>Ver más productos</button>
+    </section>
     <section class="combo" id="combo" aria-labelledby="combo-titulo" hidden>
       <div class="envoltura">
         <div class="combo-cab">
@@ -835,6 +887,7 @@
           <p class="combo-nota">Ya vienen armados con productos reales. Cambia la pieza que no te guste y agrégalo con un toque: el descuento y el envío gratis se aplican solos.</p>
         </div>
         <ol class="combo-ops" id="combo-ops"></ol>
+        <button class="btn btn-secundario" id="combo-mas" type="button" hidden>Ver todos los combos</button>
       </div>
     </section>
     <div class="molde" aria-hidden="true"></div>
@@ -844,33 +897,19 @@
       <ol class="lista-comp">
         <li class="aparece"><svg class="ico" aria-hidden="true"><use href="#i-precio"/></svg><h3>Precio a la vista</h3><p>Si el precio está confirmado, lo ves antes de escribirnos. Si no, la ficha lo dice claro y te lo damos por WhatsApp.</p></li>
         <li class="aparece"><svg class="ico" aria-hidden="true"><use href="#i-regla"/></svg><h3>Tallas sin adivinar</h3><p>Cada prenda trae guía de tallas y horma: ajustada, regular u oversize, con recomendación en un clic.</p></li>
-        <li class="aparece"><svg class="ico" aria-hidden="true"><use href="#i-camion"/></svg><h3>El total antes de pagar</h3><p>Envío a toda Colombia visible en el carrito. Gratis en compras superiores a $200.000 y en combos de gorras.</p></li>
+        <li class="aparece"><svg class="ico" aria-hidden="true"><use href="#i-camion"/></svg><h3>El total antes de pagar</h3><p>Envío a toda Colombia visible en el carrito. Gratis en compras superiores a $200.000 y en todos los combos.</p></li>
         <li class="aparece"><svg class="ico" aria-hidden="true"><use href="#i-escudo"/></svg><h3>Compra protegida</h3><p>Cambios, garantía y retracto según la Ley 1480. Tus datos se tratan según la Ley 1581 y nunca se publican.</p></li>
       </ol>
     </section>
 
-    <section class="envoltura catalogo" id="catalogo" aria-labelledby="cat-titulo">
-      <div class="cat-cab"><h2 id="cat-titulo">Colección</h2><p id="cat-conteo" aria-live="polite"></p></div>
-      <div class="genero-fila" id="genero-cat" hidden><span class="etiqueta">Ver prendas de</span><div class="genero-switch" role="group" aria-label="Prendas para"><button type="button" class="sw-genero" data-g="hombre" aria-pressed="true">Hombre</button><button type="button" class="sw-genero" data-g="mujer" aria-pressed="false">Mujer</button></div></div>
-      <div class="marcas-barra" id="f-marcas" role="group" aria-label="Filtrar por marca"></div>
-      <div class="filtros">
-        <label class="campo">Buscar<input type="search" id="f-texto" placeholder="Ej.: camiseta negra, gorra, perfume" autocomplete="off" /></label>
-        <label class="campo">Marca<select id="f-marca"></select></label>
-        <label class="campo">Ordenar por<select id="f-orden"><option value="rec">Recomendados</option><option value="menor">Precio: menor a mayor</option><option value="mayor">Precio: mayor a menor</option></select></label>
-      </div>
-      <div class="chips" id="f-categorias" role="group" aria-label="Categorías"></div>
-      <div class="grid" id="grid"></div>
-      <div class="vacio" id="vacio" hidden><p id="vacio-txt">No encontramos productos con esos filtros.</p><button class="btn btn-secundario" id="limpiar" type="button">Quitar filtros</button></div>
-      <button class="btn btn-secundario mas" id="btn-mas" type="button" hidden>Ver más productos</button>
-    </section>
   </main>
 
   <footer class="pie">
     <div class="envoltura pie-grid">
-      <div class="pie-intro"><svg class="aguamala" viewBox="4 2 96 92" aria-hidden="true"><g class="tent" fill="none" stroke="var(--copa)" stroke-width="8.400" stroke-linecap="round"><path d="M25 58c-5 7 4 12-1 21"/><path d="M39 60c-5 9 5 16 0 29"/><path d="M53 60c-5 9 5 14 0 24"/><path d="M67 58c-4 6 4 10 0 17"/></g><path d="M12 54C12 28 27 13 46 13s34 15 34 41c0 7-9 9-11 3-2 7-11 7-13 0-2 7-12 7-14 0-2 7-11 7-13 0-2 6-17 6-17-3Z" fill="var(--copa)"/><path d="M53 44.500c13-6 33-4 42 7.500 3 4.500-1 9-6 7.300-11-4.800-24-5-35.500-2.300-7.500 1.600-7.500-9.500-.5-12.500Z" fill="var(--visera)"/><circle cx="46" cy="11" r="4.600" fill="var(--visera)"/><path d="M22 43c1-9 6-16 13-19" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/></svg><p>Nacida en el mar de Santa Marta. Cuatro casas, un solo carrito y envíos a toda Colombia.</p></div>
+      <div class="pie-intro"><svg class="aguamala" viewBox="4 2 96 92" aria-hidden="true"><g class="tent" fill="none" stroke="var(--copa)" stroke-width="8.400" stroke-linecap="round"><path d="M25 58c-5 7 4 12-1 21"/><path d="M39 60c-5 9 5 16 0 29"/><path d="M53 60c-5 9 5 14 0 24"/><path d="M67 58c-4 6 4 10 0 17"/></g><path d="M12 54C12 28 27 13 46 13s34 15 34 41c0 7-9 9-11 3-2 7-11 7-13 0-2 7-12 7-14 0-2 7-11 7-13 0-2 6-17 6-17-3Z" fill="var(--copa)"/><path d="M53 44.500c13-6 33-4 42 7.500 3 4.500-1 9-6 7.300-11-4.800-24-5-35.500-2.300-7.500 1.600-7.500-9.500-.5-12.500Z" fill="var(--visera)"/><circle cx="46" cy="11" r="4.600" fill="var(--visera)"/><path d="M22 43c1-9 6-16 13-19" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/></svg><p>Nacida en el mar de Santa Marta. Tres casas, un solo carrito y envíos a toda Colombia.</p></div>
       <div><h3>Casas</h3><ul id="pie-verticales"></ul></div>
       <div><h3>Compra con calma</h3><ul>
-        <li>Pago contra entrega, en línea, Nequi o transferencia</li>
+        <li id="pie-pagos">Pago contra entrega, Nequi o transferencia</li>
         <li><a href="#" id="pie-ayuda" target="_blank" rel="noopener">Ayuda por WhatsApp</a></li>
         <li><button type="button" class="pie-legal" id="pie-guia">Guía de tallas</button></li>
         <li><button type="button" class="pie-legal" id="pie-antojos">Mis antojos</button></li>
@@ -927,6 +966,7 @@
         <p class="etiqueta" id="ficha-marca"></p>
         <h2 id="ficha-titulo"></h2>
         <p class="ficha-precio" id="ficha-precio"></p>
+        <div id="ficha-disenos" hidden></div>
         <div id="ficha-selectores"></div>
         <div id="ficha-fit"></div>
         <button class="btn-guia" id="abrir-guia" type="button"><svg class="ico" aria-hidden="true"><use href="#i-regla"/></svg>Guía de tallas y horma</button>
@@ -996,7 +1036,7 @@
         <div id="campos" class="campos"></div>
         <fieldset class="selector metodo-pago"><legend><span>¿Cómo quieres pagar?</span></legend>
           <label class="op-pago"><input type="radio" name="pago" value="contraentrega" checked /><span><strong>Pago contra entrega</strong><small>Pagas en efectivo cuando recibes tu pedido.</small></span></label>
-          <label class="op-pago"><input type="radio" name="pago" value="anticipado" /><span><strong>Pagar ahora</strong><small>Nequi, transferencia o pago en línea.</small></span></label>
+          <label class="op-pago"><input type="radio" name="pago" value="anticipado" /><span><strong>Pagar ahora</strong><small id="op-anticipado">Nequi o transferencia.</small></span></label>
         </fieldset>
         <div class="acepto">
           <input type="checkbox" id="c-acepto" name="acepto" required aria-describedby="e-acepto" />
@@ -1061,6 +1101,7 @@
     const TENDENCIA_TIKTOK = [];    // ids con tendencia comprobada
     const STOCK_LIMITADO = [];      // ids con pocas unidades reales
     const WOMPI_PUBLIC_KEY = "";                   // pub_prod_... (requiere API_URL para firmar el pago)
+    const PAGO_EN_LINEA = Boolean(WOMPI_PUBLIC_KEY && API_URL); // la tienda solo ofrece pago en línea cuando de verdad funciona
     const DEPARTAMENTOS = ["Amazonas", "Antioquia", "Arauca", "Atlántico", "Bogotá D.C.", "Bolívar", "Boyacá", "Caldas", "Caquetá", "Casanare", "Cauca", "Cesar", "Chocó", "Córdoba", "Cundinamarca", "Guainía", "Guaviare", "Huila", "La Guajira", "Magdalena", "Meta", "Nariño", "Norte de Santander", "Putumayo", "Quindío", "Risaralda", "San Andrés y Providencia", "Santander", "Sucre", "Tolima", "Valle del Cauca", "Vaupés", "Vichada"];
     const CAMPOS = [
       { id: "nombre", label: "Nombre completo", auto: "name", max: 80 },
@@ -1074,21 +1115,37 @@
     ];
     const CATALOGO_REMOTO = "https://drshpjairoro-spec.github.io/mi-tienda-web/catalogo.json";
     const MODEL_VIEWER_URL = "https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"; // solo si un producto trae modelo_glb
-    const POR_PAGINA = 24;
+    const POR_PAGINA = 12;                         // piezas por tanda dentro de una sala
+    const POR_ESTANTE = 4;                         // piezas de muestra por casa (portada) o por sala
     const CLAVE_CARRITO = "olaole_carrito_v1";      // se conserva para no vaciar carritos existentes
     const CLAVE_ANTOJOS = "sj_antojos_v1";
     // Datos del responsable para los documentos legales (Ley 1581 exige identificarlo). Completar antes de vender.
     const LEGAL = { responsable: NOMBRE_TIENDA, documento: "", correo: "", domicilio: "Colombia" };
-    const LEGAL_VERSION = "2026-12-16";
+    const LEGAL_VERSION = "2026-12-31";
 
     // titulo: líneas separadas por "|"; la segunda línea va como etiqueta adhesiva.
     const VERTICALES = {
-      todo:      { nav: "Todo", nombre: NOMBRE_TIENDA, gigante: "jelly", kicker: "Santa Marta, Colombia", titulo: "Pinta con|sabor a mar", texto: "Ropa lisa, gorras Visaje y deportivo con identidad propia.", catalogo: "Toda la tienda" },
-      samarian:  { nav: "Ropa & Tenis", nombre: NOMBRE_TIENDA, gigante: "ropa & tenis", kicker: "Samarian Jelly · Ropa y tenis", titulo: "La pinta|de la semana", texto: "Camisetas lisas de corte oversize y básico, sin logos de nadie, con guía de tallas en cada prenda.", catalogo: "Ropa & Tenis" },
-      visaje:      { nav: NOMBRE_GORRAS, nombre: NOMBRE_GORRAS, gigante: "visaje", kicker: `${NOMBRE_GORRAS} by Samarian Jelly · Gorras`, titulo: "Pa' lucirse|de a dos", texto: "", catalogo: `${NOMBRE_GORRAS} · Gorras` },
-      escarlata: { nav: NOMBRE_PERFUMES, nombre: NOMBRE_PERFUMES, gigante: "escarlata", kicker: `${NOMBRE_PERFUMES} by Samarian Jelly · Perfumes`, titulo: "Una firma|que se queda", texto: "Fragancias para el día, para la noche y para lo que venga después.", catalogo: `${NOMBRE_PERFUMES} · Perfumes` },
-      stayfit:   { nav: NOMBRE_DEPORTIVA, nombre: NOMBRE_DEPORTIVA, gigante: "stay fit", kicker: `${NOMBRE_DEPORTIVA} by Samarian Jelly · Deportivo`, titulo: "Hecha pa'|moverse", texto: "Camisetas y pantalonetas lisas para entrenar. Arma el set y ahorras con envío gratis.", catalogo: `${NOMBRE_DEPORTIVA} · Deportivo` },
+      todo:      { nav: "Todo", nombre: NOMBRE_TIENDA, gigante: "jelly", kicker: "Santa Marta, Colombia", titulo: "Pinta con|sabor a mar", texto: "Ropa lisa, gorras Visaje y deportivo con identidad propia.", catalogo: "Para empezar" },
+      samarian:  { nav: "Casa Urbana", nombre: "Casa Urbana", gigante: "urbana", kicker: `Casa Urbana · ${NOMBRE_TIENDA} + ${NOMBRE_GORRAS}`, titulo: "La pinta|de la semana", texto: "Camisetas oversize lisas, sin logos de nadie, y gorras Visaje para rematar.", catalogo: "Casa Urbana", resumen: "Camisetas oversize y gorras Visaje", corto: "Oversize y gorras" },
+      stayfit:   { nav: "Casa Deportiva", nombre: "Casa Deportiva", gigante: "deportiva", kicker: `Casa Deportiva · ${NOMBRE_DEPORTIVA} by Samarian Jelly`, titulo: "Hecha pa'|moverse", texto: "Camisetas y pantalonetas lisas para entrenar. Arma el set y ahorras con envío gratis.", catalogo: "Casa Deportiva", resumen: "Camisetas y pantalonetas para entrenar", corto: "Para entrenar" },
+      elegante:  { nav: "Casa Elegante", nombre: "Casa Elegante", gigante: "elegante", kicker: `Casa Elegante · ${NOMBRE_TIENDA}`, titulo: "Lisa, sobria|y bien puesta", texto: "Camisetas básicas de un solo color, de la S a la 3XL, para verte arreglado sin complicarte.", catalogo: "Casa Elegante", resumen: "Básicos lisos en colores sobrios", corto: "Básicos lisos" },
+      // Salas con página propia: viven dentro de una casa y no salen en el menú principal.
+      visaje:    { nav: "Gorras Visaje", nombre: NOMBRE_GORRAS, gigante: "visaje", kicker: `Casa Urbana · Gorras ${NOMBRE_GORRAS}`, titulo: "Pa' lucirse|de a dos", texto: "", catalogo: `Gorras ${NOMBRE_GORRAS}`, casa: "samarian" },
+      escarlata: { nav: `Perfumes ${NOMBRE_PERFUMES}`, nombre: NOMBRE_PERFUMES, gigante: "escarlata", kicker: `Casa Elegante · Perfumes ${NOMBRE_PERFUMES}`, titulo: "Una firma|que se queda", texto: "Fragancias para el día, para la noche y para lo que venga después.", catalogo: `Perfumes ${NOMBRE_PERFUMES}`, casa: "elegante" },
     };
+    const CASAS = ["samarian", "stayfit", "elegante"];   // orden del menú y de la portada
+    const RUTA = { todo: "todo", samarian: "urbana", stayfit: "deportiva", elegante: "elegante", visaje: "gorras", escarlata: "perfumes" }; // dirección de cada página
+    // Qué prendas van a la Casa Elegante; el resto de la ropa va a la Casa Urbana y lo deportivo a la Deportiva.
+    const SALAS_ELEGANTES = new Set(["Camisetas básicas", "Camisas & Botones", "Camisetas Tipo Polo", `Perfumes ${NOMBRE_PERFUMES}`]);
+    const ORDEN_SALAS = ["Camisetas oversize", `Gorras ${NOMBRE_GORRAS}`, "Camisetas deportivas", "Pantalonetas", "Camisetas básicas", "Camisas & Botones", "Camisetas Tipo Polo", `Perfumes ${NOMBRE_PERFUMES}`];
+    // Nombre de vitrina de cada modelo de gorra, por referencia del catálogo. Sin nombre aquí, se usa el título limpio.
+    const NOMBRE_GORRA = { 152: "Gorra Paisley", 150: "Gorra La Cumbre", 182: "Gorra Homenaje", 120: "Gorra W", 124: "Pava", 64: "Portagorras", 101: "Gorra Regiones", 137: "Gorra Regiones Caballista", 102: "Gorra La Fe Bordada", 175: "Gorra La Fe", 139: "Gorra Cristo", 5: "Gorra Mexicana", 83: "Gorra Alto Mando", 82: "Gorra Tumbados", 10: "Gorra Bélica 701", 197: "Gorra Bélica Brillos", 107: "Gorra con Placas", 2: "Gorra Humans", 62: "Gorra California", 134: "Gorra Gallo", 135: "Gorra Placa Lateral", 66: "Gorra Caballos + Llavero", 143: "Gorra Pura Casta", 176: "Gorra Pasión Equina", 171: "Gorra Agro", 92: "Gorra Agro Original" };
+    // Foto que representa a cada modelo cuando se muestra una sola tarjeta por modelo.
+    const PORTADA_MODELO = { 62: "esc-6857", 101: "esc-2034", 175: "esc-6223", 66: "esc-6653", 2: "esc-230" };
+    // Modelos de gorra (por referencia) o prendas (por id) que abren la vitrina, en este orden (portada, casas y combos sugeridos). El resto sigue después.
+    const MODELOS_PRIMERO = ["176", "62", "175", "150", "66", "143", "171", "9681717821760", "9681716609344", "9681715757376"]; // al final: básicas negra, blanca y azul oscuro
+    // Mismo producto cargado dos veces por el catálogo (foto idéntica): se muestra solo el primero.
+    const REPETIDOS = new Set(["esc-7166", "esc-7167", "esc-7168", "esc-7170", "esc-7399", "esc-7400"]);
     const CATEGORIAS_DEPORTIVAS = new Set(["Sudadera Deportiva", "Conjuntos Deportivos", "Licras", "Ropa Deportiva"]);
     let COMBO = { 1: 62900, 2: 114900, 3: 159900 };
     let REGLAS_COMBO = {};
@@ -1112,7 +1169,19 @@
       const limpio = x.split("?")[0].replace(/(_\d+x\d+|_small|_medium|_large|_grande|_master)(\.(jpe?g|png|webp))$/i, "$2");
       return `${limpio}?width=${ancho}`;
     }
+    // Versión liviana (560 px) de las fotos propias: el celular descarga mucho menos en la grilla.
+    const liviana = (u) => (/^\/?img\/g\//.test(u || "") ? urlImg(u.replace("img/g/", "img/m/")) : "");
     const verticalDe = (p) => p.vertical || (p.categoria === "Gorras" ? "visaje" : p.categoria === "Perfumes" ? "escarlata" : CATEGORIAS_DEPORTIVAS.has(p.categoria) ? "stayfit" : "samarian");
+    const casaDe = (p) => { const v = verticalDe(p); return v === "samarian" ? (SALAS_ELEGANTES.has(p.tipo || tipoDe(p)) ? "elegante" : "samarian") : VERTICALES[v]?.casa || v; };
+    const salaDe = (p) => { const v = verticalDe(p); return VERTICALES[v]?.casa ? VERTICALES[v].nav : p.tipo; }; // gorras y perfumes son una sala completa
+    const enPagina = (p, v) => v === "todo" || (VERTICALES[v]?.casa ? verticalDe(p) === v : casaDe(p) === v);
+    const refGorra = (p) => (p.categoria === "Gorras" && /Ref\.?\s*(\d+)/i.exec(p.ref)?.[1]) || "";
+    const rangoModelo = (p) => { const i = MODELOS_PRIMERO.indexOf(refGorra(p) || p.id); return i < 0 ? MODELOS_PRIMERO.length : i; };
+    // Código corto para pedir sin confusiones: hay muchas gorras con el mismo nombre.
+    function codigoDe(p) {
+      const g = refGorra(p); if (g) return `${g}-${p.id.replace(/\D/g, "")}`;
+      return /\b(\d{2,}[A-Z]\d{2,}(?:-\d+)?|[A-Z]{2,5}\d{2,}|\d{5,})\b/.exec(p.ref)?.[1] || "";
+    }
     const conPrecio = (p) => p.precio_confirmado === true && Number.isFinite(p.precio_desde);
     // Hombre | Mujer: solo en Escarlata y Stay Fit; los unisex aparecen en ambos.
     const generoDe = (p) => p.genero || (/\b(mujer|dama)\b/i.test(p.titulo) ? "mujer" : /\b(hombre|caballero)\b/i.test(p.titulo) ? "hombre" : "unisex");
@@ -1169,6 +1238,8 @@
     function tipoDe(p) {
       const v = verticalDe(p), t = `${p.titulo} ${p.subcategoria || ""}`;
       if (v === "visaje") return (COLECCIONES_GORRA.find((c) => c.re.test(`${p.subcategoria || ""} ${p.titulo}`)) || COLECCIONES_GORRA[3]).nombre;
+      if (v === "escarlata") return VERTICALES.escarlata.nav;
+      if (v === "stayfit") return /pantaloneta/i.test(t) ? "Pantalonetas" : /camiseta/i.test(t) ? "Camisetas deportivas" : p.categoria;
       if (v !== "samarian") return p.categoria;
       if (p.categoria === "Polos" || /\bpolo\b/i.test(t)) return "Camisetas Tipo Polo";
       if (p.categoria === "Buzos y Chaquetas") return "Chaquetas & Hoodies";
@@ -1176,7 +1247,7 @@
       if (p.categoria === "Calzado") return "Tenis & Calzado";
       if (["Bolsos", "Correas"].includes(p.categoria)) return "Accesorios";
       if (/camisa|bot[oó]n|manga larga|guayabera|lino/i.test(t)) return "Camisas & Botones";
-      return "Camisetas Oversize";
+      return /b[aá]sica/i.test(t) && !/oversize/i.test(t) ? "Camisetas básicas" : "Camisetas oversize";
     }
     // Píxeles de Meta y TikTok: solo si hay ID configurado. Lleva los UTM de la visita.
     const UTM = (() => { try { const q = new URLSearchParams(location.search), u = {}; ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach((k) => { if (q.get(k)) u[k] = q.get(k).slice(0, 80); }); if (Object.keys(u).length) sessionStorage.setItem("sj_utm", JSON.stringify(u)); return JSON.parse(sessionStorage.getItem("sj_utm") || "{}"); } catch { return {}; } })();
@@ -1219,6 +1290,13 @@
         .replace(/\b(?:[A-Z]{1,5}\d{2,}[A-Z]?|\d{2,}[A-Z]\d{2,}(?:-\d+)?|\d{4,})\b/g, "").replace(/\s{2,}/g, " ").trim();
       return x.length >= 4 ? x : String(t || "").trim();
     }
+    // En la tarjeta caben dos líneas: se quita lo que ya dice la casa para que el color siempre se lea.
+    function tituloCorto(p) {
+      let t = p.titulo.replace(/\s+para (hombre|caballero)\b/i, "").replace(/\bcafe\b/i, "Café");
+      if (verticalDe(p) === "stayfit" && /deportiva/i.test(t) && /b[aá]sica/i.test(t)) t = t.replace(/pantaloneta/i.test(t) ? /\s*\bdeportiva\b/i : /\s*b[aá]sica(?=\s|$)/i, "");
+      return t.replace(/\s{2,}/g, " ").trim();
+    }
+    const GENERO = { hombre: "Hombre", mujer: "Mujer" };
     function limpiarTalla(t) {
       const x = String(t || "").replace(/\s*\(\s*\d+\s*disp\.?\s*\)/gi, "").replace(/\b(Marcas\s*)?1\.1\b\s*·?\s*/gi, "").replace(/^\s*·\s*|\s*·\s*$/g, "").trim();
       return x || "Talla única";
@@ -1292,7 +1370,7 @@
     document.addEventListener("load", (e) => { const t = e.target; if (t.tagName === "IMG" && t.hasAttribute("data-enc")) encuadrar(t); }, true);
 
     /* ================= Estado ================= */
-    const estado = { productos: [], porId: new Map(), vertical: "todo", genero: "hombre", categoria: "Todas", marca: "Todas", orden: "rec", texto: "", filtrados: [], mostrados: 0 };
+    const estado = { productos: [], porId: new Map(), vertical: "todo", genero: "hombre", modelos: new Map(), agrupado: true, todosCombos: false, categoria: "Todas", marca: "Todas", orden: "rec", texto: "", filtrados: [], mostrados: 0 };
 
     async function cargarCatalogo() {
       for (const url of ["catalogo.json", CATALOGO_REMOTO]) {
@@ -1360,11 +1438,14 @@
 
     /* ================= Navegación ================= */
     function pintarNav() {
-      $("#nav-verticales").innerHTML = `<a class="vert vert-movil" href="#todo">Toda la tienda</a>` + Object.entries(VERTICALES).filter(([k]) => k !== "todo").map(([k, v]) =>
-        `<a class="vert" data-casa="${k}" href="#${k === "samarian" ? "ropa" : k}" ${k === estado.vertical ? 'aria-current="page"' : ""}>${esc(v.nav)}</a>`).join("")
-        + `<a class="vert" data-casa="combos" href="#combos">Combos</a><button class="vert-movil" type="button" id="menu-buscar">Buscar un producto</button><button class="vert-movil" type="button" id="menu-antojos">Mis antojos</button>`;
-      $("#pie-verticales").innerHTML = Object.entries(VERTICALES).filter(([k]) => k !== "todo" && conVenta(k))
-        .map(([k, v]) => `<li><a href="#${k}">${k === "samarian" ? "Ropa & Tenis" : `${esc(v.nombre)} by Samarian Jelly`}</a></li>`).join("");
+      const casa = VERTICALES[estado.vertical].casa || estado.vertical, salas = ["visaje", "escarlata"].filter(conVenta);
+      $("#nav-verticales").innerHTML = CASAS.filter((k) => !estado.productos.length || conVenta(k)).map((k) =>
+        `<a class="vert" data-casa="${k}" href="#${RUTA[k]}" ${k === casa ? 'aria-current="page"' : ""}>${esc(VERTICALES[k].nav)}</a>`).join("")
+        + `<a class="vert" data-casa="combos" href="#combos">Combos</a>`
+        + salas.map((k) => `<a class="vert vert-movil" href="#${RUTA[k]}">${esc(VERTICALES[k].nav)}</a>`).join("")
+        + `<button class="vert-movil" type="button" id="menu-buscar">Buscar un producto</button><button class="vert-movil" type="button" id="menu-antojos">Mis antojos</button>`;
+      $("#pie-verticales").innerHTML = [...CASAS.filter(conVenta), ...salas]
+        .map((k) => `<li><a href="#${RUTA[k]}">${esc(VERTICALES[k].nav)}</a></li>`).join("") + `<li><a href="#combos">Combos</a></li>`;
     }
     function abrirMenu(abrir) {
       $(".cabecera").classList.toggle("menu-abierto", abrir);
@@ -1372,27 +1453,26 @@
       $("#btn-menu").setAttribute("aria-label", abrir ? "Cerrar menú" : "Abrir menú");
       $("#btn-menu use").setAttribute("href", abrir ? "#i-cerrar" : "#i-menu");
     }
-    /* ---- Escoge tu sabor: una foto real del catálogo por casa, dentro de la campana ---- */
-    const FOTO_ESTILO = { samarian: "Roja|Rojo|Vinotinto", visaje: "esc-7313", stayfit: "Verde" }; // id exacto o color en el título; si no está, la primera pieza
+    /* ---- Escoge tu casa: una foto real del catálogo por casa, dentro de la campana ---- */
+    const FOTO_ESTILO = { samarian: "Roja|Rojo|Vinotinto", stayfit: "Verde", elegante: "Negra" }; // id exacto o color en el título; si no está, la primera pieza
     function pintarEstilo() {
       const ver = estado.vertical === "todo" && estado.productos.length > 0;
       $("#estilo").hidden = !ver;
       if (!ver) return;
-      $("#estilo-grid").innerHTML = ["samarian", "visaje", "escarlata", "stayfit"].map((k) => {
-        const l = estado.productos.filter((p) => verticalDe(p) === k), clave = FOTO_ESTILO[k];
+      $("#estilo-grid").innerHTML = CASAS.filter(conVenta).map((k) => {
+        const l = estado.productos.filter((p) => casaDe(p) === k), clave = FOTO_ESTILO[k];
         const p = l.find((x) => x.id === clave) || (clave && l.find((x) => new RegExp(`\\b(${clave})\\b`, "i").test(x.titulo))) || l[0];
-        const pie = { samarian: "Básicos oversize", visaje: "Gorras", escarlata: l.length ? "Perfumes" : "Perfumes, en preparación", stayfit: "Deportivo" }[k];
         const arte = p ? `<img src="${esc(img(fotoPrincipal(p), 800))}" alt="${esc(p.titulo)}" loading="lazy" decoding="async" crossorigin="anonymous" data-enc />`
           : `<svg viewBox="0 0 60 84" aria-hidden="true"><path d="M24 4h12v12H24zM21 16h18v6H21zM12 22h36a6 6 0 0 1 6 6v46a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6V28a6 6 0 0 1 6-6ZM6 46h48"/></svg>`;
-        return `<li><a class="estilo-tile ${p ? "" : "sin-foto"}" data-casa="${k}" href="#${k === "samarian" ? "ropa" : k}"><span class="mini" aria-hidden="${!p}"><svg class="tentaculos" viewBox="0 0 400 170" aria-hidden="true"><path d="M34 0c-22 40 22 62 0 112"/><path d="M112 0c-26 54 26 92 0 168"/><path d="M200 0c-24 48 24 74 0 136"/><path d="M288 0c-26 56 26 88 0 160"/><path d="M366 0c-20 34 20 54 0 98"/></svg><span class="foto">${arte}</span></span><span class="nombre"><strong>${esc(VERTICALES[k].nav)}</strong><small>${esc(pie)}</small></span></a></li>`;
+        return `<li><a class="estilo-tile ${p ? "" : "sin-foto"}" data-casa="${k}" href="#${RUTA[k]}"><span class="mini" aria-hidden="${!p}"><svg class="tentaculos" viewBox="0 0 400 170" aria-hidden="true"><path d="M34 0c-22 40 22 62 0 112"/><path d="M112 0c-26 54 26 92 0 168"/><path d="M200 0c-24 48 24 74 0 136"/><path d="M288 0c-26 56 26 88 0 160"/><path d="M366 0c-20 34 20 54 0 98"/></svg><span class="foto">${arte}</span></span><span class="nombre"><strong>${esc(VERTICALES[k].nav)}</strong><small>${esc(VERTICALES[k].corto)}</small></span></a></li>`;
       }).join("");
     }
-    const conVenta = (k) => k === "todo" || estado.productos.some((p) => verticalDe(p) === k);
+    const conVenta = (k) => k === "todo" || estado.productos.some((p) => enPagina(p, k));
     function cambiarVertical(v, conTelon = false) {
       if (!VERTICALES[v]) return;
-      if (!conVenta(v) && v !== "escarlata") v = "todo"; // Escarlata siempre abre: sin frascos a la venta muestra su estado en preparación
+      if (!conVenta(v)) v = VERTICALES[v].casa && conVenta(VERTICALES[v].casa) ? VERTICALES[v].casa : "todo"; // una sala sin productos lleva a su casa: nunca se abre una página vacía
       const aplicar = () => {
-        estado.vertical = v; estado.categoria = "Todas"; estado.marca = "Todas";
+        estado.vertical = v; estado.categoria = "Todas"; estado.marca = "Todas"; estado.orden = "rec"; $("#f-orden").value = "rec"; estado.texto = ""; $("#f-texto").value = "";
         document.documentElement.dataset.marca = v;
         document.documentElement.dataset.genero = estado.genero;
         $("#genero-cat").hidden = !usaGenero();
@@ -1416,21 +1496,28 @@
       $("#ticker").innerHTML = ul + ul.replace("<ul>", '<ul aria-hidden="true">');
     }
 
+    // Turnos entre grupos (sala, casa) para que la muestra no salga toda de lo mismo.
+    function intercalar(lista, clave) {
+      const grupos = new Map(); lista.forEach((p) => { const k = clave(p); if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(p); });
+      const ls = [...grupos.values()], r = []; for (let i = 0; r.length < lista.length; i++) ls.forEach((l) => l[i] && r.push(l[i]));
+      return r;
+    }
+
     /* ================= Hero ================= */
     let heroToken = 0;
     function candidatosHero(v) {
       // Portada: solo productos con precio real, mezclando casas. Casas: sus productos, con precio primero.
       if (v === "todo") {
         const conP = estado.productos.filter(conPrecio), grupos = new Map();
-        conP.forEach((p) => { const c = verticalDe(p); if (!grupos.has(c)) grupos.set(c, []); grupos.get(c).push(p); });
+        conP.forEach((p) => { const c = salaDe(p); if (!grupos.has(c)) grupos.set(c, []); grupos.get(c).push(p); });
         const pesoP = (p) => (p.imagen_modelo_ia ? 8 : 0) + Math.min(3, (p.galeria || []).length);
-        const listas = [...grupos.values()].map((l) => l.sort((a, b) => pesoP(b) - pesoP(a)).slice(0, 8));
-        const mezcla = []; for (let i = 0; i < 8; i++) listas.forEach((l) => l[i] && mezcla.push(l[i]));
+        const listas = [...grupos].sort(ordenGrupo).map(([, l]) => intercalar(l.sort((a, b) => rangoModelo(a) - rangoModelo(b) || pesoP(b) - pesoP(a)), (p) => (refGorra(p) ? p.modelo : "")).slice(0, 4));
+        const mezcla = []; for (let i = 0; i < 4; i++) listas.forEach((l) => l[i] && mezcla.push(l[i]));
         return mezcla;
       }
-      const lista = estado.productos.filter((p) => verticalDe(p) === v && (!usaGenero() || deGenero(p)));
+      const lista = estado.productos.filter((p) => enPagina(p, v) && (!usaGenero() || deGenero(p)));
       const peso = (p) => (p.imagen_modelo_ia ? 8 : 0) + (conPrecio(p) ? 4 : 0) + Math.min(3, (p.galeria || []).length);
-      return [...lista].sort((a, b) => peso(b) - peso(a)).slice(0, 12);
+      return intercalar(intercalar([...lista].sort((a, b) => rangoModelo(a) - rangoModelo(b) || peso(b) - peso(a)), (p) => (refGorra(p) ? p.modelo : "")), salaDe).slice(0, 12);
     }
     function cargarImagen(src) {
       return new Promise((ok, mal) => { const im = new Image(); im.crossOrigin = "anonymous"; im.decoding = "async"; im.onload = () => ok(im); im.onerror = () => mal(new Error("imagen")); im.src = src; });
@@ -1451,7 +1538,7 @@
     function heroVisual(token, lista) {
       const dia = Math.floor(Date.now() / 864e5);
       rot.todos = lista.map((_, i) => lista[(i + dia) % lista.length]);
-      const casas = [...new Set(rot.todos.map(verticalDe))];
+      const casas = CASAS.filter((c) => rot.todos.some((p) => casaDe(p) === c));
       $("#rot-casas").hidden = estado.vertical !== "todo" || casas.length < 2;
       $("#rot-casas").innerHTML = casas.map((c) => `<button type="button" data-casa="${c}" aria-pressed="false">${esc(VERTICALES[c].nav)}</button>`).join("");
       rot.casa = null; rot.lista = rot.todos; rot.i = 0;
@@ -1482,7 +1569,7 @@
     }
     // La portada solo nombra lo que de verdad está a la venta.
     function textoPortada() {
-      const nombres = { samarian: "ropa lisa", visaje: "gorras Visaje", escarlata: "perfumes", stayfit: "deportivo" };
+      const nombres = { samarian: "camisetas lisas", visaje: "gorras Visaje", stayfit: "ropa deportiva", escarlata: "perfumes" };
       const l = Object.keys(nombres).filter(conVenta).map((k) => nombres[k]);
       if (!l.length) return VERTICALES.todo.texto;
       const lista = l.length === 1 ? l[0] : `${l.slice(0, -1).join(", ")} y ${l[l.length - 1]}`;
@@ -1495,6 +1582,7 @@
       $("#hero-sub").textContent = estado.vertical === "visaje"
         ? `1 gorra ${cop(COMBO[1])}. 2 gorras ${cop(COMBO[2])}. 3 gorras ${cop(COMBO[3])}. En combo, el envío es gratis.`
         : estado.vertical === "todo" ? textoPortada() : conVenta(estado.vertical) ? v.texto : "Perfumes con nombre propio, en preparación. Todavía no hay frascos a la venta.";
+      $("#hero-cta").firstChild.textContent = estado.vertical === "todo" ? "Escoge tu casa " : estado.vertical === "visaje" ? "Ver las gorras " : "Ver la colección ";
       const portada = estado.vertical === "todo", enCamino = !portada && !conVenta(estado.vertical);
       $("#hero").toggleAttribute("data-portada", portada);
       $(".hero-fig").hidden = $("#hero-cta").hidden = enCamino;
@@ -1512,8 +1600,8 @@
     // Combos ya armados con productos reales con precio (hoy: gorras Visaje propias). Cambiar una pieza o agregar en 1 toque.
     const packs = { 2: [], 3: [] };
     const piezasCombo = () => estado.productos.filter((p) => esCombo(p) && p.variantes.some((v) => v.disponible !== false));
-    function armarPack(n, fijas = []) {
-      const base = piezasCombo(), elegidas = [...fijas];
+    function armarPack(n, inicial = false) {
+      const todas = piezasCombo(), buenas = todas.filter((p) => rangoModelo(p) < MODELOS_PRIMERO.length), base = inicial && buenas.length >= n ? buenas : todas, fijas = [], elegidas = [...fijas];
       for (let t = 0; elegidas.length < n && t < 200; t++) { const p = base[Math.floor(Math.random() * base.length)]; if (p && !elegidas.includes(p) && fotoPrincipal(p)) elegidas.push(p); }
       packs[n] = elegidas;
     }
@@ -1560,14 +1648,16 @@
     }
     function pintarCombo() {
       const mixtos = Object.keys(SETS).filter((k) => setActivo(k) && SETS[k].casas.includes(estado.vertical));
-      const gorrasOk = (estado.vertical === "visaje" || estado.vertical === "todo") && piezasCombo().length >= 3;
+      const gorrasOk = ["visaje", "samarian", "todo"].includes(estado.vertical) && piezasCombo().length >= 3;
+      const todos = estado.vertical === "visaje" || estado.todosCombos === true; // en portada y casas: solo los principales, el resto a un toque
       const ver = gorrasOk || mixtos.length > 0;
       $("#combo").hidden = !ver;
       if (!ver) return;
       $("#combo-kicker").textContent = "Samarian Jelly · Combos";
       mixtos.forEach((k) => { if (sets[k].length !== SETS[k].roles.length) armarSet(k); });
-      if (gorrasOk) [2, 3].forEach((n) => { if (packs[n].length !== n) armarPack(n); });
-      $("#combo-ops").innerHTML = mixtos.map(tarjetaSet).join("") + (!gorrasOk ? "" : tarjetaPack(2) + tarjetaPack(3) + `<li class="pack-card libre"><svg class="aguamala" viewBox="4 2 96 92" aria-hidden="true"><g class="tent" fill="none" stroke="var(--copa)" stroke-width="8.400" stroke-linecap="round"><path d="M25 58c-5 7 4 12-1 21"/><path d="M39 60c-5 9 5 16 0 29"/><path d="M53 60c-5 9 5 14 0 24"/><path d="M67 58c-4 6 4 10 0 17"/></g><path d="M12 54C12 28 27 13 46 13s34 15 34 41c0 7-9 9-11 3-2 7-11 7-13 0-2 7-12 7-14 0-2 7-11 7-13 0-2 6-17 6-17-3Z" fill="var(--copa)"/><path d="M53 44.500c13-6 33-4 42 7.500 3 4.500-1 9-6 7.300-11-4.800-24-5-35.500-2.300-7.500 1.600-7.500-9.500-.5-12.500Z" fill="var(--visera)"/><circle cx="46" cy="11" r="4.600" fill="var(--visera)"/><path d="M22 43c1-9 6-16 13-19" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/></svg><p class="etiqueta">Arma el tuyo</p><h3>Elige tus gorras</h3><p class="pack-precio"><strong>${cop(COMBO[1])}</strong><span>por gorra</span></p><p class="pack-nombres">Mezcla las referencias que quieras: con 2 o más el precio baja solo y el envío es gratis.</p><div class="pack-acciones"><button type="button" class="btn btn-secundario pack-btn-ver" data-pack="2">Ver gorras</button></div></li>`);
+      if (gorrasOk) [2, 3].forEach((n) => { if (packs[n].length !== n) armarPack(n, true); });
+      $("#combo-ops").innerHTML = mixtos.map(tarjetaSet).join("") + (!gorrasOk ? "" : tarjetaPack(2)) + (!gorrasOk || !todos ? "" : tarjetaPack(3) + `<li class="pack-card libre"><svg class="aguamala" viewBox="4 2 96 92" aria-hidden="true"><g class="tent" fill="none" stroke="var(--copa)" stroke-width="8.400" stroke-linecap="round"><path d="M25 58c-5 7 4 12-1 21"/><path d="M39 60c-5 9 5 16 0 29"/><path d="M53 60c-5 9 5 14 0 24"/><path d="M67 58c-4 6 4 10 0 17"/></g><path d="M12 54C12 28 27 13 46 13s34 15 34 41c0 7-9 9-11 3-2 7-11 7-13 0-2 7-12 7-14 0-2 7-11 7-13 0-2 6-17 6-17-3Z" fill="var(--copa)"/><path d="M53 44.500c13-6 33-4 42 7.500 3 4.500-1 9-6 7.300-11-4.800-24-5-35.500-2.300-7.500 1.600-7.500-9.500-.5-12.500Z" fill="var(--visera)"/><circle cx="46" cy="11" r="4.600" fill="var(--visera)"/><path d="M22 43c1-9 6-16 13-19" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/></svg><p class="etiqueta">Arma el tuyo</p><h3>Elige tus gorras</h3><p class="pack-precio"><strong>${cop(COMBO[1])}</strong><span>por gorra</span></p><p class="pack-nombres">Mezcla las referencias que quieras: con 2 o más el precio baja solo y el envío es gratis.</p><div class="pack-acciones"><button type="button" class="btn btn-secundario pack-btn-ver" data-pack="2">Ver gorras</button></div></li>`);
+      $("#combo-mas").hidden = !gorrasOk || todos;
     }
 
     /* ================= Vitrina 3D de gorras Visaje (Three.js local, sin secuestrar el scroll) ================= */
@@ -1891,13 +1981,26 @@
     })();
 
     /* ================= Filtros y grilla ================= */
-    const deVertical = () => estado.productos.filter((p) => (estado.vertical === "todo" || verticalDe(p) === estado.vertical) && (!usaGenero() || deGenero(p)));
+    const deVertical = () => estado.productos.filter((p) => enPagina(p, estado.vertical) && (!usaGenero() || deGenero(p)));
+    const grupoDe = (p) => estado.vertical === "todo" ? casaDe(p) : VERTICALES[estado.vertical].casa ? p.tipo : salaDe(p);
+    const rangoSala = (g) => { const i = [...CASAS, ...ORDEN_SALAS].indexOf(g); return i < 0 ? 99 : i; };
+    const ordenGrupo = (a, b) => rangoSala(a[0]) - rangoSala(b[0]) || (b[1].length ?? b[1]) - (a[1].length ?? a[1]);
+    // Una tarjeta por modelo de gorra; los demás diseños se eligen en la ficha.
+    function porModelo(lista) {
+      const m = new Map(); lista.forEach((p) => { if (!m.has(p.modelo)) m.set(p.modelo, []); m.get(p.modelo).push(p); });
+      return [...m.values()].map((l) => l.find((p) => p.id === PORTADA_MODELO[refGorra(p)]) || l[0]);
+    }
+    const disenosDe = (p) => estado.modelos.get(p.modelo) || [p];
     function pintarFiltros() {
       const base = deVertical();
       const cuenta = (lista, campo) => lista.reduce((m, p) => m.set(p[campo], (m.get(p[campo]) || 0) + 1), new Map());
-      const cats = [...cuenta(base, "tipo")].sort((a, b) => b[1] - a[1]);
-      $("#f-categorias").innerHTML = [["Todas", base.length], ...cats].map(([c, n]) =>
-        `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${c === estado.categoria}">${esc(c)}<span>${n}</span></button>`).join("");
+      // Chips = salas de la casa (o colecciones, en gorras). En la portada no hay chips: para eso están las tres casas.
+      const cats = [...base.reduce((m, p) => m.set(grupoDe(p), (m.get(grupoDe(p)) || 0) + 1), new Map())].sort(ordenGrupo), padre = VERTICALES[estado.vertical].casa;
+      $("#f-categorias").hidden = estado.vertical === "todo" || (cats.length < 2 && !padre);
+      $("#f-categorias").innerHTML = (padre ? `<a class="chip" href="#${RUTA[padre]}">${icono("izq")}${esc(VERTICALES[padre].nav)}</a>` : "") + [["Todas", base.length], ...cats].map(([c, n]) =>
+        `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${c === estado.categoria}">${c === "Todas" ? "Todo" : `${esc(c)}<span>${n}</span>`}</button>`).join("");
+      const unPrecio = new Set(base.filter((p) => grupoDe(p) === estado.categoria).map((p) => p.precio_desde)).size < 2;
+      $("#f-orden").parentElement.hidden = estado.vertical === "todo" || estado.categoria === "Todas" || unPrecio; // ordenar por precio solo sirve dentro de una sala con precios distintos
       const marcas = [...cuenta(base, "marca")].sort((a, b) => a[0].localeCompare(b[0], "es"));
       marcasConPrecio = new Set(base.filter(conPrecio).map((p) => p.marca));
       const porTamano = [...marcas].sort((a, b) => rangoMarca(a[0], b[0], a[1], b[1]));
@@ -1907,15 +2010,16 @@
       const unaMarca = marcas.length < 2;
       $("#f-marcas").hidden = $("#f-marca").parentElement.hidden = unaMarca;
       $(".filtros").classList.toggle("una-marca", unaMarca);
+      $(".filtros").classList.toggle("solo-buscar", unaMarca && $("#f-orden").parentElement.hidden);
       $("#cat-titulo").textContent = VERTICALES[estado.vertical].catalogo;
     }
     const normalizar = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
     function aplicarFiltros() {
       const palabras = normalizar(estado.texto).split(/\s+/).filter(Boolean);
       let lista = deVertical().filter((p) => {
-        if (estado.categoria !== "Todas" && p.tipo !== estado.categoria) return false;
+        if (estado.categoria !== "Todas" && grupoDe(p) !== estado.categoria) return false;
         if (estado.marca !== "Todas" && p.marca !== estado.marca) return false;
-        const texto = normalizar(`${p.ref} ${p.marca} ${p.categoria} ${p.subcategoria}`);
+        const texto = normalizar(`${p.ref} ${p.titulo} ${p.tipo} ${p.marca} ${p.categoria} ${p.subcategoria} ${VERTICALES[casaDe(p)].nav}`);
         return palabras.every((w) => texto.includes(w));
       });
       if (estado.orden !== "rec") {
@@ -1924,16 +2028,53 @@
       } else {
         // Marca por marca: las casas con más piezas primero; la edición propia y "Otras casas" al final.
         const conteo = lista.reduce((m, p) => m.set(p.marca, (m.get(p.marca) || 0) + 1), new Map());
-        lista = [...lista].sort((a, b) => rangoMarca(a.marca, b.marca, conteo.get(a.marca), conteo.get(b.marca)) || (!!b.imagen_modelo_ia - !!a.imagen_modelo_ia) || (conPrecio(b) - conPrecio(a)) || (Math.min(3, (b.galeria || []).length) - Math.min(3, (a.galeria || []).length)));
+        lista = [...lista].sort((a, b) => rangoMarca(a.marca, b.marca, conteo.get(a.marca), conteo.get(b.marca)) || (rangoModelo(a) - rangoModelo(b)) || (!!b.imagen_modelo_ia - !!a.imagen_modelo_ia) || (conPrecio(b) - conPrecio(a)) || (Math.min(3, (b.galeria || []).length) - Math.min(3, (a.galeria || []).length)));
         estado.conteoMarcas = conteo;
       }
+      const total = lista.length, buscando = palabras.length > 0, enColeccion = estado.vertical === "visaje" && estado.categoria !== "Todas";
+      // Dentro de una colección de gorras se ve cada diseño; en el resto, una tarjeta por modelo.
+      estado.agrupado = !enColeccion;
+      const estantes = !buscando && estado.categoria === "Todas" && estado.orden === "rec" && new Set(lista.map(grupoDe)).size > 1;
+      if (buscando) { const enTitulo = (p) => palabras.every((w) => normalizar(p.titulo).includes(w)); lista = [...lista].sort((a, b) => enTitulo(b) - enTitulo(a)); } // primero lo que se llama como la búsqueda
+      if (estado.agrupado) lista = porModelo(lista);
       estado.filtrados = lista; estado.mostrados = 0; estado.ultimaMarca = null;
       $("#grid").innerHTML = "";
-      $("#cat-conteo").textContent = `${lista.length} ${lista.length === 1 ? "pieza" : "piezas"}`;
+      $("#grid").classList.toggle("estantes", estantes);
+      $("#cat-conteo").textContent = estantes ? "" : `${total} ${buscando ? (total === 1 ? "resultado" : "resultados") : total === 1 ? "pieza" : "piezas"}`;
+      $("#cat-titulo").textContent = estado.vertical === "todo" && buscando ? "Resultados" : VERTICALES[estado.vertical].catalogo;
+      if (estantes) { $("#vacio").hidden = true; pintarEstantes(lista); return; }
       $("#vacio").hidden = lista.length > 0;
       if (!lista.length && estado.vertical !== "todo" && estado.texto) $("#vacio-txt").innerHTML = `No hay resultados aquí. <button class="enlace" type="button" id="buscar-todo">Buscar en toda la tienda</button>`;
       else $("#vacio-txt").textContent = "No encontramos productos con esos filtros.";
       mostrarMas();
+    }
+
+    // Vista por estantes: unas pocas piezas de cada casa (portada) o de cada sala (casa), con entrada a la sección completa.
+    function pintarEstantes(lista) {
+      const disenos = (l) => l.reduce((t, p) => t + disenosDe(p).length, 0);
+      const grupos = [...lista.reduce((m, p) => m.set(grupoDe(p), [...(m.get(grupoDe(p)) || []), p]), new Map())].sort((a, b) => ordenGrupo([a[0], disenos(a[1])], [b[0], disenos(b[1])]));
+      const portada = estado.vertical === "todo", corto = portada || lista.length > 12;
+      estado.filtrados = [];
+      $("#grid").classList.toggle("cortos", corto);
+      $("#grid").innerHTML = grupos.map(([g, l]) => {
+        const muestra = corto ? intercalar(l, portada ? salaDe : (p) => p.tipo).slice(0, POR_ESTANTE) : l, n = disenos(l);
+        const pagina = portada ? g : ["visaje", "escarlata"].find((k) => VERTICALES[k].nav === g && VERTICALES[k].casa === estado.vertical);
+        const nombre = portada ? VERTICALES[g].nav : g, detalle = portada ? VERTICALES[g].resumen : n > l.length ? `${l.length} ${l.length === 1 ? "modelo" : "modelos"}, ${n} diseños` : `${n} ${n === 1 ? "pieza" : "piezas"}`;
+        const boton = pagina ? `<a class="btn btn-secundario" href="#${RUTA[pagina]}" aria-label="Ver todo en ${esc(nombre)}">Ver todo</a>`
+          : l.length > muestra.length || n > l.length ? `<button class="btn btn-secundario" type="button" data-sala="${esc(g)}" aria-label="Ver todo en ${esc(nombre)}">Ver todo</button>` : "";
+        return `<header class="marca-sec estante"><div><h3>${esc(nombre)}</h3><p>${esc(detalle)}</p></div>${boton}</header>`
+          + muestra.map((p, k) => { estado.filtrados.push(p); return tarjeta(p, estado.filtrados.length - 1, k); }).join("");
+      }).join("");
+      estado.mostrados = estado.filtrados.length;
+      $("#btn-mas").hidden = true;
+      observar([...$("#grid").children]);
+    }
+    function elegirSala(g, bajar = false) {
+      const pagina = ["visaje", "escarlata"].find((k) => VERTICALES[k].nav === g && VERTICALES[k].casa === estado.vertical);
+      if (pagina) { location.hash = RUTA[pagina]; return; }
+      estado.categoria = g; if (g === "Todas") { estado.orden = "rec"; $("#f-orden").value = "rec"; }
+      pintarFiltros(); aplicarFiltros();
+      if (bajar) irCatalogo(); else $(`#f-categorias [data-cat="${CSS.escape(g)}"]`)?.focus({ preventScroll: true });
     }
 
     /* ---- Variantes: color y talla ---- */
@@ -1997,13 +2138,16 @@
       if (q) { alternarAntojo(estado.porId.get(q.dataset.quitarAntojo)); abrirAntojos(); }
     });
 
+    // Línea de cada prenda, en lugar de repetir la misma marca en todas las tarjetas.
+    const lineaDe = (p) => { const v = verticalDe(p); return v === "visaje" ? NOMBRE_GORRAS : v === "stayfit" ? NOMBRE_DEPORTIVA : v === "escarlata" ? NOMBRE_PERFUMES : NOMBRE_TIENDA; };
     function tarjeta(p, i, k) {
       const fotos = fotosEstudio(p), a = fotoPrincipal(p), b = p.imagen_modelo_ia ? p.imagen_principal : fotos.find((f) => f !== a);
-      const tallas = resumenTallas(p);
-      return `<article class="tarjeta aparece" data-i="${i}" style="--k:${k % 4}" ${neutro(p) ? "data-neutro" : ""}>
+      const n = estado.agrupado ? disenosDe(p).length : 1;
+      const tallas = n > 1 ? `${n} diseños` : resumenTallas(p);
+      return `<article class="tarjeta aparece" data-i="${i}" data-pos="${k}" style="--k:${k % 4}" ${neutro(p) ? "data-neutro" : ""}>
         <div class="t-media">
           <div class="marco ${b ? "doble" : ""}">
-            <img src="${esc(img(a, 700))}" alt="${esc(p.titulo)}" loading="lazy" decoding="async" crossorigin="anonymous" data-enc width="560" height="700" />
+            <img src="${esc(img(a, 700))}" ${liviana(a) ? `srcset="${esc(liviana(a))} 560w, ${esc(img(a))} 1000w" sizes="(min-width: 1024px) 25vw, (min-width: 760px) 33vw, 50vw" data-grande="${esc(img(a))}"` : ""} alt="${esc(p.titulo)}" loading="lazy" decoding="async" crossorigin="anonymous" data-enc width="560" height="700" />
             ${b ? `<img class="alt" src="${esc(img(b, 700))}" alt="" loading="lazy" decoding="async" crossorigin="anonymous" data-enc width="560" height="700" />` : ""}
           </div>
           ${b ? `<span class="puntos" aria-hidden="true"><i></i><i></i></span>` : ""}
@@ -2011,12 +2155,12 @@
           <button class="btn-antojo" type="button" data-antojo="${esc(p.id)}" aria-pressed="${esAntojo(p.id)}" aria-label="Guardar ${esc(p.titulo)} en mis antojos">${icono("corazon")}</button>
         </div>
         <div class="t-info">
-          <p class="t-marca">${esc(p.marca)}</p>
+          <p class="t-marca">${esc(lineaDe(p))}${GENERO[p.genero] ? ` · ${GENERO[p.genero]}` : ""}</p>
           <h3 class="t-titulo"><button type="button" data-i="${i}">${esc(p.titulo)}</button></h3>
           ${conPrecio(p) ? `<p class="t-precio">${esc(textoPrecio(p))}</p>` : `<p class="t-precio por-confirmar">Precio por confirmar</p>`}
           ${tallas ? `<p class="t-tallas">${esc(tallas)}</p>` : ""}
         </div>
-        <button class="t-rapido" type="button" data-i="${i}" data-rapido aria-label="Agregar ${esc(p.titulo)} al carrito">Agregar al carrito</button>
+        <button class="t-rapido" type="button" data-i="${i}" data-rapido ${n > 1 ? "data-varios" : ""} aria-label="${n > 1 ? `Ver los ${n} diseños de ${esc(p.titulo)}` : `Agregar ${esc(p.titulo)} al carrito`}">${n > 1 ? "Elegir diseño" : "Agregar al carrito"}</button>
       </article>`;
     }
     function mostrarMas() {
@@ -2051,8 +2195,8 @@
       medir("ViewContent", { value: p.precio_desde, content_ids: [p.id], content_name: p.titulo, content_type: "product" });
       if (!p) return;
       actual = p; tipoFoto = "estudio"; eleccion = { color: null, talla: null, vid: null }; cantidadCombo = estado.comboPreferido || 2;
-      const v = verticalDe(p), nombreV = v === "samarian" ? NOMBRE_TIENDA : `${VERTICALES[v].nombre} by Samarian Jelly`;
-      $("#ficha-marca").innerHTML = `${esc(p.marca)} · <b>${esc(nombreV)}</b>`;
+      const v = verticalDe(p), cod = codigoDe(p);
+      $("#ficha-marca").innerHTML = `${esc(VERTICALES[casaDe(p)].nav)} · <b>${esc(lineaDe(p))}</b>${GENERO[p.genero] ? ` · ${GENERO[p.genero]}` : ""}${cod ? ` · Cód. ${esc(cod)}` : ""}`;
       $("#ficha-titulo").textContent = p.titulo;
       $("#ficha-error").textContent = "";
       const gorra = v === "visaje";
@@ -2060,6 +2204,7 @@
       $("#galeria").hidden = gorra; $("#galeria-cuenta").hidden = gorra; $("#visor-gorra").hidden = !gorra;
       $("#galeria").toggleAttribute("data-neutro", neutro(p));
       if (gorra) prepararVisor(p); else pintarGaleria();
+      pintarDisenos(p);
       estru = estructura(p);
       if (p.variantes.length === 1) eleccion.vid = p.variantes[0].id;
       if (estru.modo === "doble" && estru.colores.length === 1) eleccion.color = estru.colores[0];
@@ -2085,6 +2230,17 @@
       ficha.scrollTop = 0; $("#galeria").scrollLeft = 0;
       if (location.hash !== `#p-${p.id}`) history.replaceState(null, "", `#p-${p.id}`);
     }
+    // Los demás diseños del mismo modelo, con miniatura liviana (img/m). Si falta la miniatura se usa la foto completa.
+    const miniatura = (p) => liviana(fotoPrincipal(p)) || img(fotoPrincipal(p), 200);
+    function pintarDisenos(p) {
+      const l = disenosDe(p), c = $("#ficha-disenos");
+      c.hidden = l.length < 2;
+      c.innerHTML = l.length < 2 ? "" : `<div class="selector"><p class="disenos-cab"><strong>Elige tu diseño</strong><span>${l.indexOf(p) + 1} de ${l.length}</span></p><div class="disenos" role="group" aria-label="Diseños de ${esc(p.titulo)}">${l.map((x) =>
+        `<button type="button" data-diseno="${esc(x.id)}" aria-pressed="${x === p}" aria-label="Diseño ${esc(codigoDe(x))}"><img src="${esc(miniatura(x))}" data-grande="${esc(img(fotoPrincipal(x), 400))}" alt="" loading="lazy" decoding="async" /></button>`).join("")}</div></div>`;
+      const act = c.querySelector('[aria-pressed="true"]'); if (act) act.parentElement.scrollTop = act.offsetTop - act.parentElement.offsetTop - 80;
+    }
+    document.addEventListener("error", (e) => { const g = e.target?.dataset?.grande; if (g) { delete e.target.dataset.grande; e.target.removeAttribute("srcset"); e.target.src = g; } }, true);
+    $("#ficha-disenos").addEventListener("click", (e) => { const b = e.target.closest("[data-diseno]"); if (!b) return; const n = cantidadCombo; estado.comboPreferido = n; abrirFicha(estado.porId.get(b.dataset.diseno)); });
     function pintarGaleria() {
       const p = actual;
       const fotos = tipoFoto === "modelo" && p.imagen_modelo_ia ? [p.imagen_modelo_ia] : fotosEstudio(p);
@@ -2220,7 +2376,7 @@
       document.querySelectorAll('[data-v="izq"], [data-v="der"]').forEach((b) => (b.disabled = !varias));
       $("#visor-ayuda").textContent = varias
         ? `Arrastra a los lados para girar entre ${visor.fotos.length} ángulos. Rueda, doble clic o pellizco para acercarte al bordado.`
-        : "Esta gorra tiene un solo ángulo. Usa la rueda, doble clic o pellizco para acercarte al bordado y a la visera.";
+        : `Esta gorra tiene un solo ángulo. ${matchMedia("(hover: none)").matches ? "Usa los botones o pellizca la foto" : "Usa la rueda, doble clic o los botones"} para acercarte al bordado y a la visera.`;
       mostrarAngulo();
     }
     function mostrarAngulo() {
@@ -2347,7 +2503,7 @@
           <img src="${esc(img(fotoPrincipal(l.p), 200))}" alt="" />
           <div>
             <h3>${esc(l.p.titulo)}</h3>
-            <p class="det">${esc(l.v.talla)}</p>
+            <p class="det">${esc(l.v.talla)}${codigoDe(l.p) ? ` · Cód. ${esc(codigoDe(l.p))}` : ""}</p>
             <div class="linea-pie">
               <div class="cantidad" role="group" aria-label="Cantidad">
                 <button type="button" data-menos="${i}" aria-label="Quitar una unidad">−</button>
@@ -2360,7 +2516,7 @@
           </div>
         </div>`).join("")
         : `<div class="carrito-vacio">${pedidoActual
-            ? `<p>Tu pedido <strong>${esc(pedidoActual.id)}</strong> quedó registrado.</p><button class="btn btn-primario" type="button" data-ver-pago>Ver cómo pagar</button>`
+            ? `<p>Tu pedido <strong>${esc(pedidoActual.id)}</strong> ${pedidoActual.registrado ? "quedó registrado." : "está listo. Envíalo por WhatsApp para confirmarlo."}</p><button class="btn btn-primario" type="button" data-ver-pago>${pedidoActual.registrado ? "Ver cómo pagar" : "Terminar el pedido"}</button>`
             : "<p>Tu carrito está vacío.</p>"}<button class="btn btn-secundario" type="button" data-cerrar>Seguir viendo</button></div>`;
       $("#r-subtotal").textContent = cop(t.subtotal);
       $("#r-ahorro-fila").hidden = !t.ahorro;
@@ -2413,14 +2569,14 @@
           <ul><li>Los precios están en pesos colombianos (COP) e incluyen los impuestos aplicables. Solo se venden productos con precio publicado; los que dicen "Precio por confirmar" se cotizan por WhatsApp antes de cualquier pago.</li>
           <li>Las fotos son de referencia. Los colores pueden variar levemente según tu pantalla. Las tallas y existencias se confirman al procesar el pedido.</li>
           <li>El precio final lo calcula nuestro sistema con el catálogo vigente al momento de la compra. Si hay un error evidente de precio, te avisamos antes de cobrar y puedes cancelar sin costo.</li></ul>
-          <h3>2. Combos de gorras</h3>
-          <p>Las gorras marcadas como parte del combo tienen precio especial al comprar 2 o 3 unidades (precio por pack mostrado en la tienda). El descuento se aplica automáticamente en el carrito.</p>
+          <h3>2. Combos</h3>
+          <p>Las gorras marcadas como parte del combo tienen precio especial al comprar 2 o 3 unidades, y los conjuntos publicados en la sección Combos tienen el descuento que allí se muestra. El descuento se aplica automáticamente en el carrito.</p>
           <h3>3. Envíos</h3>
           <ul><li>Enviamos a toda Colombia. El envío base cuesta <strong>$16.000 COP</strong> y se muestra aparte en el carrito antes de pagar.</li>
-          <li>El envío es <strong>gratis</strong> en compras superiores a <strong>$200.000 COP</strong> (después de descuentos) y en combos de 2 o más gorras.</li>
-          <li>El despacho se hace después de confirmar el pago. Te enviamos el número de guía por WhatsApp. Los tiempos de entrega dependen de la transportadora y del destino.</li></ul>
+          <li>El envío es <strong>gratis</strong> en compras superiores a <strong>$200.000 COP</strong> (después de descuentos) y en los combos publicados.</li>
+          <li>En pago contra entrega despachamos después de confirmar tu pedido por WhatsApp; en pago anticipado, después de confirmar el pago. Te enviamos el número de guía por WhatsApp. Los tiempos de entrega dependen de la transportadora y del destino.</li></ul>
           <h3>4. Pagos</h3>
-          <p>Aceptamos pago en línea a través de Wompi (Bancolombia), Nequi y transferencia. Nunca te pediremos claves ni códigos de seguridad. Los pagos en línea los procesa directamente la pasarela; no almacenamos datos de tarjetas.</p>
+          <p>Aceptamos pago contra entrega en efectivo, Nequi${PAGO_EN_LINEA ? ", transferencia y pago en línea a través de Wompi (Bancolombia)" : " y transferencia"}. Nunca te pediremos claves ni códigos de seguridad.${PAGO_EN_LINEA ? " Los pagos en línea los procesa directamente la pasarela; no almacenamos datos de tarjetas." : ""}</p>
           <h3>5. Retracto, cambios y garantías</h3>
           <p>Tienes derecho de retracto, garantía legal y reversión del pago en los términos de la Ley 1480 de 2011. Consulta la <button type="button" class="enlace" data-legal="cambios">Política de cambios, garantías y retracto</button>.</p>
           <h3>6. Datos personales</h3>
@@ -2457,7 +2613,7 @@
           <h3>1. Derecho de retracto (artículo 47)</h3>
           <ul><li>Por ser una compra a distancia, puedes retractarte dentro de los <strong>5 días hábiles siguientes a la entrega</strong> del producto.</li>
           <li>El producto debe devolverse por el mismo medio y en las mismas condiciones en que lo recibiste: sin uso, con etiquetas y empaque original. Los costos de transporte de la devolución corren por tu cuenta.</li>
-          <li>Te devolvemos el dinero pagado, sin descuentos ni retenciones, en un plazo máximo de <strong>30 días calendario</strong> desde que ejerces el retracto.</li></ul>
+          <li>Te devolvemos el dinero pagado, sin descuentos ni retenciones, en un plazo máximo de <strong>15 días calendario</strong> desde que ejerces el retracto (Ley 2439 de 2024).</li></ul>
           <h3>2. Excepciones al retracto</h3>
           <p>Según el mismo artículo 47, el retracto no aplica a bienes de uso personal, entre otros. Por razones de higiene y salud, esto incluye:</p>
           <ul><li><strong>Perfumes y fragancias destapados</strong>, sin sello o con señales de uso.</li>
@@ -2537,7 +2693,8 @@
         $(`#c-${c.id}`).setAttribute("aria-invalid", e[c.id] ? "true" : "false");
       }
     }
-    const textoLineas = (t) => t.ls.map((l) => `• ${l.cantidad} x ${l.p.titulo} (${l.v.talla}) - ${cop(l.v.precio_venta * l.cantidad)}`).join("\n") + (t.ahorro ? `\n• Ahorro por combo: -${cop(t.ahorro)}` : "");
+    // Cada línea lleva código y enlace: así se sabe qué diseño exacto pidió el cliente.
+    const textoLineas = (t) => t.ls.map((l) => `• ${l.cantidad} x ${l.p.titulo} (${[l.v.talla, codigoDe(l.p) && `Cód. ${codigoDe(l.p)}`].filter(Boolean).join(" · ")}) - ${cop(l.v.precio_venta * l.cantidad)}${t.ls.length <= 12 ? `\n  ${location.origin}${location.pathname}#p-${l.p.id}` : ""}`).join("\n") + (t.ahorro ? `\n• Ahorro por combo: -${cop(t.ahorro)}` : "");
 
     async function enviarDatos(e) {
       e.preventDefault();
@@ -2553,7 +2710,7 @@
       const t = totales();
       if (!t.ls.length) { irPaso("carrito"); return; }
       const boton = $("#confirmar-datos");
-      boton.disabled = true; boton.textContent = "Registrando pedido…"; $("#datos-error").textContent = "";
+      boton.disabled = true; boton.textContent = API_URL ? "Registrando pedido…" : "Preparando pedido…"; $("#datos-error").textContent = "";
       try {
         let pedido;
         if (API_URL) {
@@ -2579,7 +2736,6 @@
     function pintarPago() {
       const p = pedidoActual;
       if (!p) return irPaso("carrito");
-      $("#pago-kicker").textContent = p.registrado ? "Pedido registrado" : "Último paso";
       $("#pago-ref").textContent = `Pedido ${p.id}`;
       $("#p-productos").textContent = cop(p.subtotal - p.ahorro);
       $("#p-envio").innerHTML = p.envio ? cop(p.envio) : `<span class="gratis">ENVÍO GRATIS</span>`;
@@ -2587,12 +2743,15 @@
       $("#caja-total").textContent = cop(p.total);
       $("#caja-ref").textContent = p.id;
       const cod = p.pago === "contraentrega";
-      $("#pago-kicker").textContent = cod ? "Pedido confirmado · Pago contra entrega" : $("#pago-kicker").textContent;
-      $("#pago-intro").textContent = cod ? "Pagas en efectivo cuando recibes. Confírmanos por WhatsApp y despachamos." : "Elige cómo pagar. Despachamos apenas confirmemos el pago.";
+      // Sin servidor de pedidos, el pedido solo existe cuando el cliente envía el mensaje: hay que decirlo claro.
+      $("#pago-kicker").textContent = !p.registrado ? "Falta un paso: envíalo por WhatsApp" : cod ? "Pedido confirmado · Pago contra entrega" : "Pedido registrado";
+      $("#pago-intro").textContent = cod
+        ? `Pagas en efectivo cuando recibes. ${p.registrado ? "Confírmanos por WhatsApp y despachamos." : "Toca el botón y envía el mensaje: así nos llega tu pedido y lo despachamos."}`
+        : `Elige cómo pagar${p.registrado ? "" : " y envíanos el pedido por WhatsApp; sin ese mensaje no nos llega"}. Despachamos apenas confirmemos el pago.`;
       $("#pagar-transf").hidden = cod; if (cod) $("#caja-pago").hidden = true;
-      $("#pedir-wa").textContent = cod ? "Confirmar mi pedido por WhatsApp" : "Coordinar el pago por WhatsApp";
+      $("#pedir-wa").textContent = cod ? (p.registrado ? "Confirmar mi pedido por WhatsApp" : "Enviar mi pedido por WhatsApp") : "Coordinar el pago por WhatsApp";
       $("#pedir-wa").classList.toggle("btn-primario", cod);
-      $("#pagar-linea").hidden = cod || !(WOMPI_PUBLIC_KEY && API_URL && p.registrado);
+      $("#pagar-linea").hidden = cod || !(PAGO_EN_LINEA && p.registrado);
     }
 
     function mensajePedido(yaPago) {
@@ -2601,7 +2760,7 @@
       const inicio = yaPago ? `Hola Samarian Jelly, ya pagué el pedido ${p.id}. Adjunto el comprobante.` : p.pago === "contraentrega" ? `Hola Samarian Jelly, confirmo mi pedido ${p.id} con *pago contra entrega*.` : `Hola Samarian Jelly, quiero coordinar el pago del pedido ${p.id}.`;
       const c = p.cliente;
       // Si el pedido no quedó en el servidor, los datos de envío van en el mensaje.
-      const datos = !p.registrado && c ? `\n\nEnviar a:\n${c.nombre} · CC ${c.cedula}\nCel. ${c.telefono}\n${c.direccion}${c.referencias ? ` (${c.referencias})` : ""}\n${c.ciudad}, ${c.departamento}` : "";
+      const datos = !p.registrado && c ? `\n\nEnviar a:\n${c.nombre} · CC ${c.cedula}\nCel. ${c.telefono}\n${c.direccion}${c.referencias ? ` (${c.referencias})` : ""}\n${c.ciudad}, ${c.departamento}` : !p.registrado ? "\n\nEn el siguiente mensaje envío mis datos de entrega." : "";
       return `${inicio}\n\n${p.lineas}\n• Envío: ${p.envio ? cop(p.envio) : "GRATIS"}\n\n*Total: ${cop(p.total)}*\nPago: ${p.pago === "contraentrega" ? "contra entrega" : "anticipado"}${datos}`;
     }
 
@@ -2656,14 +2815,14 @@
     $("#pie-antojos").addEventListener("click", abrirAntojos);
     $("#btn-buscar").addEventListener("click", () => { if (estado.vertical === "escarlata") { history.replaceState(null, "", "#todo"); cambiarVertical("todo"); } irCatalogo(); setTimeout(() => $("#f-texto").focus({ preventScroll: true }), reduceMov.matches ? 0 : 500); });
     $("#toast-btn").addEventListener("click", () => { $("#toast").classList.remove("visible"); if (ficha.open) ficha.close(); abrirCarrito(); });
-    $("#hero-cta").addEventListener("click", irCatalogo);
+    $("#hero-cta").addEventListener("click", () => { if (estado.vertical === "todo") $("#estilo").scrollIntoView({ behavior: reduceMov.matches ? "auto" : "smooth" }); else irCatalogo(); });
     $("#rot-ant").addEventListener("click", () => pasarRot(-1));
     $("#rot-sig").addEventListener("click", () => pasarRot(1));
     $("#rot-casas").addEventListener("click", (e) => {
       const b = e.target.closest("[data-casa]"); if (!b) return;
       const misma = rot.casa === b.dataset.casa; rot.casa = misma ? null : b.dataset.casa;
       document.querySelectorAll("#rot-casas button").forEach((x) => x.setAttribute("aria-pressed", String(x === b && !misma)));
-      rot.lista = rot.casa ? rot.todos.filter((p) => verticalDe(p) === rot.casa) : rot.todos; rot.i = 0; mostrarRot(); programarRot();
+      rot.lista = rot.casa ? rot.todos.filter((p) => casaDe(p) === rot.casa) : rot.todos; rot.i = 0; mostrarRot(); programarRot();
     });
     $(".hero-fig").addEventListener("pointerenter", () => { rot.encima = true; });
     $(".hero-fig").addEventListener("pointerleave", () => { rot.encima = false; });
@@ -2671,7 +2830,7 @@
     $("#abrir-guia").addEventListener("click", () => abrirGuia(actual && tipoGuia(actual)));
     $("#pie-guia").addEventListener("click", () => abrirGuia("superiores"));
     $("#ficha-antojo").addEventListener("click", () => actual && alternarAntojo(actual));
-    ficha.addEventListener("close", () => { if (location.hash.startsWith("#p-")) history.replaceState(null, "", `#${estado.vertical}`); });
+    ficha.addEventListener("close", () => { if (location.hash.startsWith("#p-")) history.replaceState(null, "", `#${RUTA[estado.vertical]}`); });
 
     document.addEventListener("click", (e) => {
       const ant = e.target.closest("[data-antojo]");
@@ -2681,16 +2840,17 @@
       const cerrar = e.target.closest("[data-cerrar]");
       if (cerrar) { cerrar.closest("dialog")?.close(); return; }
       if (e.target.closest("[data-ver-pago]")) { irPaso("pago"); return; }
-      if (e.target.id === "ir-gorras") { $("#carrito").close(); location.hash = "visaje"; return; }
-      if (e.target.id === "buscar-todo") { const t = estado.texto; cambiarVertical("todo"); estado.texto = t; $("#f-texto").value = t; aplicarFiltros(); }
+      if (e.target.id === "ir-gorras") { $("#carrito").close(); location.hash = "gorras"; return; }
+      if (e.target.id === "buscar-todo") { const t = estado.texto; history.replaceState(null, "", "#todo"); cambiarVertical("todo"); estado.texto = t; $("#f-texto").value = t; aplicarFiltros(); }
     }, true);
     for (const d of [ficha, $("#carrito"), $("#legal"), $("#guia"), $("#antojos")]) d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
 
-    $("#grid").addEventListener("click", (e) => { if (e.target.closest("[data-antojo]")) return; const t = e.target.closest("[data-i]"); if (!t) return; const p = estado.filtrados[Number(t.dataset.i)];
+    $("#grid").addEventListener("click", (e) => { if (e.target.closest("[data-antojo]")) return; const sala = e.target.closest("[data-sala]"); if (sala) { elegirSala(sala.dataset.sala, true); return; } const t = e.target.closest("[data-i]"); if (!t) return; const p = estado.filtrados[Number(t.dataset.i)];
       // Talla única con precio: directo al carrito. Si hay talla que mirar o elegir, la ficha.
-      if (t.matches("[data-rapido]") && p.variantes.length === 1 && /única/i.test(p.variantes[0].talla) && conPrecio(p)) agregar(p, p.variantes[0].id); else abrirFicha(p); });
+      if (t.matches("[data-rapido]:not([data-varios])") && p.variantes.length === 1 && /única/i.test(p.variantes[0].talla) && conPrecio(p)) agregar(p, p.variantes[0].id); else abrirFicha(p); });
     $("#grid").addEventListener("scroll", (e) => { const m = e.target.closest?.(".marco.doble"); if (!m) return; const i = Math.round(m.scrollLeft / m.clientWidth); m.parentElement.querySelectorAll(".puntos i").forEach((p, k) => (p.style.opacity = k === i ? "0.9" : "0.3")); }, { capture: true, passive: true });
-    $("#f-categorias").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (!b) return; estado.categoria = b.dataset.cat; document.querySelectorAll("#f-categorias .chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b))); aplicarFiltros(); });
+    $("#f-categorias").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) elegirSala(b.dataset.cat); });
+    $("#combo-mas").addEventListener("click", () => { estado.todosCombos = true; pintarCombo(); $("#combo-ops").children[$("#combo-ops").children.length - 2]?.querySelector("button")?.focus({ preventScroll: true }); });
     $("#f-marca").addEventListener("change", (e) => { estado.marca = e.target.value; pintarFiltros(); aplicarFiltros(); });
     $("#f-marcas").addEventListener("click", (e) => { const b = e.target.closest("[data-marca-chip]"); if (!b) return; estado.marca = b.dataset.marcaChip; pintarFiltros(); aplicarFiltros(); $(`[data-marca-chip="${CSS.escape(estado.marca)}"]`)?.focus(); });
     $("#combo-ops").addEventListener("click", (e) => {
@@ -2716,7 +2876,7 @@
         if (pasoActual !== "carrito") irPaso("carrito");
         guardarCarrito(); pintarCarrito(); abrirCarrito(); return;
       }
-      const b = e.target.closest(".pack-btn-ver"); if (!b) return; estado.comboPreferido = Number(b.dataset.pack); toast(`Pack de ${b.dataset.pack}: elige tus gorras (puedes mezclar referencias).`); if (estado.vertical !== "visaje") location.hash = "visaje"; else irCatalogo(); setTimeout(irCatalogo, 1200); });
+      const b = e.target.closest(".pack-btn-ver"); if (!b) return; estado.comboPreferido = Number(b.dataset.pack); toast(`Pack de ${b.dataset.pack}: elige tus gorras (puedes mezclar referencias).`); if (estado.vertical !== "visaje") location.hash = "gorras"; else irCatalogo(); setTimeout(irCatalogo, 1200); });
     $("#combo-ops").addEventListener("change", (e) => { const s = e.target.closest("[data-talla-set]"); if (!s) return; tallaSet[s.dataset.tallaSet] = s.value; pintarCombo(); $(`[data-talla-set="${s.dataset.tallaSet}"]`)?.focus(); });
     $("#f-orden").addEventListener("change", (e) => { estado.orden = e.target.value; aplicarFiltros(); });
     let busquedaTimer;
@@ -2752,12 +2912,12 @@
     $("#pedir-wa").addEventListener("click", () => window.open(waLink(mensajePedido(false)), "_blank", "noopener"));
     $("#pagar-linea").addEventListener("click", pagarEnLinea);
 
-    const ALIAS = { ropa: "samarian", olaole: "samarian", jalea: "samarian", brim: "visaje", gorras: "visaje", luciana: "escarlata", deportiva: "stayfit" }; // enlaces viejos
+    const ALIAS = { ropa: "samarian", olaole: "samarian", jalea: "samarian", brim: "visaje", gorras: "visaje", luciana: "escarlata", perfumes: "escarlata", urbana: "samarian", deportiva: "stayfit" }; // enlaces viejos
     const rutaHash = () => { const h = decodeURIComponent(location.hash.slice(1)); return ALIAS[h] || h; };
     function seguirRuta(conTelon) {
       const h = rutaHash();
-      if (h.startsWith("p-")) { const p = estado.porId.get(h.slice(2)); if (p) { if (estado.vertical !== verticalDe(p)) cambiarVertical(verticalDe(p)); abrirFicha(p); } return; }
-      if (h === "combos") { if (estado.vertical !== "todo") cambiarVertical("todo"); requestAnimationFrame(() => $("#combo").scrollIntoView()); setTimeout(() => $("#combo").scrollIntoView(), 400); return; }
+      if (h.startsWith("p-")) { const p = estado.porId.get(h.slice(2)); if (p) { const pag = VERTICALES[verticalDe(p)].casa ? verticalDe(p) : casaDe(p); if (estado.vertical !== pag) cambiarVertical(pag); abrirFicha(p); } return; }
+      if (h === "combos") { estado.todosCombos = true; if (estado.vertical !== "todo") cambiarVertical("todo"); else pintarCombo(); requestAnimationFrame(() => $("#combo").scrollIntoView()); setTimeout(() => $("#combo").scrollIntoView(), 400); return; }
       if (VERTICALES[h] && h !== estado.vertical) cambiarVertical(h, conTelon);
     }
     window.addEventListener("hashchange", () => seguirRuta(true));
@@ -2796,6 +2956,10 @@
     $("#pie-gigante").innerHTML = letras("samarian jelly");
     gelatina($("#hero-gigante")); gelatina($("#pie-gigante"));
     $("#caja-titular").textContent = LEGAL.responsable;
+    if (PAGO_EN_LINEA) {
+      const w = document.createElement("script"); w.src = "https://checkout.wompi.co/widget.js"; w.async = true; document.head.append(w);
+      $("#pie-pagos").textContent = "Pago contra entrega, en línea, Nequi o transferencia"; $("#op-anticipado").textContent = "Nequi, transferencia o pago en línea.";
+    }
     pintarTicker();
     observar([...document.querySelectorAll(".lista-comp .aparece")]);
     new IntersectionObserver(([e], o) => { if (e.isIntersecting) { $(".pie").classList.add("listo"); o.disconnect(); } }).observe($("#pie-gigante"));
@@ -2807,11 +2971,12 @@
       if (g) COMBO = { 1: g.unitario, 2: g.pack_2, 3: g.pack_3 };
       REGLAS_COMBO = data.reglas_combo || {};
       const V = { olaole: "samarian", jalea: "samarian", brim: "visaje" };
-      const vendibles = data.productos.filter((p) => Array.isArray(p.variantes) && p.variantes.some((v) => v.disponible) && p.imagen_principal)
+      const vendibles = data.productos.filter((p) => Array.isArray(p.variantes) && p.variantes.some((v) => v.disponible) && p.imagen_principal && !REPETIDOS.has(p.id))
         .map((p) => ({ ...p, vertical: V[p.vertical] || p.vertical, ref: p.titulo, titulo: tituloLimpio(p.titulo), variantes: p.variantes.filter((v) => v.disponible).map((v) => ({ ...v, talla: limpiarTalla(v.talla) })) }));
-      vendibles.forEach((p) => { p.tipo = tipoDe(p); });
+      vendibles.forEach((p) => { const g = refGorra(p); p.tipo = tipoDe(p); p.titulo = NOMBRE_GORRA[g] || tituloCorto(p); p.modelo = g ? `${p.tipo}|${g}` : p.id; });
       estado.productos = OCULTAR_SIN_PRECIO ? vendibles.filter((p) => p.precio_confirmado === true && Number.isFinite(p.precio_desde)) : vendibles;
       estado.ocultos = vendibles.length - estado.productos.length;
+      estado.modelos = estado.productos.reduce((m, p) => m.set(p.modelo, [...(m.get(p.modelo) || []), p]), new Map());
       estado.porId = new Map(estado.productos.map((p) => [p.id, p]));
       pintarTicker(); pintarContadorAntojos();
       const inicial = rutaHash();

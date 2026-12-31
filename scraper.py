@@ -309,6 +309,13 @@ def guardar_imagen(url, web):
         img = img.convert("RGB")
         img.thumbnail((1000, 1000))
         img.save(destino, "JPEG", quality=82, optimize=True, progressive=True)
+    # Copia liviana para la grilla y las miniaturas de diseños (index.html la busca en img/m/).
+    liviana = os.path.join(os.path.dirname(DIR_IMG), "m", nombre)
+    if not os.path.exists(liviana):
+        os.makedirs(os.path.dirname(liviana), exist_ok=True)
+        mini = Image.open(destino).convert("RGB")
+        mini.thumbnail((560, 560))
+        mini.save(liviana, "JPEG", quality=76, optimize=True, progressive=True)
     return "img/g/" + nombre
 
 
