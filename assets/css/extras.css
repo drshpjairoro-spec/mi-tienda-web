@@ -1,0 +1,70 @@
+/* Vitrina 3D de gorras y escenario de perfumes: se carga solo con ellos */
+.escenario { --hoja-1: #12A874; --hoja-2: #0C8F62; --hoja-3: #0A7551; --hoja-4: #3FE0A8; --hoja-5: #086144; }
+.escenario > :not(.selva) { position: relative; z-index: 1; }
+/* ===== Vitrina 3D Visaje y Escarlata: bloques oscuros ===== */
+.visaje3d { position: relative; background: var(--uva); color: #fff; border-radius: var(--r); padding: clamp(28px, 4vw, 56px) clamp(18px, 4vw, 56px); overflow: hidden; }
+.esc-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 32px; }
+.esc-cab p { max-width: 40ch; font-size: 1rem; }
+.b3-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+@media (max-width: 760px) { .b3-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-left: calc(-1 * clamp(18px, 4vw, 56px)); margin-right: calc(-1 * clamp(18px, 4vw, 56px)); padding: 0 clamp(18px, 4vw, 56px); } .b3-chips::-webkit-scrollbar { display: none; } }
+.chip-b3 { flex: none; min-height: 48px; padding: 0 18px; border-radius: 999px; font-weight: 700; font-size: 0.9rem; background: var(--uva-2); color: #fff; }
+.chip-b3 span { opacity: 0.75; font-variant-numeric: tabular-nums; }
+.chip-b3[aria-pressed="true"], .chip-b3:hover { background: var(--azul); }
+.b3-lienzo { position: relative; height: clamp(360px, 46vw, 560px); margin-top: 16px; touch-action: pan-y; cursor: grab; user-select: none; }
+.b3-lienzo:active { cursor: grabbing; }
+.b3-lienzo:focus-visible { outline: 3px solid #fff; outline-offset: 4px; border-radius: var(--r); }
+#b3-canvas { display: block; width: 100%; height: 100%; }
+.b3-nav, .esc-nav { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 8px; }
+.b3-nav button, .esc-nav button { min-width: 56px; height: 56px; border-radius: 999px; display: inline-grid; place-items: center; padding: 0 16px; background: #fff; color: var(--uva); font-weight: 700; transition: transform 420ms var(--rebote); }
+.b3-nav button:hover, .esc-nav button:hover { transform: scale(1.1, 0.9); }
+.b3-nav output, .esc-nav output { min-width: 70px; text-align: center; font-variant-numeric: tabular-nums; font-weight: 700; }
+.b3-info { display: grid; gap: 12px; justify-items: center; text-align: center; margin-top: 18px; min-height: 150px; }
+.b3-info h3, .esc-info h3 { font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: clamp(1.6rem, 3.2vw, 2.8rem); letter-spacing: -0.02em; line-height: 0.95; text-wrap: balance; }
+.b3-info h3 { max-width: 24ch; }
+.b3-precio { font-family: var(--display); font-weight: 900; font-size: 1.8rem; line-height: 1; }
+.b3-acciones, .esc-acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.visaje3d .btn-primario, .escenario .btn-primario { background: #fff; color: var(--uva); }
+.visaje3d .btn-secundario:hover, .escenario .btn-secundario:hover { background: #fff; color: var(--uva); }
+
+/* ===== Escenario de perfumes (Escarlata) ===== */
+.escenario { --halo: 212 0 60; position: relative; background: #2A0516; color: #fff; border-radius: var(--r); padding: clamp(28px, 4vw, 56px) clamp(18px, 4vw, 56px); overflow: hidden; isolation: isolate; transition: background-color 800ms var(--ease); }
+.escenario[data-modo="mujer"] { background: #3D0820; }
+.escenario::before { content: ""; position: absolute; left: 50%; top: 50%; width: min(620px, 84vw); aspect-ratio: 1; border-radius: 50%; background: rgb(var(--halo) / 0.42); transform: translate(-50%, -50%); z-index: -1; transition: background-color 600ms var(--ease); pointer-events: none; }
+.pista-frascos { position: relative; height: clamp(300px, 46vw, 500px); margin-top: 24px; perspective: 1100px; touch-action: pan-y; cursor: grab; user-select: none; contain: layout paint; }
+.pista-frascos:active { cursor: grabbing; }
+.frasco { position: absolute; left: 50%; bottom: 8%; width: clamp(150px, 24vw, 280px); aspect-ratio: 3 / 4; margin-left: calc(clamp(150px, 24vw, 280px) / -2); transform-style: preserve-3d; will-change: transform, opacity; transition: transform 520ms var(--ease), opacity 420ms var(--ease); }
+.frasco button { width: 100%; height: 100%; display: grid; place-items: end center; }
+.frasco img { max-width: 100%; max-height: 100%; object-fit: contain; pointer-events: none; -webkit-user-drag: none; }
+/* Foto completa sobre tarjeta clara cuando el recorte no es seguro: nunca un frasco mordido. */
+.frasco img.marco-foto { width: 100%; height: 100%; padding: 6%; mix-blend-mode: multiply; }
+.frasco button:has(.marco-foto) { isolation: isolate; border-radius: var(--r); background: #fff; }
+.frasco .n { position: absolute; left: 0; right: 0; top: 100%; padding-top: 22px; text-align: center; font-family: var(--mono); font-size: 0.8rem; color: #FF9DB9; pointer-events: none; }
+.frasco[aria-selected="true"] .n { opacity: 0; }
+.frasco::after { content: ""; position: absolute; left: 16%; right: 16%; bottom: -3%; height: 5%; border-radius: 50%; background: rgb(0 0 0 / 0.45); z-index: -1; }
+.esc-info { display: grid; gap: 20px 48px; max-width: 980px; margin: 26px auto 0; padding-top: 22px; border-top: 2px solid var(--escarlata); min-height: 230px; align-content: start; }
+@media (min-width: 860px) { .esc-info { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); } }
+.esc-idx { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 18px; align-items: baseline; align-content: start; }
+.esc-num, .esc-datos dt { font-family: var(--mono); color: #FF9DB9; }
+.esc-info .precio { grid-column: 2; font-family: var(--display); font-weight: 900; font-size: 1.6rem; }
+.esc-datos { align-self: start; }
+.esc-datos div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 14px; padding: 9px 0; border-bottom: 1px solid rgb(255 157 185 / 0.3); }
+.esc-datos div:first-child { padding-top: 2px; }
+.esc-datos dt { font-size: 0.8rem; line-height: 1.9; }
+.esc-info .esc-acciones { grid-column: 1 / -1; justify-content: flex-start; }
+.esc-lado { display: grid; gap: 14px; justify-items: start; max-width: 40ch; }
+/* ===== Hombre | Mujer ===== */
+.genero-switch { display: inline-grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 5px; border-radius: 999px; box-shadow: inset 0 0 0 2px currentColor; }
+.genero-switch button { min-height: 48px; min-width: 116px; padding: 0 22px; border-radius: 999px; font-weight: 700; transition: background-color 300ms var(--ease), color 300ms var(--ease); }
+.genero-switch button[aria-pressed="true"] { background: var(--uva); color: #fff; }
+.escenario .genero-switch button[aria-pressed="true"] { background: #fff; color: var(--uva); }
+.selva { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 0; }
+.selva .cuelga, .selva .mata { position: absolute; transition: transform 1100ms var(--ease), opacity 700ms var(--ease); opacity: 0; }
+.selva .cuelga { top: -6px; transform: translate3d(0, -105%, 0); }
+.selva .mata { bottom: -8px; transform: translate3d(0, 105%, 0); }
+[data-selva="on"] > .selva .cuelga, [data-selva="on"] > .selva .mata { opacity: 1; transform: translate3d(0, 0, 0); }
+.selva svg { display: block; overflow: visible; }
+.selva .brisa { transform-box: fill-box; animation: brisa 7s ease-in-out infinite; will-change: transform; }
+.selva .cuelga .brisa { transform-origin: 50% 0; }
+.selva .mata .brisa { transform-origin: 50% 100%; }
+@keyframes brisa { 0%, 100% { transform: rotate(-2.2deg); } 50% { transform: rotate(2.6deg); } }
+@media (max-width: 700px) { .selva .s-oculta-movil { display: none; } }

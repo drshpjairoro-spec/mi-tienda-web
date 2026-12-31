@@ -1,0 +1,17 @@
+{
+ "nota": "Punto central (0 a 1, de izquierda a derecha) del recorte 4:5 de fotos horizontales donde el automático no acierta. Clave: nombre del archivo en img/g.",
+ "fotos": {
+  "ee9ad6c21ee702a7": 0.6,
+  "1abc80b343dc3429": 0.52,
+  "39f466663803e728": 0.55,
+  "94861d3a164cbf8d": 0.68,
+  "c6ba58b429a91bee": 0.66,
+  "dc804976c87a2a57": 0.7,
+  "d37d7cbb2b4a9c09": 0.72,
+  "c7c5bf682755823e": 0.36,
+  "215803d8c3363d1f": 0.33,
+  "adeeccedd248881e": 0.4,
+  "567a276eee4dc71f": 0.7,
+  "b12a2c8930f87c0e": 0.68
+ }
+}

@@ -3,55 +3,11 @@
   "generado": "2026-12-31",
   "total": 1089,
   "resumen": {
-    "Ropa & Tenis": {
-      "Fuera por decisión del dueño": 22,
-      "Jean con referencia que podría aludir a una marca (LE); se oculta por duda": 1,
-      "Jean con referencia que podría aludir a una marca (PP); se oculta por duda": 1,
-      "Logo, nombre o diseño de terceros en las fotos, o pendiente de revisión visual": 219,
-      "Marca registrada de terceros (Adidas)": 22,
-      "Marca registrada de terceros (Amiri)": 47,
-      "Marca registrada de terceros (Balenciaga)": 1,
-      "Marca registrada de terceros (Burberry)": 8,
-      "Marca registrada de terceros (Diesel)": 7,
-      "Marca registrada de terceros (Hugo Boss)": 221,
-      "Marca registrada de terceros (Lacoste)": 14,
-      "Marca registrada de terceros (Nike)": 91,
-      "Marca registrada de terceros (Off-White)": 15,
-      "Marca registrada de terceros (Psycho Bunny)": 84,
-      "Marca registrada de terceros (Tommy Hilfiger)": 29,
-      "Pantalones 25D654, 62343, 62360, pantalonetas 25D668, camisetas 25D657, sudaderas 26D014 y buzos 61219: fotos de campaña con modelo de origen no verificado; se ocultan por duda": 34
-    },
     "Deportivo Stay Fit": {
       "Fuera por decisión del dueño": 7,
       "Logo, nombre o diseño de terceros en las fotos, o pendiente de revisión visual": 3,
       "Marca registrada de terceros (Adidas)": 6,
       "Marca registrada de terceros (Nike)": 14
-    },
-    "Visaje (gorras)": {
-      "Nombre o logo de otra marca, personaje o artista; pendiente de revisión visual": 31,
-      "Escudo de club deportivo": 1,
-      "Escudo de club deportivo (Diablos)": 1,
-      "Escudo de la Federación Colombiana de Fútbol": 1,
-      "Escudos de clubes de fútbol colombianos": 16,
-      "Franjas y logo de Tommy Hilfiger": 3,
-      "Gorra importada con logos de terceros": 7,
-      "Logo de Armani Exchange": 1,
-      "Logo de Bass Pro Shops": 7,
-      "Logo de Columbia": 1,
-      "Logo de Dunlop": 1,
-      "Logo de equipo de la NBA": 1,
-      "Logo de La Martina": 2,
-      "Logo de marca de lujo": 1,
-      "Logo de marca de motos": 1,
-      "Logo de Tommy Hilfiger": 1,
-      "Logos de equipos de la MLB": 28,
-      "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)": 14,
-      "Marca registrada de terceros (Amiri)": 13,
-      "Marca registrada de terceros (Dsquared2)": 2,
-      "Marca registrada de terceros (Goorin Bros)": 10,
-      "Marca registrada de terceros (Hugo Boss)": 1,
-      "Marca registrada de terceros (KTM)": 1,
-      "Marca registrada de terceros (Nike)": 7
     },
     "Perfumes Escarlata": {
       "Perfume con nombre de una casa de terceros": 2,
@@ -90,6 +46,50 @@
       "Perfume de una casa de terceros (Victoria's Secret)": 1,
       "Perfume de una casa de terceros (Xerjoff)": 1,
       "Perfume de una casa de terceros (Yves Saint Laurent)": 1
+    },
+    "Ropa & Tenis": {
+      "Fuera por decisión del dueño": 22,
+      "Jean con referencia que podría aludir a una marca (LE); se oculta por duda": 1,
+      "Jean con referencia que podría aludir a una marca (PP); se oculta por duda": 1,
+      "Logo, nombre o diseño de terceros en las fotos, o pendiente de revisión visual": 219,
+      "Marca registrada de terceros (Adidas)": 22,
+      "Marca registrada de terceros (Amiri)": 47,
+      "Marca registrada de terceros (Balenciaga)": 1,
+      "Marca registrada de terceros (Burberry)": 8,
+      "Marca registrada de terceros (Diesel)": 7,
+      "Marca registrada de terceros (Hugo Boss)": 221,
+      "Marca registrada de terceros (Lacoste)": 14,
+      "Marca registrada de terceros (Nike)": 91,
+      "Marca registrada de terceros (Off-White)": 15,
+      "Marca registrada de terceros (Psycho Bunny)": 84,
+      "Marca registrada de terceros (Tommy Hilfiger)": 29,
+      "Pantalones 25D654, 62343, 62360, pantalonetas 25D668, camisetas 25D657, sudaderas 26D014 y buzos 61219: fotos de campaña con modelo de origen no verificado; se ocultan por duda": 34
+    },
+    "Visaje (gorras)": {
+      "Escudo de club deportivo": 1,
+      "Escudo de club deportivo (Diablos)": 1,
+      "Escudo de la Federación Colombiana de Fútbol": 1,
+      "Escudos de clubes de fútbol colombianos": 16,
+      "Franjas y logo de Tommy Hilfiger": 3,
+      "Gorra importada con logos de terceros": 7,
+      "Logo de Armani Exchange": 1,
+      "Logo de Bass Pro Shops": 7,
+      "Logo de Columbia": 1,
+      "Logo de Dunlop": 1,
+      "Logo de equipo de la NBA": 1,
+      "Logo de La Martina": 2,
+      "Logo de marca de lujo": 1,
+      "Logo de marca de motos": 1,
+      "Logo de Tommy Hilfiger": 1,
+      "Logos de equipos de la MLB": 28,
+      "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)": 14,
+      "Marca registrada de terceros (Amiri)": 13,
+      "Marca registrada de terceros (Dsquared2)": 2,
+      "Marca registrada de terceros (Goorin Bros)": 10,
+      "Marca registrada de terceros (Hugo Boss)": 1,
+      "Marca registrada de terceros (KTM)": 1,
+      "Marca registrada de terceros (Nike)": 7,
+      "Nombre o logo de otra marca, personaje o artista; pendiente de revisión visual": 31
     }
   },
   "productos": [
@@ -1056,7 +1056,7 @@
         "subcat": null,
         "grupo": "licra-und01",
         "color": "Negro",
-        "nombre": "Licra Larga Deportiva"
+        "nombre": "Licra larga deportiva"
       }
     },
     {
@@ -1099,7 +1099,7 @@
         "subcat": null,
         "grupo": "licra-und02",
         "color": "Negro",
-        "nombre": "Licra Deportiva"
+        "nombre": "Licra deportiva"
       }
     },
     {
@@ -1258,7 +1258,7 @@
         "subcat": null,
         "grupo": "licra-und01",
         "color": "Blanco",
-        "nombre": "Licra Larga Deportiva"
+        "nombre": "Licra larga deportiva"
       }
     },
     {
@@ -1305,7 +1305,7 @@
         "subcat": null,
         "grupo": "licra-und02",
         "color": "Blanco",
-        "nombre": "Licra Deportiva"
+        "nombre": "Licra deportiva"
       }
     },
     {
@@ -1358,7 +1358,7 @@
         "subcat": null,
         "grupo": "licra-und02",
         "color": "Gris",
-        "nombre": "Licra Deportiva"
+        "nombre": "Licra deportiva"
       }
     },
     {
@@ -1406,7 +1406,7 @@
         "subcat": "mujer",
         "grupo": "sudadera-msud01",
         "color": "Rosado",
-        "nombre": "Sudadera Deportiva"
+        "nombre": "Sudadera deportiva"
       }
     },
     {
@@ -1460,7 +1460,7 @@
         "subcat": "mujer",
         "grupo": "conjunto-mconj03",
         "color": "Verde oscuro",
-        "nombre": "Conjunto Deportivo Oscuro"
+        "nombre": "Conjunto deportivo oscuro"
       }
     },
     {
@@ -1508,7 +1508,7 @@
         "subcat": "mujer",
         "grupo": "conjunto-mconj03",
         "color": "Crema",
-        "nombre": "Conjunto Deportivo"
+        "nombre": "Conjunto deportivo"
       }
     },
     {
@@ -1562,7 +1562,7 @@
         "subcat": "mujer",
         "grupo": "conjunto-mconj03",
         "color": "Azul oscuro",
-        "nombre": "Conjunto Deportivo Oscuro"
+        "nombre": "Conjunto deportivo oscuro"
       }
     },
     {
@@ -1616,7 +1616,7 @@
         "subcat": "mujer",
         "grupo": "conjunto-mconj03",
         "color": "Gris",
-        "nombre": "Conjunto Deportivo"
+        "nombre": "Conjunto deportivo"
       }
     },
     {
@@ -1670,7 +1670,7 @@
         "subcat": "mujer",
         "grupo": "conjunto-mconj03",
         "color": "Negro",
-        "nombre": "Conjunto Deportivo"
+        "nombre": "Conjunto deportivo"
       }
     },
     {
@@ -6095,7 +6095,7 @@
         "subcat": null,
         "grupo": "camiseta-826001",
         "color": "Arena",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -6171,7 +6171,7 @@
         "subcat": null,
         "grupo": "camiseta-826001",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -6248,7 +6248,7 @@
         "subcat": null,
         "grupo": "camiseta-826001",
         "color": "Verde",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -6325,7 +6325,7 @@
         "subcat": null,
         "grupo": "camiseta-826001",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -6402,7 +6402,7 @@
         "subcat": null,
         "grupo": "camiseta-826001",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -6479,7 +6479,7 @@
         "subcat": null,
         "grupo": "camiseta-826001",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -6556,7 +6556,7 @@
         "subcat": null,
         "grupo": "camiseta-826001",
         "color": "Gris",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -6606,7 +6606,7 @@
         "subcat": null,
         "grupo": "camiseta-25d657-1",
         "color": "Verde oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -6668,7 +6668,7 @@
         "subcat": null,
         "grupo": "camiseta-25d657-1",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -6841,7 +6841,7 @@
         "subcat": null,
         "grupo": "camiseta-25d657-1",
         "color": "Gris oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -7130,7 +7130,7 @@
         "subcat": null,
         "grupo": "sneakers-hk1987",
         "color": "Café",
-        "nombre": "Sneakers LV Trainer"
+        "nombre": "Sneakers lv trainer"
       }
     },
     {
@@ -7308,7 +7308,7 @@
         "cat": "ropa",
         "subcat": "chaquetas",
         "grupo": "chaqueta-6232",
-        "color": "Khaki",
+        "color": "Caqui",
         "nombre": "Chaqueta"
       }
     },
@@ -8795,7 +8795,7 @@
         "subcat": null,
         "grupo": "camiseta-786763",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -9037,7 +9037,7 @@
         "cat": "ropa",
         "subcat": "chaquetas",
         "grupo": "chaqueta-9596",
-        "color": "Khaki",
+        "color": "Caqui",
         "nombre": "Chaqueta"
       }
     },
@@ -9841,7 +9841,7 @@
         "cat": "ropa",
         "subcat": "chaquetas",
         "grupo": "chaqueta-3136",
-        "color": "Khaki",
+        "color": "Caqui",
         "nombre": "Chaqueta"
       }
     },
@@ -13422,7 +13422,7 @@
         "subcat": null,
         "grupo": "camiseta-786764",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -14141,7 +14141,7 @@
         "cat": "ropa",
         "subcat": "polos",
         "grupo": "camiseta-918047",
-        "color": "Khaki",
+        "color": "Caqui",
         "nombre": "Polo"
       }
     },
@@ -14896,7 +14896,7 @@
         "subcat": null,
         "grupo": "zapatillas-3me10330761",
         "color": "Negro",
-        "nombre": "Zapatillas ON"
+        "nombre": "Zapatillas on"
       }
     },
     {
@@ -14952,7 +14952,7 @@
         "subcat": null,
         "grupo": "zapatillas-3me10331954",
         "color": "Beige",
-        "nombre": "Zapatillas ON"
+        "nombre": "Zapatillas on"
       }
     },
     {
@@ -15568,7 +15568,7 @@
         "subcat": null,
         "grupo": "zapatillas-3me10050106",
         "color": "Negro",
-        "nombre": "Zapatillas OR"
+        "nombre": "Zapatillas or"
       }
     },
     {
@@ -15618,7 +15618,7 @@
         "subcat": null,
         "grupo": "zapatillas-3me10152130",
         "color": "Negro",
-        "nombre": "Zapatillas OR"
+        "nombre": "Zapatillas or"
       }
     },
     {
@@ -15687,7 +15687,7 @@
         "subcat": null,
         "grupo": "sneakers-lv-stellar",
         "color": "Negro",
-        "nombre": "Sneakers LV Stellar Negro/Azul"
+        "nombre": "Sneakers lv stellar negro/azul"
       }
     },
     {
@@ -15749,7 +15749,7 @@
         "subcat": null,
         "grupo": "sneakers-lv-stellar",
         "color": "Azul",
-        "nombre": "Sneakers LV Stellar"
+        "nombre": "Sneakers lv stellar"
       }
     },
     {
@@ -15802,8 +15802,8 @@
         "cat": "zapatos",
         "subcat": null,
         "grupo": "sneakers-lv-stellar",
-        "color": "Apricot",
-        "nombre": "Sneakers LV STELLAR"
+        "color": "Durazno",
+        "nombre": "Sneakers lv stellar"
       }
     },
     {
@@ -15990,7 +15990,7 @@
         "subcat": null,
         "grupo": "camiseta-786888",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -16164,7 +16164,7 @@
         "subcat": null,
         "grupo": "camiseta-66786",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -16220,7 +16220,7 @@
         "subcat": null,
         "grupo": "camiseta-66786",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -16507,7 +16507,7 @@
         "subcat": null,
         "grupo": "camiseta-786896",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -16875,7 +16875,7 @@
         "subcat": null,
         "grupo": "camiseta-786855",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -16925,7 +16925,7 @@
         "subcat": null,
         "grupo": "camiseta-786855",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -16968,7 +16968,7 @@
         "subcat": null,
         "grupo": "camiseta-786855",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -17013,7 +17013,7 @@
         "subcat": null,
         "grupo": "camiseta-786894",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -17076,7 +17076,7 @@
         "subcat": null,
         "grupo": "camiseta-786894",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -17344,7 +17344,7 @@
         "subcat": null,
         "grupo": "camiseta-786876",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -17407,7 +17407,7 @@
         "subcat": null,
         "grupo": "camiseta-786876",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -17458,7 +17458,7 @@
         "subcat": null,
         "grupo": "camiseta-786876",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -17845,7 +17845,7 @@
         "subcat": null,
         "grupo": "camiseta-786758",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -17912,7 +17912,7 @@
         "subcat": null,
         "grupo": "camiseta-786908",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -17979,7 +17979,7 @@
         "subcat": null,
         "grupo": "camiseta-786908",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -18142,7 +18142,7 @@
         "subcat": null,
         "grupo": "camiseta-786757",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -18203,7 +18203,7 @@
         "subcat": null,
         "grupo": "camiseta-786757",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -18433,7 +18433,7 @@
         "subcat": null,
         "grupo": "camiseta-786903",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -18482,7 +18482,7 @@
         "subcat": null,
         "grupo": "camiseta-786903",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -18633,7 +18633,7 @@
         "cat": "ropa",
         "subcat": "bermudas",
         "grupo": "bermuda-1818027",
-        "color": "Naranjado",
+        "color": "Naranja",
         "nombre": "Bermuda"
       }
     },
@@ -18755,7 +18755,7 @@
         "subcat": null,
         "grupo": "camiseta-786624",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -18820,7 +18820,7 @@
         "subcat": null,
         "grupo": "camiseta-786624",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -18884,7 +18884,7 @@
         "subcat": null,
         "grupo": "camiseta-786624",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -20227,7 +20227,7 @@
         "subcat": null,
         "grupo": "camiseta-ads-colombia",
         "color": "Amarillo",
-        "nombre": "Camiseta ADS Colombia Para Niños"
+        "nombre": "Camiseta ads colombia para niños"
       }
     },
     {
@@ -20584,7 +20584,7 @@
         "subcat": null,
         "grupo": "zapatilla-am-ma-1-blanco-rojo",
         "color": "Blanco",
-        "nombre": "ZAPATILLA AM Ma-1 BLANCO-ROJO"
+        "nombre": "Zapatilla am ma-1 blanco-rojo"
       }
     },
     {
@@ -20627,7 +20627,7 @@
         "subcat": null,
         "grupo": "zapatillas-am",
         "color": "Blanco",
-        "nombre": "Zapatillas MA-1 y Turquesa"
+        "nombre": "Zapatillas ma-1 y turquesa"
       }
     },
     {
@@ -21003,7 +21003,7 @@
         "subcat": null,
         "grupo": "camiseta-66639",
         "color": "Té verde",
-        "nombre": "Camiseta Básica Té"
+        "nombre": "Camiseta básica té"
       }
     },
     {
@@ -21076,7 +21076,7 @@
         "subcat": null,
         "grupo": "camiseta-66639",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -21143,7 +21143,7 @@
         "subcat": null,
         "grupo": "camiseta-66639",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -22120,7 +22120,7 @@
         "subcat": null,
         "grupo": "zapatilla-am-ma-1-blanco-verde",
         "color": "Blanco",
-        "nombre": "ZAPATILLA AM Ma-1 BLANCO-VERDE"
+        "nombre": "Zapatilla am ma-1 blanco-verde"
       }
     },
     {
@@ -22412,7 +22412,7 @@
         "subcat": null,
         "grupo": "sneakers-am",
         "color": "Rojo",
-        "nombre": "Sneakers MA RUNNER"
+        "nombre": "Sneakers ma runner"
       }
     },
     {
@@ -22476,7 +22476,7 @@
         "subcat": null,
         "grupo": "sneakers-am",
         "color": "Azul",
-        "nombre": "Sneakers MA RUNNER"
+        "nombre": "Sneakers ma runner"
       }
     },
     {
@@ -23294,7 +23294,7 @@
         "cat": "ropa",
         "subcat": "polos",
         "grupo": "camiseta-185042",
-        "color": "Khaki",
+        "color": "Caqui",
         "nombre": "Polo"
       }
     },
@@ -23815,7 +23815,7 @@
         "subcat": null,
         "grupo": "camiseta-786499",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -23866,7 +23866,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-119",
         "color": "Negro",
-        "nombre": "Zapatillas HB ZP-119"
+        "nombre": "Zapatillas hb zp-119"
       }
     },
     {
@@ -24119,7 +24119,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-107",
         "color": "Gris",
-        "nombre": "Zapatillas HB ZP-107"
+        "nombre": "Zapatillas hb zp-107"
       }
     },
     {
@@ -24245,7 +24245,7 @@
         "subcat": null,
         "grupo": "camiseta-921070",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -24873,7 +24873,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-128",
         "color": "Blanco",
-        "nombre": "Zapatillas HB ZP-128"
+        "nombre": "Zapatillas hb zp-128"
       }
     },
     {
@@ -24936,7 +24936,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-111",
         "color": "Negro",
-        "nombre": "Zapatillas HB ZP-111"
+        "nombre": "Zapatillas hb zp-111"
       }
     },
     {
@@ -24999,7 +24999,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-108",
         "color": "Verde",
-        "nombre": "Zapatillas HB ZP-108"
+        "nombre": "Zapatillas hb zp-108"
       }
     },
     {
@@ -25050,7 +25050,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-110",
         "color": "Blanco",
-        "nombre": "Zapatillas HB ZP-110"
+        "nombre": "Zapatillas hb zp-110"
       }
     },
     {
@@ -25464,7 +25464,7 @@
         "cat": "ropa",
         "subcat": "camisetas-oversize",
         "grupo": "camiseta-788352",
-        "color": "Vino tinto",
+        "color": "Vinotinto",
         "nombre": "Camiseta oversize"
       }
     },
@@ -25634,7 +25634,7 @@
         "cat": null,
         "subcat": null,
         "grupo": "camiseta-786491",
-        "color": "Khaki",
+        "color": "Caqui",
         "nombre": "Camiseta"
       }
     },
@@ -25773,7 +25773,7 @@
         "subcat": null,
         "grupo": "camiseta-921032",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -26106,7 +26106,7 @@
         "subcat": null,
         "grupo": "camiseta-921031",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -26310,7 +26310,7 @@
         "subcat": null,
         "grupo": "camiseta-921080",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -26370,7 +26370,7 @@
         "subcat": null,
         "grupo": "camiseta-921080",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -26430,7 +26430,7 @@
         "subcat": null,
         "grupo": "camiseta-786499",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -26502,7 +26502,7 @@
         "subcat": null,
         "grupo": "camiseta-786499",
         "color": "Verde grisáceo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -26568,7 +26568,7 @@
         "subcat": null,
         "grupo": "camiseta-921066",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -26634,7 +26634,7 @@
         "subcat": null,
         "grupo": "camiseta-921066",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -26700,7 +26700,7 @@
         "subcat": null,
         "grupo": "camiseta-921066",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -26771,7 +26771,7 @@
         "subcat": null,
         "grupo": "camiseta-921066",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -26849,7 +26849,7 @@
         "subcat": null,
         "grupo": "camiseta-921065",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -26909,7 +26909,7 @@
         "subcat": null,
         "grupo": "camiseta-921065",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -26974,7 +26974,7 @@
         "subcat": null,
         "grupo": "camiseta-921065",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -27052,7 +27052,7 @@
         "subcat": null,
         "grupo": "camiseta-921065",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -27118,7 +27118,7 @@
         "subcat": null,
         "grupo": "camiseta-921034",
         "color": "Azul claro",
-        "nombre": "Camiseta Básica Claro"
+        "nombre": "Camiseta básica claro"
       }
     },
     {
@@ -27190,7 +27190,7 @@
         "subcat": null,
         "grupo": "camiseta-921034",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -27244,7 +27244,7 @@
         "subcat": null,
         "grupo": "camiseta-921034",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -27323,7 +27323,7 @@
         "subcat": null,
         "grupo": "camiseta-921034",
         "color": "Gris oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -27395,7 +27395,7 @@
         "subcat": null,
         "grupo": "camiseta-921034",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -27472,7 +27472,7 @@
         "subcat": null,
         "grupo": "camiseta-921034",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -27525,7 +27525,7 @@
         "subcat": null,
         "grupo": "camiseta-921034",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -28585,7 +28585,7 @@
         "cat": "ropa",
         "subcat": "camisetas-oversize",
         "grupo": "camiseta-788353",
-        "color": "Vino tinto",
+        "color": "Vinotinto",
         "nombre": "Camiseta oversize"
       }
     },
@@ -29661,7 +29661,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-129",
         "color": "Negro",
-        "nombre": "Zapatillas HB ZP-129"
+        "nombre": "Zapatillas hb zp-129"
       }
     },
     {
@@ -29742,7 +29742,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-127",
         "color": "Gris",
-        "nombre": "Zapatillas HB ZP-127"
+        "nombre": "Zapatillas hb zp-127"
       }
     },
     {
@@ -29817,7 +29817,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-126",
         "color": "Gris",
-        "nombre": "Zapatillas HB ZP-126"
+        "nombre": "Zapatillas hb zp-126"
       }
     },
     {
@@ -29898,7 +29898,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-125",
         "color": "Verde",
-        "nombre": "Zapatillas HB ZP-125"
+        "nombre": "Zapatillas hb zp-125"
       }
     },
     {
@@ -29961,7 +29961,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-123",
         "color": "Gris",
-        "nombre": "Zapatillas HB ZP-123"
+        "nombre": "Zapatillas hb zp-123"
       }
     },
     {
@@ -30042,7 +30042,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-121",
         "color": "Negro",
-        "nombre": "Zapatillas HB ZP-121"
+        "nombre": "Zapatillas hb zp-121"
       }
     },
     {
@@ -30105,7 +30105,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-118",
         "color": "Gris",
-        "nombre": "Zapatillas HB ZP-118"
+        "nombre": "Zapatillas hb zp-118"
       }
     },
     {
@@ -30186,7 +30186,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-115",
         "color": "Gris",
-        "nombre": "Zapatillas HB ZP-115"
+        "nombre": "Zapatillas hb zp-115"
       }
     },
     {
@@ -30273,7 +30273,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-114",
         "color": "Blanco",
-        "nombre": "Zapatillas HB ZP-114"
+        "nombre": "Zapatillas hb zp-114"
       }
     },
     {
@@ -30342,7 +30342,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-113",
         "color": "Negro",
-        "nombre": "Zapatillas HB ZP-113"
+        "nombre": "Zapatillas hb zp-113"
       }
     },
     {
@@ -30405,7 +30405,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-106",
         "color": "Negro",
-        "nombre": "Zapatillas HB ZP-106"
+        "nombre": "Zapatillas hb zp-106"
       }
     },
     {
@@ -30486,7 +30486,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-105",
         "color": "Blanco",
-        "nombre": "Zapatillas HB ZP-105"
+        "nombre": "Zapatillas hb zp-105"
       }
     },
     {
@@ -30549,7 +30549,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-122",
         "color": "Gris",
-        "nombre": "Zapatillas HB ZP-122"
+        "nombre": "Zapatillas hb zp-122"
       }
     },
     {
@@ -30629,8 +30629,8 @@
         "cat": "zapatos",
         "subcat": null,
         "grupo": "zapatillas-zp-117",
-        "color": "Khaki",
-        "nombre": "Zapatillas HB ZP-117"
+        "color": "Caqui",
+        "nombre": "Zapatillas hb zp-117"
       }
     },
     {
@@ -30693,7 +30693,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-116",
         "color": "Blanco",
-        "nombre": "Zapatillas HB ZP-116"
+        "nombre": "Zapatillas hb zp-116"
       }
     },
     {
@@ -30762,7 +30762,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-112",
         "color": "Gris",
-        "nombre": "Zapatillas HB ZP-112"
+        "nombre": "Zapatillas hb zp-112"
       }
     },
     {
@@ -30831,7 +30831,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-102",
         "color": "Blanco",
-        "nombre": "Zapatillas HB ZP-102"
+        "nombre": "Zapatillas hb zp-102"
       }
     },
     {
@@ -30900,7 +30900,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-101",
         "color": "Verde",
-        "nombre": "Zapatillas HB ZP-101"
+        "nombre": "Zapatillas hb zp-101"
       }
     },
     {
@@ -30975,7 +30975,7 @@
         "subcat": null,
         "grupo": "zapatillas-zp-100",
         "color": "Rojo",
-        "nombre": "Zapatillas HB ZP-100"
+        "nombre": "Zapatillas hb zp-100"
       }
     },
     {
@@ -31530,7 +31530,7 @@
         "subcat": null,
         "grupo": "camiseta-786866",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -31579,7 +31579,7 @@
         "cat": null,
         "subcat": null,
         "grupo": "camiseta-921076",
-        "color": "Apricot",
+        "color": "Durazno",
         "nombre": "Camiseta"
       }
     },
@@ -31674,7 +31674,7 @@
         "subcat": null,
         "grupo": "camiseta-921072",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -31810,7 +31810,7 @@
         "subcat": null,
         "grupo": "camiseta-786866",
         "color": "Negro",
-        "nombre": "Camiseta Basica"
+        "nombre": "Camiseta basica"
       }
     },
     {
@@ -32372,7 +32372,7 @@
         "subcat": null,
         "grupo": "camiseta-786866",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -32514,7 +32514,7 @@
         "subcat": null,
         "grupo": "camiseta-921040",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -32575,7 +32575,7 @@
         "subcat": null,
         "grupo": "camiseta-921040",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -32642,7 +32642,7 @@
         "subcat": null,
         "grupo": "camiseta-921040",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -32714,7 +32714,7 @@
         "subcat": null,
         "grupo": "camiseta-921040",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -32786,7 +32786,7 @@
         "subcat": null,
         "grupo": "camiseta-921040",
         "color": "Gris claro",
-        "nombre": "Camiseta Básica Claro"
+        "nombre": "Camiseta básica claro"
       }
     },
     {
@@ -32861,7 +32861,7 @@
         "subcat": null,
         "grupo": "camiseta-786866",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -32904,7 +32904,7 @@
         "subcat": null,
         "grupo": "camiseta-b66002",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -33492,7 +33492,7 @@
         "subcat": null,
         "grupo": "camiseta-786498",
         "color": "Azul",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -33536,7 +33536,7 @@
         "subcat": null,
         "grupo": "camiseta-786498",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -33969,7 +33969,7 @@
         "subcat": null,
         "grupo": "camiseta-b66002",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -34179,7 +34179,7 @@
         "subcat": null,
         "grupo": "camiseta-b66002",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -34618,7 +34618,7 @@
         "cat": "ropa",
         "subcat": "polos",
         "grupo": "camiseta-918022",
-        "color": "Khaki",
+        "color": "Caqui",
         "nombre": "Polo"
       }
     },
@@ -34680,7 +34680,7 @@
         "subcat": null,
         "grupo": "camiseta-36023",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -34753,7 +34753,7 @@
         "subcat": null,
         "grupo": "camiseta-36023",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -34820,7 +34820,7 @@
         "subcat": null,
         "grupo": "camiseta-36023",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35134,7 +35134,7 @@
         "cat": "ropa",
         "subcat": "camisetas-estampadas",
         "grupo": "camiseta-786656",
-        "color": "Naranjado",
+        "color": "Naranja",
         "nombre": "Camiseta estampada"
       }
     },
@@ -35394,7 +35394,7 @@
         "subcat": null,
         "grupo": "camiseta-66044",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -35456,7 +35456,7 @@
         "subcat": null,
         "grupo": "camiseta-66044",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35524,7 +35524,7 @@
         "subcat": null,
         "grupo": "camiseta-66044",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35574,7 +35574,7 @@
         "subcat": null,
         "grupo": "camiseta-66044",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35616,7 +35616,7 @@
         "subcat": null,
         "grupo": "camiseta-921036",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35660,7 +35660,7 @@
         "subcat": null,
         "grupo": "camiseta-921052",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35716,7 +35716,7 @@
         "subcat": null,
         "grupo": "camiseta-921052",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35784,7 +35784,7 @@
         "subcat": null,
         "grupo": "camiseta-921052",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -35846,7 +35846,7 @@
         "subcat": null,
         "grupo": "camiseta-921054",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35890,7 +35890,7 @@
         "subcat": null,
         "grupo": "camiseta-921054",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -35950,7 +35950,7 @@
         "subcat": null,
         "grupo": "camiseta-921008",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36004,7 +36004,7 @@
         "subcat": null,
         "grupo": "camiseta-921008",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36076,7 +36076,7 @@
         "subcat": null,
         "grupo": "camiseta-786654",
         "color": "Azul claro",
-        "nombre": "Camiseta Básica Claro"
+        "nombre": "Camiseta básica claro"
       }
     },
     {
@@ -36148,7 +36148,7 @@
         "subcat": null,
         "grupo": "camiseta-786654",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36220,7 +36220,7 @@
         "subcat": null,
         "grupo": "camiseta-786654",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36292,7 +36292,7 @@
         "subcat": null,
         "grupo": "camiseta-786654",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -36358,7 +36358,7 @@
         "subcat": null,
         "grupo": "camiseta-786654",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36420,7 +36420,7 @@
         "subcat": null,
         "grupo": "camiseta-66045",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36475,7 +36475,7 @@
         "subcat": null,
         "grupo": "camiseta-66045",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36531,7 +36531,7 @@
         "subcat": null,
         "grupo": "camiseta-66045",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36573,7 +36573,7 @@
         "subcat": null,
         "grupo": "camiseta-66043",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36615,7 +36615,7 @@
         "subcat": null,
         "grupo": "camiseta-66043",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -36663,7 +36663,7 @@
         "subcat": null,
         "grupo": "camiseta-66043",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36704,8 +36704,8 @@
         "cat": null,
         "subcat": null,
         "grupo": "camiseta-268080",
-        "color": "Lemon",
-        "nombre": "Camiseta Básica"
+        "color": "Limón",
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36749,7 +36749,7 @@
         "subcat": null,
         "grupo": "camiseta-786648",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36795,7 +36795,7 @@
         "subcat": null,
         "grupo": "camiseta-786648",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36841,7 +36841,7 @@
         "subcat": null,
         "grupo": "camiseta-786648",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -36885,7 +36885,7 @@
         "subcat": null,
         "grupo": "camiseta-786648",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -36950,7 +36950,7 @@
         "subcat": null,
         "grupo": "camiseta-268080",
         "color": "Verde",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37000,7 +37000,7 @@
         "subcat": null,
         "grupo": "camiseta-786887",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37049,7 +37049,7 @@
         "subcat": null,
         "grupo": "camiseta-b66048",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -37124,7 +37124,7 @@
         "subcat": null,
         "grupo": "camiseta-36023",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37190,7 +37190,7 @@
         "subcat": null,
         "grupo": "camiseta-b66002",
         "color": "Vinotinto",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37264,7 +37264,7 @@
         "subcat": null,
         "grupo": "camiseta-b66002",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37317,7 +37317,7 @@
         "subcat": null,
         "grupo": "camiseta-268080",
         "color": "Arena",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37377,7 +37377,7 @@
         "subcat": null,
         "grupo": "camiseta-268080",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37457,7 +37457,7 @@
         "subcat": null,
         "grupo": "camiseta-b66002",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37517,7 +37517,7 @@
         "subcat": null,
         "grupo": "camiseta-268080",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37589,7 +37589,7 @@
         "subcat": null,
         "grupo": "camiseta-268080",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37651,7 +37651,7 @@
         "subcat": null,
         "grupo": "camiseta-268080",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -37713,7 +37713,7 @@
         "subcat": null,
         "grupo": "camiseta-268080",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -37761,7 +37761,7 @@
         "subcat": null,
         "grupo": "camiseta-268080",
         "color": "Gris oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -38230,7 +38230,7 @@
         "subcat": null,
         "grupo": "camiseta-36090",
         "color": "Verde claro",
-        "nombre": "Camiseta Básica Claro"
+        "nombre": "Camiseta básica claro"
       }
     },
     {
@@ -38289,7 +38289,7 @@
         "subcat": null,
         "grupo": "camiseta-36090",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -38355,7 +38355,7 @@
         "subcat": null,
         "grupo": "camiseta-36090",
         "color": "Gris oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -38397,7 +38397,7 @@
         "subcat": null,
         "grupo": "camiseta-36090",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -38457,7 +38457,7 @@
         "subcat": null,
         "grupo": "camiseta-36090",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -38505,7 +38505,7 @@
         "subcat": null,
         "grupo": "camiseta-36090",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -38548,7 +38548,7 @@
         "cat": "ropa",
         "subcat": "chaquetas",
         "grupo": "chaqueta-1818",
-        "color": "Blanco/negro",
+        "color": "Blanco y negro",
         "nombre": "Chaqueta"
       }
     },
@@ -38745,7 +38745,7 @@
         "cat": "ropa",
         "subcat": "chaquetas",
         "grupo": "chaqueta-2077",
-        "color": "Negro/gris",
+        "color": "Negro y gris",
         "nombre": "Chaqueta"
       }
     },
@@ -38881,7 +38881,7 @@
         "cat": "ropa",
         "subcat": "chaquetas",
         "grupo": "chaqueta-2077",
-        "color": "Black dark green",
+        "color": "Negro y verde oscuro",
         "nombre": "Chaqueta"
       }
     },
@@ -39236,7 +39236,7 @@
         "cat": "deportivo",
         "subcat": "pantalonetas",
         "grupo": "pantaloneta-pan08-v2",
-        "color": "Kakhi",
+        "color": "Caqui",
         "nombre": "Pantaloneta deportiva"
       }
     },
@@ -39411,7 +39411,7 @@
         "subcat": null,
         "grupo": "camiseta-786494",
         "color": "Verde grisáceo",
-        "nombre": "Camiseta Grisáceo"
+        "nombre": "Camiseta grisáceo"
       }
     },
     {
@@ -41293,7 +41293,7 @@
         "cat": "deportivo",
         "subcat": "pantalonetas",
         "grupo": "pantaloneta-pan07",
-        "color": "Grey blue",
+        "color": "Gris azulado",
         "nombre": "Pantaloneta deportiva"
       }
     },
@@ -41876,7 +41876,7 @@
         "subcat": null,
         "grupo": "zapatillas-hv8150-103",
         "color": "Blanco",
-        "nombre": "Zapatillas NK"
+        "nombre": "Zapatillas nk"
       }
     },
     {
@@ -41933,7 +41933,7 @@
         "subcat": null,
         "grupo": "zapatillas-hm6803-005",
         "color": "Negro",
-        "nombre": "Zapatillas NK"
+        "nombre": "Zapatillas nk"
       }
     },
     {
@@ -42006,8 +42006,8 @@
         "cat": "zapatos",
         "subcat": null,
         "grupo": "zapatillas-hv8150-100",
-        "color": "Blanco/rojo",
-        "nombre": "Zapatillas NK Blanco/Rojo"
+        "color": "Blanco y rojo",
+        "nombre": "Zapatillas nk blanco/rojo"
       }
     },
     {
@@ -42073,8 +42073,8 @@
         "cat": "zapatos",
         "subcat": null,
         "grupo": "zapatillas-hm6803-100",
-        "color": "Blanco/verde",
-        "nombre": "Zapatillas NK Blanco/Verde"
+        "color": "Blanco y verde",
+        "nombre": "Zapatillas nk blanco/verde"
       }
     },
     {
@@ -42115,7 +42115,7 @@
         "cat": "deportivo",
         "subcat": "pantalonetas",
         "grupo": "pantaloneta-10v1l-1",
-        "color": "Apricot",
+        "color": "Durazno",
         "nombre": "Pantaloneta deportiva"
       }
     },
@@ -42532,7 +42532,7 @@
         "subcat": "mujer",
         "grupo": "short-mpan01",
         "color": "Gris",
-        "nombre": "Short Deportivo"
+        "nombre": "Short deportivo"
       }
     },
     {
@@ -42592,8 +42592,8 @@
         "cat": "zapatos",
         "subcat": null,
         "grupo": "zapatillas-im6011-060",
-        "color": "Negro/verde",
-        "nombre": "Zapatillas NK Negro-Verde"
+        "color": "Negro y verde",
+        "nombre": "Zapatillas nk negro-verde"
       }
     },
     {
@@ -42650,7 +42650,7 @@
         "subcat": null,
         "grupo": "zapatillas-hv8150-101",
         "color": "Blanco",
-        "nombre": "Zapatillas NK"
+        "nombre": "Zapatillas nk"
       }
     },
     {
@@ -42846,8 +42846,8 @@
         "cat": "zapatos",
         "subcat": null,
         "grupo": "zapatillas-fb1309-001",
-        "color": "Negro/gris",
-        "nombre": "Zapatillas NK Running Negro-Gris"
+        "color": "Negro y gris",
+        "nombre": "Zapatillas nk running negro-gris"
       }
     },
     {
@@ -42924,7 +42924,7 @@
         "subcat": null,
         "grupo": "zapatillas-fd6033-104",
         "color": "Blanco",
-        "nombre": "Zapatillas NK Running"
+        "nombre": "Zapatillas nk running"
       }
     },
     {
@@ -42988,7 +42988,7 @@
         "subcat": null,
         "grupo": "zapatillas-fd6033-402",
         "color": "Azul oscuro",
-        "nombre": "Zapatillas NK Running"
+        "nombre": "Zapatillas nk running"
       }
     },
     {
@@ -43040,7 +43040,7 @@
         "subcat": null,
         "grupo": "zapatillas-dv3864-101",
         "color": "Blanco",
-        "nombre": "Zapatillas NK Running"
+        "nombre": "Zapatillas nk running"
       }
     },
     {
@@ -43097,7 +43097,7 @@
         "subcat": null,
         "grupo": "camiseta-921059",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -43141,7 +43141,7 @@
         "subcat": null,
         "grupo": "camiseta-921059",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -43911,7 +43911,7 @@
         "cat": "ropa",
         "subcat": "camisetas-oversize",
         "grupo": "camiseta-528001x1",
-        "color": "Negro/negro",
+        "color": "Negro",
         "nombre": "Camiseta oversize"
       }
     },
@@ -43965,7 +43965,7 @@
         "cat": "ropa",
         "subcat": "camisetas-oversize",
         "grupo": "camiseta-528001x1",
-        "color": "Negro/blanco",
+        "color": "Negro y blanco",
         "nombre": "Camiseta oversize"
       }
     },
@@ -44019,7 +44019,7 @@
         "cat": "ropa",
         "subcat": "camisetas-oversize",
         "grupo": "camiseta-528001x1",
-        "color": "Negro/azul",
+        "color": "Negro y azul",
         "nombre": "Camiseta oversize"
       }
     },
@@ -44573,7 +44573,7 @@
         "subcat": null,
         "grupo": "camiseta-661094",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -44761,7 +44761,7 @@
         "subcat": null,
         "grupo": "camiseta-661088",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Oscuro"
+        "nombre": "Camiseta oscuro"
       }
     },
     {
@@ -45000,7 +45000,7 @@
         "subcat": null,
         "grupo": "camiseta-661086",
         "color": "Azul claro",
-        "nombre": "Camiseta Claro"
+        "nombre": "Camiseta claro"
       }
     },
     {
@@ -45177,7 +45177,7 @@
         "subcat": null,
         "grupo": "camiseta-661092",
         "color": "Azul claro",
-        "nombre": "Camiseta Claro"
+        "nombre": "Camiseta claro"
       }
     },
     {
@@ -45285,8 +45285,8 @@
         "cat": null,
         "subcat": null,
         "grupo": "camiseta-661087",
-        "color": "Rosado/naranja",
-        "nombre": "Camiseta Rosado/Naranja"
+        "color": "Rosado y naranja",
+        "nombre": "Camiseta rosado/naranja"
       }
     },
     {
@@ -45456,7 +45456,7 @@
         "cat": null,
         "subcat": null,
         "grupo": "camiseta-661087",
-        "color": "Apricot",
+        "color": "Durazno",
         "nombre": "Camiseta"
       }
     },
@@ -46789,7 +46789,7 @@
         "subcat": null,
         "grupo": "camiseta-66632",
         "color": "Azul claro",
-        "nombre": "Camiseta Básica Claro"
+        "nombre": "Camiseta básica claro"
       }
     },
     {
@@ -46868,7 +46868,7 @@
         "subcat": null,
         "grupo": "camiseta-66632",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -46936,7 +46936,7 @@
         "subcat": null,
         "grupo": "camiseta-66632",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47015,7 +47015,7 @@
         "subcat": null,
         "grupo": "camiseta-66632",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47094,7 +47094,7 @@
         "subcat": null,
         "grupo": "camiseta-66632",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -47173,7 +47173,7 @@
         "subcat": null,
         "grupo": "camiseta-66632",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47238,7 +47238,7 @@
         "subcat": null,
         "grupo": "camiseta-pb-8088",
         "color": "Negro",
-        "nombre": "Camiseta PB- Básica"
+        "nombre": "Camiseta pb- básica"
       }
     },
     {
@@ -47304,7 +47304,7 @@
         "subcat": null,
         "grupo": "camiseta-pb-8088",
         "color": "Crema",
-        "nombre": "Camiseta PB- Básica"
+        "nombre": "Camiseta pb- básica"
       }
     },
     {
@@ -47382,7 +47382,7 @@
         "subcat": null,
         "grupo": "camiseta-pb-8088",
         "color": "Blanco",
-        "nombre": "Camiseta PB- Básica"
+        "nombre": "Camiseta pb- básica"
       }
     },
     {
@@ -47454,7 +47454,7 @@
         "subcat": null,
         "grupo": "camiseta-66677",
         "color": "Menta",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47520,7 +47520,7 @@
         "subcat": null,
         "grupo": "camiseta-66677",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47592,7 +47592,7 @@
         "subcat": null,
         "grupo": "camiseta-66677",
         "color": "Gris",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47658,7 +47658,7 @@
         "subcat": null,
         "grupo": "camiseta-66677",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47730,7 +47730,7 @@
         "subcat": null,
         "grupo": "camiseta-66677",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47796,7 +47796,7 @@
         "subcat": null,
         "grupo": "camiseta-66677",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47857,7 +47857,7 @@
         "subcat": null,
         "grupo": "camiseta-66676",
         "color": "Crema",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47907,7 +47907,7 @@
         "subcat": null,
         "grupo": "camiseta-661111",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -47968,7 +47968,7 @@
         "subcat": null,
         "grupo": "camiseta-66676",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -48016,7 +48016,7 @@
         "subcat": null,
         "grupo": "camiseta-66676",
         "color": "Azul",
-        "nombre": "Camiseta Básica Claro"
+        "nombre": "Camiseta básica claro"
       }
     },
     {
@@ -48060,7 +48060,7 @@
         "subcat": null,
         "grupo": "camiseta-661111",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -48130,7 +48130,7 @@
         "subcat": null,
         "grupo": "camiseta-66433",
         "color": "Rojo",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -48190,7 +48190,7 @@
         "subcat": null,
         "grupo": "camiseta-66677",
         "color": "Azul claro",
-        "nombre": "Camiseta Básica Claro"
+        "nombre": "Camiseta básica claro"
       }
     },
     {
@@ -48256,7 +48256,7 @@
         "subcat": null,
         "grupo": "camiseta-66677",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -48316,7 +48316,7 @@
         "subcat": null,
         "grupo": "camiseta-66676",
         "color": "Gris oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -48359,7 +48359,7 @@
         "subcat": null,
         "grupo": "camiseta-66676",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -48426,7 +48426,7 @@
         "subcat": null,
         "grupo": "camiseta-66676",
         "color": "Verde claro",
-        "nombre": "Camiseta Básica Claro"
+        "nombre": "Camiseta básica claro"
       }
     },
     {
@@ -48517,7 +48517,7 @@
         "cat": "ropa",
         "subcat": "polos",
         "grupo": "camiseta-185017",
-        "color": "Naranjado",
+        "color": "Naranja",
         "nombre": "Polo"
       }
     },
@@ -48781,7 +48781,7 @@
         "subcat": null,
         "grupo": "camiseta-66430",
         "color": "Azul oscuro",
-        "nombre": "Camiseta Básica Oscuro"
+        "nombre": "Camiseta básica oscuro"
       }
     },
     {
@@ -48848,7 +48848,7 @@
         "subcat": null,
         "grupo": "camiseta-66430",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -48919,7 +48919,7 @@
         "subcat": null,
         "grupo": "camiseta-66433",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -48985,7 +48985,7 @@
         "subcat": null,
         "grupo": "camiseta-66433",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -49056,8 +49056,8 @@
         "cat": null,
         "subcat": null,
         "grupo": "camiseta-66433",
-        "color": "Apricot",
-        "nombre": "Camiseta Básica"
+        "color": "Durazno",
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -49129,7 +49129,7 @@
         "subcat": null,
         "grupo": "camiseta-66433",
         "color": "Verde",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -49178,7 +49178,7 @@
         "subcat": null,
         "grupo": "camiseta-pb-8088",
         "color": "Rojo",
-        "nombre": "Camiseta PB- Básica"
+        "nombre": "Camiseta pb- básica"
       }
     },
     {
@@ -49227,7 +49227,7 @@
         "subcat": null,
         "grupo": "camiseta-66676",
         "color": "Negro",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -49276,7 +49276,7 @@
         "subcat": null,
         "grupo": "camiseta-66676",
         "color": "Blanco",
-        "nombre": "Camiseta Básica"
+        "nombre": "Camiseta básica"
       }
     },
     {
@@ -49529,7 +49529,7 @@
         "cat": "accesorios",
         "subcat": "correas",
         "grupo": "correa-h3222",
-        "color": "Negro/café",
+        "color": "Negro y café",
         "nombre": "Correa"
       }
     },
@@ -49641,7 +49641,7 @@
         "cat": "ropa",
         "subcat": "camisetas-oversize",
         "grupo": "camiseta-788404",
-        "color": "Negro/blanco",
+        "color": "Negro y blanco",
         "nombre": "Camiseta oversize"
       }
     },
@@ -49711,7 +49711,7 @@
         "cat": "ropa",
         "subcat": "camisetas-oversize",
         "grupo": "camiseta-788404",
-        "color": "Beige/verde oscuro",
+        "color": "Beige y verde oscuro",
         "nombre": "Camiseta oversize"
       }
     },
@@ -50643,7 +50643,7 @@
         "cat": "ropa",
         "subcat": "polos",
         "grupo": "camiseta-778132",
-        "color": "Crema/khaki",
+        "color": "Crema y caqui",
         "nombre": "Polo"
       }
     },
@@ -50786,7 +50786,7 @@
         "cat": "accesorios",
         "subcat": "correas",
         "grupo": "correa-z-117",
-        "color": "Negro/café",
+        "color": "Negro y café",
         "nombre": "Correa"
       }
     },
@@ -50830,7 +50830,7 @@
         "cat": "ropa",
         "subcat": "polos",
         "grupo": "camiseta-185043",
-        "color": "Khaki",
+        "color": "Caqui",
         "nombre": "Polo"
       }
     },
@@ -51287,7 +51287,7 @@
         "cat": "ropa",
         "subcat": "pantalones",
         "grupo": "pantalon-25d654-2",
-        "color": "Olive green",
+        "color": "Verde oliva",
         "nombre": "Pantalón chino"
       }
     },
@@ -51348,7 +51348,7 @@
         "cat": "ropa",
         "subcat": "pantalones",
         "grupo": "pantalon-25d654-2",
-        "color": "Apricot",
+        "color": "Durazno",
         "nombre": "Pantalón chino"
       }
     },
@@ -51543,7 +51543,7 @@
         "cat": "ropa",
         "subcat": "pantalones",
         "grupo": "pantalon-25d654-1",
-        "color": "Azul/gris",
+        "color": "Azul y gris",
         "nombre": "Pantalón con prenses"
       }
     },
@@ -51768,7 +51768,7 @@
         "cat": "ropa",
         "subcat": "bermudas",
         "grupo": "pantaloneta-25d668",
-        "color": "Apricot",
+        "color": "Durazno",
         "nombre": "Pantaloneta con broches"
       }
     },
@@ -52638,7 +52638,7 @@
         "cat": "ropa",
         "subcat": "pantalones",
         "grupo": "sudadera-26d014",
-        "color": "Apricot",
+        "color": "Durazno",
         "nombre": "Sudadera recta"
       }
     },
@@ -54217,7 +54217,7 @@
         "subcat": null,
         "grupo": "esc-7192",
         "color": null,
-        "nombre": "BASSP-JHDEERE · Ref. 113"
+        "nombre": "Bassp-jhdeere · Ref. 113"
       }
     },
     {
@@ -54258,7 +54258,7 @@
         "subcat": null,
         "grupo": "esc-7201",
         "color": null,
-        "nombre": "BASSP-JHDEERE · Ref. 113"
+        "nombre": "Bassp-jhdeere · Ref. 113"
       }
     },
     {
@@ -54299,7 +54299,7 @@
         "subcat": null,
         "grupo": "esc-7202",
         "color": null,
-        "nombre": "BASSP-JHDEERE · Ref. 113"
+        "nombre": "Bassp-jhdeere · Ref. 113"
       }
     },
     {
@@ -54422,7 +54422,7 @@
         "subcat": null,
         "grupo": "esc-7375",
         "color": null,
-        "nombre": "BASSP-JHDEERE · Ref. 113"
+        "nombre": "Bassp-jhdeere · Ref. 113"
       }
     },
     {
@@ -54463,7 +54463,7 @@
         "subcat": null,
         "grupo": "esc-7376",
         "color": null,
-        "nombre": "BASSP-JHDEERE · Ref. 113"
+        "nombre": "Bassp-jhdeere · Ref. 113"
       }
     },
     {
@@ -54504,7 +54504,7 @@
         "subcat": "tendencia",
         "grupo": "esc-7374",
         "color": null,
-        "nombre": "COLUMBIA · Ref. 198"
+        "nombre": "Columbia · Ref. 198"
       }
     },
     {
@@ -55980,7 +55980,7 @@
         "subcat": null,
         "grupo": "esc-5076",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56021,7 +56021,7 @@
         "subcat": null,
         "grupo": "esc-5841",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56062,7 +56062,7 @@
         "subcat": null,
         "grupo": "esc-6437",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56103,7 +56103,7 @@
         "subcat": null,
         "grupo": "esc-6440",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56144,7 +56144,7 @@
         "subcat": null,
         "grupo": "esc-6441",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56185,7 +56185,7 @@
         "subcat": null,
         "grupo": "esc-6442",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56226,7 +56226,7 @@
         "subcat": null,
         "grupo": "esc-6550",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56267,7 +56267,7 @@
         "subcat": null,
         "grupo": "esc-6551",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56308,7 +56308,7 @@
         "subcat": null,
         "grupo": "esc-6552",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56349,7 +56349,7 @@
         "subcat": null,
         "grupo": "esc-6911",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56390,7 +56390,7 @@
         "subcat": null,
         "grupo": "esc-6912",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56431,7 +56431,7 @@
         "subcat": null,
         "grupo": "esc-6913",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56472,7 +56472,7 @@
         "subcat": null,
         "grupo": "esc-6914",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -56513,7 +56513,7 @@
         "subcat": null,
         "grupo": "esc-6918",
         "color": null,
-        "nombre": "MOTOS LLAVEROS · Ref. 155"
+        "nombre": "Motos Llaveros · Ref. 155"
       }
     },
     {
@@ -57744,7 +57744,7 @@
         "subcat": "tendencia",
         "grupo": "esc-6745",
         "color": null,
-        "nombre": "JORDAN · Ref. 163"
+        "nombre": "Jordan · Ref. 163"
       }
     },
     {
@@ -57785,7 +57785,7 @@
         "subcat": "tendencia",
         "grupo": "esc-6750",
         "color": null,
-        "nombre": "JORDAN · Ref. 163"
+        "nombre": "Jordan · Ref. 163"
       }
     },
     {
@@ -57826,7 +57826,7 @@
         "subcat": "tendencia",
         "grupo": "esc-7270",
         "color": null,
-        "nombre": "JORDAN · Ref. 163"
+        "nombre": "Jordan · Ref. 163"
       }
     },
     {
@@ -57867,7 +57867,7 @@
         "subcat": "tendencia",
         "grupo": "esc-7272",
         "color": null,
-        "nombre": "JORDAN · Ref. 163"
+        "nombre": "Jordan · Ref. 163"
       }
     },
     {
@@ -57908,7 +57908,7 @@
         "subcat": "tendencia",
         "grupo": "esc-7273",
         "color": null,
-        "nombre": "JORDAN · Ref. 163"
+        "nombre": "Jordan · Ref. 163"
       }
     },
     {
@@ -57949,7 +57949,7 @@
         "subcat": null,
         "grupo": "esc-6991",
         "color": null,
-        "nombre": "JORDAN REMIX · Ref. 191"
+        "nombre": "Jordan Remix · Ref. 191"
       }
     },
     {

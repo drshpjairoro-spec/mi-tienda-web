@@ -17,6 +17,8 @@ import urllib.request
 from datetime import datetime, timezone
 from urllib.parse import quote
 
+import encuadre
+
 RAIZ = os.path.dirname(os.path.abspath(__file__))
 DIR_IMG = os.path.join(RAIZ, "img", "g")
 MIN_POR_PROVEEDOR = 50  # menos productos = algo falló; no se sobrescribe el catálogo
@@ -320,14 +322,17 @@ def guardar_imagen(url, web):
         img = img.convert("RGB")
         img.thumbnail((1000, 1000))
         img.save(destino, "JPEG", quality=82, optimize=True, progressive=True)
-    # Copia liviana para la grilla y las miniaturas de diseños (index.html la busca en img/m/).
-    liviana = os.path.join(os.path.dirname(DIR_IMG), "m", nombre)
-    if not os.path.exists(liviana):
-        os.makedirs(os.path.dirname(liviana), exist_ok=True)
-        mini = Image.open(destino).convert("RGB")
-        mini.thumbnail((560, 560))
-        mini.save(liviana, "JPEG", quality=76, optimize=True, progressive=True)
+    copia_liviana(destino)
     return "img/g/" + nombre
+
+
+def copia_liviana(origen):
+    """Foto de tarjeta en 4:5 (ver encuadre.py)."""
+    destino = os.path.join(os.path.dirname(DIR_IMG), "m", os.path.basename(origen)[:-4] + ".webp")
+    if os.path.exists(destino):
+        return
+    os.makedirs(os.path.dirname(destino), exist_ok=True)
+    encuadre.crear(origen, destino)
 
 
 def terminos_ocultos():

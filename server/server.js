@@ -38,7 +38,7 @@ const CFG = {
   confiarProxy: process.env.TRUST_PROXY === "1",
   promoEnvioGratis: process.env.PROMO_ENVIO_GRATIS === "1",
   envioBase: 16000,
-  envioGratisDesde: 200000, // envío gratis en compras superiores a este valor
+  envioGratisDesde: 200000, // envío gratis en compras desde este valor
 };
 if (!/^scrypt\$/.test(CFG.hashAdmin)) {
   console.error("Falta ADMIN_PASSWORD_HASH. Genéralo con: node server/crear-hash.js");
@@ -87,6 +87,7 @@ function limitador(maximo, ventanaMs) {
     return ++r.n <= maximo;
   };
 }
+const limTienda = limitador(3000, 60_000);         // archivos de la tienda en modo local: una página pide decenas de fotos
 const limGlobal = limitador(240, 60_000);          // toda petición, por IP: frena floods
 const limPedidos = limitador(30, 60 * 60_000);     // holgado: muchos celulares comparten IP (CGNAT)
 const limPedidosRafaga = limitador(Number(process.env.PEDIDOS_POR_MINUTO) || 10, 60_000); // ráfagas por IP
@@ -119,7 +120,8 @@ const esHttps = (req) => req.socket.encrypted || (CFG.confiarProxy && String(req
 
 // Cabeceras en toda respuesta (las rutas HTML reemplazan la CSP por la suya).
 const CSP_API = "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'";
-const CSP_TIENDA = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co; frame-ancestors 'none'";
+// La misma política va en la etiqueta <meta> de index.html (Pages no manda cabeceras). La huella sha256 es la de su único script en línea.
+const CSP_TIENDA = "default-src 'self'; script-src 'self' 'sha256-B7Ewp+nSyxCimtr9hMl/+xz17VybbkeRp1XZKcyfDxE=' https://checkout.wompi.co https://connect.facebook.net https://analytics.tiktok.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; connect-src 'self' https: http://localhost:8787 http://127.0.0.1:8787; frame-src https://checkout.wompi.co; object-src 'none'; base-uri 'none'; form-action 'self' https://checkout.wompi.co; frame-ancestors 'none'";
 const SEGURIDAD = {
   "X-Content-Type-Options": "nosniff",
   "X-Frame-Options": "DENY",
@@ -212,7 +214,7 @@ function cotizar(items) {
   const c = catalogo.combo, combos = calcularCombos(lineas.map((l) => ({ rol: l.rol, cantidad: l.cantidad })), { ...(catalogo.reglas || {}), gorras: { unitario: c[1], pack_2: c[2], pack_3: c[3] } });
   const ahorro = Math.min(subtotal, Math.max(0, combos.ahorro));
   const neto = subtotal - ahorro;
-  const motivoEnvio = combos.porCombo ? "combo" : neto > CFG.envioGratisDesde ? `compra superior a $${CFG.envioGratisDesde.toLocaleString("es-CO")}` : CFG.promoEnvioGratis ? "promoción" : null;
+  const motivoEnvio = combos.porCombo ? "combo" : neto >= CFG.envioGratisDesde ? `compra desde $${CFG.envioGratisDesde.toLocaleString("es-CO")}` : CFG.promoEnvioGratis ? "promoción" : null;
   const envio = motivoEnvio ? 0 : CFG.envioBase;
   return { lineas, subtotal, ahorro, envio, motivoEnvio, total: neto + envio };
 }
@@ -453,12 +455,14 @@ async function servirEstatico(res, [archivo, tipo]) {
 
 // Tienda pública en local (SERVIR_TIENDA=1): lista cerrada de archivos, nunca el catálogo privado ni .env
 const RAIZ_TIENDA = path.join(__dirname, "..");
+// Lista cerrada: solo salen los archivos que la tienda usa. Nunca data/, server/ ni nada que no esté aquí.
+const TIPOS_TIENDA = { css: "text/css; charset=utf-8", js: "text/javascript; charset=utf-8", woff2: "font/woff2", webp: "image/webp", jpg: "image/jpeg" };
+const ASSETS_TIENDA = new Set(["css/tienda.css", "css/extras.css", "js/tienda.js", "js/legales.js", "js/visor-gorras.js", "js/escenario.js", "js/combos.js", "js/three.min.js",
+  "fuentes/anybody.woff2", "fuentes/onest.woff2", "img/banner-480.webp", "img/banner-800.webp", "compartir.jpg"]);
 function archivoTienda(p) {
   if (p === "/" || p === "/index.html") return ["index.html", "text/html; charset=utf-8"];
   if (p === "/catalogo.json") return ["catalogo.json", "application/json; charset=utf-8"];
-  if (/^\/img\/[gm]\/[a-f0-9]{16}\.jpg$/.test(p)) return [p.slice(1), "image/jpeg"];
-  if (p === "/assets/js/combos.js") return ["assets/js/combos.js", "text/javascript; charset=utf-8"];
-  if (p === "/assets/js/three.min.js") return ["assets/js/three.min.js", "text/javascript; charset=utf-8"]; // Three.js r149 (MIT), vitrina 3D de gorras
+  if (/^\/img\/(g\/[a-f0-9]{16}\.jpg|m\/[a-f0-9]{16}\.webp)$/.test(p) || (p.startsWith("/assets/") && ASSETS_TIENDA.has(p.slice(8)))) return [p.slice(1), TIPOS_TIENDA[p.split(".").pop()]];
   return null;
 }
 async function servirTienda(res, [archivo, tipo]) {
@@ -475,8 +479,8 @@ const servidor = http.createServer(async (req, res) => {
   try {
     if (!METODOS.has(req.method)) throw new ErrorCliente("Método no permitido", 405);
     if (req.url.length > 2048) throw new ErrorCliente("URL demasiado larga", 414);
-    if (!limGlobal(ip(req))) throw new ErrorCliente("Demasiadas solicitudes. Intenta en un minuto.", 429);
-    const url = new URL(req.url, "http://localhost");
+    const url = new URL(req.url, "http://localhost"), deTienda = CFG.servirTienda && req.method === "GET" ? archivoTienda(url.pathname) : null;
+    if (!(deTienda ? limTienda : limGlobal)(ip(req))) throw new ErrorCliente("Demasiadas solicitudes. Intenta en un minuto.", 429);
     if (req.method === "OPTIONS" && ["/api/pedidos", "/api/wompi/firma"].includes(url.pathname)) {
       res.writeHead(204, { ...cors(req), "Access-Control-Allow-Methods": "POST", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "600" });
       return res.end();
@@ -486,7 +490,7 @@ const servidor = http.createServer(async (req, res) => {
     if (url.pathname === "/api/wompi/webhook" && req.method === "POST") return await webhookWompi(req, res);
     if (url.pathname.startsWith("/api/admin/")) return await rutasAdmin(req, res, url);
     if (ESTATICOS[url.pathname] && req.method === "GET") return await servirEstatico(res, ESTATICOS[url.pathname]);
-    if (CFG.servirTienda && req.method === "GET" && archivoTienda(url.pathname)) return await servirTienda(res, archivoTienda(url.pathname));
+    if (deTienda) return await servirTienda(res, deTienda);
     if (url.pathname === "/salud") return enviar(res, 200, { ok: catalogo.porId.size > 0 });
     if (url.pathname === "/robots.txt") { res.writeHead(200, { "Content-Type": "text/plain" }); return res.end("User-agent: *\nDisallow: /\n"); }
     enviar(res, 404, { error: "No encontrado" });

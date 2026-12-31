@@ -37,23 +37,22 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   /* ---------- Escritorio ---------- */
   await vista(1440, 900, false);
   await cdp("Page.navigate", { url: `http://localhost:${P}/#todo` }); await espera(6000);
-  await foto("d1-hero-todo.jpg");
+  await foto("d1-portada.jpg");
   console.log("logo:", await ev(`JSON.stringify({texto: document.querySelector('.logo').innerText.replace(/\\s+/g,' '), aguamalas: document.querySelectorAll('svg.aguamala').length, animaciones: document.querySelector('.logo .aguamala').getAnimations({subtree: true}).map(a => a.animationName).filter((v,i,a)=>a.indexOf(v)===i)})`));
-  console.log("marcas:", await ev(`JSON.stringify({chips: document.querySelectorAll('.chip-marca').length, secciones: [...document.querySelectorAll('.marca-sec h3')].map(h => h.textContent).slice(0, 6), nav: [...document.querySelectorAll('.vert')].map(a => a.textContent)})`));
-  await ev(`location.hash = 'samarian'`); await espera(3500);
-  console.log("carga:", await ev(`JSON.stringify({tarjetas: document.querySelectorAll('.tarjeta').length, fuentes: [...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family).filter((v,i,a)=>a.indexOf(v)===i), heroImg: !!document.querySelector('#hero-img').currentSrc, titulo: document.querySelector('#hero-titulo').innerText.replace(/\\n/g,' / '), gigante: document.querySelector('#hero-gigante').style.fontSize})`));
-  await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop - 80)`); await espera(1500);
-  await foto("d2-catalogo.jpg");
-  await ev(`window.scrollTo(0, document.querySelector('.compromisos').offsetTop - 60)`); await espera(1200);
-  await foto("d3-compromisos.jpg");
-  // Ficha con color y talla
-  const idx = await ev(`(() => { const i = [...document.querySelectorAll('.tarjeta')].findIndex(t => / · /.test(t.querySelector('.t-tallas')?.textContent || '')); return i < 0 ? 0 : i; })()`);
-  await ev(`document.querySelectorAll('.tarjeta')[${idx}].click()`); await espera(2000);
-  console.log("ficha:", await ev(`JSON.stringify({abierta: ficha.open, fotos: document.querySelectorAll('#galeria .g-item').length, selectores: [...document.querySelectorAll('#ficha-selectores legend span')].map(x=>x.textContent), guia: !document.querySelector('#abrir-guia').hidden, precio: document.querySelector('#ficha-precio').textContent, boton: document.querySelector('#ficha-agregar').textContent})`));
+  console.log("portada:", await ev(`JSON.stringify({menu: [...document.querySelectorAll('.vert')].map(a => a.textContent), bloques: [...document.querySelectorAll('[data-bloque]')].filter(e => !e.hidden).map(e => e.dataset.bloque + (e.dataset.cat ? ':' + e.dataset.cat : '')), titulo: document.querySelector('#banner-titulo').innerText.replace(/\\n/g, ' '), banner: document.querySelector('#banner-img').naturalWidth > 0, fuentes: [...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family).filter((v,i,a)=>a.indexOf(v)===i), three: !!window.THREE})`));
+  await ev(`window.scrollTo(0, document.querySelector('#b-nuevo').offsetTop - 80)`); await espera(1500);
+  await foto("d2-nuevo.jpg");
+  await ev(`window.scrollTo(0, document.querySelector('#b-combos').offsetTop - 200)`); await espera(1200);
+  await foto("d3-combos-confianza.jpg");
+  // Ficha con color y talla: el primer producto que tenga las dos cosas
+  await ev(`location.hash = 'deportivo'`); await espera(2500);
+  console.log("deportivo:", await ev(`JSON.stringify({marca: document.documentElement.dataset.marca, migas: document.querySelector('#migas').innerText.replace(/\\s+/g, ' '), titulo: document.querySelector('#pag-titulo').textContent, cuenta: document.querySelector('#pag-cuenta').textContent, tarjetas: document.querySelectorAll('#grid .tarjeta').length})`));
+  await ev(`document.querySelector('#grid .t-titulo a').click()`); await espera(2000);
+  console.log("ficha:", await ev(`JSON.stringify({abierta: ficha.open, fotos: document.querySelectorAll('#galeria .g-item').length, colores: document.querySelectorAll('#ficha-colores input').length, tallas: [...document.querySelectorAll('#ficha-tallas input')].map(i => i.value + (i.disabled ? '(x)' : '')), guia: !document.querySelector('#abrir-guia').hidden, precio: document.querySelector('#ficha-precio').textContent, boton: document.querySelector('#ficha-agregar').textContent, orden: [...document.querySelectorAll('#ficha .galeria, #ficha-titulo, #ficha-precio, #ficha-colores, #ficha-tallas, #ficha-agregar, #ficha-notas, #ficha-desc, #ficha-cambios-t, #outfit')].map(e => e.id).join(' ')})`));
   await foto("d4-ficha.jpg");
-  await ev(`(() => { const c = document.querySelector('#ficha-selectores input[name=color]'); c && c.click(); })()`); await espera(300);
-  console.log("medidas:", await ev(`JSON.stringify({filas: document.querySelectorAll('#ficha-fit tbody tr').length, fitRef: !!document.querySelector('.fit-ref')})`));
-  console.log("tallas tras color:", await ev(`JSON.stringify([...document.querySelectorAll('#ficha-selectores input[name=talla]')].map(i => i.value + (i.disabled ? '(x)' : '')))`));
+  const antesColor = await ev(`document.querySelector('.g-item img').src + ' ' + location.hash`);
+  await ev(`document.querySelectorAll('#ficha-colores input')[1]?.click()`); await espera(500);
+  console.log("tallas tras color:", await ev(`JSON.stringify({cambio: document.querySelector('.g-item img').src + ' ' + location.hash !== ${JSON.stringify(antesColor)}, color: document.querySelector('#ficha-colores output').textContent, tallas: [...document.querySelectorAll('#ficha-tallas input')].map(i => i.value + (i.disabled ? '(x)' : ''))})`));
   // Lupa con ratón
   await ev(`(() => { const it = document.querySelector('.g-item'); const r = it.getBoundingClientRect(); it.dispatchEvent(new PointerEvent('pointermove', {bubbles: true, pointerType: 'mouse', clientX: r.left + r.width * 0.6, clientY: r.top + r.height * 0.4})); })()`); await espera(900);
   console.log("lupa:", await ev(`document.querySelector('.g-item img').style.transform`));
@@ -71,55 +70,47 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await foto("d7-guia.jpg");
   await ev(`document.querySelector('#guia').close(); ficha.close()`);
   // Antojos: guardar desde la grilla
-  await ev(`document.querySelector('.tarjeta .btn-antojo').click()`); await espera(300);
+  await espera(500); await ev(`document.querySelector('#grid .tarjeta .btn-antojo').click()`); await espera(300);
   await ev(`document.querySelector('#btn-antojos').click()`); await espera(500);
   console.log("antojos:", await ev(`JSON.stringify({abierto: document.querySelector('#antojos').open, items: document.querySelectorAll('#lista-antojos li').length, contador: document.querySelector('#contador-antojos').textContent})`));
   await foto("d7b-antojos.jpg");
   await ev(`document.querySelector('#antojos').close()`);
-  // Tres casas: menú, estantes sin mezclar piezas, una tarjeta por modelo de gorra y ninguna página vacía
-  await ev(`location.hash = 'todo'`); await espera(3000);
-  console.log("casas:", await ev(`JSON.stringify({menu: [...document.querySelectorAll('.vert:not(.vert-movil)')].map(a => a.textContent), portada: [...document.querySelectorAll('.estante h3')].map(h => h.textContent), tarjetas: document.querySelectorAll('.tarjeta').length})`));
-  for (const [ruta, casa] of [["urbana", "samarian"], ["deportiva", "stayfit"], ["elegante", "elegante"], ["gorras", "visaje"]]) {
-    await ev(`location.hash = '${ruta}'`); await espera(2600);
-    console.log(`casa ${ruta}:`, await ev(`(() => { let y0 = null, mezcla = 0; for (const e of document.querySelectorAll('#grid.estantes > *')) { const y = e.getBoundingClientRect().top; if (e.matches('.estante')) y0 = y; else if (e.offsetParent && y < y0) mezcla++; }
-      const t = [...document.querySelectorAll('.tarjeta')], nombres = t.map(x => x.querySelector('.t-titulo').textContent.trim());
-      return JSON.stringify({ok: document.documentElement.dataset.marca === '${casa}' && t.length > 0 && mezcla === 0 && new Set(nombres).size === nombres.length, tarjetas: t.length, mezcladas: mezcla, repetidas: nombres.length - new Set(nombres).size}); })()`));
+  // Categorías: cada enlace abre su página, sin repetir una referencia por color y sin páginas vacías
+  const revisar = `(() => { const t = [...document.querySelectorAll('#grid .tarjeta')], g = t.map(x => x.dataset.grupo); return JSON.stringify({ok: t.length > 0 && new Set(g).size === g.length, marca: document.documentElement.dataset.marca, hash: location.hash, tarjetas: t.length, repetidas: g.length - new Set(g).size, menu: document.querySelector('.vert[aria-current]')?.textContent}); })()`;
+  const enlaces = JSON.parse(await ev(`JSON.stringify([...document.querySelectorAll('.menu a')].map(a => a.hash.slice(1)).filter(h => h !== 'combos'))`));
+  for (const ruta of [...enlaces, "gorras/agropecuarias", "gorras/beliconas-y-placas"]) { await ev(`location.hash = '${ruta}'`); await espera(1200); console.log(`categoría ${ruta}:`, await ev(revisar)); }
+  // Enlaces viejos que la gente ya guardó: nunca una página vacía
+  for (const viejo of ["ropa", "brim", "escarlata", "stayfit", "combos", "visaje", "elegante", "deportiva"]) {
+    await ev(`location.hash = 'todo'`); await espera(500); await ev(`location.hash = '${viejo}'`); await espera(700);
+    console.log(`enlace viejo #${viejo}:`, await ev(`JSON.stringify({va: location.hash, vista: document.documentElement.dataset.vista, visibles: [...document.querySelectorAll('.tarjeta, .pack-card')].filter(e => e.checkVisibility()).length, aviso: document.querySelector('#toast').classList.contains('visible') ? document.querySelector('#toast-txt').textContent : ''})`));
   }
-  const hayPerfumes = await ev(`[...document.querySelectorAll('#pie-verticales a')].some(a => a.hash === '#perfumes')`);
-  if (!hayPerfumes) { await ev(`location.hash = 'escarlata'`); await espera(2600); console.log("escarlata sin frascos lleva a:", await ev(`document.documentElement.dataset.marca + ' · ' + document.querySelectorAll('.tarjeta').length + ' piezas'`)); }
-  // Escenario de perfumes Escarlata (solo si hay frascos a la venta)
-  if (hayPerfumes) {
-  await ev(`location.hash = 'escarlata'`); await espera(3800);
-  await ev(`document.querySelector('#escenario').scrollIntoView()`); await espera(1500);
-  const p0 = await ev(`document.querySelector('#esc-info h3').textContent`);
-  await ev(`document.querySelector('#esc-sig').click()`); await espera(900);
-  await ev(`document.querySelector('#pista-frascos').dispatchEvent(new WheelEvent('wheel', {deltaY: 120, bubbles: true, cancelable: true}))`); await espera(900);
-  console.log("escenario:", await ev(`JSON.stringify({visible: !document.querySelector('#escenario').hidden, frascos: document.querySelectorAll('.frasco').length, pos: document.querySelector('#esc-pos').textContent, cambio: document.querySelector('#esc-info h3').textContent !== ${JSON.stringify(p0)}, imgs: [...document.querySelectorAll('.frasco img')].filter(i => i.complete && i.naturalWidth).length})`));
-  await foto("d8-escenario.jpg");
-  const hombres = await ev(`document.querySelectorAll('.frasco').length`);
-  await ev(`document.querySelector('.escenario .sw-genero[data-g=mujer]').click()`); await espera(2500);
-  console.log("escarlata mujer:", await ev(`JSON.stringify({hombre: ${hombres}, mujer: document.querySelectorAll('.frasco').length, modo: document.querySelector('#escenario').dataset.modo, fondo: getComputedStyle(document.querySelector('#escenario')).backgroundColor, primero: document.querySelector('#esc-info h3').textContent, catalogo: document.querySelectorAll('.tarjeta').length})`));
-  await foto("d8c-escarlata-mujer.jpg");
-  await ev(`document.querySelector('.escenario .sw-genero[data-g=hombre]').click()`); await espera(600);
+  // Escenario de perfumes (solo si hay frascos a la venta)
+  if (enlaces.includes("perfumes")) {
+    await ev(`location.hash = 'perfumes'`); await espera(1500);
+    await ev(`document.querySelector('#extra').scrollIntoView()`); await espera(2500);
+    const p0 = await ev(`document.querySelector('#esc-info h3').textContent`);
+    await ev(`document.querySelector('#esc-sig').click()`); await espera(900);
+    console.log("escenario:", await ev(`JSON.stringify({frascos: document.querySelectorAll('.frasco').length, pos: document.querySelector('#esc-pos').textContent, cambio: document.querySelector('#esc-info h3').textContent !== ${JSON.stringify(p0)}})`));
+    await foto("d8-escenario.jpg");
   }
-  // Transición a Visaje (gorras) con telón
-  await ev(`location.hash = 'visaje'`); await espera(400);
-  await foto("d8b-telon.jpg");
-  await espera(2600);
-  await foto("d9-hero-brim.jpg");
-  await ev(`document.querySelector('#combo').scrollIntoView()`); await espera(1200); await foto("d9b-packs.jpg");
-  console.log("brim:", await ev(`JSON.stringify({marca: document.documentElement.dataset.marca, combo: !document.querySelector('#combo').hidden, escenario: !document.querySelector('#escenario').hidden, tarjetas: document.querySelectorAll('.tarjeta').length})`));
-  // Combo desde ficha: 2 gorras, con visor de ángulos y zoom
-  await ev(`(() => { const t = [...document.querySelectorAll('.tarjeta')].find(t => t.querySelector('.sello') && t.querySelector('.marco.doble')) || [...document.querySelectorAll('.tarjeta')].find(t => t.querySelector('.sello')); t.click(); })()`); await espera(1800);
-  const ang0 = await ev(`document.querySelector('#visor-img').alt`);
-  await ev(`document.querySelector('[data-v=der]').click()`); await espera(700);
-  await ev(`document.querySelector('[data-v=mas]').click(); document.querySelector('[data-v=mas]').click()`); await espera(500);
-  console.log("visor:", await ev(`JSON.stringify({visible: !document.querySelector('#visor-gorra').hidden, galeriaOculta: document.querySelector('#galeria').hidden, antes: ${JSON.stringify(ang0)}, ahora: document.querySelector('#visor-img').alt, zoom: document.querySelector('#visor-nivel').textContent, transform: document.querySelector('#visor-img').style.transform})`));
-  await foto("d10-visor-gorra.jpg");
-  await ev(`document.querySelector('[data-v=reset]').click()`);
-  console.log("ficha gorra:", await ev(`JSON.stringify({combo: !document.querySelector('#combo-sel').hidden, opciones: [...document.querySelectorAll('#ficha-selectores .op span')].map(s=>s.textContent), precio: document.querySelector('#ficha-precio').textContent})`));
-  await ev(`document.querySelector('#ficha-agregar').click()`); await espera(500);
-  await ev(`ficha.close(); document.querySelector('#btn-carrito').click()`); await espera(900);
+  // Transición con telón y vitrina 3D: solo dentro de Gorras y debajo de los productos
+  await ev(`location.hash = 'todo'`); await espera(800);
+  await ev(`location.hash = 'gorras'`); await espera(120);
+  await foto("d8b-telon.jpg"); await espera(1500);
+  await foto("d9-gorras.jpg");
+  console.log("vitrina antes de bajar:", await ev(`String(!!window.THREE)`));
+  await ev(`document.querySelector('#ir-extra').click()`); await espera(3500);
+  await ev(`document.querySelector('[data-b3-entrar]').click()`); await espera(1500);
+  await ev(`document.querySelector('#b3-sig').click()`); await espera(900);
+  console.log("vitrina 3D:", await ev(`JSON.stringify({three: !!window.THREE, pos: document.querySelector('#b3-pos').textContent, gorra: document.querySelector('#b3-info h3').textContent, debajo: document.querySelector('#extra').offsetTop > document.querySelector('#grid').offsetTop})`));
+  await foto("d10-vitrina.jpg");
+  // Ficha de gorra y combo de 2 desde su página
+  await ev(`window.scrollTo(0, 0); document.querySelector('#grid .t-titulo a').click()`); await espera(1500);
+  console.log("ficha gorra:", await ev(`JSON.stringify({opciones: [...document.querySelectorAll('#ficha-tallas .op span')].map(s=>s.textContent), precio: document.querySelector('#ficha-precio').textContent, outfit: document.querySelectorAll('#g-outfit .tarjeta').length})`));
+  await foto("d10b-ficha-gorra.jpg");
+  await ev(`ficha.close()`); await espera(500);
+  await ev(`location.hash = 'combos'`); await espera(1200); await foto("d9b-combos.jpg");
+  await ev(`document.querySelector('.pack-card[data-n="2"] [data-agregar-combo]').click()`); await espera(900);
   console.log("carrito:", await ev(`JSON.stringify({lineas: document.querySelectorAll('.linea').length, cant: document.querySelector('.linea output')?.textContent, envio: document.querySelector('#r-envio').textContent, total: document.querySelector('#r-total').textContent, meta: document.querySelector('#meta-txt').textContent, talla: document.querySelector('.linea .det')?.textContent})`));
   await foto("d11-carrito.jpg");
   await ev(`document.querySelector('#ir-datos').click()`); await espera(300);
@@ -140,8 +131,8 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await foto("d13-pie.jpg");
 
   /* ---------- Auditoría de diseño anti-cliché (24 puntos) ---------- */
-  await ev(`window.scrollTo(0, 0); location.hash = 'todo'`); await espera(3500);
-  await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop)`); await espera(2500); // fotos de la grilla cargadas y encuadradas
+  await ev(`window.scrollTo(0, 0); location.hash = 'todo'`); await espera(2000);
+  await ev(`window.scrollTo(0, document.querySelector('#b-nuevo').offsetTop)`); await espera(2500); // fotos de la grilla cargadas y encuadradas
   const auditoria = await ev(`(() => {
     const R = [], ok = (n, c, d = '') => R.push([n, !!c, d]);
     const todos = [...document.querySelectorAll('body *')];
@@ -156,7 +147,7 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
     const vidrio = todos.filter(e => { const b = getComputedStyle(e).backdropFilter; return b && b !== 'none'; }).filter(e => !e.matches('.cabecera'));
     ok('05 Sin glassmorphism (solo cabecera fija)', vidrio.length === 0, vidrio.map(e => e.className).join(' '));
     // Sistema Jalea: píldora (999px), círculo (50%) y dos radios de tarjeta (12px y 20-24px). Nada fuera de esa escala.
-    const radios = todos.filter(e => !e.matches('input[type=radio], input[type=checkbox], .hero-titulo span')).map(e => getComputedStyle(e).borderTopLeftRadius).filter(r => r !== '0px');
+    const radios = todos.filter(e => !e.matches('input[type=radio], input[type=checkbox]')).map(e => getComputedStyle(e).borderTopLeftRadius).filter(r => r !== '0px');
     const fuera = radios.filter(r => !/^(999px|50%|10px|12px|20px|24px)$/.test(r));
     ok('06 Radios solo de la escala del sistema', fuera.length === 0, [...new Set(fuera)].join(' '));
     const sombras = todos.filter(e => { const s = getComputedStyle(e).boxShadow; return s !== 'none' && !/0px 0px 0px/.test(s); });
@@ -165,30 +156,33 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
     ok('09 Sin urgencia falsa, reseñas o stock inventado', !/solo quedan|últimas unidades|★|reseñas|disp\\.|\\b1\\.1\\b|réplica|cuenta regresiva/i.test(texto));
     const centrados = [...document.querySelectorAll('main p, main h1, main h2, main h3')].filter(e => vis(e) && getComputedStyle(e).textAlign === 'center');
     ok('10 Composición no centrada por defecto', centrados.length <= 2, centrados.length + ' bloques centrados');
-    const marcos = [...document.querySelectorAll('.tarjeta .marco')].slice(0, 24).map(m => { const r = m.getBoundingClientRect(); return Math.round(r.width / r.height * 100) / 100; });
-    const fotosGrid = [...document.querySelectorAll('.tarjeta .marco img:not(.alt)')].filter(i => i.complete && i.naturalWidth);
+    const marcos = [...document.querySelectorAll('.tarjeta .marco')].filter(vis).slice(0, 24).map(m => { const r = m.getBoundingClientRect(); return Math.round(r.width / r.height * 100) / 100; });
+    const fotosGrid = [...document.querySelectorAll('.tarjeta .marco img')].filter(i => i.complete && i.naturalWidth);
     const sinEncuadre = fotosGrid.filter(i => !i.dataset.fit);
     ok('11 Fotos 4:5 uniformes y encuadradas una por una', marcos.length > 0 && marcos.every(x => Math.abs(x - 0.8) < 0.02) && fotosGrid.length > 0 && sinEncuadre.length === 0, marcos.slice(0,3).join(' ') + ' · encuadradas ' + (fotosGrid.length - sinEncuadre.length) + '/' + fotosGrid.length);
     const tarjetas = [...document.querySelectorAll('.tarjeta')];
     ok('12 Cada tarjeta muestra precio o "Precio por confirmar"', tarjetas.length > 0 && tarjetas.every(t => /\\$|Precio por confirmar/.test(t.querySelector('.t-precio')?.textContent || '')));
     ok('13 Tallas visibles desde la grilla', tarjetas.filter(t => t.querySelector('.t-tallas')).length / Math.max(1, tarjetas.length) > 0.8);
-    const chicos = [...document.querySelectorAll('header a, header button, .chip, .btn, .tarjeta .t-titulo button')].filter(vis).filter(e => { const r = e.getBoundingClientRect(); return r.height < 44; });
+    const chicos = [...document.querySelectorAll('header a, header button, .chip, .btn, .ver-todo, .tarjeta .t-titulo a, .tarjeta button, .pie a, .pie li button')].filter(vis).filter(e => { const r = e.getBoundingClientRect(); return r.height < 44; });
     ok('14 Zonas táctiles de 44px o más', chicos.length === 0, chicos.slice(0,4).map(e => e.textContent.trim().slice(0,20)).join(' | '));
     ok('15 Texto base de 18px', getComputedStyle(document.documentElement).fontSize === '18px');
     const lum = (c) => { const m = c.match(/\\d+(\\.\\d+)?/g).slice(0,3).map(Number).map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126*m[0] + 0.7152*m[1] + 0.0722*m[2]; };
     const contraste = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
     const fondo = getComputedStyle(document.body).backgroundColor;
-    const gris = contraste(getComputedStyle(document.querySelector('.t-marca')).color, fondo), precio = contraste(getComputedStyle(document.querySelector('.t-precio:not(.por-confirmar)') || document.querySelector('.t-precio')).color, fondo);
+    const gris = contraste(getComputedStyle(document.querySelector('.t-tallas')).color, fondo), precio = contraste(getComputedStyle(document.querySelector('.t-precio')).color, fondo);
     ok('16 Contraste: texto secundario ≥ 4.5:1 y precio ≥ 7:1', gris >= 4.5 && precio >= 7, gris.toFixed(1) + ' / ' + precio.toFixed(1));
     ok('17 Foco visible definido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /focus-visible/.test(r.selectorText || '')); } catch { return false; } }));
     ok('18 Respeta movimiento reducido', [...document.styleSheets].some(s => { try { return [...s.cssRules].some(r => /prefers-reduced-motion/.test(r.conditionText || r.media?.mediaText || '')); } catch { return false; } }));
-    ok('19 Imágenes de producto con texto alternativo', [...document.querySelectorAll('.tarjeta img:not(.alt)')].every(i => i.alt.length > 3));
+    ok('19 Imágenes de producto con texto alternativo', [...document.querySelectorAll('.tarjeta img')].every(i => i.alt.length > 3));
     // Regla del dueño: WebGL solo en la vitrina Visaje (Three.js local, tarjetas planas, foto sin deformar).
-    ok('20 Sin 3D falso (WebGL solo en la vitrina Visaje, Three.js local)', [...document.querySelectorAll('canvas')].every(c => c.closest('#visaje3d')) && [...document.scripts].filter(s => /three/.test(s.src)).every(s => new URL(s.src).pathname.endsWith('/assets/js/three.min.js')));
-    const anchos = todos.filter(e => vis(e) && e.getBoundingClientRect().right > innerWidth + 1 && !e.closest('.ticker, .verticales, .marcas-barra, .chips, .marco.doble, dialog, .cortina, .toast'));
+    ok('20 Sin 3D falso (WebGL solo en la vitrina Visaje, Three.js local)', [...document.querySelectorAll('canvas')].every(c => c.closest('.visaje3d')) && [...document.scripts].filter(s => /three/.test(s.src)).every(s => new URL(s.src).pathname.endsWith('/assets/js/three.min.js')));
+    const anchos = todos.filter(e => vis(e) && e.getBoundingClientRect().right > innerWidth + 1 && !e.closest('.subcats, dialog, .cortina, .toast'));
     ok('21 Sin desbordamiento horizontal', document.documentElement.scrollWidth <= innerWidth, anchos.slice(0, 4).map(e => e.tagName + '.' + (e.getAttribute('class') || '') + ' ' + Math.round(e.getBoundingClientRect().right)).join(' | '));
-    ok('22 Un solo acento por casa', new Set([...document.querySelectorAll('.kicker b, .vert[aria-current] ')].map(e => getComputedStyle(e).color)).size <= 2);
-    ok('23 Títulos sin códigos de mayorista', tarjetas.every(t => !/Ref\\.|\\b\\d{4,}\\b/.test(t.querySelector('.t-titulo').textContent)));
+    // Color de acento = fondo con color propio (ni blanco, ni gris, ni tinta). Cuentan todos los bloques de la portada menos fotos y muestras de color.
+    const conColor = todos.filter(e => vis(e) && !e.closest('.wa-flota, dialog, .cortina, .toast, svg, .cuerpo')).map(e => getComputedStyle(e).backgroundColor).filter(c => { const m = (c.match(/[\\d.]+/g) || []).map(Number); return m.length >= 3 && m[3] !== 0 && Math.max(...m.slice(0, 3)) - Math.min(...m.slice(0, 3)) > 60; });
+    ok('22 Un solo acento en toda la portada', document.documentElement.dataset.marca === 'todo' && new Set(conColor).size === 1, [...new Set(conColor)].join(' '));
+    // El dueño pidió dejar visible la referencia de las gorras ("California · Ref. 62"): es el único código permitido, y solo así escrito.
+    ok('23 Títulos sin códigos de mayorista (salvo la referencia corta de la gorra)', tarjetas.every(t => !/Ref\\.|\\b\\d{4,}\\b/.test(t.querySelector('.t-titulo').textContent.replace(/ · Ref\\.\\s\\d{1,3}$/, ''))));
     ok('24 Sin costos ni proveedores en la página', !/precio_costo|_proveedor|gorra_fuera_combo|multiplicador/i.test(document.documentElement.outerHTML.replace(/<script[\\s\\S]*?<\\/script>/g, '').replace(/<style[\\s\\S]*?<\\/style>/g, '')));
     return JSON.stringify(R);
   })()`);
@@ -203,27 +197,31 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   /* ---------- Celular ---------- */
   await vista(390, 844, true);
   await cdp("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
-  await cdp("Page.navigate", { url: `http://localhost:${P}/#stayfit` }); await espera(5500);
-  await foto("m1-hero-stayfit.jpg");
-  await ev(`document.querySelector('#genero-cat .sw-genero[data-g=mujer]').click()`); await espera(2500);
-  console.log("stayfit mujer:", await ev(`JSON.stringify({genero: document.documentElement.dataset.genero, tarjetas: document.querySelectorAll('.tarjeta').length, titulos: [...document.querySelectorAll('.t-titulo')].slice(0,3).map(t => t.textContent.trim()), acento: getComputedStyle(document.querySelector('.btn-primario')).backgroundColor, hero: getComputedStyle(document.querySelector('.hero')).backgroundColor})`));
-  await foto("m1b-stayfit-mujer.jpg");
-  await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop - 60)`); await espera(1500);
-  await foto("m1c-stayfit-mujer-catalogo.jpg");
-  await ev(`document.querySelector('#genero-cat .sw-genero[data-g=hombre]').click()`); await espera(1500);
-  console.log("anchos:", await ev(`JSON.stringify({iw: innerWidth, cw: document.documentElement.clientWidth, vv: visualViewport.width, esc: visualViewport.scale, fuera: [...document.querySelectorAll('body *')].filter(e => e.getBoundingClientRect().right > document.documentElement.clientWidth + 1 && !e.closest('.ticker, .verticales, .marco.doble, dialog, .cortina, .toast')).slice(0, 8).map(e => e.tagName + '.' + (e.getAttribute('class')||'') + ' ' + Math.round(e.getBoundingClientRect().right))})`));
-  console.log("móvil:", await ev(`JSON.stringify({desborde: document.documentElement.scrollWidth - innerWidth, tarjetas: document.querySelectorAll('.tarjeta').length, nav: getComputedStyle(document.querySelector('.verticales')).overflowX})`));
-  await ev(`window.scrollTo(0, document.querySelector('#catalogo').offsetTop - 60)`); await espera(1500);
-  await foto("m2-catalogo.jpg");
-  await ev(`document.querySelector('.tarjeta').click()`); await espera(1500);
+  await cdp("Page.navigate", { url: `http://localhost:${P}/?m=1#todo` }); await espera(4000);
+  await foto("m1-portada.jpg");
+  const medir = async (n) => console.log("móvil " + n + ":", await ev(`JSON.stringify({desborde: document.documentElement.scrollWidth - innerWidth, tarjetas: [...document.querySelectorAll('.tarjeta')].filter(e => e.checkVisibility()).length, fuera: [...document.querySelectorAll('body *')].filter(e => e.checkVisibility() && e.getBoundingClientRect().right > document.documentElement.clientWidth + 1 && !e.closest('.subcats, dialog, .cortina, .toast')).slice(0, 8).map(e => e.tagName + '.' + (e.getAttribute('class')||'') + ' ' + Math.round(e.getBoundingClientRect().right))})`));
+  await medir("portada");
+  await ev(`document.querySelector('#btn-menu').click(); document.querySelector('#menu-movil summary').click()`); await espera(600);
+  console.log("menú lateral:", await ev(`JSON.stringify({abierto: document.querySelector('#menu-lateral').open, enlaces: [...document.querySelectorAll('#menu-movil > *')].map(e => (e.querySelector('summary') || e).textContent)})`));
+  await foto("m1b-menu.jpg");
+  await ev(`document.querySelector('#menu-movil details[open] a').click()`); await espera(1200);
+  await medir("categoría");
+  await ev(`document.querySelector('#abrir-filtros').click()`); await espera(500);
+  console.log("panel de filtros:", await ev(`JSON.stringify({abierto: document.querySelector('#panel-filtros').open, filtros: [...document.querySelectorAll('#panel-filtros select')].map(s => s.name)})`));
+  await foto("m1c-filtros.jpg");
+  await ev(`document.querySelector('#panel-filtros').close()`);
+  await foto("m2-categoria.jpg");
+  await ev(`document.querySelector('#grid .t-titulo a').click()`); await espera(1500);
   await foto("m3-ficha.jpg");
   await ev(`document.querySelector('#ficha').scrollTo(0, 600)`); await espera(500);
   await foto("m4-ficha-info.jpg");
-  await ev(`ficha.close(); location.hash = 'escarlata'`); await espera(3500);
-  await foto("m5-escarlata.jpg");
+  await ev(`ficha.close()`); await espera(500);
+  await ev(`location.hash = 'gorras'`); await espera(2000);
+  await medir("gorras"); await foto("m5-gorras.jpg");
   await cdp("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });
-  await cdp("Page.reload"); await espera(4500);
-  console.log("movimiento reducido:", await ev(`JSON.stringify({tituloVisible: getComputedStyle(document.querySelector('#hero-titulo .l > span')).transform, ticker: getComputedStyle(document.querySelector('.ticker-pista')).animationName})`));
+  await cdp("Page.reload"); await espera(3000);
+  await ev(`location.hash = 'deportivo'`); await espera(60);
+  console.log("movimiento reducido:", await ev(`JSON.stringify({telon: document.querySelector('#cortina').getAnimations().length, entrada: parseFloat(getComputedStyle(document.querySelector('#grid')).animationDuration) < 0.02, logo: getComputedStyle(document.querySelector('.logo .tent path')).animationIterationCount})`));
 
   console.log("\nCSP:", await ev(`JSON.stringify(window.__csp)`));
   const bloqueadas = fallidas.map((f) => { const i = f.lastIndexOf(" "); return `${f.slice(0, i)} ${urls.get(f.slice(i + 1)) || ""}`; });

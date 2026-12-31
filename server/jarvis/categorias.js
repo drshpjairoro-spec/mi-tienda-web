@@ -30,7 +30,12 @@ const COLORES = ["Verde Grisáceo", "Verde Militar", "Verde Oscuro", "Verde Oliv
   "Gris Oscuro", "Gris Claro", "Café Oscuro", "Café Claro", "Blanco/crema", "Negro", "Blanco", "Crema", "Gris", "Azul", "Verde", "Rojo", "Café", "Beige", "Khaki", "Apricot", "Albaricoque", "Arena", "Sand", "Menta", "Rosado", "Amarillo", "Naranja", "Morado", "Vino", "Lemon"];
 const ALIAS_COLOR = { negra: "Negro", blanca: "Blanco", roja: "Rojo", rosada: "Rosado", rosa: "Rosado", amarilla: "Amarillo", morada: "Morado", cream: "Crema", cafe: "Café", caqui: "Khaki", sand: "Arena", sandy: "Arena", albaricoque: "Apricot", "azul/ gris": "Azul grisáceo", "blanco/crema": "Crema" };
 const TALLA = /^(?:\d{0,2}X{0,4}[SML]|X{2,4}L|talla [uú]nica.*|[uú]nica|\d{1,3}(?:[.,]5)?(?:\s*(?:EUR?|COL|US|ML))?)$/i;
-const canonico = (c) => { const k = sinTildes(c); if (ALIAS_COLOR[k]) return ALIAS_COLOR[k]; const x = COLORES.find((y) => sinTildes(y) === k); const r = ALIAS_COLOR[sinTildes(x)] || x || String(c).trim(); return r.charAt(0).toUpperCase() + r.slice(1).toLowerCase(); };
+const INGLES = { black: "Negro", white: "Blanco", red: "Rojo", blue: "Azul", navy: "Azul oscuro", green: "Verde", grey: "Gris", gray: "Gris", brown: "Café", pink: "Rosado", yellow: "Amarillo", orange: "Naranja", purple: "Morado", "grey blue": "Gris azulado", khaki: "Caqui", apricot: "Durazno", lemon: "Limón", wine: "Vinotinto", vino: "Vinotinto", "vino tinto": "Vinotinto", naranjado: "Naranja", kakhi: "Caqui", "olive green": "Verde oliva", "dark green": "Verde oscuro", "black dark green": "Negro y verde oscuro" };
+const canonico = (c) => { // "Negro/café" → "Negro y café"; "Grey blue" → "Gris azulado"
+  const partes = String(c).split("/").map((x) => x.trim()).filter(Boolean).map(unColor).filter((x, i, a) => a.indexOf(x) === i);
+  return partes.length > 1 && !ALIAS_COLOR[sinTildes(c)] ? `${partes[0]} y ${partes.slice(1).join(" y ").toLowerCase()}` : ALIAS_COLOR[sinTildes(c)] && partes.length > 1 ? ALIAS_COLOR[sinTildes(c)] : partes[0] || "";
+};
+const unColor = (c) => { const k = sinTildes(c); if (INGLES[k]) return INGLES[k]; if (ALIAS_COLOR[k]) return ALIAS_COLOR[k]; const x = COLORES.find((y) => sinTildes(y) === k); let r = ALIAS_COLOR[sinTildes(x)] || x || String(c).trim(); r = INGLES[sinTildes(r)] || r; return r.charAt(0).toUpperCase() + r.slice(1).toLowerCase(); };
 // "Verde / M", "M / Verde" o "Negro / 40 COL / 41 EU" → Verde / Negro. "S" → sin color.
 const colorVariante = (talla) => { const partes = String(talla || "").split(/\s+\/\s+/).map((x) => x.trim()).filter(Boolean); const c = partes.find((x) => !TALLA.test(x)); return partes.length > 1 && c ? canonico(c) : ""; };
 function colorTitulo(titulo) {
@@ -91,14 +96,15 @@ const NOMBRE_SUB = { "camisetas-oversize": "Camiseta oversize", "camisetas-estam
 const limpiarTitulo = (t) => String(t || "").replace(/\bRef\.?\s*\S+(\s+V\d\b)?/gi, "").replace(/\s*\b(1\.1|r[eé]plica|aaa)\b/gi, "").replace(/\b(?:[A-Z]{1,5}\d{2,}[A-Z]?|\d{2,}[A-Z]\d{2,}(?:-\d+)?|\d{4,})(?:[*-]\d+)?\b/g, "").replace(/\s+para (hombre|mujer)\b/i, "").replace(/\s{2,}/g, " ").trim();
 function nombreDe(p, { mapa }) {
   const ref = referencia(p.titulo);
-  if (esGorra(p)) { const n = mapa.nombres_gorras[ref] || limpiarTitulo(p.titulo).replace(/^gorra\s+/i, "") || "Gorra"; return ref ? `${n} · Ref. ${ref}` : n; }
+  if (esGorra(p)) { const n = mapa.nombres_gorras[ref] || limpiarTitulo(p.titulo).replace(/^gorra\s+/i, "") || "Gorra"; const m = n === n.toUpperCase() ? n.toLowerCase().replace(/(^|\s)\p{L}/gu, (x) => x.toUpperCase()) : n; return ref ? `${m} · Ref. ${ref}` : m; }
   if (p.categoria === "Perfumes") return limpiarTitulo(p.titulo);
   if (mapa.nombres[ref]) return mapa.nombres[ref];
   const s = NOMBRE_SUB[`${p.cat}/${p.subcat}`] || NOMBRE_SUB[p.subcat];
   if (s) return s === "Bermuda" && /^pantaloneta/i.test(p.titulo) ? "Pantaloneta" : s;
   const color = colorDe(p); let t = limpiarTitulo(p.titulo);
   if (color) t = t.split(/\s+/).filter((w) => !COLORES.some((c) => sinTildes(c) === sinTildes(w)) && !ALIAS_COLOR[sinTildes(w)]).join(" ");
-  return t || p.titulo;
+  t = t || p.titulo;
+  return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase(); // "Short Deportivo" → "Short deportivo"
 }
 
 /* ---------- Lo que el dueño sacó de la tienda ---------- */

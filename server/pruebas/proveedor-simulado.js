@@ -7,7 +7,7 @@ const leer = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 /* Copia aislada del proyecto: la prueba nunca toca los archivos reales. */
 function copiaAislada(raiz) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "sj-scraper-"));
-  for (const x of ["catalogo.json", "exclusiones.json", "medios_ia.json", "scraper.py", "index.html"]) if (fs.existsSync(path.join(raiz, x))) fs.copyFileSync(path.join(raiz, x), path.join(dir, x));
+  for (const x of ["catalogo.json", "exclusiones.json", "medios_ia.json", "scraper.py", "encuadre.py", "index.html"]) if (fs.existsSync(path.join(raiz, x))) fs.copyFileSync(path.join(raiz, x), path.join(dir, x));
   for (const x of ["data", "server/jarvis", "server/admin", "assets"]) if (fs.existsSync(path.join(raiz, x))) fs.cpSync(path.join(raiz, x), path.join(dir, x), { recursive: true });
   for (const x of ["server.js", "privado.js"]) if (fs.existsSync(path.join(raiz, "server", x))) fs.copyFileSync(path.join(raiz, "server", x), path.join(dir, "server", x));
   return dir;
