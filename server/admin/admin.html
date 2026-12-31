@@ -7,6 +7,7 @@
   <title>Samarian Jelly · Panel privado</title>
   <link rel="stylesheet" href="/admin/admin.css" />
   <script src="/admin/admin.js" defer></script>
+  <script src="/admin/catalogo.js" defer></script>
 </head>
 <body>
   <main class="login" id="login" hidden>
@@ -22,13 +23,19 @@
 
   <div class="app" id="app" hidden>
     <header class="barra">
-      <span class="marca">SAMARIAN JELLY <small>Pedidos</small></span>
+      <span class="marca">SAMARIAN JELLY <small>Panel</small></span>
+      <nav class="vistas" id="vistas" aria-label="Vistas del panel">
+        <button class="vista" type="button" data-vista="pedidos" aria-current="page">Pedidos</button>
+        <button class="vista" type="button" data-vista="catalogo">Organizar catálogo</button>
+        <button class="vista" type="button" data-vista="revision">En revisión</button>
+      </nav>
       <div class="acciones">
         <span class="sutil" id="actualizado"></span>
         <button class="btn" type="button" id="recargar">Actualizar</button>
         <button class="btn" type="button" id="salir">Salir</button>
       </div>
     </header>
+    <div id="v-pedidos">
     <p class="alerta" id="alerta-wompi" hidden></p>
     <div class="filtros">
       <div class="chips" id="f-estado" role="group" aria-label="Filtrar por estado"></div>
@@ -46,6 +53,37 @@
         <p class="sutil">Elige un pedido de la cola.</p>
       </section>
     </div>
+    </div>
+
+    <section id="v-catalogo" class="v-catalogo" aria-label="Organizar catálogo" hidden>
+      <div class="filtros">
+        <div class="filtros-fila">
+          <label class="crece">Buscar <input type="search" id="c-buscar" placeholder="Nombre, referencia o color" /></label>
+          <label>Categoría <select id="c-cat"></select></label>
+          <label>Estado <select id="c-estado">
+            <option value="">Todas</option><option value="venta">A la venta</option><option value="pausado">Pausadas</option><option value="fuera">Fuera por decisión mía</option>
+          </select></label>
+        </div>
+        <p class="sutil" id="c-cuenta" role="status"></p>
+      </div>
+      <ul class="prendas" id="c-lista"></ul>
+      <p class="vacio sutil" id="c-vacio" hidden>No hay prendas con estos filtros.</p>
+      <p class="mas"><button class="btn" type="button" id="c-mas" hidden>Ver más</button></p>
+      <form class="lote" id="c-lote" hidden>
+        <strong id="c-lote-n"></strong>
+        <label class="crece">Pasar a <select id="c-destino" required></select></label>
+        <button class="btn primario" type="submit">Cambiar categoría</button>
+        <button class="btn" type="button" id="c-restablecer">Volver a la del catálogo</button>
+        <button class="btn" type="button" id="c-soltar">Quitar selección</button>
+      </form>
+    </section>
+
+    <section id="v-revision" class="v-revision" aria-label="En revisión" hidden>
+      <div class="filtros"><div class="chips" id="r-filtro" role="group" aria-label="Qué mostrar"></div></div>
+      <ul class="revisar" id="r-lista"></ul>
+      <p class="vacio sutil" id="r-vacio" hidden>No hay prendas en esta lista.</p>
+      <p class="mas"><button class="btn" type="button" id="r-mas" hidden>Ver más</button></p>
+    </section>
   </div>
   <div class="toast" id="toast" role="status"></div>
 </body>

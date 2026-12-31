@@ -175,6 +175,7 @@ async function leerJson(req) {
 }
 
 /* ===================== Catálogo (fuente de precios) ===================== */
+const rutasCatalogo = require("./panel-catalogo.js")({ raiz: path.join(__dirname, ".."), recargar: () => cargarCatalogo(), ErrorCliente });
 const { calcular: calcularCombos } = require(path.join(__dirname, "..", "assets", "js", "combos.js"));
 let catalogo = { porId: new Map(), reglas: {}, combo: { 1: 62900, 2: 114900, 3: 159900 } };
 let privado = {};
@@ -437,6 +438,8 @@ async function rutasAdmin(req, res, url) {
     await guardar();
     return enviar(res, 200, { pedido: p });
   }
+  const r = await rutasCatalogo(req.method, url.pathname, () => leerJson(req)); // Organizar catálogo y En revisión
+  if (r) return enviar(res, 200, r);
   throw new ErrorCliente("No encontrado", 404);
 }
 
@@ -445,6 +448,7 @@ const ESTATICOS = {
   "/admin/": ["admin.html", "text/html; charset=utf-8"],
   "/admin/admin.js": ["admin.js", "text/javascript; charset=utf-8"],
   "/admin/admin.css": ["admin.css", "text/css; charset=utf-8"],
+  "/admin/catalogo.js": ["catalogo.js", "text/javascript; charset=utf-8"],
 };
 const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https: data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'";
 async function servirEstatico(res, [archivo, tipo]) {
@@ -479,7 +483,7 @@ const servidor = http.createServer(async (req, res) => {
   try {
     if (!METODOS.has(req.method)) throw new ErrorCliente("Método no permitido", 405);
     if (req.url.length > 2048) throw new ErrorCliente("URL demasiado larga", 414);
-    const url = new URL(req.url, "http://localhost"), deTienda = CFG.servirTienda && req.method === "GET" ? archivoTienda(url.pathname) : null;
+    const url = new URL(req.url, "http://localhost"), deTienda = req.method === "GET" && (CFG.servirTienda || url.pathname.startsWith("/img/")) ? archivoTienda(url.pathname) : null; // las fotos también las usa el panel
     if (!(deTienda ? limTienda : limGlobal)(ip(req))) throw new ErrorCliente("Demasiadas solicitudes. Intenta en un minuto.", 429);
     if (req.method === "OPTIONS" && ["/api/pedidos", "/api/wompi/firma"].includes(url.pathname)) {
       res.writeHead(204, { ...cors(req), "Access-Control-Allow-Methods": "POST", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "600" });

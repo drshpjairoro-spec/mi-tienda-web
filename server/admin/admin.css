@@ -83,6 +83,37 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-sp
 .historial time { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: 8px; }
 .aviso-pago { color: var(--error); font-weight: 700; }
 
-.toast { position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 160%); background: var(--text); color: var(--bg); padding: 12px 20px; font-weight: 600; transition: transform 300ms var(--ease); z-index: 20; }
-.toast.visible { transform: translate(-50%, 0); }
+.toast { position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 160%); background: var(--text); color: var(--bg); padding: 12px 20px; font-weight: 600; visibility: hidden; transition: transform 300ms var(--ease), visibility 300ms; z-index: 20; }
+.toast.visible { transform: translate(-50%, 0); visibility: visible; }
 @media (prefers-reduced-motion: reduce) { * { transition-duration: 0.01ms !important; } }
+
+/* ---- vistas de catálogo ---- */
+.barra { flex-wrap: wrap; }
+.vistas { display: flex; gap: 4px; flex-wrap: wrap; }
+.vista { min-height: 44px; padding: 0 14px; background: none; border: 0; border-bottom: 2px solid transparent; color: var(--muted); font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+.vista:hover { color: var(--text); }
+.vista[aria-current] { color: var(--text); border-color: var(--acento); }
+select, option, optgroup { background-color: var(--bg); color: var(--text); }
+.vacio { padding: 28px 20px; }
+.mas { padding: 8px 20px 40px; text-align: center; }
+.prendas, .revisar { list-style: none; padding: 20px; display: grid; gap: 16px; }
+.prendas { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.prenda { border: 1px solid var(--line); padding: 10px; display: grid; gap: 6px; align-content: start; overflow-wrap: anywhere; }
+.prenda:has(input:checked) { border-color: var(--acento); background: var(--surface); }
+.prenda > select { margin-top: auto; font-size: 0.86rem; }
+.prenda > .estado { justify-self: start; }
+.prenda-foto { position: relative; cursor: pointer; }
+.prenda-foto img, .prenda-foto > span { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; background: #fff; display: block; }
+.prenda-foto > span { background: var(--surface-2); padding: 20px; }
+.prenda-foto input { position: absolute; left: 8px; top: 8px; width: 28px; height: 28px; min-height: 0; accent-color: var(--acento); cursor: pointer; }
+.p-venta { color: var(--ok); } .p-pausado { color: var(--aviso); } .p-fuera { color: var(--muted); }
+.lote { position: sticky; bottom: 0; background: var(--surface-2); border-top: 1px solid var(--acento); padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: end; z-index: 4; }
+.lote strong { align-self: center; } .lote .crece { flex: 1 1 220px; max-width: 420px; }
+.diseno h2 { font-size: 1.3rem; font-family: inherit; } .diseno .color { display: grid; gap: 10px; padding-top: 12px; border-top: 1px solid var(--line); }
+.fotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 8px; }
+.fotos img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; background: #fff; display: block; }
+.no-publicable { color: var(--error); font-weight: 700; }
+@media (max-width: 600px) { .prendas { grid-template-columns: 1fr 1fr; padding: 12px; gap: 10px; } .revisar { padding: 12px; }
+  .barra { position: static; padding: 10px 12px; } .vistas { order: 3; width: 100%; justify-content: space-between; } .vista { padding: 0 6px; font-size: 0.88rem; } #actualizado { display: none; }
+  .acciones { width: 100%; } .barra .btn { flex: 1; }
+  .lote { padding: 10px 12px; } .lote > strong { flex: 0 0 auto; } .lote .btn { flex: 1 1 40%; padding: 0 8px; font-size: 0.82rem; } .lote .primario { flex-basis: 100%; } }

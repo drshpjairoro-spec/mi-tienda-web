@@ -78,6 +78,17 @@ const sinPrecio = cat.productos.find((p) => !p.precio_confirmado) || (() => { tr
   const pid = d.pedidos[0].id;
   res = await fetch(`${B}/api/admin/pedidos/${pid}`, { method: "PATCH", headers: { "Content-Type": "application/json", Cookie: cookie }, body: '{"estado":"pagado"}' }); ok(res.status === 403, `PATCH sin cabecera anti-CSRF → ${res.status}`);
   res = await fetch(`${B}/api/admin/pedidos/${pid}`, { method: "PATCH", headers: { "Content-Type": "application/json", Cookie: cookie, "X-Ola-Admin": "1", Origin: "https://atacante.com" }, body: '{"estado":"pagado"}' }); ok(res.status === 403, `PATCH desde otro origen → ${res.status}`);
+  // Vistas "Organizar catálogo" y "En revisión": aquí solo peticiones que deben rechazarse (no escriben nada).
+  const revision = JSON.parse(fs.readFileSync(path.join(raiz, "data", "revision.json"), "utf8")), prohibido = Object.keys(revision.no_publicable)[0];
+  const admin = (ruta, cuerpo, cab = { "X-Ola-Admin": "1", Cookie: cookie }) => fetch(`${B}/api/admin/${ruta}`, { method: cuerpo ? "POST" : "GET", headers: { "Content-Type": "application/json", ...cab }, body: cuerpo && JSON.stringify(cuerpo) });
+  const sinSesion = [(await admin("catalogo", null, {})).status, (await admin("revision", null, {})).status, (await admin("catalogo", { grupos: ["x"] }, { "X-Ola-Admin": "1" })).status, (await admin("revision", { ids: ["x"] }, { "X-Ola-Admin": "1" })).status];
+  ok(sinSesion.every((s) => s === 401), `catálogo y revisión sin sesión → ${sinSesion.join(",")}`);
+  const sinCsrf = [(await admin("catalogo", { grupos: [gorra.grupo], cat: "gorras" }, { Cookie: cookie })).status, (await admin("revision", { ids: [prohibido], decision: "aprobar" }, { Cookie: cookie })).status];
+  ok(sinCsrf.every((s) => s === 403), `catálogo y revisión sin cabecera anti-CSRF → ${sinCsrf.join(",")}`);
+  const malos = [(await admin("catalogo", { grupos: ["__proto__"], cat: "ropa", subcat: "jeans" })).status, (await admin("catalogo", { grupos: [gorra.grupo], cat: "../ropa" })).status, (await admin("catalogo", { grupos: { $ne: null }, cat: "ropa" })).status, (await admin("revision", { ids: [gorra.id], decision: "aprobar" })).status];
+  ok(malos.every((s) => s === 400 || s === 404 || s === 409), `diseño, categoría o lista inventados → ${malos.join(",")}`);
+  res = await admin("revision", { ids: [prohibido], decision: "aprobar" }); d = await res.json(); ok(res.status === 409 && /No se puede publicar/.test(d.error), `aprobar una prenda no publicable → ${res.status}`);
+  d = await (await admin("catalogo")).text(); ok(!/costo|proveedor|https?:\/\/(?!cdn\.shopify\.com)/i.test(d.replace(/Agotado en el proveedor/g, "")), "la vista de catálogo no manda costos ni datos del proveedor");
   res = await fetch(`${B}/api/admin/logout`, { method: "POST", headers: { Cookie: cookie } }); ok(res.status === 403, `logout sin cabecera anti-CSRF → ${res.status}`);
   res = await fetch(`${B}/api/admin/logout`, { method: "POST", headers: { Cookie: cookie, "X-Ola-Admin": "1" } }); ok(res.status === 200, "logout");
   res = await fetch(`${B}/api/admin/pedidos`, { headers: { Cookie: cookie } }); ok(res.status === 401, `cookie anterior tras logout → ${res.status}`);

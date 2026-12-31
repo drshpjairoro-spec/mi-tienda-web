@@ -13,7 +13,7 @@ const soloAplicar = process.argv.includes("--aplicar"), soloNuevos = process.arg
 const { cargarReglas, clasificar, nombresDistintos, tabla, estaFuera, FUERA } = require("./categorias.js");
 const f = (x) => path.join(raiz, x);
 const leer = (x, def) => { try { return JSON.parse(fs.readFileSync(f(x), "utf8").replace(/^﻿/, "")); } catch { return def; } };
-const escribir = (x, d) => { fs.mkdirSync(path.dirname(f(x)), { recursive: true }); fs.writeFileSync(f(x), JSON.stringify(d, null, 2) + "\n"); };
+const escribir = (x, d) => { fs.mkdirSync(path.dirname(f(x)), { recursive: true }); fs.writeFileSync(`${f(x)}.tmp`, JSON.stringify(d, null, 2) + "\n"); fs.renameSync(`${f(x)}.tmp`, f(x)); }; // de una vez: nadie lee un archivo a medias
 
 const env = { ...process.env };
 try { for (const l of fs.readFileSync(f(".env"), "utf8").split(/\r?\n/)) { const m = l.match(/^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*)\s*$/); if (m && env[m[1]] === undefined) env[m[1]] = m[2].replace(/^["']|["']$/g, ""); } } catch { /* sin .env */ }

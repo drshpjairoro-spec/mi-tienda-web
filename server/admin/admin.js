@@ -77,7 +77,7 @@ async function cargar() {
   pintarFiltros(); pintarLista();
   if (seleccionado) pintarDetalle(pedidos.find((p) => p.id === seleccionado));
 }
-$("#recargar").addEventListener("click", () => cargar().catch((e) => toast(e.message)));
+$("#recargar").addEventListener("click", () => (window.recargarVista || cargar)().catch((e) => toast(e.message)));
 setInterval(() => { if (!$("#app").hidden && !document.hidden) cargar().catch(() => {}); }, 60_000);
 
 /* ---- filtros y cola ---- */
