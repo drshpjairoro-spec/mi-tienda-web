@@ -45,7 +45,8 @@
     "esc-7139": "Personaje de terceros: Rico McPato",
     "esc-7160": "Estampado con el patrón de Gucci",
     "esc-7170": "Estampado con el patrón de Gucci",
-    "esc-7280": "Homenaje a un artista: Yeison Jiménez"
+    "esc-7280": "Homenaje a un artista: Yeison Jiménez",
+    "esc-73": "Retrato de una persona real"
   },
   "no_publicable": {
     "esc-226": "Marca visible: Humans",
@@ -302,7 +303,8 @@
     "9998026834240": "Marca visible: Essentials",
     "9998032240960": "Marca visible: Essentials",
     "9998049739072": "Marca visible: Rhude",
-    "9999995339072": "Marca visible: Louis Vuitton"
+    "9999995339072": "Marca visible: Louis Vuitton",
+    "esc-73": "Retrato de una persona real"
   },
   "decisiones": {}
 }

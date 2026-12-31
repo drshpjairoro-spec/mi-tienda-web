@@ -94,6 +94,8 @@ function asignar(p, { mapa, manual }) {
 const NOMBRE_SUB = { "camisetas-oversize": "Camiseta oversize", "camisetas-estampadas": "Camiseta estampada", camisas: "Camisa", polos: "Polo", buzos: "Buzo", chaquetas: "Chaqueta", jeans: "Jean", pantalones: "Pantalón", bermudas: "Bermuda", correas: "Correa", morrales: "Morral",
   "deportivo/camisetas": "Camiseta deportiva", "deportivo/pantalonetas": "Pantaloneta deportiva", "deportivo/sudaderas": "Sudadera deportiva", "deportivo/conjuntos": "Conjunto deportivo" };
 const limpiarTitulo = (t) => String(t || "").replace(/\bRef\.?\s*\S+(\s+V\d\b)?/gi, "").replace(/\s*\b(1\.1|r[eé]plica|aaa)\b/gi, "").replace(/\b(?:[A-Z]{1,5}\d{2,}[A-Z]?|\d{2,}[A-Z]\d{2,}(?:-\d+)?|\d{4,})(?:[*-]\d+)?\b/g, "").replace(/\s+para (hombre|mujer)\b/i, "").replace(/\s{2,}/g, " ").trim();
+// "Azul Oscuro" completo, no solo "Azul": si no, queda "Camiseta básica oscuro".
+const quitarColores = (t) => COLORES.filter((c) => c.includes(" ")).sort((a, b) => b.length - a.length).reduce((x, c) => x.replace(new RegExp(`(?<!\\p{L})${c}(?!\\p{L})`, "giu"), ""), t).replace(/\s{2,}/g, " ").trim();
 function nombreDe(p, { mapa }) {
   const ref = referencia(p.titulo);
   if (esGorra(p)) { const n = mapa.nombres_gorras[ref] || limpiarTitulo(p.titulo).replace(/^gorra\s+/i, "") || "Gorra"; const m = n === n.toUpperCase() ? n.toLowerCase().replace(/(^|\s)\p{L}/gu, (x) => x.toUpperCase()) : n; return ref ? `${m} · Ref. ${ref}` : m; }
@@ -102,7 +104,7 @@ function nombreDe(p, { mapa }) {
   const s = NOMBRE_SUB[`${p.cat}/${p.subcat}`] || NOMBRE_SUB[p.subcat];
   if (s) return s === "Bermuda" && /^pantaloneta/i.test(p.titulo) ? "Pantaloneta" : s;
   const color = colorDe(p); let t = limpiarTitulo(p.titulo);
-  if (color) t = t.split(/\s+/).filter((w) => !COLORES.some((c) => sinTildes(c) === sinTildes(w)) && !ALIAS_COLOR[sinTildes(w)]).join(" ");
+  if (color) t = quitarColores(t).split(/\s+/).filter((w) => !COLORES.some((c) => sinTildes(c) === sinTildes(w)) && !ALIAS_COLOR[sinTildes(w)]).join(" ");
   t = t || p.titulo;
   return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase(); // "Short Deportivo" → "Short deportivo"
 }

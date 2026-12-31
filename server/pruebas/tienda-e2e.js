@@ -99,7 +99,7 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await foto("d8b-telon.jpg"); await espera(1500);
   await foto("d9-gorras.jpg");
   console.log("vitrina antes de bajar:", await ev(`String(!!window.THREE)`));
-  await ev(`document.querySelector('#ir-extra').click()`); await espera(3500);
+  await ev(`document.querySelector('#extra').scrollIntoView()`); await espera(3500);
   await ev(`document.querySelector('[data-b3-entrar]').click()`); await espera(1500);
   await ev(`document.querySelector('#b3-sig').click()`); await espera(900);
   console.log("vitrina 3D:", await ev(`JSON.stringify({three: !!window.THREE, pos: document.querySelector('#b3-pos').textContent, gorra: document.querySelector('#b3-info h3').textContent, debajo: document.querySelector('#extra').offsetTop > document.querySelector('#grid').offsetTop})`));
@@ -227,6 +227,8 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   const bloqueadas = fallidas.map((f) => { const i = f.lastIndexOf(" "); return `${f.slice(0, i)} ${urls.get(f.slice(i + 1)) || ""}`; });
   console.log("Recursos fallidos:", bloqueadas.length ? "\n" + [...new Set(bloqueadas)].join("\n") : "ninguno");
   console.log("Errores:", errores.length ? "\n" + [...new Set(errores)].join("\n") : "ninguno");
+  // Un corte de red con el sitio de las fotos no es culpa de la tienda: se avisa, pero no cuenta como falla.
+  const deRed = (x) => /ERR_(CONNECTION|NETWORK|NAME|TIMED|TUNNEL|PROXY|INTERNET)/.test(x) && !/localhost/.test(x), malos = [...bloqueadas, ...errores].filter((x) => !deRed(x));
 
   /* ---------- Panel Admin: login, pedido recién creado y cambio de estado ---------- */
   await cdp("Emulation.setEmulatedMedia", { features: [] });
@@ -235,5 +237,6 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
   await ev(`(() => { const i = document.querySelector('input[type=password]'); i.value = ${JSON.stringify("x".repeat(14))}; i.dispatchEvent(new Event('input', {bubbles: true})); i.form.requestSubmit(); })()`); await espera(2500);
   console.log("admin:", await ev(`JSON.stringify({titulo: document.title, pedidos: document.querySelectorAll('#lista li, #lista tr, [data-id]').length, texto: document.body.innerText.match(/SJ-\\d{8}-[A-F0-9]{5}/)?.[0] || null, filtro: [...document.querySelectorAll('#f-vertical option')].map(o => o.textContent)})`));
   await foto("a1-admin.jpg");
-  fin(0);
+  const limpio = puntaje === 24 && !malos.length; if (bloqueadas.some(deRed)) console.log("Aviso: hubo cortes de red con fotos externas; vuelve a correr la prueba.");
+  console.log(limpio ? "\nRESULTADO: todo bien" : "\nRESULTADO: hay fallas"); fin(limpio ? 0 : 1); // si baja el puntaje, la prueba falla
 })().catch((e) => { console.log("FALLO", e); fin(1); });

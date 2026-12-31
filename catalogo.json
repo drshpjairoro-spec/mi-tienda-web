@@ -1,6 +1,6 @@
 {
   "actualizado": "2026-12-12T01:09:00.872578Z",
-  "total_productos": 126,
+  "total_productos": 125,
   "reglas_combo": {
     "gorras": {
       "unitario": 62900,
@@ -1160,43 +1160,6 @@
       "grupo": "esc-5576",
       "color": null,
       "nombre": "Cristo · Ref. 139"
-    },
-    {
-      "id": "esc-73",
-      "marca": "Edición Samarian Jelly",
-      "titulo": "Gorra Mexicana chapo Ref.5",
-      "slug": "gorra-73",
-      "categoria": "Gorras",
-      "subcategoria": "Beliconas Y Placas · Belicas",
-      "linea": "urbano",
-      "vertical": "brim",
-      "genero": "unisex",
-      "combo": true,
-      "precio_confirmado": true,
-      "precio_desde": 62900,
-      "imagen_principal": "img/g/b5186c810f0e129f.jpg",
-      "galeria": [
-        "img/g/b5186c810f0e129f.jpg"
-      ],
-      "proporcion": 1.083,
-      "imagen_modelo_ia": null,
-      "imagen_recorte_3d": null,
-      "variantes": [
-        {
-          "id": "73",
-          "talla": "Talla única · Ajustable",
-          "precio_venta": 62900,
-          "disponible": true
-        }
-      ],
-      "modelo_glb": null,
-      "referencia_fit": null,
-      "combo_rol": "gorra",
-      "cat": "gorras",
-      "subcat": "beliconas-y-placas",
-      "grupo": "esc-73",
-      "color": null,
-      "nombre": "Mexicana · Ref. 5"
     },
     {
       "id": "esc-4982",
@@ -3361,7 +3324,7 @@
       "galeria": [
         "img/g/29eb0bffdb848fdc.jpg"
       ],
-      "proporcion": 1.0,
+      "proporcion": 1,
       "imagen_modelo_ia": null,
       "imagen_recorte_3d": null,
       "variantes": [
@@ -3398,7 +3361,7 @@
       "galeria": [
         "img/g/a9146e3e388fb389.jpg"
       ],
-      "proporcion": 1.0,
+      "proporcion": 1,
       "imagen_modelo_ia": null,
       "imagen_recorte_3d": null,
       "variantes": [
@@ -3435,7 +3398,7 @@
       "galeria": [
         "img/g/739d42ab19a9f859.jpg"
       ],
-      "proporcion": 1.0,
+      "proporcion": 1,
       "imagen_modelo_ia": null,
       "imagen_recorte_3d": null,
       "variantes": [
@@ -3472,7 +3435,7 @@
       "galeria": [
         "img/g/ddd0218b01aef45e.jpg"
       ],
-      "proporcion": 1.0,
+      "proporcion": 1,
       "imagen_modelo_ia": null,
       "imagen_recorte_3d": null,
       "variantes": [

@@ -130,10 +130,10 @@ function toast(texto, conBoton = false) {
 
 /* ================= Encuadre de fotos ================= */
 // Foto de estudio con fondo claro y liso: se muestra completa sobre el fondo parejo de la tarjeta.
-// Foto de ambiente vertical: llena el marco. Foto de ambiente horizontal: completa, para no cortar la prenda.
+// Fondo liso de otro color: la tarjeta toma ese color. Foto de ambiente: llena el marco si es vertical o casi cuadrada; la horizontal va completa, para no cortar la prenda.
 const cacheEncuadre = new Map();
 function analizarFoto(im) {
-  const w = im.naturalWidth, h = im.naturalHeight, r = { a: w / h, baja: Math.max(w, h) < 800, aclarar: 0 };
+  const w = im.naturalWidth, h = im.naturalHeight, r = { a: w / h, baja: Math.max(w, h) < 800, aclarar: 0, fondo: "" };
   try {
     const W = 48, H = Math.max(8, Math.round((48 * h) / w)), c = document.createElement("canvas"); c.width = W; c.height = H;
     const cx = c.getContext("2d", { willReadFrequently: true });
@@ -144,7 +144,7 @@ function analizarFoto(im) {
     for (const i of px) for (let k = 0; k < 3; k++) { const v = d[i * 4 + k]; m[k] += v; s[k] += v * v; }
     for (let k = 0; k < 3; k++) { m[k] /= px.length; s[k] = Math.sqrt(Math.max(0, s[k] / px.length - m[k] ** 2)); }
     const min = Math.min(...m);
-    if ((s[0] + s[1] + s[2]) / 3 < 16 && min >= 222) r.aclarar = Math.min(1.15, 255 / min).toFixed(3);
+    if ((s[0] + s[1] + s[2]) / 3 < 16) { if (min >= 222) r.aclarar = Math.min(1.15, 255 / min).toFixed(3); else r.fondo = `rgb(${m.map(Math.round).join(" ")})`; }
   } catch { /* foto de otro sitio sin permiso de lectura: se trata como foto de ambiente */ }
   return r;
 }
@@ -155,7 +155,8 @@ function encuadrar(im) {
   const r = cacheEncuadre.get(k);
   if (r.baja) im.dataset.baja = "1";
   if (r.aclarar) { im.dataset.fondo = "parejo"; im.dataset.fit = "contain"; im.style.filter = `brightness(${r.aclarar})`; }
-  else { delete im.dataset.fondo; im.style.filter = ""; im.dataset.fit = im.closest(".g-item") ? (r.a > 0.7 && r.a < 1.12 ? "cover" : "contain") : r.a < 0.96 ? "cover" : "contain"; }
+  else { delete im.dataset.fondo; im.style.filter = ""; im.dataset.fit = im.closest(".g-item") ? (r.a > 0.7 && r.a < 1.12 ? "cover" : "contain") : r.a < (r.fondo ? 0.96 : 1.12) ? "cover" : "contain"; }
+  im.style.backgroundColor = im.dataset.fit === "contain" ? r.fondo : "";
   const pieza = im.closest(".g-item");
   if (pieza && pieza.parentElement.dataset.n === "1") { pieza.closest(".ficha-media").style.setProperty("--a", Math.min(1.8, Math.max(0.7, r.a)).toFixed(3)); im.dataset.fit = "contain"; } // una sola foto: el marco toma su forma
   if (Math.min(im.naturalWidth, im.naturalHeight) < 300) { const g = im.closest(".g-item"); if (g && g.parentElement.children.length > 1) g.remove(); }
@@ -166,6 +167,7 @@ document.addEventListener("load", (e) => { const t = e.target; if (t.tagName ===
 const ORDEN_TALLAS = ["XXS", "XS", "S", "M", "L", "XL", "XXL", "2XL", "3XL", "4XL"];
 const ES_TALLA = /^(X{0,4}S|M|X{0,4}L|\dXL|\d{1,3}([.,]5)?(\s*(EUR?|COL|US|ML))?|[67](\s?\d\/\d)?|única.*|talla única.*)$/i;
 const ordenTalla = (a, b) => { const ia = ORDEN_TALLAS.indexOf(a), ib = ORDEN_TALLAS.indexOf(b); if (ia >= 0 && ib >= 0) return ia - ib; const na = parseFloat(a), nb = parseFloat(b); return Number.isFinite(na) && Number.isFinite(nb) ? na - nb : a.localeCompare(b, "es"); };
+const mismaTalla = (t) => (/^X{2,4}L$/.test(t) ? `${t.length - 1}XL` : t); // XXL y 2XL son la misma: un solo filtro
 function partir(v) { // "Verde / M" → color Verde, talla M
   const t = v.talla.split(/\s+\/\s+/).map((s) => s.trim()).filter(Boolean), i = t.length > 1 ? t.findIndex((x) => !ES_TALLA.test(x)) : -1;
   return i < 0 ? { color: "", talla: v.talla } : { color: t[i].charAt(0).toUpperCase() + t[i].slice(1).toLowerCase(), talla: t.filter((_, k) => k !== i).join(" / ").toUpperCase() };
@@ -357,6 +359,7 @@ function pintarPagina({ mostrados = POR_PAGINA, f = null } = {}) {
   const subs = r.tipo === "cat" ? subsConVenta(r.cat) : [];
   $("#subcats").hidden = !subs.length;
   $("#subcats").innerHTML = !subs.length ? "" : `<a class="chip" href="${RUTA_CAT(r.cat)}" ${r.sub ? "" : 'aria-current="page"'}>Todo</a>` + subs.map((s) => `<a class="chip" href="${RUTA_CAT(r.cat, s)}" ${s.id === r.sub?.id ? 'aria-current="page"' : ""}>${esc(s.nombre)} <span>${enCat(r.cat.id, s.id).length}</span></a>`).join("");
+  const elegida = $("#subcats [aria-current]"); $("#subcats").scrollLeft = elegida ? elegida.offsetLeft - $("#subcats").offsetLeft - 20 : 0; // en celular los botones se deslizan: el elegido queda a la vista
   $("#herramientas").hidden = combos; $("#campo-buscar").hidden = !buscar;
   $("#combo-ops").hidden = !combos; $("#grid").hidden = combos;
   estado.base = productosDe(r); estado.f = f ? { ...SIN_FILTROS(), ...f } : SIN_FILTROS();
@@ -370,11 +373,13 @@ function pintarPagina({ mostrados = POR_PAGINA, f = null } = {}) {
 const RANGOS = [["0-60000", "Hasta $60.000", 0, 60000], ["60000-100000", "$60.000 a $100.000", 60000.01, 100000], ["100000-150000", "$100.000 a $150.000", 100000.01, 150000], ["150000-", "Más de $150.000", 150000.01, Infinity]];
 const enRango = (precio, id) => { const r = RANGOS.find((x) => x[0] === id); return !r || (precio >= r[2] && precio <= r[3]); };
 // ¿Qué color del diseño cumple todos los filtros a la vez? -1 = ninguno
-const opcionQueCumple = (d, f) => d.colores.findIndex((c) => (!f.color || c.color === f.color) && c.tallas.some((t) => (!f.talla || t.talla === f.talla) && enRango(t.v.precio_venta, f.precio)));
+const opcionQueCumple = (d, f) => d.colores.findIndex((c) => (!f.color || c.color === f.color) && c.tallas.some((t) => (!f.talla || mismaTalla(t.talla) === f.talla) && enRango(t.v.precio_venta, f.precio)));
 function pintarFiltros() {
-  const cs = estado.base.flatMap((d) => d.colores), ts = cs.flatMap((c) => c.tallas), f = estado.f;
-  const tallas = [...new Set(ts.map((t) => t.talla))].sort(ordenTalla), colores = [...new Set(cs.map((c) => c.color).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es"));
+  // En la búsqueda los filtros salen de los resultados, no de todo el catálogo.
+  const f = estado.f, cs = conTexto(estado.base, f.texto).flatMap((d) => d.colores), ts = cs.flatMap((c) => c.tallas);
+  const tallas = [...new Set(ts.map((t) => mismaTalla(t.talla)))].sort(ordenTalla), colores = [...new Set(cs.map((c) => c.color).filter(Boolean))].sort((a, b) => a.localeCompare(b, "es"));
   const rangos = RANGOS.filter((r) => ts.some((t) => enRango(t.v.precio_venta, r[0]))), precios = new Set(ts.map((t) => t.v.precio_venta)).size;
+  if (!tallas.includes(f.talla)) f.talla = ""; if (!colores.includes(f.color)) f.color = ""; if (!rangos.some((r) => r[0] === f.precio)) f.precio = "";
   const op = (v, t, x) => `<option value="${esc(v)}" ${v === x ? "selected" : ""}>${esc(t)}</option>`;
   const sel = (id, nombre, todos, l) => (l.length < 2 ? "" : `<label class="campo">${nombre}<select name="${id}">${op("", todos, f[id])}${l.map(([v, t]) => op(v, t, f[id])).join("")}</select></label>`);
   $("#filtros").innerHTML = sel("talla", "Talla", "Todas", tallas.map((t) => [t, t])) + sel("color", "Color", "Todos", colores.map((c) => [c, c])) + sel("precio", "Precio", "Todos", rangos.map((r) => [r[0], r[1]]))
@@ -382,9 +387,11 @@ function pintarFiltros() {
     + `<label class="campo orden">Ordenar por<select name="orden">${[["rec", "Recomendado"], ["nuevo", "Lo más nuevo"], ...(precios > 1 ? [["menor", "Precio: menor a mayor"], ["mayor", "Precio: mayor a menor"]] : [])].map(([v, t]) => op(v, t, f.orden)).join("")}</select></label>`;
 }
 const textoDe = (d) => (d.busqueda ??= normalizar([d.nombre, catDe(d.cat)?.nombre, catDe(d.cat)?.sub.find((s) => s.id === d.subcat)?.nombre, NOMBRE_MARCA[marcaDe(d)], ...d.colores.flatMap((c) => [c.color, c.p.titulo, codigoDe(c.p)])].join(" ")));
+const palabrasDe = (t) => normalizar(t).split(/\s+/).filter(Boolean);
+const conTexto = (l, t) => { const ws = palabrasDe(t); return ws.length ? l.filter((d) => ws.every((w) => textoDe(d).includes(w))) : l; };
 function aplicarFiltros(mostrados = POR_PAGINA) {
-  const f = estado.f, palabras = normalizar(f.texto).split(/\s+/).filter(Boolean), buscar = estado.ruta.tipo === "buscar";
-  let l = estado.base.map((d) => ({ d, o: opcionQueCumple(d, f) })).filter((x) => x.o >= 0 && palabras.every((w) => textoDe(x.d).includes(w)));
+  const f = estado.f, palabras = palabrasDe(f.texto), buscar = estado.ruta.tipo === "buscar";
+  let l = conTexto(estado.base, f.texto).map((d) => ({ d, o: opcionQueCumple(d, f) })).filter((x) => x.o >= 0);
   if (buscar && !palabras.length) l = [];
   if (f.orden === "nuevo") l.sort((a, b) => masNuevo(a.d, b.d));
   if (f.orden === "menor" || f.orden === "mayor") l.sort((a, b) => (f.orden === "menor" ? 1 : -1) * (Math.min(...preciosDe(a.d.colores[a.o])) - Math.min(...preciosDe(b.d.colores[b.o]))));
@@ -397,7 +404,7 @@ function aplicarFiltros(mostrados = POR_PAGINA) {
   $("#pag-cuenta").textContent = buscar && !palabras.length ? "" : cuantos(l.length, buscar ? "resultado" : "diseño", buscar ? "resultados" : "diseños");
   $("#abrir-filtros").hidden = !l.length && !n; $("#filtros").hidden = !l.length && !n;
   $("#vacio").hidden = l.length > 0;
-  $("#vacio-txt").textContent = !buscar ? "Ningún diseño cumple con esos filtros." : palabras.length ? `No encontramos nada con “${f.texto}”. Prueba con otra palabra.` : "Escribe el nombre, el color o la referencia de lo que buscas.";
+  $("#vacio-txt").textContent = !buscar || (palabras.length && n) ? "Ningún diseño cumple con esos filtros." : palabras.length ? `No encontramos nada con “${f.texto}”. Prueba con otra palabra.` : "Escribe el nombre, el color o la referencia de lo que buscas.";
   $("#limpiar").hidden = !n;
   $("#grid").innerHTML = "";
   mostrarMas(Math.max(POR_PAGINA, mostrados));
@@ -414,13 +421,12 @@ function quitarFiltros() { estado.f = { ...SIN_FILTROS(), orden: estado.f.orden,
 function ubicarFiltros() { if (enCelular.matches) $("#hueco-filtros").append($("#filtros")); else { if ($("#panel-filtros").open) $("#panel-filtros").close(); $("#herramientas").append($("#filtros")); } }
 
 /* ---- Visor 3D de gorras y escenario de perfumes: debajo de los productos y solo se cargan al acercarse ---- */
-const EXTRAS = { gorras: ["./visor-gorras.js", "montarVisor", "Vitrina 3D"], perfumes: ["./escenario.js", "montarEscenario", "Ver los frascos"] };
+const EXTRAS = { gorras: ["./visor-gorras.js", "montarVisor"], perfumes: ["./escenario.js", "montarEscenario"] };
 let extra = { id: "", obs: null, api: null };
 function prepararExtra(r) {
   const id = r.tipo === "cat" && !r.sub && EXTRAS[r.cat.id] ? r.cat.id : "", hueco = $("#extra");
   extra.obs?.disconnect(); extra.api?.desmontar(); extra = { id, obs: null, api: null };
   hueco.innerHTML = ""; hueco.style.minHeight = id ? "560px" : "";
-  $("#ir-extra").hidden = !id; if (id) $("#ir-extra").textContent = EXTRAS[id][2];
   if (!id) return;
   const cargar = async () => {
     extra.obs?.disconnect();
@@ -500,10 +506,11 @@ const tallaDe = (v) => (String(v.talla).split("/").map((x) => x.trim()).find((x)
 const tallasSet = (k) => { const ts = sets[k].filter((p) => rolDe(p) !== "gorra").map((p) => new Set(p.variantes.map(tallaDe).filter(Boolean))); return ["XS", "S", "M", "L", "XL", "XXL", "3XL"].filter((t) => ts.every((s) => s.has(t))); };
 const setActivo = (k) => REGLAS_COMBO[k]?.activo === true && REGLAS_COMBO[k].descuento > 0 && SETS[k].every((r) => conRol(r).length);
 const combosActivos = () => [...Object.keys(SETS).filter(setActivo).map((k) => ({ k })), ...(conRol("gorra").length >= 3 ? [{ n: 2 }, { n: 3 }] : [])];
+const gorrasPack = () => { const l = conRol("gorra"), g = l.filter((p) => p.subcat !== "pavas-y-portagorras"); return g.length >= 3 ? g : l; }; // un combo de gorras se muestra con gorras
 const alAzar = (l) => l[Math.floor(Math.random() * l.length)];
 function armarPack(n, primera = false) {
-  if (primera) { const l = variados(estado.disenos.filter((d) => esCombo(d.colores[0].p))).map((d) => d.colores[0].p); packs[n] = n === 2 ? l.slice(0, 2) : l.slice(2, 5).length === 3 ? l.slice(2, 5) : l.slice(0, 3); return; }
-  const l = conRol("gorra"), r = []; while (r.length < n) { const p = alAzar(l); if (!r.includes(p)) r.push(p); } packs[n] = r;
+  if (primera) { const l = ((g) => variados(estado.disenos.filter((d) => g.includes(d.colores[0].p))).map((d) => d.colores[0].p))(gorrasPack()); packs[n] = n === 2 ? l.slice(0, 2) : l.slice(2, 5).length === 3 ? l.slice(2, 5) : l.slice(0, 3); return; }
+  const l = gorrasPack(), r = []; while (r.length < n) { const p = alAzar(l); if (!r.includes(p)) r.push(p); } packs[n] = r;
 }
 function armarSet(k) {
   for (let t = 0; t < 40; t++) { sets[k] = SETS[k].map((r) => alAzar(conRol(r))); if (tallasSet(k).length) break; }
@@ -542,7 +549,7 @@ function clicCombo(e) {
   const card = e.target.closest(".pack-card"); if (!card) return;
   const n = Number(card.dataset.n) || 0, k = card.dataset.set, cambiar = e.target.closest("[data-cambiar]"), foco = (s) => $(`.pack-card[data-n="${n || ""}"][data-set="${k}"] ${s}`)?.focus();
   if (cambiar) {
-    const i = Number(cambiar.dataset.cambiar), l = k ? sets[k] : packs[n], base = conRol(k ? SETS[k][i] : "gorra"), prev = l[i];
+    const i = Number(cambiar.dataset.cambiar), l = k ? sets[k] : packs[n], base = k ? conRol(SETS[k][i]) : gorrasPack(), prev = l[i];
     for (let t = 0; t < 40; t++) { const o = alAzar(base); if (l.includes(o)) continue; l[i] = o; if (!k || tallasSet(k).length) break; l[i] = prev; }
     if (k && !tallasSet(k).includes(tallaSet[k])) tallaSet[k] = tallasSet(k)[0];
     pintarCombos(); foco(`[data-cambiar="${i}"]`);
@@ -558,8 +565,8 @@ function clicCombo(e) {
 }
 
 /* ---- Transformaciones con zoom y paneo (zoom a pantalla completa) ---- */
-function crearLienzo(cont, imagen, salida, opc = {}) {
-  const z = { s: 1, x: 0, y: 0, max: 4, punteros: new Map(), raf: 0, arrastreX: 0 };
+function crearLienzo(cont, imagen, salida) {
+  const z = { s: 1, x: 0, y: 0, max: 4, punteros: new Map(), raf: 0 };
   const medida = () => cont.getBoundingClientRect();
   const limitar = () => {
     const r = medida();
@@ -582,7 +589,7 @@ function crearLienzo(cont, imagen, salida, opc = {}) {
     z.max = Math.max(2, Math.min(6, (nat / Math.max(1, r.width)) * 1.6));
   };
   imagen.addEventListener("load", fijarMax);
-  cont.addEventListener("pointerdown", (e) => { cont.setPointerCapture(e.pointerId); const r = medida(); z.punteros.set(e.pointerId, { x: e.clientX - r.left, y: e.clientY - r.top }); z.arrastreX = 0; });
+  cont.addEventListener("pointerdown", (e) => { cont.setPointerCapture(e.pointerId); const r = medida(); z.punteros.set(e.pointerId, { x: e.clientX - r.left, y: e.clientY - r.top }); });
   cont.addEventListener("pointermove", (e) => {
     const prev = z.punteros.get(e.pointerId);
     if (!prev) return;
@@ -596,7 +603,6 @@ function crearLienzo(cont, imagen, salida, opc = {}) {
     }
     const dx = x - prev.x, dy = y - prev.y; prev.x = x; prev.y = y;
     if (z.s > 1) { z.x += dx; z.y += dy; limitar(); pedir(); }
-    else if (opc.alGirar) { z.arrastreX += dx; if (Math.abs(z.arrastreX) > 40) { opc.alGirar(z.arrastreX < 0 ? 1 : -1); z.arrastreX = 0; } }
   });
   const soltar = (e) => z.punteros.delete(e.pointerId);
   cont.addEventListener("pointerup", soltar); cont.addEventListener("pointercancel", soltar);
@@ -699,7 +705,6 @@ function agregar(p, vid) {
   if (it) it.cantidad = Math.min(10, it.cantidad + 1); else carrito.push({ pid: p.id, vid, cantidad: 1 });
   if (pasoActual !== "carrito") irPaso("carrito");
   guardarCarrito(); pintarCarrito();
-  const c = $("#contador"); c.classList.remove("pulso"); void c.offsetWidth; c.classList.add("pulso");
   const t = totales();
   toast(esCombo(p) && t.gorras === 1 ? "Agregada. Suma otra gorra y el envío es gratis." : "Agregado al carrito", true);
 }
@@ -849,7 +854,7 @@ async function enviarDatos(e) {
     irPaso("pago");
   } catch (err) {
     $("#datos-error").textContent = `${err.message} Si sigue fallando, escríbenos por WhatsApp.`;
-  } finally { boton.disabled = false; boton.textContent = "Confirmar y elegir pago"; }
+  } finally { boton.disabled = false; boton.textContent = "Confirmar pedido"; }
 }
 
 function pintarPago() {
@@ -1057,11 +1062,10 @@ document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#pan
 $("#filtros").addEventListener("change", (e) => { estado.f[e.target.name] = e.target.value; aplicarFiltros(); recordar(); });
 $("#filtros").addEventListener("submit", (e) => e.preventDefault());
 $("#abrir-filtros").addEventListener("click", () => $("#panel-filtros").showModal());
-$("#ir-extra").addEventListener("click", () => $("#extra").scrollIntoView({ behavior: reduceMov.matches ? "auto" : "smooth" }));
 $("#limpiar").addEventListener("click", quitarFiltros);
 $("#btn-mas").addEventListener("click", () => { const n = estado.mostrados; mostrarMas(); $("#grid").children[n]?.querySelector(".t-titulo a")?.focus({ preventScroll: true }); recordar(); });
 let busquedaTimer;
-$("#f-texto").addEventListener("input", (e) => { clearTimeout(busquedaTimer); busquedaTimer = setTimeout(() => { if (estado.ruta.tipo !== "buscar") return; estado.f.texto = e.target.value.trim(); estado.ruta = { tipo: "buscar", q: estado.f.texto }; history.replaceState(history.state, "", dirRuta(estado.ruta)); aplicarFiltros(); }, 180); });
+$("#f-texto").addEventListener("input", (e) => { clearTimeout(busquedaTimer); busquedaTimer = setTimeout(() => { if (estado.ruta.tipo !== "buscar") return; estado.f.texto = e.target.value.trim(); estado.ruta = { tipo: "buscar", q: estado.f.texto }; history.replaceState(history.state, "", dirRuta(estado.ruta)); pintarFiltros(); aplicarFiltros(); }, 180); });
 enCelular.addEventListener("change", ubicarFiltros);
 $("#combo-ops").addEventListener("click", clicCombo);
 $("#combo-ops").addEventListener("change", (e) => { const s = e.target.closest("[data-talla-set]"); if (!s) return; tallaSet[s.dataset.tallaSet] = s.value; pintarCombos(); $(`[data-talla-set="${s.dataset.tallaSet}"]`)?.focus(); });

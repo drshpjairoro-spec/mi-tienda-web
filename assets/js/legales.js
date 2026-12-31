@@ -51,7 +51,7 @@ export function documentoLegal(tipo, { esc, LEGAL, LEGAL_VERSION, WHATSAPP, PAGO
       <h3>7. Conservación</h3>
       <p>Guardamos los datos del pedido mientras sea necesario para las finalidades descritas y por los plazos que exigen las normas contables y tributarias. Después se eliminan o anonimizan.</p>
       <h3>8. Navegador</h3>
-      <p>La tienda guarda en tu navegador solo el contenido del carrito (sin datos personales) para que no lo pierdas. Puedes borrarlo limpiando los datos del sitio.</p>`,
+      <p>La tienda guarda en tu navegador solo tu carrito y tus favoritos (sin datos personales) para que no los pierdas. Puedes borrarlo limpiando los datos del sitio.</p>`,
     cambios: `<h2 id="legal-titulo">Cambios, garantías y derecho de retracto</h2>${vig}
       <p>Esta política aplica la Ley 1480 de 2011 (Estatuto del Consumidor) y el Decreto 1074 de 2015 a las compras hechas en esta tienda.</p>
       <h3>1. Derecho de retracto (artículo 47)</h3>

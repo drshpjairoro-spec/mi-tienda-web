@@ -30,6 +30,18 @@ async function abrirNavegador(ruta, argumentos = []) {
       vista: (w, h) => c("Emulation.setDeviceMetricsOverride", { width: w, height: h, deviceScaleFactor: 1, mobile: w < 760 }),
       async ev(fn, ...datos) { const r = await c("Runtime.evaluate", { expression: typeof fn === "function" ? `(${fn})(...${JSON.stringify(datos)})` : fn, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; },
       async hasta(fn, que, ...datos) { for (let i = 0; i < 160; i++) { let r; try { r = await p.ev(fn, ...datos); } catch { /* la página está cambiando */ } if (r) return r; await espera(75); } throw new Error(`No pasó a tiempo: ${que}`); },
+      // Clic de verdad, con el ratón en el centro del elemento: falla si algo lo tapa.
+      async tocar(sel, n = 0) {
+        const r = await p.ev(async (s, k) => {
+          const e = [...document.querySelectorAll(s)].filter((x) => x.checkVisibility()).at(k); if (!e) return null;
+          e.scrollIntoView({ block: "center", behavior: "instant" }); await new Promise((ok) => setTimeout(ok, 60));
+          const b = e.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2, t = document.elementFromPoint(x, y);
+          return { x, y, tapa: t && (e === t || e.contains(t)) ? "" : t ? t.id || t.className || t.tagName : "nada" };
+        }, sel, n);
+        if (!r) throw new Error(`No está a la vista: ${sel}`);
+        if (r.tapa) throw new Error(`${sel} está tapado por ${r.tapa}`);
+        for (const type of ["mouseMoved", "mousePressed", "mouseReleased"]) await c("Input.dispatchMouseEvent", { type, x: r.x, y: r.y, button: type === "mouseMoved" ? "none" : "left", clickCount: type === "mouseMoved" ? 0 : 1 });
+      },
       async ir(url) { await c("Page.navigate", { url }); },
       async captura(archivo) { const r = await c("Page.captureScreenshot", { format: "jpeg", quality: 72 }); fs.writeFileSync(archivo, Buffer.from(r.data, "base64")); },
     };

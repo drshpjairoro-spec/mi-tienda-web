@@ -72,6 +72,11 @@ const enPagina = {
   cuadricula: () => { const t = [...document.querySelectorAll("#grid .tarjeta")]; return { grupos: t.map((x) => x.dataset.grupo), anchos: [...new Set(t.map((x) => Math.round(x.getBoundingClientRect().width)))], fotos: [...new Set(t.map((x) => { const r = x.querySelector(".marco").getBoundingClientRect(); return (r.width / r.height).toFixed(2); }))], columnas: new Set(t.map((x) => Math.round(x.getBoundingClientRect().left))).size, sinPrecio: t.filter((x) => !/\$\d/.test(x.querySelector(".t-precio")?.textContent)).length, sellos: Math.max(0, ...t.map((x) => x.querySelectorAll(".sello").length)) }; },
 };
 const repetidos = (l) => l.filter((x, i) => l.indexOf(x) !== i);
+/* La misma prenda dos veces en una lista: se mira con la referencia del título (y en las gorras con la foto), sin confiar en el grupo que calculó el catálogo. */
+function mismaPrenda(grupos, venta) {
+  const claves = grupos.map((g) => { const p = venta.find((x) => x.grupo === g); if (!p) return g; if (p.cat === "gorras") return p.imagen_principal; const ref = p.titulo.split(/\s+/).filter((w) => /\d{2}/.test(w) && !/ml$/i.test(w))[0]; return ref ? `${p.titulo.split(" ")[0]} ${ref}` : g; });
+  return [...repetidos(grupos), ...repetidos(claves)];
+}
 
 async function revisarTienda(nav, nombre, puerto, dir, ancho, alto) {
   const donde = `${nombre} ${ancho}`, ok = (n, c, d) => ver(donde, n, c, d), p = await nav.pestana(ancho, alto), U = `http://${HOST}:${puerto}/`, E = esperado(dir), movil = ancho < 760;
@@ -90,7 +95,7 @@ async function revisarTienda(nav, nombre, puerto, dir, ancho, alto) {
   ok("El menú va en el orden de la tabla y sin categorías vacías", igual(movil ? a.menuMovil : a.menu, menu), movil ? a.menuMovil : a.menu);
   ok("Los cuadros de categorías: mismo orden, mismo tamaño, máximo 8", igual(a.cuadros, E.cats.slice(0, 8).map((c) => c.nombre)) && a.tamCuadros.length === 1, { cuadros: a.cuadros, tam: a.tamCuadros });
   ok("Las filas traen hasta 8 diseños y su «Ver todo»", [a.nuevo, ...a.filas].every((f) => f.n > 0 && f.n <= POR_FILA && f.todo) && a.combos <= 3 && a.confianza === 4, a);
-  ok("Ningún diseño se repite por color en una misma lista de la portada", [a.nuevo, ...a.filas].every((f) => !repetidos(f.grupos).length), [a.nuevo, ...a.filas].map((f) => repetidos(f.grupos)));
+  ok("Ningún diseño se repite por color en una misma lista de la portada", [a.nuevo, ...a.filas].every((f) => !mismaPrenda(f.grupos, E.venta).length), [a.nuevo, ...a.filas].map((f) => mismaPrenda(f.grupos, E.venta)));
   ok("Las tarjetas de la portada tienen el mismo ancho", new Set([a.nuevo, ...a.filas].flatMap((f) => f.anchos)).size === 1, [...new Set([a.nuevo, ...a.filas].flatMap((f) => f.anchos))]);
   ok("Hay un solo botón flotante de WhatsApp", a.wa === 1, String(a.wa));
 
@@ -101,7 +106,7 @@ async function revisarTienda(nav, nombre, puerto, dir, ancho, alto) {
     const g = await p.ev(enPagina.pagina); if (g.cuenta !== n) malas.cuenta.push(`${hash}: dice ${g.cuenta}, hay ${n}`);
     await p.ev(enPagina.abrirTodo); const q = await p.ev(enPagina.cuadricula);
     if (q.grupos.length !== n) malas.cuenta.push(`${hash}: muestra ${q.grupos.length}, hay ${n}`);
-    if (repetidos(q.grupos).length) malas.repetidas.push(hash, ...repetidos(q.grupos));
+    const rep = mismaPrenda(q.grupos, E.venta); if (rep.length) malas.repetidas.push(hash, ...rep);
     if (q.anchos.length !== 1 || q.fotos.length !== 1 || q.fotos[0] !== "0.80") malas.anchos.push(`${hash}: ${q.anchos} ${q.fotos}`);
     if (q.columnas !== Math.min(n, movil ? 2 : 4)) malas.columnas.push(`${hash}: ${q.columnas}`);
     if (q.sinPrecio || q.sellos > 1) malas.precio.push(hash);
@@ -121,7 +126,10 @@ async function revisarTienda(nav, nombre, puerto, dir, ancho, alto) {
   ok("Las tarjetas de cada cuadrícula son iguales, con foto 4:5", !malas.anchos.length, malas.anchos);
   ok(`La cuadrícula tiene ${movil ? 2 : 4} columnas`, !malas.columnas.length, malas.columnas);
   ok("Toda tarjeta tiene precio y máximo un sello", !malas.precio.length, malas.precio);
-  if (!movil) { await p.ev(() => { location.hash = "#gorras"; }); await p.vista(820, 1100); await espera(400); const t = await p.ev(enPagina.cuadricula); ok("En tablet la cuadrícula tiene 3 columnas", t.columnas === 3 && t.anchos.length === 1, t.columnas); await sano("tablet"); await p.vista(ancho, alto); }
+  if (!movil) { await p.ev(() => { location.hash = "#gorras"; }); await p.vista(820, 1100); await espera(400); const t = await p.ev(enPagina.cuadricula); ok("En tablet la cuadrícula tiene 3 columnas", t.columnas === 3 && t.anchos.length === 1, t.columnas); await sano("tablet");
+    const rotos = []; // el encabezado completo cabe en cualquier ancho, también con las 8 opciones
+    for (const w of [1366, 1280, 1279, 1200, 1100, 980, 700]) { await p.vista(w, 900); await espera(120); const m = await p.ev(() => { const c = document.querySelector(".cabecera").getBoundingClientRect(), f = [...document.querySelectorAll(".cab-fila > *, .btn-cab, .vert")].filter((e) => e.checkVisibility()).map((e) => e.getBoundingClientRect()); return { x: document.documentElement.scrollWidth - innerWidth, fuera: f.filter((r) => r.right > c.right + 1 || r.left < c.left - 1).length }; }); if (m.x > 0 || m.fuera) rotos.push(`${w}: ${JSON.stringify(m)}`); }
+    ok("El encabezado cabe completo entre 700 y 1440 px", !rotos.length, rotos); await p.vista(ancho, alto); }
 
   /* Atrás vuelve al mismo punto */
   await p.ev(() => { location.hash = "#gorras"; }); await p.hasta(() => location.hash === "#gorras" && document.querySelectorAll("#grid .tarjeta").length > 8, "gorras");
@@ -133,26 +141,26 @@ async function revisarTienda(nav, nombre, puerto, dir, ancho, alto) {
   const conColores = E.venta.find((x) => { const g = E.venta.filter((y) => y.grupo === x.grupo); return g.length > 1 && g.every((y) => y.variantes.some((v) => v.disponible)); });
   await p.ev((id) => { location.hash = `#p-${id}`; }, conColores.id); await p.hasta(() => document.querySelector("#ficha").open && document.querySelectorAll("#ficha-colores input").length > 1, "abrir la ficha");
   const antes = await p.ev(() => ({ foto: document.querySelector("#galeria img").src, hash: location.hash }));
-  await p.ev(() => { const l = [...document.querySelectorAll("#ficha-colores input")]; l.find((i) => !i.checked).click(); }); await espera(300);
+  await p.tocar("#ficha-colores label:has(input:not(:checked))"); await espera(300);
   const tras = await p.ev(() => ({ foto: document.querySelector("#galeria img").src, hash: location.hash, tallas: [...document.querySelectorAll("#ficha-tallas input:not(:disabled)")].map((i) => i.value), nombre: document.querySelector("#ficha-titulo, #ficha h2").textContent }));
   const prod = E.venta.find((x) => `#p-${x.id}` === tras.hash), vars = (prod?.variantes || []).filter((v) => v.disponible);
   ok("Cambiar de color cambia la foto y el producto", !!prod && prod.grupo === conColores.grupo && tras.foto !== antes.foto && tras.hash !== antes.hash, { antes, tras });
   ok("Las tallas que ofrece son las de ese color", tras.tallas.length === new Set(vars.map((v) => v.talla)).size && tras.tallas.every((t) => vars.some((v) => v.talla.split(/\s*\/\s*/).includes(t) || v.talla.includes(t))), { tallas: tras.tallas, variantes: vars.map((v) => v.talla) });
   const elegida = tras.tallas.at(-1), variante = vars.find((v) => v.talla.split(/\s*\/\s*/).includes(elegida) || v.talla === elegida);
-  await p.ev((t) => [...document.querySelectorAll("#ficha-tallas input")].find((i) => i.value === t).click(), elegida);
+  await p.tocar("#ficha-tallas label:has(input:not(:disabled))", -1);
   const precio = await p.ev(() => document.querySelector("#ficha-precio").textContent.replace(/\s/g, "")); ok("El precio de la ficha es el del catálogo", precio === cop(variante.precio_venta), { ficha: precio, catalogo: cop(variante.precio_venta) });
-  await p.ev(() => document.querySelector("#ficha-agregar").click()); await espera(400);
+  await p.tocar("#ficha-agregar"); await espera(400);
   const guardado = await p.ev(() => Object.values(localStorage).map((v) => { try { return JSON.parse(v); } catch { return null; } }).find((v) => Array.isArray(v) && v[0]?.pid));
   ok("El carrito guarda el id de producto y de variante originales", guardado?.length === 1 && guardado[0].pid === prod.id && guardado[0].vid === variante.id, guardado);
-  if (!(await p.ev(() => document.querySelector("#carrito").open))) await p.ev(() => { document.querySelector("#ficha").close(); document.querySelector("#btn-carrito").click(); });
-  await p.hasta(() => document.querySelector("#carrito").open, "abrir el carrito"); await p.ev(() => document.querySelector("#ir-datos").click());
+  if (!(await p.ev(() => document.querySelector("#carrito").open))) { await p.tocar("#ficha [data-cerrar], #ficha .cerrar"); await espera(400); await p.tocar("#btn-carrito"); }
+  await p.hasta(() => document.querySelector("#carrito").open, "abrir el carrito"); await espera(500); await p.tocar("#ir-datos");
   await p.ev(() => {
     window.open = (u) => { window.__wa = u; return null; };
     const d = { nombre: "Ana Prueba", cedula: "1020304050", telefono: "3001234567", departamento: "Magdalena", ciudad: "Santa Marta", direccion: "Calle 10 # 20-30" };
     for (const [k, v] of Object.entries(d)) document.querySelector(`#c-${k}`).value = v;
-    document.querySelector("#c-acepto").checked = true; document.querySelector("#confirmar-datos").click();
   });
-  await p.hasta(() => !document.querySelector("#paso-pago").hidden, "llegar al pago"); await p.ev(() => document.querySelector("#pedir-wa").click());
+  await p.tocar("#c-acepto"); await p.tocar("#confirmar-datos");
+  await p.hasta(() => !document.querySelector("#paso-pago").hidden, "llegar al pago"); await espera(200); await p.tocar("#pedir-wa");
   const wa = await p.ev(() => window.__wa || ""), texto = decodeURIComponent(wa.split("?text=")[1] || "").replace(/\u00a0/g, " "), sinEsp = texto.replace(/\$\s+/g, "$");
   const envio = variante.precio_venta >= 200000 ? 0 : 16000;
   ok("El mensaje de WhatsApp lleva el producto, la talla, el color y el precio correctos", /^https:\/\/wa\.me\/57\d{10}\?/.test(wa) && texto.includes(prod.nombre) && texto.includes(elegida) && (!prod.color || new RegExp(prod.color, "i").test(texto)) && texto.includes(`#p-${prod.id}`) && sinEsp.includes(cop(variante.precio_venta)) && sinEsp.includes(`Total: ${cop(variante.precio_venta + envio)}`), texto.slice(0, 400));
