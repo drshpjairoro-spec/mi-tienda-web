@@ -167,7 +167,7 @@ document.addEventListener("load", (e) => { const t = e.target; if (t.tagName ===
 const ORDEN_TALLAS = ["XXS", "XS", "S", "M", "L", "XL", "XXL", "2XL", "3XL", "4XL"];
 const ES_TALLA = /^(X{0,4}S|M|X{0,4}L|\dXL|\d{1,3}([.,]5)?(\s*(EUR?|COL|US|ML))?|[67](\s?\d\/\d)?|única.*|talla única.*)$/i;
 const ordenTalla = (a, b) => { const ia = ORDEN_TALLAS.indexOf(a), ib = ORDEN_TALLAS.indexOf(b); if (ia >= 0 && ib >= 0) return ia - ib; const na = parseFloat(a), nb = parseFloat(b); return Number.isFinite(na) && Number.isFinite(nb) ? na - nb : a.localeCompare(b, "es"); };
-const mismaTalla = (t) => (/^X{2,4}L$/.test(t) ? `${t.length - 1}XL` : t); // XXL y 2XL son la misma: un solo filtro
+const mismaTalla = (t) => (/^X{2,4}L$/.test(t) ? `${t.length - 1}XL` : t.replace(" · Ajustable", "")); // XXL y 2XL son la misma: un solo filtro
 function partir(v) { // "Verde / M" → color Verde, talla M
   const t = v.talla.split(/\s+\/\s+/).map((s) => s.trim()).filter(Boolean), i = t.length > 1 ? t.findIndex((x) => !ES_TALLA.test(x)) : -1;
   return i < 0 ? { color: "", talla: v.talla } : { color: t[i].charAt(0).toUpperCase() + t[i].slice(1).toLowerCase(), talla: t.filter((_, k) => k !== i).join(" / ").toUpperCase() };
@@ -384,7 +384,7 @@ function pintarFiltros() {
   const sel = (id, nombre, todos, l) => (l.length < 2 ? "" : `<label class="campo">${nombre}<select name="${id}">${op("", todos, f[id])}${l.map(([v, t]) => op(v, t, f[id])).join("")}</select></label>`);
   $("#filtros").innerHTML = sel("talla", "Talla", "Todas", tallas.map((t) => [t, t])) + sel("color", "Color", "Todos", colores.map((c) => [c, c])) + sel("precio", "Precio", "Todos", rangos.map((r) => [r[0], r[1]]))
     + `<button class="quitar-filtros" type="button" data-quitar-filtros hidden>Quitar filtros</button>`
-    + `<label class="campo orden">Ordenar por<select name="orden">${[["rec", "Recomendado"], ["nuevo", "Lo más nuevo"], ...(precios > 1 ? [["menor", "Precio: menor a mayor"], ["mayor", "Precio: mayor a menor"]] : [])].map(([v, t]) => op(v, t, f.orden)).join("")}</select></label>`;
+    + `<label class="campo orden">Ordenar por<select name="orden">${[["rec", "Recomendado"], ["nuevo", "Lo más nuevo"], ...(precios > 1 ? [["menor", "Menor precio"], ["mayor", "Mayor precio"]] : [])].map(([v, t]) => op(v, t, f.orden)).join("")}</select></label>`;
 }
 const textoDe = (d) => (d.busqueda ??= normalizar([d.nombre, catDe(d.cat)?.nombre, catDe(d.cat)?.sub.find((s) => s.id === d.subcat)?.nombre, NOMBRE_MARCA[marcaDe(d)], ...d.colores.flatMap((c) => [c.color, c.p.titulo, codigoDe(c.p)])].join(" ")));
 const palabrasDe = (t) => normalizar(t).split(/\s+/).filter(Boolean);
@@ -1125,7 +1125,7 @@ try {
   estado.arbol = data.categorias.map((c) => ({ ...c, sub: c.sub || [] }));
   // Solo entra lo que se puede vender: precio confirmado, foto, talla disponible y categoría.
   estado.productos = data.productos.filter((p) => conPrecio(p) && p.imagen_principal && p.grupo && catDe(p.cat) && Array.isArray(p.variantes) && p.variantes.some((v) => v.disponible))
-    .map((p) => ({ ...p, nombre: p.nombre || p.titulo, variantes: p.variantes.filter((v) => v.disponible).map((v) => ({ ...v, talla: limpiarTalla(v.talla) })) }));
+    .map((p) => ({ ...p, nombre: p.nombre || p.titulo, variantes: p.variantes.filter((v) => v.disponible).map((v) => ({ ...v, talla: limpiarTalla(/portagorras/i.test(p.titulo) ? "Talla única" : v.talla) })) })); // un portagorras no se ajusta
   estado.porId = new Map(estado.productos.map((p) => [p.id, p]));
   const grupos = new Map(); estado.productos.forEach((p) => { if (!grupos.has(p.grupo)) grupos.set(p.grupo, []); grupos.get(p.grupo).push(p); });
   estado.disenos = [...grupos.values()].map(armarDiseno);
