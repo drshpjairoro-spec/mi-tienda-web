@@ -1,34 +1,8 @@
 {
   "_nota": "Productos fuera de la vitrina (no se borran). Para revisarlos o restaurarlos: identidad-propia.json / exclusiones.json y volver a correr server/jarvis/precios-propios.js.",
-  "generado": "2026-12-31",
+  "generado": "2027-01-01",
   "total": 1090,
   "resumen": {
-    "Visaje (gorras)": {
-      "Nombre o logo de otra marca, personaje o artista; pendiente de revisión visual": 32,
-      "Escudo de club deportivo": 1,
-      "Escudo de club deportivo (Diablos)": 1,
-      "Escudo de la Federación Colombiana de Fútbol": 1,
-      "Escudos de clubes de fútbol colombianos": 16,
-      "Franjas y logo de Tommy Hilfiger": 3,
-      "Gorra importada con logos de terceros": 7,
-      "Logo de Armani Exchange": 1,
-      "Logo de Bass Pro Shops": 7,
-      "Logo de Columbia": 1,
-      "Logo de Dunlop": 1,
-      "Logo de equipo de la NBA": 1,
-      "Logo de La Martina": 2,
-      "Logo de marca de lujo": 1,
-      "Logo de marca de motos": 1,
-      "Logo de Tommy Hilfiger": 1,
-      "Logos de equipos de la MLB": 28,
-      "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)": 14,
-      "Marca registrada de terceros (Amiri)": 13,
-      "Marca registrada de terceros (Dsquared2)": 2,
-      "Marca registrada de terceros (Goorin Bros)": 10,
-      "Marca registrada de terceros (Hugo Boss)": 1,
-      "Marca registrada de terceros (KTM)": 1,
-      "Marca registrada de terceros (Nike)": 7
-    },
     "Deportivo Stay Fit": {
       "Fuera por decisión del dueño": 7,
       "Logo, nombre o diseño de terceros en las fotos, o pendiente de revisión visual": 3,
@@ -90,6 +64,32 @@
       "Marca registrada de terceros (Psycho Bunny)": 84,
       "Marca registrada de terceros (Tommy Hilfiger)": 29,
       "Pantalones 25D654, 62343, 62360, pantalonetas 25D668, camisetas 25D657, sudaderas 26D014 y buzos 61219: fotos de campaña con modelo de origen no verificado; se ocultan por duda": 34
+    },
+    "Visaje (gorras)": {
+      "Escudo de club deportivo": 1,
+      "Escudo de club deportivo (Diablos)": 1,
+      "Escudo de la Federación Colombiana de Fútbol": 1,
+      "Escudos de clubes de fútbol colombianos": 16,
+      "Franjas y logo de Tommy Hilfiger": 3,
+      "Gorra importada con logos de terceros": 7,
+      "Logo de Armani Exchange": 1,
+      "Logo de Bass Pro Shops": 7,
+      "Logo de Columbia": 1,
+      "Logo de Dunlop": 1,
+      "Logo de equipo de la NBA": 1,
+      "Logo de La Martina": 2,
+      "Logo de marca de lujo": 1,
+      "Logo de marca de motos": 1,
+      "Logo de Tommy Hilfiger": 1,
+      "Logos de equipos de la MLB": 28,
+      "Logos de marcas de motor (Red Bull, Puma, Monster, Yamaha, Fox, KTM)": 14,
+      "Marca registrada de terceros (Amiri)": 13,
+      "Marca registrada de terceros (Dsquared2)": 2,
+      "Marca registrada de terceros (Goorin Bros)": 10,
+      "Marca registrada de terceros (Hugo Boss)": 1,
+      "Marca registrada de terceros (KTM)": 1,
+      "Marca registrada de terceros (Nike)": 7,
+      "Nombre o logo de otra marca, personaje o artista; pendiente de revisión visual": 32
     }
   },
   "productos": [
@@ -15687,7 +15687,7 @@
         "subcat": null,
         "grupo": "sneakers-lv-stellar",
         "color": "Negro",
-        "nombre": "Sneakers lv stellar negro/azul"
+        "nombre": "Sneakers lv stellar"
       }
     },
     {
@@ -20584,7 +20584,7 @@
         "subcat": null,
         "grupo": "zapatilla-am-ma-1-blanco-rojo",
         "color": "Blanco",
-        "nombre": "Zapatilla am ma-1 blanco-rojo"
+        "nombre": "Zapatilla am ma-1"
       }
     },
     {
@@ -20626,8 +20626,8 @@
         "cat": "zapatos",
         "subcat": null,
         "grupo": "zapatillas-am",
-        "color": "Blanco",
-        "nombre": "Zapatillas ma-1 y turquesa"
+        "color": "Turquesa",
+        "nombre": "Zapatillas ma-1"
       }
     },
     {
@@ -22120,7 +22120,7 @@
         "subcat": null,
         "grupo": "zapatilla-am-ma-1-blanco-verde",
         "color": "Blanco",
-        "nombre": "Zapatilla am ma-1 blanco-verde"
+        "nombre": "Zapatilla am ma-1"
       }
     },
     {
@@ -42007,7 +42007,7 @@
         "subcat": null,
         "grupo": "zapatillas-hv8150-100",
         "color": "Blanco y rojo",
-        "nombre": "Zapatillas nk blanco/rojo"
+        "nombre": "Zapatillas nk"
       }
     },
     {
@@ -42074,7 +42074,7 @@
         "subcat": null,
         "grupo": "zapatillas-hm6803-100",
         "color": "Blanco y verde",
-        "nombre": "Zapatillas nk blanco/verde"
+        "nombre": "Zapatillas nk"
       }
     },
     {
@@ -42593,7 +42593,7 @@
         "subcat": null,
         "grupo": "zapatillas-im6011-060",
         "color": "Negro y verde",
-        "nombre": "Zapatillas nk negro-verde"
+        "nombre": "Zapatillas nk"
       }
     },
     {
@@ -42847,7 +42847,7 @@
         "subcat": null,
         "grupo": "zapatillas-fb1309-001",
         "color": "Negro y gris",
-        "nombre": "Zapatillas nk running negro-gris"
+        "nombre": "Zapatillas nk running"
       }
     },
     {
@@ -45286,7 +45286,7 @@
         "subcat": null,
         "grupo": "camiseta-661087",
         "color": "Rosado y naranja",
-        "nombre": "Camiseta rosado/naranja"
+        "nombre": "Camiseta"
       }
     },
     {

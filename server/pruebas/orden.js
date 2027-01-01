@@ -72,9 +72,9 @@ const enPagina = {
   cuadricula: () => { const t = [...document.querySelectorAll("#grid .tarjeta")]; return { grupos: t.map((x) => x.dataset.grupo), anchos: [...new Set(t.map((x) => Math.round(x.getBoundingClientRect().width)))], fotos: [...new Set(t.map((x) => { const r = x.querySelector(".marco").getBoundingClientRect(); return (r.width / r.height).toFixed(2); }))], columnas: new Set(t.map((x) => Math.round(x.getBoundingClientRect().left))).size, sinPrecio: t.filter((x) => !/\$\d/.test(x.querySelector(".t-precio")?.textContent)).length, sellos: Math.max(0, ...t.map((x) => x.querySelectorAll(".sello").length)) }; },
 };
 const repetidos = (l) => l.filter((x, i) => l.indexOf(x) !== i);
-/* La misma prenda dos veces en una lista: se mira con la referencia del título (y en las gorras con la foto), sin confiar en el grupo que calculó el catálogo. */
+/* La misma prenda dos veces en una lista: se mira con la referencia del título (y en gorras y perfumes con la foto), sin confiar en el grupo que calculó el catálogo. */
 function mismaPrenda(grupos, venta) {
-  const claves = grupos.map((g) => { const p = venta.find((x) => x.grupo === g); if (!p) return g; if (p.cat === "gorras") return p.imagen_principal; const ref = p.titulo.split(/\s+/).filter((w) => /\d{2}/.test(w) && !/ml$/i.test(w))[0]; return ref ? `${p.titulo.split(" ")[0]} ${ref}` : g; });
+  const claves = grupos.map((g) => { const p = venta.find((x) => x.grupo === g); if (!p) return g; if (["gorras", "perfumes"].includes(p.cat)) return p.imagen_principal; const ref = p.titulo.split(/\s+/).filter((w) => /\d{2}/.test(w) && !/ml$/i.test(w))[0]; return ref ? `${p.titulo.split(" ")[0]} ${ref}` : g; });
   return [...repetidos(grupos), ...repetidos(claves)];
 }
 

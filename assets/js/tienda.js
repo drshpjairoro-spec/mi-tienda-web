@@ -465,7 +465,7 @@ function pintarFicha(id) {
 // Descripción con lo que de verdad se sabe del producto: nada de materiales ni promesas sin confirmar.
 function descripcion(d) {
   const c = catDe(d.cat), s = c?.sub.find((x) => x.id === d.subcat), cod = codigoDe(d.colores[actual.o].p), fin = cod ? ` Código para pedirla: ${cod}.` : "";
-  if (d.cat === "gorras") return `Gorra ${NOMBRE_GORRAS}, línea ${s?.nombre || c.nombre}. Talla única ajustable.${fin}`;
+  if (d.cat === "gorras") return /^(portagorras|pava)/i.test(d.nombre) ? `${d.nombre.split(" · ")[0]} ${NOMBRE_GORRAS}. Talla única.${fin}` : `Gorra ${NOMBRE_GORRAS}, línea ${s?.nombre || c.nombre}. Talla única ajustable.${fin}`;
   const quien = { hombre: " para hombre", mujer: " para mujer" }[d.genero] || "", nc = d.colores.map((x) => x.color).filter(Boolean), marca = NOMBRE_MARCA[c?.marca];
   return `${d.nombre.split(" · ")[0]}${quien}${marca ? `, de ${marca}` : ""}.${nc.length > 1 ? ` Disponible en ${nc.length} colores: ${nc.map((x) => x.toLowerCase()).join(", ")}.` : nc.length ? ` Color ${nc[0].toLowerCase()}.` : ""}${fin}`;
 }

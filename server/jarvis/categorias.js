@@ -27,7 +27,7 @@ function referencia(titulo) {
   return m ? m[1].replace(/\s+/g, " ").toUpperCase() : "";
 }
 const COLORES = ["Verde Grisáceo", "Verde Militar", "Verde Oscuro", "Verde Oliva", "Verde Claro", "Verde Gris", "Gris Verde", "Gris Azulado", "Té Verde", "Azul Oscuro", "Azul Claro", "Azul Crema", "Azul Rey", "Azul/ Gris",
-  "Gris Oscuro", "Gris Claro", "Café Oscuro", "Café Claro", "Blanco/crema", "Negro", "Blanco", "Crema", "Gris", "Azul", "Verde", "Rojo", "Café", "Beige", "Khaki", "Apricot", "Albaricoque", "Arena", "Sand", "Menta", "Rosado", "Amarillo", "Naranja", "Morado", "Vino", "Lemon"];
+  "Gris Oscuro", "Gris Claro", "Café Oscuro", "Café Claro", "Blanco/crema", "Negro", "Blanco", "Crema", "Gris", "Azul", "Verde", "Rojo", "Café", "Beige", "Khaki", "Apricot", "Albaricoque", "Arena", "Sand", "Menta", "Rosado", "Amarillo", "Naranja", "Morado", "Vino", "Lemon", "Turquesa"];
 const ALIAS_COLOR = { negra: "Negro", blanca: "Blanco", roja: "Rojo", rosada: "Rosado", rosa: "Rosado", amarilla: "Amarillo", morada: "Morado", cream: "Crema", cafe: "Café", caqui: "Khaki", sand: "Arena", sandy: "Arena", albaricoque: "Apricot", "azul/ gris": "Azul grisáceo", "blanco/crema": "Crema" };
 const TALLA = /^(?:\d{0,2}X{0,4}[SML]|X{2,4}L|talla [uú]nica.*|[uú]nica|\d{1,3}(?:[.,]5)?(?:\s*(?:EUR?|COL|US|ML))?)$/i;
 const INGLES = { black: "Negro", white: "Blanco", red: "Rojo", blue: "Azul", navy: "Azul oscuro", green: "Verde", grey: "Gris", gray: "Gris", brown: "Café", pink: "Rosado", yellow: "Amarillo", orange: "Naranja", purple: "Morado", "grey blue": "Gris azulado", khaki: "Caqui", apricot: "Durazno", lemon: "Limón", wine: "Vinotinto", vino: "Vinotinto", "vino tinto": "Vinotinto", naranjado: "Naranja", kakhi: "Caqui", "olive green": "Verde oliva", "dark green": "Verde oscuro", "black dark green": "Negro y verde oscuro" };
@@ -96,6 +96,7 @@ const NOMBRE_SUB = { "camisetas-oversize": "Camiseta oversize", "camisetas-estam
 const limpiarTitulo = (t) => String(t || "").replace(/\bRef\.?\s*\S+(\s+V\d\b)?/gi, "").replace(/\s*\b(1\.1|r[eé]plica|aaa)\b/gi, "").replace(/\b(?:[A-Z]{1,5}\d{2,}[A-Z]?|\d{2,}[A-Z]\d{2,}(?:-\d+)?|\d{4,})(?:[*-]\d+)?\b/g, "").replace(/\s+para (hombre|mujer)\b/i, "").replace(/\s{2,}/g, " ").trim();
 // "Azul Oscuro" completo, no solo "Azul": si no, queda "Camiseta básica oscuro".
 const quitarColores = (t) => COLORES.filter((c) => c.includes(" ")).sort((a, b) => b.length - a.length).reduce((x, c) => x.replace(new RegExp(`(?<!\\p{L})${c}(?!\\p{L})`, "giu"), ""), t).replace(/\s{2,}/g, " ").trim();
+const esColor = (w) => COLORES.some((c) => sinTildes(c) === sinTildes(w)) || !!ALIAS_COLOR[sinTildes(w)]; // "blanco/rojo" también
 function nombreDe(p, { mapa }) {
   const ref = referencia(p.titulo);
   if (esGorra(p)) { const n = mapa.nombres_gorras[ref] || limpiarTitulo(p.titulo).replace(/^gorra\s+/i, "") || "Gorra"; const m = n === n.toUpperCase() ? n.toLowerCase().replace(/(^|\s)\p{L}/gu, (x) => x.toUpperCase()) : n; return ref ? `${m} · Ref. ${ref}` : m; }
@@ -104,7 +105,7 @@ function nombreDe(p, { mapa }) {
   const s = NOMBRE_SUB[`${p.cat}/${p.subcat}`] || NOMBRE_SUB[p.subcat];
   if (s) return s === "Bermuda" && /^pantaloneta/i.test(p.titulo) ? "Pantaloneta" : s;
   const color = colorDe(p); let t = limpiarTitulo(p.titulo);
-  if (color) t = quitarColores(t).split(/\s+/).filter((w) => !COLORES.some((c) => sinTildes(c) === sinTildes(w)) && !ALIAS_COLOR[sinTildes(w)]).join(" ");
+  if (color) t = quitarColores(t).split(/\s+/).filter((w) => !w.split(/[/-]/).every(esColor)).join(" ").replace(/\s+(y|con)$/i, "");
   t = t || p.titulo;
   return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase(); // "Short Deportivo" → "Short deportivo"
 }

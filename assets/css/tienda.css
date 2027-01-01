@@ -253,7 +253,7 @@ html[data-vista="pagina"] #portada, html[data-vista="portada"] #pagina { display
 .campo select { padding-right: 42px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231A0B2E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-size: 18px; background-position: calc(100% - 16px) 50%; }
 .campo select:focus-visible, .campo input:focus-visible { border-color: var(--uva); }
 .filtros .orden { margin-left: auto; }
-@media (min-width: 760px) and (max-width: 1023px) { .filtros .campo { flex: 1 1 0; min-width: 0; } .filtros .campo select { min-width: 0; text-overflow: ellipsis; } } /* tablet: los cuatro en una fila */
+@media (min-width: 760px) and (max-width: 1023px) { .filtros .campo { flex: 1 1 0; min-width: 0; max-width: 260px; } .filtros .campo select { min-width: 0; padding: 0 34px 0 16px; background-position: calc(100% - 12px) 50%; font-size: 0.86rem; } } /* tablet: los cuatro en una fila */
 .quitar-filtros { min-height: 50px; padding: 0 6px; font-size: 0.9rem; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
 #abrir-filtros { display: none; }
 .panel-filtros .cuerpo-filtros { display: grid; gap: 18px; padding: 24px 20px 28px; padding-top: 30px; }
